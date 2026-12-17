@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="pl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="2500" max="2599">
+  <Message number="2500" eDefine="">
+    <Title>Monitor danych spawania</Title>
+    <Description>Zakończono konfigurację dla <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+<Title>Błąd konfiguracji WDM</Title>
+<Description>Konfiguracja dla <arg format="%s" ordinal="1" /> zakończona niepowodzeniem</Description>
+<Consequences>Monitor danych spawania będzie niesprawny.</Consequences>
+<Actions>Zweryfikuj ustawienia PROC, aby usunąć błąd.</Actions>
+</Message>
+  <Message number="2502" eDefine="">
+<Title>Błąd aliasu WE/WY WDM</Title>
+<Description>Sygnały zdefiniowane w ustawieniach PROC są nieprawidłowe.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+<Consequences>Monitor danych spawania będzie niesprawny.</Consequences>
+<Actions>Zweryfikuj ustawienia PROC, aby usunąć błąd.</Actions>
+</Message>
+  <Message number="2503" eDefine="">
+<Title>Odczyt ustawień WDM_SETTINGS przez WDM nieudany.</Title>
+<Description>Nie można było odczytać ustawienia „chart” w części WDM_SETTINGS<p />ustawień PROC.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+<Consequences>Monitor danych spawania nie zapisuje plików schematów.</Consequences>
+<Actions>Zweryfikuj ustawienia PROC, aby usunąć błąd.</Actions>
+</Message>
+  <Message number="2504" eDefine="">
+<Title>Odczyt ustawień WDM_SETTINGS przez WDM nieudany</Title>
+<Description>Nie można było odczytać ustawienia sygnału WE/WY w części WDM_SETTINGS<p />ustawień PROC.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+<Consequences>Monitor danych spawania będzie niesprawny.</Consequences>
+<Actions>Zweryfikuj ustawienia PROC, aby usunąć błąd.</Actions>
+</Message>
+  <Message number="2505" eDefine="">
+<Title>Odczyt ustawień WDM_STABILITY przez WDM nieudany</Title>
+<Description>Nie znaleziono części WDM_STABILITY ustawień PROC.<p />Zastosowano wartości domyślne.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+</Message>
+  <Message number="2506" eDefine="">
+<Title>Odczyt ustawień WDM_STABILITY przez WDM nieudany</Title>
+<Description>Nie udało się odczytać części WDM_STABILITY ustawień PROC.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+<Consequences>Monitor danych spawania może być niesprawny.</Consequences>
+<Actions>Zweryfikuj ustawienia PROC, aby usunąć błąd.</Actions>
+</Message>
+  <Message number="2507" eDefine="">
+<Title>Odczyt ustawień WDM_SIGNATURE przez WDM nieudany</Title>
+<Description>Nie znaleziono części WDM_SIGNATURE lub WDM_SIGNATURE_DATA ustawień PROC.<p />Zastosowano wartości domyślne.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+</Message>
+  <Message number="2508" eDefine="">
+<Title>Odczyt ustawień WDM_SIGNATURE przez WDM nieudany</Title>
+<Description>Nie udało się odczytać części WDM_SIGNATURE lub WDM_SIGNATURE_DATA ustawień PROC.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+<Consequences>Monitor danych spawania może być niesprawny.</Consequences>
+<Actions>Zweryfikuj ustawienia PROC, aby usunąć błąd.</Actions>
+</Message>
+  <Message number="2509" eDefine="">
+<Title>Odczyt ustawień WDM_TOLERANCE przez WDM nieudany</Title>
+<Description>Nie udało się odczytać części WDM_TOLERANCE ustawień PROC.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+<Consequences>Monitor danych spawania może być niesprawny.</Consequences>
+<Actions>Zweryfikuj ustawienia PROC, aby usunąć błąd.</Actions>
+</Message>
+  <Message number="2510" eDefine="">
+    <Title>Zapisano wyniki procesu nauki WDM</Title>
+    <Description>Zakończono cykl nauki dla <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> z <arg format="%s" ordinal="4" /> ukończonych cykli nauki.<p />Rozmiar próbki: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>Proces nauki WDM zakończony</Title>
+    <Description>Zakończony proces nauki dla <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> z <arg format="%s" ordinal="4" /> ukończonych cykli nauki.<p />Rozmiar próbki: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Monitorowanie będzie aktywne podczas następnego spawania tej spoiny.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>Plik podpisu WDM jest niedostępny</Title>
+    <Description>Nie można było odczytać zapisanego podpisu.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /><p />Plik mógł zostać pozostawiony otwarty przez inną aplikację.</Description>
+    <Consequences>Monitor danych spawania nie może ocenić tej spoiny.</Consequences>
+    <Actions>Ciepły start sterownika oraz uruchomienie z programu głównego może rozwiązać problem dla następnego cyklu nauki.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>Plik podpisu WDM jest niedostępny</Title>
+    <Description>Nie można było dokonać zapisu w zapisanym podpisie.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /><p />Plik mógł zostać pozostawiony otwarty przez inną aplikację.</Description>
+    <Consequences>Monitor danych spawania nie może ocenić tej spoiny.</Consequences>
+    <Actions>Ciepły start sterownika oraz uruchomienie z programu głównego może rozwiązać problem dla następnego cyklu nauki.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>Plik wyników WDM jest niedostępny</Title>
+    <Description>Nie można było odczytać zmierzonych wyników.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /><p />Plik mógł zostać pozostawiony otwarty przez inną aplikację.</Description>
+    <Consequences>Monitor danych spawania nie może ocenić tej spoiny.</Consequences>
+    <Actions>Ciepły start sterownika oraz uruchomienie z programu głównego może rozwiązać problem dla następnego cyklu nauki.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Przekroczenie czasu odczytu danych WDM</Title>
+    <Description>Nie udało się odczytać danych z pliku binarnego we właściwym czasie.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /><p />Przekroczenie czasu: <arg format="%s" ordinal="3" /> sekund</Description>
+    <Consequences>Monitor danych spawania nie może ocenić tej spoiny.</Consequences>
+    <Actions>Usuń zapisane pliki WDM i powtórz proces nauki.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Błąd sumy kontrolnej danych WDM</Title>
+    <Description>Dane odczytane z pliku binarnego nie odpowiadały oczekiwanemu rozmiarowi.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor danych spawania nie może ocenić tej spoiny.</Consequences>
+    <Actions>Usuń zapisane pliki WDM i powtórz proces nauki.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Nieznany błąd WDM</Title>
+    <Description>Wystąpił nieoczekiwany błąd w danych WriteSigData.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor danych spawania nie może ocenić tej spoiny.</Consequences>
+    <Actions>Problem należy zgłosić przedstawicielowi firmy ABB.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Nieznany błąd WDM</Title>
+    <Description>Wystąpił nieoczekiwany błąd w danych EvalSigData.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor danych spawania nie może ocenić tej spoiny.</Consequences>
+    <Actions>Problem należy zgłosić przedstawicielowi firmy ABB.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>Plik podpisu WDM jest zbyt krótki</Title>
+    <Description>Koniec pliku podpisu wystąpił przed zakończeniem spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /><p />Bieżąca liczba próbek: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Monitor danych spawania nie może ocenić tej spoiny.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Błąd dostępu do pliku WDM</Title>
+    <Description>Nie udało się otworzyć pliku danych binarnych opisanego poniżej.<p />Plik: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /><p />Plik mógł zostać pozostawiony otwarty przez inną aplikację.</Description>
+    <Consequences>Monitor danych spawania będzie niesprawny.</Consequences>
+    <Actions>Ciepły start sterownika oraz uruchomienie z programu głównego może rozwiązać problem dla następnego cyklu nauki.  Usunięcie pliku również może rozwiązać problem.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Błąd dostępu do pliku WDM</Title>
+    <Description>Nie można było zamknąć pliku danych binarnych.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor danych spawania może być niesprawny.</Consequences>
+    <Actions>Ciepły start sterownika oraz uruchomienie z programu głównego może rozwiązać problem dla następnego cyklu nauki.  Usunięcie pliku również może rozwiązać problem.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Błąd dostępu do pliku WDM</Title>
+    <Description>Nie udało się zamknąć pliku danych binarnych opisanego poniżej.<p />Plik: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor danych spawania będzie niesprawny.</Consequences>
+    <Actions>Ciepły start sterownika oraz uruchomienie z programu głównego może rozwiązać problem dla następnego cyklu nauki.  Usunięcie pliku również może rozwiązać problem.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Błąd rozmiaru próbki WDM</Title>
+    <Description>Liczba punktów zapisanych w ostatniej spoinie nie odpowiada liczbie zapisanej w istniejącym pliku podpisu.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /><p />Zadanie: <arg format="%s" ordinal="2" /><p />Zmierzone próbki: <arg format="%s" ordinal="3" /><p />Próbki podpisu: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Monitor danych spawania nie będzie mógł ocenić danych z tej spoiny.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>Błąd zakończenia spawania WDM</Title>
+    <Description>Na końcu spoiny wystąpił nieokreślony błąd.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor danych spawania może być niesprawny.</Consequences>
+    <Actions>Należy skontaktować się z przedstawicielem firmy ABB.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>Błąd rozpoczęcia spawania WDM</Title>
+    <Description>Na początku spoiny wystąpił nieokreślony błąd.<p />Zadanie: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor danych spawania może być niesprawny.</Consequences>
+    <Actions>Należy skontaktować się z przedstawicielem firmy ABB.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>Proces nauki WDM rozpoczęty</Title>
+    <Description>Nie istnieje poprzednio zapisany podpis dla <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.  Teraz zostanie rozpoczęty proces nauki.<p />Wymagane cykle nauki: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>Błąd zasobów tekstowych WDM</Title>
+    <Description>Błąd zasobów tekstowych.<p />Monitor danych spawania nie uzyskał dostępu do tekstu.<p />Indeks:  <arg format="%s" ordinal="1" /><p />Plik:  <arg format="%s" ordinal="2" /><p />Zadanie:  <arg format="%s" ordinal="3" /></Description>
+    <Actions>Należy skontaktować się z przedstawicielem firmy ABB.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Drobne naruszenie WDM</Title>
+    <Description>Wystąpiło drobne naruszenie <arg format="%s" ordinal="1" /> w spoinie <arg format="%s" ordinal="2" />.<p /><p />Zmierzona wartość: <arg format="%s" ordinal="3" /><p />Wartość maksymalna: <arg format="%s" ordinal="4" /><p />Wartość minimalna: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Poważne naruszenie WDM</Title>
+    <Description>Wystąpiło poważne naruszenie <arg format="%s" ordinal="1" /> w spoinie <arg format="%s" ordinal="2" />.<p /><p />Zmierzona wartość: <arg format="%s" ordinal="3" /><p />Wartość maksymalna: <arg format="%s" ordinal="4" /><p />Wartość minimalna: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>Błąd WDM</Title>
+    <Description>Wystąpił nieokreślony błąd w Monitorze danych spawania dla zadania <arg format="%s" ordinal="1" /></Description>
+    <Actions>Należy skontaktować się z przedstawicielem firmy ABB.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>Wyzwalanie WDM gotowe</Title>
+    <Description>Monitor danych spawania jest gotowy do próbkowania danych dla zadania <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>Subskrypcje wyzwalania WDM zakończone niepowodzeniem</Title>
+    <Description>Subskrypcje wyzwalania Monitora danych spawania zakończone niepowodzeniem dla zadania <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor danych spawania będzie niesprawny.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+<Title>Konfiguracja WE/WY wyzwalania WDM nieudana</Title>
+<Description>Połączenia WE/WY wyzwalania Monitora danych spawania zakończone niepowodzeniem dla zadania <arg format="%s" ordinal="1" /></Description>
+<Consequences>Monitor danych spawania będzie niesprawny.</Consequences>
+</Message>
+  <Message number="2534" eDefine="">
+    <Title>Błąd częstotliwości splotu WDM</Title>
+    <Description>Częstotliwość splotu jest za duża dla <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM zmniejszy częstotliwość próbkowania do ułamka częstotliwości splotu.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Błąd częstotliwości splotu WDM</Title>
+    <Description>Częstotliwość splotu jest za duża dla <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Monitorowanie nie zostanie wykonane.</Consequences>
+    <Actions>Zmniejsz częstotliwość splotu, aby umożliwić monitorowanie danych spawania.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Błąd zmiany splotu WDM</Title>
+    <Description>Parametry splotu zostały zmienione od czasu nauki spoiny <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Monitorowanie nie zostanie wykonane.</Consequences>
+    <Actions>Usuń zapisany podpis i wykonaj proces nauki z nowymi parametrami.  Można też przywrócić stare parametry.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>Błąd zmiany prędkości WDM</Title>
+    <Description>Prędkość tworzenia spoiny została zmieniona od czasu nauki spoiny <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Monitorowanie nie zostanie wykonane.</Consequences>
+    <Actions>Usuń zapisany podpis i wykonaj proces nauki z nowymi parametrami.  Można też przywrócić stare parametry.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>Zmiana długości spoiny WDM</Title>
+    <Description>Długość spoiny została zmieniona od czasu nauki spoiny <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Monitorowanie nie zostanie wykonane.</Consequences>
+    <Actions>Jeżeli wartości docelowe definiujące spoinę zostały celowo zmienione, usuń zapisany podpis i przeprowadź ponownie proces nauki dla nowych wartości docelowych.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>Błąd częstotliwości próbkowania WDM</Title>
+    <Description>Częstotliwość próbkowania jest za duża dla <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM zmniejszy częstotliwość próbkowania do ułamka żądanej częstotliwości.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>Błąd częstotliwości próbkowania WDM</Title>
+    <Description>Częstotliwość próbkowania jest za duża dla <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Monitorowanie nie zostanie wykonane.</Consequences>
+    <Actions>Zmniejsz częstotliwość próbkowania, aby umożliwić monitorowanie danych spawania.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Błąd zmiany danych welddata WDM</Title>
+    <Description>Parametry spawania zostały zmienione od czasu nauki spoiny <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Monitorowanie nie zostanie wykonane.</Consequences>
+    <Actions>Usuń zapisany podpis i wykonaj proces nauki z nowymi parametrami.  Można też przywrócić stare parametry.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>Synchronizacja próbek WDM</Title>
+    <Description>Liczba segmentów zapisanych danych jest opóźniona w stosunku do rzeczywistej próbki.  Jest to normalne zachowanie związane z przerwami w wykonywaniu.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /> <p />Zadanie: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Niektóre próbki mogły zostać zignorowane podczas przejścia pomiędzy segmentami.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>Synchronizacja próbek WDM</Title>
+    <Description>Liczba segmentów rzeczywistej próbki jest opóźniona w stosunku do zapisanych danych.  Jest to normalne zachowanie związane z przerwami w wykonywaniu.<p />Nazwa spoiny: <arg format="%s" ordinal="1" /> <p />Zadanie: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Niektóre próbki mogły zostać zignorowane podczas przejścia pomiędzy segmentami.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>Zmiana odległości próbki WDM</Title>
+    <Description>Parametry splotu lub odległość próbki bez splotu została zmieniona od czasu zakończenia nauki dla spoiny <arg format="%s" ordinal="1" /> w zadaniu <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Monitorowanie nie zostanie wykonane.</Consequences>
+    <Actions>Usuń zapisany podpis i wykonaj proces nauki z nowymi parametrami.  Można też przywrócić stare parametry.</Actions>
+  </Message>
+</Domain>

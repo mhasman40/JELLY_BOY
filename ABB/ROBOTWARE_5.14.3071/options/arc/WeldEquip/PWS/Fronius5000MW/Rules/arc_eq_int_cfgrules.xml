@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="jeah" cfgRulesVersion="1.3">
+<!--========================-->
+<!--=== ARC_EQUIP_INT    ===-->
+<!--========================-->
+<Type cfgName="ARC_EQUIP_INT" resourceID="eqintO2" addRemoveInstances="false" instanceVisibility="showWriteEnabled">
+  <Parameter cfgName="name" resourceID="eqintO3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="arc_eq_class" resourceID="eqintO4" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="path" resourceID="eqintO5" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" "/>
+</Type>
+</Domain>

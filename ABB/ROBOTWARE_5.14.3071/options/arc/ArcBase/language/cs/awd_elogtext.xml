@@ -1,0 +1,433 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages  -->
+<!-- $Revision: 1.7 $                            -->
+<!--                                             -->
+<!--  Arc:         (400-599)                     -->
+<!--  BullsEye:    (1500-1549)                   -->
+<!--  Smartac:     (1550-1599)                   -->
+<!--  ProdMon:     (1600-1699)                   -->
+<!--  TorchClean:  (1700-1749)                   -->
+<!--  Navigator:   (1750-1799)                   -->
+<!--  Arcitec:     (1800-1849)                   -->
+<!--  MigRob:      (1850-1899)                   -->
+<!--  AristoMig:   (2400-2449)                   -->
+<!--  WeldGuide:   (2450-2499)                   -->
+<!--  WDM:         (2500-2599)                   -->
+<!--                                             -->
+<!--  Booking list:                              -->
+<!--  Y:\Projects\syspool\sys\classlib\errtxt    -->
+<!--  proc_edef.h                                -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="cs" elogTextVersion="1.0" min="401" max="508">
+  <Message number="401" eDefine="SYS_ERR_AWD_GAS_SUPERVISION">
+    <Title>Kontrola plynu</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování nebyl nastaven signál kontroly plynu.<p /></Description>
+    <Actions>Zkontrolujte plynové zařízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_AWD_WATER_SUPERVISION">
+    <Title>Kontrola vody</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování nebyl nastaven signál kontrolování vody.<p /></Description>
+    <Actions>Zkontrolujte zařízení pro chlazení vodou.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Kontrola zapálení oblouku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování nebyl nastaven signál kontroly zapálení oblouku.<p /></Description>
+    <Actions>Zkontrolujte napájecí zdroj.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_AWD_VOLTAGE_SUPERVISION">
+    <Title>Kontrola napětí</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování nebyl nastaven signál kontroly napětí.<p /></Description>
+    <Actions>Zkontrolujte napájecí zdroj.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.<p /><p /></Actions>
+  </Message>
+  <Message number="405" eDefine="SYS_ERR_AWD_CURRENT_SUPERVISION">
+    <Title>Kontrola proudu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování nebyl nastaven signál kontroly proudu.<p /></Description>
+    <Actions>Zkontrolujte napájecí zdroj.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.<p /><p /></Actions>
+  </Message>
+  <Message number="406" eDefine="SYS_ERR_AWD_WIREFEED_SUPERVISION">
+    <Title>Kontrola podávání svařovacího drátu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování nebyl nastaven signál kontroly podávání svařovacího drátu.<p /></Description>
+    <Actions>Zkontrolujte jednotku podávání svařovacího drátu.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="407" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Monitorování zachycení elektrody</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování byl nastaven signál monitorování zachycení elektrody.<p /></Description>
+    <Actions>Zkontrolujte, zda nedošlo k zachycení elektrody na objektu.<p />Zotavení: V případě potřeby můžete zajistit zpracování chyby <arg format="%s" ordinal="3" /> v obslužné rutině chyb.<p /><p /></Actions>
+  </Message>
+  <Message number="408" eDefine="SYS_ERR_AWD_ARC_IGNITION">
+    <Title>Selhal zážeh oblouku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování selhal zážeh oblouku.<p /></Description>
+    <Actions>Zkontrolujte svařovací zařízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="409" eDefine="SYS_ERR_AWD_SCHED_STROBE_UNDEF">
+    <Title>Snímací impuls není definován</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Snímací impuls není definován.<p /></Description>
+    <Actions>Definujte vstup snímacího impulsu svařování.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.<p /><p /></Actions>
+  </Message>
+  <Message number="410" eDefine="SYS_ERR_AWD_SCHED_BUSY">
+    <Title>Chyba přenosu plánu (Schedule)</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Nepodařilo se přenést plán (Schedule).<p /></Description>
+    <Causes>Plánovací port byl zaneprázdněn předcházejícím přenosem.</Causes>
+    <Actions>Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="411" eDefine="SYS_ERR_AWD_PROC_STOPPED">
+    <Title>Proces byl zastaven</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Proces byl zastaven digitálním vstupem 'stop process'.<p /><p /></Description>
+    <Actions>Zkontrolujte signál <arg format="%s" ordinal="3" />. <p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="4" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="412" eDefine="SYS_ERR_AWD_ARC_FILL_IGNITION">
+    <Title>Selhal zážeh obloukového vyplňování</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Zážeh obloukového vyplňování selhal.<p /></Description>
+    <Actions>Zkontrolujte svařovací vybavení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="413" eDefine="SYS_ERR_AWD_TORCH_SUPERVISION">
+    <Title>Kontrola hořáku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Vypadl signál kontroly hořáku během svařování.<p /></Description>
+    <Actions>Zkontrolujte svařovací zařízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="414" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Kontrola svařování </Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na začátku svařování nebyl nastaven signál kontroly svařování.<p /></Description>
+    <Actions>Zkontrolujte napájecí zdroj.<p />Zotavení: V případe potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="415" eDefine="SYS_ERR_AWD_WELD_OFF_ARCOK">
+    <Title>Vypršela prodleva monitorování Weld Off</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Signál ArcEst nebyl na konci svaru v určené době resetován. ( <arg format="%s" ordinal="3" /> sekund)</Description>
+    <Actions>Zkontrolujte svařovací zařízení anebo upravte hodnotu prodlevy Weld Off,<p />umístěnou v části Arc Equipment Properties.</Actions>
+  </Message>
+  <Message number="416" eDefine="SYS_ERR_AWD_WELD_OFF_WELDOK">
+    <Title>Vypršela prodleva monitorování Weld Off</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Signál WeldOK nebyl na konci svaru v určené době resetován.<p />(<arg format="%s" ordinal="3" /> sekund)</Description>
+    <Actions>Zkontrolujte svařovací zařízení anebo upravte hodnotu prodlevy Weld Off,<p />umístěnou v části Arc Equipment Properties.</Actions>
+  </Message>
+  <Message number="421" eDefine="SYS_ERR_AWD_TIME_GAS_SUP">
+    <Title>Kontrola plynu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly plynu během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" /> min.<p /></Description>
+    <Actions>Zkontrolujte plynové zařízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="422" eDefine="SYS_ERR_AWD_TIME_WATER_SUP">
+    <Title>Kontrola vody</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly vody během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zkontrolujte zařízení pro vodní chlazení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="423" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Kontrola oblouku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly oblouku během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zkontrolujte svařovací zařízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="424" eDefine="SYS_ERR_AWD_TIME_VOLTAGE_SUP">
+    <Title>Kontrola napětí</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly napětí během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zkontrolujte svařovací zeřízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="425" eDefine="SYS_ERR_AWD_TIME_CURRENT_SUP">
+    <Title>Kontrola proudu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly proudu během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" /><p />.</Description>
+    <Actions>Zkontrolujte svařovací zařízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="426" eDefine="SYS_ERR_AWD_TIME_WIREFEED_SUP">
+    <Title>Kontrola podávání svařovacího drátu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly podávání svařovacího drátu během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" /><p />.</Description>
+    <Actions>Zkontrolujte jednotku podávání svařovacího drátu.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="427" eDefine="SYS_ERR_AWD_TIME_PROC_STOPPED">
+    <Title>Proces byl zastaven</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Proces byl během svařování zastaven digitálním vstupem 'stop process'.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="428" eDefine="SYS_ERR_AWD_TIME_TORCH_SUP">
+    <Title>Kontrola hořáku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly hořáku během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zkontrolujte svařovací zařízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="429" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Chyba zapálení oblouku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /><p /></Description>
+    <Actions>Zkontrolujte svařovací zeřízení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="430" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Selhal zážeh obloukového vyplňování</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Selhal zážeh oblouku během vyplňování dutiny.<p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+    <Actions>Zkontrolujte svařovací vybavení.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="431" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Kontrola svařování </Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly svařování během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" />.<p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Zkontrolujte svařovací zařízení.<p />Zotavení: V případe potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="432" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Chyba zapálení oblouku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Název svaru: <arg format="%s" ordinal="3" />.<p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Zkontrolujte zařízení pro svařování. Signál WeldOK.<p />Zotavení: V případe potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="5" /> v obslužné rutině chyb.<p /><p /></Actions>
+  </Message>
+  <Message number="433" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Selhal zážeh obloukového vyplňování
+</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Selhal zážeh oblouku se signálem WeldOK během vyplňování dutiny.<p />Název svaru: <arg format="%s" ordinal="3" />.<p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+  </Message>
+  <Message number="435" eDefine="SYS_ERR_AWD_USER_SIG1_ERROR">
+    <Title>Kontrola uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál definovaný uživatelem USERIO1 během svařování vypadl.<p /><p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="436" eDefine="SYS_ERR_AWD_USER_SIG2_ERROR">
+    <Title>Kontrola uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál definovaný uživatelem USERIO2 během svařování vypadl.<p /><p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="437" eDefine="SYS_ERR_AWD_USER_SIG3_ERROR">
+    <Title>Kontrola uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál definovaný uživatelem USERIO3 během svařování vypadl.<p /><p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="438" eDefine="SYS_ERR_AWD_USER_SIG4_ERROR">
+    <Title>Kontrola  uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál definovaný uživatelem USERIO4 během svařování vypadl.<p /><p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="439" eDefine="SYS_ERR_AWD_USER_SIG5_ERROR">
+    <Title>Kontrola  uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál definovaný uživatelem USERIO5 během svařování vypadl.<p /><p />Název svaru: <arg format="%s" ordinal="3" />. <p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.<p /></Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_AWD_USER_SIG1_INFO">
+    <Title>Kontrola  uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><p />Signál <arg format="%s" ordinal="2" /> definovaný uživatelem USERIO1 během svařování vypadl.<p /></Description>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_AWD_USER_SIG2_INFO">
+    <Title>Kontrola  uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><p />Signál <arg format="%s" ordinal="2" /> definovaný uživatelem USERIO2 během svařování vypadl.<p /></Description>
+  </Message>
+  <Message number="442" eDefine="SYS_ERR_AWD_USER_SIG3_INFO">
+    <Title>Kontrola  uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><p />Signál <arg format="%s" ordinal="2" /> definovaný uživatelem USERIO3 během svařován vypadl.<p /></Description>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_AWD_USER_SIG4_INFO">
+    <Title>Kontrola  uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><p />Signál <arg format="%s" ordinal="2" /> definovaný uživatelem USERIO4 během svařování vypadl.<p /></Description>
+  </Message>
+  <Message number="444" eDefine="SYS_ERR_AWD_USER_SIG5_INFO">
+    <Title>Kontrola  uživatelem definovaného signálu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><p />Signál <arg format="%s" ordinal="2" /> definovaný uživatelem USERIO5 během svařování vypadl.<p /></Description>
+  </Message>
+  <Message number="445" eDefine="SYS_ERR_AWD_GAS_SUP_INFO">
+    <Title>Kontrola  plynu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál monitorování plynu během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="446" eDefine="SYS_ERR_AWD_WATER_SUP_INFO">
+    <Title>Kontrola  vody</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál monitorování vody během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="447" eDefine="SYS_ERR_AWD_ARC_SUP_INFO">
+    <Title>Kontrola  oblouku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly  oblouku během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="448" eDefine="SYS_ERR_AWD_VOLTAGE_SUP_INFO">
+    <Title>Kontrola  napětí</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly napětí během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="449" eDefine="SYS_ERR_AWD_CURRENT_SUP_INFO">
+    <Title>Kontrola  proudu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly proudu během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_AWD_WIREFEED_SUP_INFO">
+    <Title>Kontrola podávání svařovacího drátu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly podávání svařovacího drátu během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_AWD_TORCH_SUP_INFO">
+    <Title>Kontrola hořáku</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signál kontroly hořáku během svařování vypadl.<p />Název svaru: <arg format="%s" ordinal="3" /><p />Čas od zahájení svařování: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="460" eDefine="">
+    <Title>Zotavení z chyby svařování</Title>
+    <Description>Úloha <arg format="%s" ordinal="1" /> načetla parametry PROC.<p />Konfigurace zotavení z chyby svařování je dokončena.</Description>
+  </Message>
+  <Message number="461" eDefine="">
+    <Title>Zotavení z chyby svařování</Title>
+    <Description>Do úlohy <arg format="%s" ordinal="1" /> se nepodařilo načíst parametry procesu pro zotavení z chyby svařování.</Description>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_AWD_WER_3">
+    <Title>Zotavení z chyby svařování</Title>
+    <Description>Robot <arg format="%s" ordinal="1" /> byl přesunut z místa chyby.<p />Robot se nyní pokusí přesunout zpět na místo chyby</Description>
+  </Message>
+  <Message number="463" eDefine="">
+    <Title>Zotavení z chyby svařování selhalo</Title>
+    <Description>Nesprávné použití funkce zotavení z chyby svařování.<p />Servisní rutina definovaná uživatelem musí vrátit robota do pozice vzdálené nejvýše 50 mm od bodu přerušení.</Description>
+    <Actions>Přeprogramujte servisní rutinu.</Actions>
+  </Message>
+  <Message number="464" eDefine="">
+    <Title>Chyba EquipmentClass</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Nelze odstranit zadanou EquipmentClass <arg format="%s" ordinal="5" />.</Description>
+  </Message>
+  <Message number="465" eDefine="">
+    <Title>Chyba  EquipmentClass</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Zadaná cesta k EquipmentClass <arg format="%s" ordinal="3" /> nebyla nalezena.<p /></Description>
+  </Message>
+  <Message number="466" eDefine="">
+    <Title>Instalace produktu RW Arc</Title>
+    <Description>Svařovací systém <arg format="%s" ordinal="3" /> (z celkového počtu <arg format="%s" ordinal="4" /> instalovaných) byl spuštěn v úloze <arg format="%s" ordinal="1" /><p />Aktivní třída EquipmentClass <arg format="%s" ordinal="5" /><p />Stav OK</Description>
+  </Message>
+  <Message number="467" eDefine="">
+    <Title>Instalace produktu RW Arc</Title>
+    <Description>Deaktivace a uvolnění EquipmentClass <arg format="%s" ordinal="5" /> selhalo.</Description>
+  </Message>
+  <Message number="468" eDefine="">
+    <Title>Instalace produktu RW Arc</Title>
+    <Description>Svařovací systém <arg format="%s" ordinal="3" /> byl deaktivován v úloze <arg format="%s" ordinal="1" /><p />Stav OK</Description>
+  </Message>
+  <Message number="469" eDefine="">
+    <Title>Instalace produktu RW Arc</Title>
+    <Description>Selhání načtení a inicializace EquipmentClass <arg format="%s" ordinal="3" />.</Description>
+  </Message>
+  <Message number="470" eDefine="">
+    <Title>Chyba konfiguračního parametru</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Konfigurační parametr procesu <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />nebyl nalezen v konfigurační cfg databázi.</Description>
+    <Actions>Zkontrolujte instalaci parametrů domény PROC.</Actions>
+  </Message>
+  <Message number="471" eDefine="">
+    <Title>Neznámá  chyba signálu</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />
+      <p />Signál selhal ve fázi svařování <arg format="%s" ordinal="3" /> - nelze určit.</Description>
+  </Message>
+  <Message number="472" eDefine="">
+    <Title>Chyba konfiguračního parametru
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Konfigurační parametr PROC <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />je povinný parametr.
+</Description>
+    <Actions>Zkontrolujte instalaci parametrů domény PROC.
+</Actions>
+  </Message>
+  <Message number="473" eDefine="SYS_ERR_AWD_FRON_1">
+    <Title>Chyba svařovacího zařízení</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Chyba: <arg format="%s" ordinal="3" /><p />(formát: KódChyby TextChyby)<p /></Description>
+    <Actions>Zkontrolujte napájecí zdroj.</Actions>
+  </Message>
+  <Message number="474" eDefine="">
+    <Title>Chyba EIO signálu RW Arc
+</Title>
+    <Description>Neprobíhá komunikace se signálem <arg format="%s" ordinal="3" /> jednotky <arg format="%s" ordinal="4" />.
+</Description>
+    <Consequences>Bez komunikace s touto jednotkou EIO nebude svařování možné.
+</Consequences>
+    <Actions>Zkontrolujte komunikační spojení s jednotkou EIO.
+</Actions>
+  </Message>
+  <Message number="475" eDefine="SYS_ERR_AWD_CAL_1">
+    <Title>Chybí kalibrační proměnná</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Ve vlastnostech snímače oblouku není uvedena žádná kalibrační proměnná. <p />Budou použita výchozí kalibrační data. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Pro optimální činnost snímače jsou nezbytné kalibrační údaje.</Consequences>
+  </Message>
+  <Message number="476" eDefine="SYS_ERR_AWD_CAL_2">
+    <Title>Chyba kalibrační proměnné</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Kalibrační proměnná <arg format="%s" ordinal="3" /> uvedená ve vlastnostech snímače oblouku nebyla nalezena v žádném zavedeném modulu RAPID. <p />Budou použita výchozí kalibrační data. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Pro optimální činnost snímače jsou nezbytné kalibrační údaje.</Consequences>
+    <Actions>Zkontrolujte název proměnné ve vlastnostech snímače oblouku (Arc Sensor Properties) a zajistěte, aby došlo k zavedení programu kalibrace snímače (Sensor Calibration). </Actions>
+  </Message>
+  <Message number="477" eDefine="SYS_ERR_AWD_CAL_3">
+    <Title>Nesouhlasí název zařízení</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Název zařízení <arg format="%s" ordinal="3" /> ve vlastnostech snímače oblouku (Arc Sensor Properties) a v nastavení komunikace (Communication) nesouhlasí.</Description>
+    <Consequences>Aby mohl snímač řádně pracovat, musí být názvy zařízení uvedené ve vlastnostech snímače oblouku a v nastavení komunikace stejné.</Consequences>
+  </Message>
+  <Message number="478" eDefine="">
+    <Title>Proces zastaven kvůli chybě stability WDM</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Produkt RW Arc zastavil proces svařování kvůli porušení stability zjištěnému monitorem dat svařování.<p /><p /></Consequences>
+    <Actions>Další informace najdete v protokolu monitoru dat svařování (WDM).</Actions>
+  </Message>
+  <Message number="479" eDefine="">
+    <Title>Proces zastaven kvůli chybě podpisu WDM</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /></Description>
+    <Consequences>Produkt RW Arc zastavil proces svařování kvůli porušení podpisu zjištěnému monitorem dat svařování.<p /></Consequences>
+    <Actions>Další informace najdete v protokolu monitoru dat svařování (WDM).</Actions>
+  </Message>
+  <Message number="480" eDefine="">
+    <Title>Úloha obloukového svařování je zaneprázdněna</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Došlo k závažné chybě systému souborů.</Description>
+    <Actions>Je třeba provést teplý start řadiče, aby se problém odstranil.</Actions>
+  </Message>
+  <Message number="481" eDefine="">
+    <Title>Byl překročen počet opakovaných pokusů systému</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Na systémové úrovni byl překročen max. počet opakovaných pokusů.<p />Parametry System Misc, NoOfRetry=<arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>Zvětšete hodnotu parametru nebo zabraňte překročení limitu.</Actions>
+  </Message>
+  <Message number="482" eDefine="">
+    <Title>Kalibrační data snímače aktualizována</Title>
+    <Description>Kalibrační data snímače byla aktualizována v úloze: <arg format="%s" ordinal="3" /><p />Aktivní kalibrační data: <arg format="%s" ordinal="4" />=<arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="490" eDefine="">
+    <Title>Chyba V/V při zotavení z chyby svařování</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Byl ponechán zapnutý odbočovací (externí) vstup. Tento signál musí vynulovat externí zařízení. <p />V/V rozhraní zotavení z chyby svařování je deaktivováno. Odpovězte přes zařízení FlexPendant.</Description>
+  </Message>
+  <Message number="491" eDefine="">
+    <Title>Chyba V/V při zotavení z chyby svařování</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Byla dodána neplatná odpověď <arg format="%s" ordinal="3" /> na signál agiWER_Response.<p />Platný rozsah: (<arg format="%s" ordinal="4" />)<p />Požadavek byl změněn na Abort.<p /></Description>
+  </Message>
+  <Message number="492" eDefine="">
+    <Title>Chyba V/V při zotavení z chyby svařování</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Možnost Escape není k dispozici. Požadavek byl změněn na MoveOut.</Description>
+  </Message>
+  <Message number="493" eDefine="">
+    <Title>Chyba V/V při zotavení z chyby svařování</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Systém čeká na nízkou úroveň na vstupu diWERAck.</Description>
+  </Message>
+  <Message number="494" eDefine="">
+    <Title>Chyba V/V při zotavení z chyby svařování</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Zadaná hodnota giWER_Response (<arg format="%s" ordinal="3" />) není v rozsahu: (<arg format="%s" ordinal="4" />)<p />Požadavek byl změněn na: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="495" eDefine="">
+    <Title>V/V rozhraní pro zotavení z chyby svařování</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><p />V/V rozhraní pro zotavení z chyby svařování je úspěšně nastaveno pro <arg format="%s" ordinal="3" /><p />a připraveno k použití.<p /></Description>
+  </Message>
+  <Message number="500" eDefine="SYS_ERR_AWD_TRACK_ERROR">
+    <Title>Chyba dráhy</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Řadič robota odeslal snímači 'blindcount'(trackdata) požadavků na korekční data, ale žádná neobdržel.</Description>
+    <Actions>Zkontrolujte nastavení snímače a data dráhy.Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="501" eDefine="SYS_ERR_AWD_TRACKSTA_ERROR">
+    <Title>Chybný začátek dráhy</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Při provádění aktuální instrukce ArcX nebyla od snímače přijata žádná platná korekční data.</Description>
+    <Actions>Zkontrolujte nastavení snímače a objekt trackdata.Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="502" eDefine="SYS_ERR_AWD_TRACK_CORR_ERROR">
+    <Title>Chyba korekce dráhy</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Korekce je příliš velká.</Description>
+    <Actions>1. Zkontrolujte, zda definice svarů v programu odpovídají skutečným svarům.<p />2. Zvyšte hodnotu 'max_corr' v datovém objektu 'trackdata'.<p />Zotavení: V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="503" eDefine="">
+    <Title>Byl zadán neplatný argument arcflydata</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Hodnota parametru <arg format="%s" ordinal="3" /> argumentu arcflydata je <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>Přeběh <arg format="%s" ordinal="5" /> nebude s touto hodnotou fungovat správně.</Consequences>
+    <Actions>Zvyšte hodnotu <arg format="%s" ordinal="3" /> argumentu arcflydata na hodnotu větší než nula.</Actions>
+  </Message>
+  <Message number="504" eDefine="">
+    <Title>Neplatná kombinace dat flydata</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Přeběh <arg format="%s" ordinal="3" /> nelze použít s jemným bodem.</Description>
+    <Consequences>K přeběhu <arg format="%s" ordinal="3" /> nedojde.</Consequences>
+    <Actions>Změňte na body zóny v instrukci ArcX<arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="505" eDefine="">
+    <Title>Zadán neplatný bod zóny</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Bod zóny je použit ve svařovací instrukci <arg format="%s" ordinal="3" />, aniž by byl použit nepovinný argument arcflydata.</Description>
+    <Consequences>Bod zóny bude převeden na jemný bod.</Consequences>
+    <Actions>Nepovinný argument arcflydata přidejte k instrukci ArcX<arg format="%s" ordinal="3" />, je-li požadován přeběh <arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="506" eDefine="">
+    <Title>Neplatná kombinace dat arcflydata</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Hodnota parametru arcflydata <arg format="%s" ordinal="3" /> je větší než hodnota parametru <arg format="%s" ordinal="4" />. </Description>
+    <Consequences>Hodnota <arg format="%s" ordinal="3" /> bude snížena na hodnotu <arg format="%s" ordinal="4" />.</Consequences>
+    <Actions>Zmenšete hodnotu parametru <arg format="%s" ordinal="3" /> tak, aby tato hodnota byla menší nebo rovna hodnotě parametru <arg format="%s" ordinal="4" />.<p /></Actions>
+  </Message>
+  <Message number="507" eDefine="">
+    <Title>Chyba EIO signálu RW Arc</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Hodnota <arg format="%s" ordinal="4" /> pro signál <arg format="%s" ordinal="3" /> nedosahuje minimální logické hodnoty (<arg format="%s" ordinal="5" />)<p /></Description>
+    <Consequences>Hodnota signálu <arg format="%s" ordinal="3" /> bude nastavena na minimální hodnotu <arg format="%s" ordinal="5" />.</Consequences>
+    <Actions>Zkontrolujte hodnoty složek <arg format="%s" ordinal="3" /> v datech seamdata a welddata. Chcete-li této zprávě předejít, změňte tuto hodnotu nebo změňte parametr minimální logické hodnoty pro signál <arg format="%s" ordinal="3" />. </Actions>
+  </Message>
+  <Message number="508" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Monitorování zachycení elektrody</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Na konci svařování byl nastaven signál monitorování zachycení elektrody.</Description>
+    <Actions>Zkontrolujte, zda nedošlo k zachycení elektrody na objektu.<p />Zotavení: V případě potřeby můžete zajistit zpracování chyby <arg format="%s" ordinal="3" /> v obslužné rutině chyb.</Actions>
+  </Message>
+</Domain>

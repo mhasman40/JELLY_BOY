@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="nl" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Weld Data Monitor</Title>
+    <Description>De configuratie voor <arg format="%s" ordinal="1" /> is compleet</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM-configuratiefout</Title>
+    <Description>De configuratie voor <arg format="%s" ordinal="1" /> is mislukt</Description>
+    <Consequences>Weld Data Monitor zal niet werkzaam zijn</Consequences>
+    <Actions>Controleer of PROC-instellingen juist zijn.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDM alias IO-fout</Title>
+    <Description>De signalen die in de PROC worden gedefinieerd, zijn ongeldig. <p /> Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor zal niet werkzaam zijn</Consequences>
+    <Actions>Controleer of PROC-instellingen juist zijn.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM kon niet de WDM-SETTINGS lezen</Title>
+    <Description>De ‘kaart’-instellingen in de sectie WDM_SETTINGS<p /> van de PROC konden niet worden gelezen. <p />Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor slaat geen grafische bestanden op.</Consequences>
+    <Actions>Controleer of PROC-instellingen juist zijn.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM kon niet de WDM-SETTINGS lezen</Title>
+    <Description>De IO-signaalinstelling in de sectie WDM_SETTINGS<p /> van de PROC konden niet worden gelezen. <p />Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor zal niet werkzaam zijn</Consequences>
+    <Actions>Controleer of PROC-instellingen juist zijn.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM kon de WDM-STABILITY niet lezen</Title>
+    <Description>De sectie WDM_STABILITY van de PROC kon niet worden gevonden. <p />Standaardwaarden zijn toegepast. <p /> Taak: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM kon de WDM-STABILITY niet lezen</Title>
+    <Description>De sectie WDM_STABILITY van de PROC kon niet worden gelezen. <p />Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Het kan zijn dat de Weld Data Monitor niet werkzaam is</Consequences>
+    <Actions>Controleer of PROC-instellingen juist zijn.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM kon de WDM-SIGNATURE niet lezen</Title>
+    <Description>De sectie WDM_SIGNATURE of WDM_SIGNATURE_DATA van de PROC kon niet worden gevonden. <p />Standaardwaarden zijn toegepast. <p /> Taak: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM kon de WDM-SIGNATURE niet lezen</Title>
+    <Description>De sectie WDM_SIGNATURE of WDM_SIGNATURE_DATA van de PROC kon niet worden gelezen. <p /> Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Het kan zijn dat de Weld Data Monitor niet werkzaam is</Consequences>
+    <Actions>Controleer of PROC-instellingen juist zijn.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM kon WDM_TOLERANCE niet lezen</Title>
+    <Description>De sectie WDM_TOLERANCE van de PROC kon niet worden gelezen. <p /> Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Het kan zijn dat de Weld Data Monitor niet werkzaam is</Consequences>
+    <Actions>Controleer of PROC-instellingen juist zijn.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM leerresultaten opgeslagen</Title>
+    <Description>Voor <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> van <arg format="%s" ordinal="4" /> is een leercyclus van leercycli voltooid. <p /> Voorbeeld grootte: <arg format="%s" ordinal="5" /><arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM-studie voltooid</Title>
+    <Description>Voor <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> van <arg format="%s" ordinal="4" /> is een studie van leercycli voltooid. <p />Voorbeeld grootte: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>De volgende keer dat deze naad wordt gelast zal de controle actief zijn.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>WDM-handtekeningenbestand ontoegankelijk</Title>
+    <Description>De opgeslagen handtekening kon niet worden gelezen. <p /> Naam naad: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /><p />Het kan zijn dat het bestand door een andere toepassing open is gelaten.</Description>
+    <Consequences>De Weld Data Monitor kan deze lasnaad niet evalueren.</Consequences>
+    <Actions>De “warme start” van de besturingseenheid en het starten van het Main kan het probleem voor de volgende leercyclus oplossen.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>WDM-handtekeningenbestand ontoegankelijk</Title>
+    <Description>De opgeslagen handtekening kon niet worden gelezen. <p /> Naam naad: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /><p /> Het kan zijn dat het bestand door een andere toepassing is open gelaten.</Description>
+    <Consequences>De Weld Data Monitor kan deze lasnaad niet evalueren.</Consequences>
+    <Actions>De “warme start” van de besturingseenheid en het starten van Main kan het probleem voor de volgende leercyclus oplossen.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>WDM-resultatenbestand ontoegankelijk</Title>
+    <Description>De meetresultaten konden niet worden gelezen. <p /> Naam naad: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /><p /> Het kan zijn dat het bestand door een andere toepassing is open gelaten.</Description>
+    <Consequences>De Weld Data Monitor kan deze lasnaad niet evalueren.</Consequences>
+    <Actions>De “warme start” van de besturingseenheid en het starten van Main kan het probleem voor de volgende leercyclus oplossen.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Timeout WDM-gegevenslezing</Title>
+    <Description>De gegevens konden niet binnen een redelijke tijd van het binarische bestand worden gelezen. <p /> Naam naad: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /><p /> Timeout: <arg format="%s" ordinal="3" /> seconden</Description>
+    <Consequences>De Weld Data Monitor kan deze lasnaad niet evalueren.</Consequences>
+    <Actions>Verwijder de opgeslagen WDM-bestanden en leer opnieuw.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Fout bij controlesom van WDM-gegevens</Title>
+    <Description>De gelezen gegevens van het binarische bestand paste niet bij de verwachte grootte. <p /> Naam naad: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>De Weld Data Monitor kan deze lasnaad niet evalueren.</Consequences>
+    <Actions>Verwijder de opgeslagen WDM-bestanden en leer opnieuw.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Onbekende fout WDM</Title>
+    <Description>In WriteSigData heeft zich een onverwachte fout voorgedaan. <p />Naam naad: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>De Weld Data Monitor kan deze lasnaad niet evalueren.</Consequences>
+    <Actions>Meld dit aan uw ABB-vertegenwoordiger.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Onbekende fout WDM</Title>
+    <Description>In EvalSigData heeft zich een onverwachte fout voorgedaan. <p />Naam naad: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>De Weld Data Monitor kan deze lasnaad niet evalueren.</Consequences>
+    <Actions>Meld dit aan uw ABB-vertegenwoordiger.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>Bestand WDM-handtekening is te kort</Title>
+    <Description>Het einde van het handtekeningenbestand werd bereikt voordat het lassen werd gestopt. <p /> Naam naad: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /><p /> Huidig aantal in voorbeelden: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>De Weld Data Monitor kan deze lasnaad niet evalueren.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Toegangsfout WDM-bestand</Title>
+    <Description>Het was onmogelijk om het hieronder beschreven binarische gegevensbestand te openen. <p /> Bestand: <arg format="%s" ordinal="1" /><p /> Taak: <arg format="%s" ordinal="2" /><p />Het kan zijn dat het bestand door een andere toepassing open is gelaten.</Description>
+    <Consequences>De Weld Data Monitor zal niet werkzaam zijn</Consequences>
+    <Actions>De “warme start” van de besturingseenheid en het starten van Main kan het probleem voor de volgende leercyclus oplossen. Door het bestand te verwijderen kan het probleem ook worden opgelost.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Toegangsfout WDM-bestand</Title>
+    <Description>Kon geen binarisch gegevensbestand sluiten. <p />Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Het kan zijn dat de Weld Data Monitor niet werkzaam is</Consequences>
+    <Actions>De “warme start” van de besturingseenheid en het starten van Main kan het probleem voor de volgende leercyclus oplossen. Door het bestand te verwijderen kan het probleem ook worden opgelost.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Toegangsfout WDM-bestand</Title>
+    <Description>Kon het hieronder beschreven binarisch gegevensbestand niet sluiten. <p />Bestand: <arg format="%s" ordinal="1" /><p />Taak: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor zal niet werkzaam zijn</Consequences>
+    <Actions>De “warme start” van de besturingseenheid en het starten van Main kan het probleem voor de volgende leercyclus oplossen. Door het bestand te verwijderen kan het probleem ook worden opgelost.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Fout bij WDM-voorbeeldgrootte</Title>
+    <Description>Het aantal punten die in de laatste lasnaad zijn opgeslagen komen niet met het aantal overeen die in het bestaande handtekeningenbestand zijn opgeslagen. <p />Naam naad: <arg format="%s" ordinal="1" /><p />Taak: <arg format="%s" ordinal="2" /><p />Gemeten voorbeelden: <arg format="%s" ordinal="3" /><p />Handtekeningvoorbeelden: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>De Weld Data Monitor kon niet de gegevens van deze naad evalueren.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>Eindfout WDM-las</Title>
+    <Description>Aan het einde van de naad heeft zich een niet opgegeven fout voorgedaan. <p />Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Het kan zijn dat de Weld Data Monitor niet werkzaam is</Consequences>
+    <Actions>Neem contact op met uw ABB-vertegenwoordiger.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>Startfout WDM-las</Title>
+    <Description>Aan het begin van de naad heeft zich een niet opgegeven fout voorgedaan. <p />Taak: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Het kan zijn dat de Weld Data Monitor niet werkzaam is</Consequences>
+    <Actions>Neem contact op met uw ABB-vertegenwoordiger.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM-studie gestart</Title>
+    <Description>Er bestaat geen voorgaand opgeslagen handtekening voor <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" />. Het leren begint nu. <p />Studiecycli vereist: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>Fout WDM-tekstbron</Title>
+    <Description>Tekstbronfout.<p />De Weld Data Monitor heeft geen toegang tot de tekst.<p />Index: <arg format="%s" ordinal="1" /><p />Bestand: <arg format="%s" ordinal="2" /><p />Taak: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Neem contact op met uw ABB-vertegenwoordiger.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDM kleine overtreding</Title>
+    <Description>In naad <arg format="%s" ordinal="1" /> heeft zich een kleine <arg format="%s" ordinal="2" /> overtreding voorgedaan. <p /><p />Gemeten waarde: <arg format="%s" ordinal="3" /><p />Maximum limiet: <arg format="%s" ordinal="4" /><p />Minimum limiet: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WDM hoofdovertreding</Title>
+    <Description>In naad <arg format="%s" ordinal="1" /> heeft zich een grote <arg format="%s" ordinal="2" /> overtreding voorgedaan. <p /><p />Gemeten waarde: <arg format="%s" ordinal="3" /><p />Maximum limiet: <arg format="%s" ordinal="4" /><p />Minimum limiet: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM-fout</Title>
+    <Description>In de Weld Data Monitor voor taak <arg format="%s" ordinal="1" /> heeft zich een onverwachte fout voorgedaan.</Description>
+    <Actions>Neem contact op met uw ABB-vertegenwoordiger.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM-activering gereed</Title>
+    <Description>De Weld Data Monitor is gereed gegevens voor taak <arg format="%s" ordinal="1" /> te testen</Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM-activeringsinschrijvingen zijn mislukt</Title>
+    <Description>De activeringsinschrijvingen voor de Weld Data Monitor zijn voor taak <arg format="%s" ordinal="1" /> mislukt</Description>
+    <Consequences>De Weld Data Monitor zal niet werkzaam zijn</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>IO-setup voor WDM-activering mislukt</Title>
+    <Description>De IO-aansluitingen voor de Weld Data Monitor zijn voor taak <arg format="%s" ordinal="1" /> mislukt</Description>
+    <Consequences>De Weld Data Monitor zal niet werkzaam zijn</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>Fout WDM-weeffrequentie</Title>
+    <Description>Weeffrequentie voor <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> is te snel. </Description>
+    <Consequences>WDM zal de testsnelheid naar een fractie van de weeffrequentie verminderen.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Fout WDM-weeffrequentie</Title>
+    <Description>Weeffrequentie voor <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> is te snel. </Description>
+    <Consequences>Er wordt geen controle uitgevoerd.</Consequences>
+    <Actions>Verminder weeffrequentie om de Weld Data Monitor in te schakelen.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Fout wijziging WDM-weeffrequentie</Title>
+    <Description>De weefparameters zijn sinds het leren van naad <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> gewijzigd.</Description>
+    <Consequences>Er wordt geen controle uitgevoerd.</Consequences>
+    <Actions>Verwijder de opgeslagen handtekening en leer op nieuw met de nieuwe parameters.  Of, stel opnieuw oude parameters in.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>Fout wijziging WDM-snelheid</Title>
+    <Description>De las-verplaatsingssnelheid zijn sinds het leren van naad <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> gewijzigd.</Description>
+    <Consequences>Er wordt geen controle uitgevoerd.</Consequences>
+    <Actions>Verwijder de opgeslagen handtekening en leer op nieuw met de nieuwe parameters.  Of, stel opnieuw oude parameters in.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM-naadlengte gewijzigd</Title>
+    <Description>De lasnaadlengte zijn sinds het leren van naad <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> gewijzigd. </Description>
+    <Consequences>Er wordt geen controle uitgevoerd.</Consequences>
+    <Actions>Als de doelen die de naad definiëren opzettelijk zijn gewijzigd, moet u de opgeslagen handtekening verwijderen en de nieuwe doelen opnieuw leren.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>Fout WDM-testfrequentie</Title>
+    <Description>Testfrequentie voor <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> is te snel.</Description>
+    <Consequences>WDM zal de testsnelheid naar een fractie van de gewenste frequentie verminderen.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>Fout WDM-testfrequentie</Title>
+    <Description>Testfrequentie voor <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> is te snel.</Description>
+    <Consequences>Er wordt geen controle uitgevoerd.</Consequences>
+    <Actions>Verminder de testfrequentie om de controle van lasgegevens in te schakelen.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Fout wijziging WDM-lasgegevens</Title>
+    <Description>De lasparameters zijn sinds het leren van naad <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> gewijzigd.</Description>
+    <Consequences>Er wordt geen controle uitgevoerd.</Consequences>
+    <Actions>Verwijder de opgeslagen handtekening en leer op nieuw met de nieuwe parameters.  Of, stel opnieuw oude parameters in.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM-synchronisatietests</Title>
+    <Description>Het segmentnummer van de opgeslagen gegevens verschuift het eigenlijke voorbeeld.  Dit is normaal gedrag dat aan het stoppen van de uitvoering is verwant.<p />Naadnaam: <arg format="%s" ordinal="1" /><p />Taak: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Het kan zijn dat tijdens de overdracht tussen segmenten sommige voorbeelden zijn genegeerd.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM-synchronisatietests</Title>
+    <Description>Het segmentnummer van het feitelijke voorbeeld verschuift de opgeslagen gegevens.  Dit is normaal gedrag dat aan het stoppen van de uitvoering is verwant.<p />Naadnaam: <arg format="%s" ordinal="1" /><p />Taak: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Het kan zijn dat tijdens de overdracht tussen segmenten sommige voorbeelden zijn genegeerd.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM-voorbeeldafstand gewijzigd</Title>
+    <Description>Sinds het leren voor naad <arg format="%s" ordinal="1" /> in taak <arg format="%s" ordinal="2" /> was beëindigd, zijn de weefparameters of non-weef voorbeeldafstand gewijzigd.</Description>
+    <Consequences>Er wordt geen controle uitgevoerd.</Consequences>
+    <Actions>Verwijder de opgeslagen handtekening en leer op nieuw met de nieuwe parameters.  Of, stel opnieuw oude parameters in.</Actions>
+  </Message>
+</Domain>

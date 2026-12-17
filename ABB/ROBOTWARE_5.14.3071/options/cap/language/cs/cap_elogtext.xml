@@ -1,0 +1,422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="cs" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Kontrola procesu - fáze PRE</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signál (y), u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Kontrola procesu - fáze PRE_START</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi PRE_START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Kontrola procesu - fáze START</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Kontrola procesu - fáze MAIN</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Kontrola procesu - fáze END_MAIN</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi END_MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Kontrola procesu - fáze POST1</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Kontrola procesu - fáze END_POST1</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi END_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Kontrola procesu - fáze POST2</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Kontrola procesu - fáze END_POST2</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Selhalo kontrolování procesu ve fázi END_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Vypršení časového limitu pro zahájení pohybu</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Doba (počet sekund: <arg format="%s" ordinal="2" />) mezi spuštěním procesu a pohybem robota je příliš dlouhá.<p /></Description>
+    <Actions> Zkontrolujte procesní vybavení.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Proces aplikace byl přerušen</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Proces aplikace nebyl řádně ukončen.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Nebyly provedeny případné fáze následující po pohybové fázi.</Consequences>
+    <Causes>1. Logické instrukce jazyka RAPID v posloupnosti aplikačních pohybových instrukcí spotřebovávají příliš velkou část doby zpracování.<p />2. Poslední instrukce v posloupnosti aplikačních pohybových instrukcí neoznačuje konec posloupnosti.<p /> 3. K chybě procesu došlo příliš blízko konce procesu: restart procesu není proveden.<p /></Causes>
+    <Actions>Odeberte logické instrukce způsobující zpoždění<p />nebo<p />zkontrolujte, zda je poslední aplikační pohybová instrukce označena jako poslední.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Chybí doplněk 'Optical Tracking' nebo 'Weldguide'.</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Volitelný argument '\Track' nelze použít bez doplňku 'Optical Tracking' nebo 'Weldguide'.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Odstraňte volitelný argument '\Track'<p />nebo <p />Objednejte klíč produktu RobotWare, který v závislosti na vašem vybavení povoluje doplněk 'Optical Tracking' nebo 'Weldguide'.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Chybí volba Path Offset
+</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Přepínač '\Corr' nesmí být použit bez možnosti Path Offset.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Odeberte přepínač '\Corr'<p />nebo<p />objednejte klíč RobotWare, který obsahuje možnost 'Path Offset'.
+</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Nebezpečný přeběhový konec</Title>
+    <Description>Provádění programu přikročilo k další instrukci programu RAPID, aniž byl ukončen proces aplikace.</Description>
+    <Consequences>Vyskytne-li se chyba procesu, proces aplikace bude zastaven za pohybu, avšak pohyb robota zastaven nebude.</Consequences>
+    <Causes>Velikost zóny a vzdálenost fly_end instrukce s přeběhem si neodpovídají.</Causes>
+    <Actions>Zvětšete vzdálenost fly_end nebo zmenšete velikost zóny instrukce s přeběhem.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Vyrovnávací paměť dat procesu je plná</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Vyrovnávací paměť dat procesu je plná Nejnovější sada dat procesu a objekt robtarget byly nahrazeny sadou dat a objektem robtarget aktivní instrukce.</Description>
+    <Consequences>Sada dat procesu a objekt robtarget jsou přeskočeny. To může vést ke zkrácení cest či nepřiměřeným datům procesu.</Consequences>
+    <Causes>Program RAPID obsahuje příliš mnoho instrukcí krátkého souvislého procesu za sebou.</Causes>
+    <Actions>Zvětšete délku instrukcí souvislého procesu <p />nebo<p /> snižte rychlost procesu.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Příliš mnoho souběžných svarů s přeběhem</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Proces aplikace obsahuje za sebou příliš mnoho krátkých pohybů, které mají přeběhový začátek i konec a jsou naprogramovány s velkou rychlostí procesu.</Description>
+    <Consequences>Protože prostředky řadiče robotu nejsou dostatečné, řadič přešel do chybového stavu.</Consequences>
+    <Causes>1. Příliš vysoká rychlost procesu.<p />2. Příliš krátké pohyby procesu s přeběhovým začátkem a koncem.</Causes>
+    <Actions>Můžete:<p />1. Snížit rychlost procesu.<p />2. Odebrat přeběhový začátek a/nebo konec.<p />3. Zvětšit délku pohybů procesu.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Limit monitorování</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />V jedné z fází monitorování byl překročen maximální počet monitorovaných signálů (max. 32).<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Odeberte monitorované signály z fáze <arg format="%s" ordinal="3" /> tak, aby nebyl překročen maximální počet 32.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Neznámý seznam monitorování</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Typ seznamu monitorování <arg format="%.3s" ordinal="3" /> je neznámý.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Monitorování nebylo nastaveno nebo odebráno.</Consequences>
+    <Actions>Změňte typ seznamu monitorování.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Neexistuje aktivní proces CAP</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Pro tuto instrukci neexistuje žádný aktivní proces CAP.<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Zkontrolujte, zda je instrukce <arg format="%s" ordinal="3" /> použita v souladu s dokumentací.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Spuštění procesu není povoleno</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Není možné spustit proces u aktuální instrukce<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Pokoušíte se spustit proces u instrukce CAP a položka capdata.first_instr není nastavena na hodnotu TRUE.</Causes>
+    <Actions>Nastavte položku capdata.first_instr na hodnotu TRUE<p /> nebo <p />přesuňte ukazatel programu na instrukci CAP s nastavením capdata.first_instr = TRUE<p /> nebo <p />přesuňte ukazatel programu na instrukci, která není instrukcí CAP.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Pohyb robota je blokován</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Nelze zahájit pohyb robota.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Před touto instrukcí pohybu byla provedena instrukce StopMove programu RAPID.</Causes>
+    <Actions>Chcete-li odblokovat pohyb robota, je třeba provést instrukci StartMove nebo StartMoveRetry programu RAPID.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Neplatná událost instrukce ICap
+</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> není platná událost instrukce ICap.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Použijte některou z platných událostí pro instrukci ICap popsaných v referenční příručce CAP.
+</Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Neexistuje rutina TRAP pro signál CAP_STOP
+</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Proces CAP vyžaduje existenci rutiny RAPID TRAP definované pro fázi CAP_STOP.<p />Tato je nezbytná pro zastavení externího vybavení při zastavení provádění programu RAPID.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Přidejte do kódu RAPID rutinu TRAP pro signál CAP_STOP.
+</Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Přeskočte, aniž dojde k ukončení procesu
+</Title>
+    <Description>Robot dosáhl požadované vzdálenosti, na kterou se měl přemístit, aniž byl proces aplikace aktivní.
+</Description>
+    <Actions>Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%s" ordinal="1" /> v obslužné rutině chyb.
+</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Monitorování procesu - fáze END_PRE</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Monitorování se nezdařilo pro fázi procesu END_PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Monitorování procesu - fáze START_POST1</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Monitorování se nezdařilo pro fázi procesu START_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Monitorování procesu - fáze START_POST2</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Monitorování se nezdařilo pro fázi procesu START_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte signály, u nichž došlo k selhání:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Zotavení:<p />V případě potřeby můžete zajistit zpracování hodnoty errno <arg format="%.16s" ordinal="5" /> v obslužné rutině chyb.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Závažná chyba procesu</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Byla ohlášena závažná chyba procesu. Další informace o příčině chyby vyhledejte v předchozích chybových zprávách.</Description>
+    <Actions>Důrazně se doporučuje provést restart systému nebo přesunutí ukazatele programu.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Neplatný tvar stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitý tvar stehu je neplatný:<p />[žádný tvar = 0, klikatý steh = 1, steh tvaru V = 2, trojúhelníkový steh = 3]<p /></Description>
+    <Actions>Opravte komponentu shape.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Neplatná délka stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitá délka stehu je neplatná:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Opravte komponentu length.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Neplatná doba cyklu stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitá doba cyklu stehu je neplatná:<p />(0 - 100) [s]<p /></Description>
+    <Actions>Opravte komponentu cycle_time.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Neplatná šířka stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitá šířka stehu je neplatná:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Opravte komponentu width.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Neplatná výška stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitá výška stehu je neplatná:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Opravte komponentu height.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Neplatná hodnota levého zadržení stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Hodnota dwell_left použitá pro steh je neplatná:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Opravte komponentu dwell_left</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Neplatná hodnota středního zadržení stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Hodnota dwell_center použitá pro steh je neplatná:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Opravte komponentu dwell_center</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Neplatná hodnota pravého zadržení stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Hodnota dwell_right použitá pro steh je neplatná:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Opravte komponentu dwell_right</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Neplatná odchylka stehování (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitá odchylka stehování je neplatná:<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Opravte komponentu bias</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Neplatný úhel směru stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitý úhel směru stehu je neplatný:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Opravte komponentu dir</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Neplatný úhel sklonu stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitý úhel sklonu stehu je neplatný:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Opravte komponentu tilt.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Neplatný úhel rotace stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použitý úhel rotace stehu je neplatný:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Opravte komponentu rot</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Neplatný vodorovný posun stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Vodorovný posun stehu je neplatný: </Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Neplatný svislý posun stehu (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Svislý posun stehu je neplatný:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Neplatná hodnota sync_left pro steh (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Hodnota sync_left použitá pro steh je neplatná:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Opravte komponentu ptrn_sync_left v datovém objektu capweavedata.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Neplatná hodnota sync_right pro steh (weave)</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Hodnota sync_right použitá pro steh je neplatná:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Opravte komponentu ptrn_sync_right v datovém objektu capweavedata.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Odchylka stehování není povolena</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použití odchylky pro jiný než klikatý steh (typ 1) není povoleno.<p /></Description>
+    <Actions>Opravte komponentu 'bias' nebo 'shape' v datovém objektu capweavedata.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Odchylka stehování je příliš vysoká</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použití odchylky, jejíž velikost překračuje polovinu šířky, není povoleno.<p /></Description>
+    <Actions>Opravte komponentu 'bias' nebo 'width' v datovém objektu capweavedata.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Hodnota zadržení stehu je příliš vysoká</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Použití hodnoty zadržení překračující délku není povoleno.<p />Sklon plošiny (amplituda/délka) je omezený.<p /></Description>
+    <Actions>Opravte komponenty 'dwell_right/center/left' nebo 'length' v datovém objektu capweavedata.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Změna odchylky stehování je příliš velká</Title>
+    <Description>Úloha: <arg format="%f" ordinal="1" /><p />Změna odchylky stehování překračuje povolené maximum.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Upravte přírůstek odchylky pro ladění stehu a zkontrolujte, zda změna odchylky nepřekračuje povolené maximum.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Chyba ladění šířky stehu</Title>
+    <Description>Úloha: <arg format="%f" ordinal="1" /><p />Změna šířky stehování překračuje povolené maximum.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Upravte přírůstek šířky pro ladění stehu a zkontrolujte, zda změna šířky nepřekračuje povolené maximum.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Chyba ladění výšky stehu (weave)</Title>
+    <Description>Úloha: <arg format="%f" ordinal="1" /><p />Změna výšky stehování překračuje povolené maximum.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Upravte přírůstek pro ladění výšky stehu a zkontrolujte, zda změna výšky nepřekračuje povolené maximum.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Signál není definován
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Signál <arg format="%16s" ordinal="3" /> není definován.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Definujte signál <arg format="%16s" ordinal="3" /> v souboru eio.cfg
+</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Není zadán žádný signál
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Není zadán žádný signál!<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Zadejte signál DI
+</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Došlo k interní chybě
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Prohlédněte protokol 'Internal'.
+</Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Chybná úroveň cesty</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Tato instrukce není povolena na této úrovni cesty (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Pomocí instrukce RestoPath změňte úroveň cesty na hodnotu 0.</Actions>
+  </Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Změna hodnoty fine na z0</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Uprostřed posloupnosti zpracování není povolen bod fine.<p />Data zóny byla změna z fine na z0.</Description>
+    <Actions>Opravte data zóny instrukce programu RAPID.</Actions>
+  </Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Chyba dráhy</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Chyba dráhy.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte definici spoje.<p />Zotavení: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Chybný začátek dráhy</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Chybný začátek dráhy.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte definici spoje v datovém objektu captrackdata.<p />Zotavení: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Chyba sledování maximální korekce dráhy</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Chyba sledování maximální korekce dráhy.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Zkontrolujte definici spoje a hodnotu max_corr v datovém objektu captrackdata.<p />Zotavení: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Chyba dráhové komunikace</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Neprobíhá komunikace mezi snímačem a řadičem.</Description>
+    <Actions>Zkontrolujte hardware</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Ztráta korekce dráhy</Title>
+    <Description>Úloha: <arg format="%.16s" ordinal="1" /><p />Ztráta dráhy v důsledku výpadku napájení.<p /><p /></Description>
+    <Actions>Přesuňte ukazatel PP do rutiny main nebo zbytek programu <arg format="%.40s" ordinal="2" /> projděte krokováním. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Žádné naměřené údaje od snímače
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Nejsou k dispozici žádné naměřené údaje od snímače.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Snímač dosud není připraven
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Snímač není připraven.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Snímač hlásí obecnou chybu
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Obecná chyba snímače.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Snímač je zaneprázdněn
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Snímač je zaneprázdněn.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Do snímače odeslán neznámý příkaz
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Do snímače byl odeslán nějaký neznámý příkaz.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Do snímače odeslána nepřípustná proměnná nebo číslo bloku
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Snímač nezná číslo proměnné ani číslo bloku.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Snímač odeslal externí varovný signál
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Vyskytl se externí varovný signál snímače.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Varovný signál kamery ze snímače
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Kamera snímače odeslala varovný signál.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Snímač odeslal varovný signál teploty
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Teplota snímače se nachází mimo povolené meze.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Hodnota snímače mimo rozsah.
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Hodnota odeslaná do snímače se nachází mimo meze.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Selhala kontrola kamery
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Nebylo možné provést kontrolu kamery snímače.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Uplynul časový limit komunikace se snímačem
+</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Při komunikaci se snímačem uplynul časový limit.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Chyba kalibrace sledovače</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Snímač: <arg format="%s" ordinal="4" /><p />Nebylo možné provést platnou kalibraci sledovače.<p /></Description>
+    <Consequences>Snímač <arg format="%s" ordinal="4" /> není kalibrován, proto by neměl být použit pro sledování.</Consequences>
+    <Causes>Průměrné přesnosti kalibrace získané ve směrech x, y, z snímacího nástroje: <arg format="%s" ordinal="2" />. Požadované hodnoty jsou: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Ověřte, zda nedošlo k posunutí kalibrační desky. Zkontrolujte nastavení snímače. Spusťte LTC a proveďte ruční nastavení kalibrace, po němž musí následovat nová kalibrace.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Chyba ověření sledovače</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Snímač: <arg format="%s" ordinal="4" /><p />Nebylo možné provést platné ověření kalibrace sledovače.<p /></Description>
+    <Consequences>Snímač <arg format="%s" ordinal="4" /> nesplňuje přesnost kalibrace, a proto je pro sledování nespolehlivý.</Consequences>
+    <Causes>Průměrné přesnosti ověření získané ve směrech x, y, z snímacího nástroje: <arg format="%s" ordinal="2" />. Požadované hodnoty jsou: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Spusťte LTC a proveďte ruční ověření s jiným počtem měření. Pokud problémy přetrvávají, spusťte z LTC novou ruční kalibraci.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Nesprávná definice levého „kolenního“ kloubu</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p />Snímač: <arg format="%s" ordinal="4" /><p />Definice levého kloubu (číslo <arg format="%s" ordinal="3" />) není správná.<p /></Description>
+    <Consequences>Nebude možné provést kalibraci snímače.</Consequences>
+    <Causes>Ve směru y snímacího nástroje byla na levém „kolenním“ kloubu naměřena hodnota <arg format="%s" ordinal="2" /> mm. Tato hodnota by měla být kladná.</Causes>
+    <Actions>Zkontrolujte definici levého „kolenního“ kloubu (<arg format="%s" ordinal="3" />) v počítačovém rozhraní snímače (<arg format="%s" ordinal="4" />). Je možné, že bude třeba zaměnit definice levého a pravého „kolenního“ kloubu.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Kalibrační data snímače aktualizována</Title>
+    <Description>Byla aktualizována data kalibrace snímače pro <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> a <arg format="%s" ordinal="4" />).<p />Úloha: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Použijete-li proces CAP bez RW Arc, budete muset znovu spustit instrukci <p />CapLATRSetup <arg format="%s" ordinal="1" />, <arg format="%s" ordinal="3" />, <arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />programu RAPID, jinak proces CAP nepoužije aktualizovaná data kalibrace snímače.</Actions>
+  </Message>
+</Domain>

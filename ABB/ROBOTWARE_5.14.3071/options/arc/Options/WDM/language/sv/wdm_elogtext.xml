@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Weld Data Monitor</Title>
+    <Description>Konfigurationen är klar för <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM-konfigurationsfel</Title>
+    <Description>Konfigurationen misslyckades för <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kommer inte att fungera.</Consequences>
+    <Actions>Kontrollera att PROC-inställningarna är korrekta.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>IO-fel för WDM-alias</Title>
+    <Description>Signalerna som definierats i PROC är ogiltiga.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kommer inte att fungera.</Consequences>
+    <Actions>Kontrollera att PROC-inställningarna är korrekta.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM kunde inte läsa WDM_SETTINGS</Title>
+    <Description>Inställningen 'chart' i avsnittet WDM_SETTINGS<p />av PROC kunde inte läsas.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor sparar inte diagramfiler.</Consequences>
+    <Actions>Kontrollera att PROC-inställningarna är korrekta.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM kunde inte läsa WDM_SETTINGS</Title>
+    <Description>IO-signalinställningen i avsnittet WDM_SETTINGS<p />av PROC kunde inte läsas.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kommer inte att fungera.</Consequences>
+    <Actions>Kontrollera att PROC-inställningarna är korrekta.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM kunde inte läsa WDM_STABILITY</Title>
+    <Description>Det gick inte att hitta avsnittet WDM_STABILITY i PROC.<p />Standardvärden används.<p />Task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM kunde inte läsa WDM_STABILITY</Title>
+    <Description>Det gick inte att läsa avsnittet WDM_STABILITY i PROC.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kanske inte fungerar.</Consequences>
+    <Actions>Kontrollera att PROC-inställningarna är korrekta.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM kunde inte läsa WDM_SIGNATURE</Title>
+    <Description>Det gick inte att hitta avsnittet WDM_SIGNATURE eller WDM_SIGNATURE_DATA i PROC.<p />Standardvärden används.<p />Task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM kunde inte läsa WDM_SIGNATURE</Title>
+    <Description>Det gick inte att läsa avsnittet WDM_SIGNATURE eller WDM_SIGNATURE_DATA i PROC.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kanske inte fungerar.</Consequences>
+    <Actions>Kontrollera att PROC-inställningarna är korrekta.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM kunde inte läsa WDM_TOLERANCE</Title>
+    <Description>Det gick inte att läsa avsnittet WDM_TOLERANCE i PROC.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kanske inte fungerar.</Consequences>
+    <Actions>Kontrollera att PROC-inställningarna är korrekta.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM-inlärningsresultat lagrade</Title>
+    <Description>En inlärningscykel har slutförts för <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> av <arg format="%s" ordinal="4" /> inlärningscykler klara.<p />Provstorlek: <arg format="%s" ordinal="5" /><arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM-inlärning klar</Title>
+    <Description>Inlärningen är klar för <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> av <arg format="%s" ordinal="4" /> inlärningscykler klara.<p />Provstorlek: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Övervakningen kommer att vara aktiv nästa gång den här fogen svetsas.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>Det går inte att komma åt WDM-signaturfilen</Title>
+    <Description>Det gick inte att läsa den lagrade signaturen.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Filen kan ha lämnats öppen av något annat program.</Description>
+    <Consequences>Weld Data Monitor kan inte utvärdera den här svetsfogen.</Consequences>
+    <Actions>Varmstart av styrenheten och start från Main kan lösa problemet för nästa inlärningscykel.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>Det går inte att komma åt WDM-signaturfilen</Title>
+    <Description>Det gick inte att skriva till den lagrade signaturen.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Filen kan ha lämnats öppen av något annat program.</Description>
+    <Consequences>Weld Data Monitor kan inte utvärdera den här svetsfogen.</Consequences>
+    <Actions>Varmstart av styrenheten och start från Main kan lösa problemet för nästa inlärningscykel.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>Det går inte att komma åt WDM-resultatfilen</Title>
+    <Description>Det gick inte att läsa de uppmätta resultaten.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Filen kan ha lämnats öppen av något annat program.</Description>
+    <Consequences>Weld Data Monitor kan inte utvärdera den här svetsfogen.</Consequences>
+    <Actions>Varmstart av styrenheten och start från Main kan lösa problemet för nästa inlärningscykel.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Timeout för läsning av WDM-data</Title>
+    <Description>Det gick inte att läsa data från den binära filen inom rimlig tid.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Timeout: <arg format="%s" ordinal="3" /> sekunder</Description>
+    <Consequences>Weld Data Monitor kan inte utvärdera den här svetsfogen.</Consequences>
+    <Actions>Ta bort de lagrade WDM-filerna och gör om inlärningen.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Kontrollsummefel för WDM-data</Title>
+    <Description>Data som lästes från den binära filen matchade inte förväntad storlek.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kan inte utvärdera den här svetsfogen.</Consequences>
+    <Actions>Ta bort de lagrade WDM-filerna och gör om inlärningen.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Okänt WDM-fel</Title>
+    <Description>Ett oväntat fel inträffade i WriteSigData.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kan inte utvärdera den här svetsfogen.</Consequences>
+    <Actions>Rapportera till din ABB-representant.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Okänt WDM-fel</Title>
+    <Description>Ett oväntat fel inträffade i EvalSigData.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kan inte utvärdera den här svetsfogen.</Consequences>
+    <Actions>Rapportera till din ABB-representant.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM-signaturfilen är för kort</Title>
+    <Description>Slutet på signaturfilen nåddes innan svetsningen stoppades.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Aktuellt antal prover: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Weld Data Monitor kan inte utvärdera den här svetsfogen.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDM-filåtkomstfel</Title>
+    <Description>Det gick inte att öppna den binära datafil som beskrivs nedan.<p />Fil: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Filen kan ha lämnats öppen av något annat program.</Description>
+    <Consequences>Weld Data Monitor kommer inte att fungera.</Consequences>
+    <Actions>Varmstart av styrenheten och start från Main kan lösa problemet för nästa inlärningscykel. Borttagning av filen kan också lösa problemet.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDM-filåtkomstfel</Title>
+    <Description>Det gick inte att stänga en binär datafil.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kanske inte fungerar.</Consequences>
+    <Actions>Varmstart av styrenheten och start från Main kan lösa problemet för nästa inlärningscykel. Borttagning av filen kan också lösa problemet.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDM-filåtkomstfel</Title>
+    <Description>Det gick inte att stänga den binära datafil som beskrivs nedan.<p />Fil: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kommer inte att fungera.</Consequences>
+    <Actions>Varmstart av styrenheten och start från Main kan lösa problemet för nästa inlärningscykel. Borttagning av filen kan också lösa problemet.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM-provstorleksfel</Title>
+    <Description>Antalet punkter lagrade i den senaste svetsfogen matchar inte det antal som lagrats i den befintliga signaturfilen.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Uppmätta prover: <arg format="%s" ordinal="3" /><p />Signaturprover: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Weld Data Monitor kommer inte att kunna utvärdera data från den här fogen.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM-svetsslutsfel</Title>
+    <Description>Ett ospecificerat fel inträffade vid slutet av fogen.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kanske inte fungerar.</Consequences>
+    <Actions>Kontakta din ABB-representant.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM-svetsstartsfel</Title>
+    <Description>Ett ospecificerat fel inträffade vid början av fogen.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kanske inte fungerar.</Consequences>
+    <Actions>Kontakta din ABB-representant.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM-inlärning startad</Title>
+    <Description>Det finns ingen tidigare lagrad signatur för <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />. Inlärningen börjar nu.<p />Inlärningscykler som krävs: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM-textresursfel</Title>
+    <Description>Textresursfel.<p />Weld Data Monitor kunde inte komma åt text.<p />Index: <arg format="%s" ordinal="1" /><p />Fil: <arg format="%s" ordinal="2" /><p />Task: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Kontakta din ABB-representant.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Mindre WDM-brott</Title>
+    <Description>Ett mindre <arg format="%s" ordinal="1" />-brott har inträffat i fog <arg format="%s" ordinal="2" />. <p /><p />Uppmätt värde: <arg format="%s" ordinal="3" /><p />Maximigräns: <arg format="%s" ordinal="4" /><p />Minimigräns: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Stort WDM-brott</Title>
+    <Description>Ett stort <arg format="%s" ordinal="1" />-brott har inträffat i fog <arg format="%s" ordinal="2" />. <p /><p />Uppmätt värde: <arg format="%s" ordinal="3" /><p />Maximigräns: <arg format="%s" ordinal="4" /><p />Minimigräns: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM-fel</Title>
+    <Description>Ett ospecificerat fel har inträffat i Weld Data Monitor för task <arg format="%s" ordinal="1" /></Description>
+    <Actions>Kontakta din ABB-representant.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM-trigger klar</Title>
+    <Description>Weld Data Monitor är klar att ta provdata för task <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM-triggerprenummerationer misslyckades</Title>
+    <Description>Weld Data Monitors triggerprenummerationer misslyckades för task <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kommer inte att fungera.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>IO-inställning för WDM-trigger misslyckades</Title>
+    <Description>Weld Data Monitors IO-anslutningar för trigger misslyckades för task <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kommer inte att fungera.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM-pendlingsfrekvensfel</Title>
+    <Description>Pendlingsfrekvensen är för hög för <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>WDM kommer att minska samplingshastigheten till en bråkdel av pendlingsfrekvensen.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM-pendlingsfrekvensfel</Title>
+    <Description>Pendlingsfrekvensen är för hög för <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Ingen övervakning kommer att ske.</Consequences>
+    <Actions>Minska pendlingsfrekvensen för att aktivera Weld Data Monitor.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM-pendlingsändringsfel</Title>
+    <Description>Pendlingsparametrarna har ändrats sedan inlärning av fog <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Ingen övervakning kommer att ske.</Consequences>
+    <Actions>Ta bort den lagrade signaturen och gör inlärning igen med nya parametrar.  Eller, återinför gamla parametrar.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM-hastighetsändringsfel</Title>
+    <Description>Pendlingshastigheten har ändrats sedan inlärning av fog <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Ingen övervakning kommer att ske.</Consequences>
+    <Actions>Ta bort den lagrade signaturen och gör inlärning igen med nya parametrar.  Eller, återinför gamla parametrar.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM-foglängd ändrad</Title>
+    <Description>Svetsfogens längd har ändrats sedan inlärning av fog <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Ingen övervakning kommer att ske.</Consequences>
+    <Actions>Om positionerna som definierar fogen ändrats avsiktligt tar du bort den lagrade signaturen och gör inlärning med nya positioner.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM-provfrekvensfel</Title>
+    <Description>Provfrekvensen är för hög för <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM kommer att minska samplingshastigheten till en bråkdel av den begärda frekvensen.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM-provfrekvensfel</Title>
+    <Description>Provfrekvensen är för hög för <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Ingen övervakning kommer att ske.</Consequences>
+    <Actions>Minska provfrekvensen för att aktivera Weld Data Monitor.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM-svetsdataändringsfel</Title>
+    <Description>Svetsparametrarna har ändrats sedan inlärning av fog <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Ingen övervakning kommer att ske.</Consequences>
+    <Actions>Ta bort den lagrade signaturen och gör inlärning igen med nya parametrar.  Eller, återinför gamla parametrar.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM-synkroniseringsprov</Title>
+    <Description>Segmentnumret hos lagrade data ligger efter det verkliga provet.  Detta är normalt i samband med körningsstopp.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Vissa prover kan ha ignorerats under övergången mellan segment.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM-synkroniseringsprov</Title>
+    <Description>Segmentnumret hos verkliga provet ligger efter lagrade data.  Detta är normalt i samband med körningsstopp.<p />Fognamn: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Vissa prover kan ha ignorerats under övergången mellan segment.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM-provsträcka ändrad</Title>
+    <Description>Pendlingsparametrarna, eller sträckan utan pendling, har ändrats sedan inlärningen slutfördes av fog <arg format="%s" ordinal="1" /> i task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Ingen övervakning kommer att ske.</Consequences>
+    <Actions>Ta bort den lagrade signaturen och gör inlärning igen med nya parametrar.  Eller, återinför gamla parametrar.</Actions>
+  </Message>
+</Domain>

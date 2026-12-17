@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">PRE 过程监控</Title>
+    <Title domain="11" number="2">PRE_START 过程监控</Title>
+    <Title domain="11" number="3">START 过程监控</Title>
+    <Title domain="11" number="4">MAIN 过程监控</Title>
+    <Title domain="11" number="5">END_MAIN 过程监控</Title>
+    <Title domain="11" number="6">POST1 过程监控</Title>
+    <Title domain="11" number="7">END_POST1 过程监控</Title>
+    <Title domain="11" number="8">POST2 过程监控</Title>
+    <Title domain="11" number="9">END_POST2 过程监控</Title>
+    <Title domain="11" number="12">运动启动超时</Title>
+    <Title domain="11" number="13">应用程序进程中断</Title>
+    <Title domain="11" number="14">'Optical Tracking' 或 'Weldguide' 选项缺失</Title>
+    <Title domain="11" number="15">“Path Offset”选项丢失 </Title>
+    <Title domain="11" number="16">危险的飞行终止</Title>
+    <Title domain="11" number="17">过程数据缓冲器已满</Title>
+    <Title domain="11" number="18">同时进行了过多的仓促焊接</Title>
+    <Title domain="11" number="20">监控限量</Title>
+    <Title domain="11" number="21">未知监控列表</Title>
+    <Title domain="11" number="25">无有效的 CAP process</Title>
+    <Title domain="11" number="26">不允许启动过程</Title>
+    <Title domain="11" number="27">机器人运动被锁定</Title>
+    <Title domain="11" number="30">无效 ICap 事件
+</Title>
+    <Title domain="11" number="32">没有 CAP_STOP 的 TRAP 例行程序
+</Title>
+    <Title domain="11" number="34">进程未结束时跳过
+</Title>
+    <Title domain="11" number="40">过程监控相 END_PRE</Title>
+    <Title domain="11" number="41">过程监控相 START_POST1</Title>
+    <Title domain="11" number="42">过程监控相 START_POST2</Title>
+    <Title domain="11" number="100">致命的过程错误</Title>
+    <Title domain="11" number="101">摆动形状无效</Title>
+    <Title domain="11" number="102">摆动长度无效</Title>
+    <Title domain="11" number="103">摆动周期时间无效</Title>
+    <Title domain="11" number="104">摆动宽度无效</Title>
+    <Title domain="11" number="105">摆动高度无效</Title>
+    <Title domain="11" number="106">左摆宽无效</Title>
+    <Title domain="11" number="107">中摆宽无效</Title>
+    <Title domain="11" number="108">右摆宽无效</Title>
+    <Title domain="11" number="109">摆动偏差无效</Title>
+    <Title domain="11" number="110">摆动方向角无效</Title>
+    <Title domain="11" number="111">摆动倾角无效</Title>
+    <Title domain="11" number="112">摆动旋转角无效</Title>
+    <Title domain="11" number="113">无效的水平摆动偏移
+</Title>
+    <Title domain="11" number="114">无效的垂直摆动偏移
+</Title>
+    <Title domain="11" number="115">左摆动同步无效</Title>
+    <Title domain="11" number="116">右摆动同步无效</Title>
+    <Title domain="11" number="117">不允许摆动偏差</Title>
+    <Title domain="11" number="118">摆动偏差过大</Title>
+    <Title domain="11" number="119">摆宽过大</Title>
+    <Title domain="11" number="120">摆动偏差变化过大</Title>
+    <Title domain="11" number="121">摆动宽度调节错误</Title>
+    <Title domain="11" number="122">摆动高度调节错误</Title>
+    <Title domain="11" number="130">未定义信号
+</Title>
+    <Title domain="11" number="131">未指定信号
+</Title>
+    <Title domain="11" number="132">出现内部错误。
+</Title>
+    <Title domain="11" number="133">错误的路径级别。</Title>
+    <Title domain="11" number="134">从“小点”更改为 "z0"</Title>
+    <Title domain="11" number="160">跟踪错误</Title>
+    <Title domain="11" number="161">跟踪启动错误</Title>
+    <Title domain="11" number="162">跟踪最大路径纠正错误</Title>
+    <Title domain="11" number="163">跟踪通信错误</Title>
+    <Title domain="11" number="164">跟踪纠正丢失</Title>
+    <Title domain="11" number="165">无传感器测量值
+</Title>
+    <Title domain="11" number="166">传感器尚未就绪
+</Title>
+    <Title domain="11" number="167">传感器的一般错误
+</Title>
+    <Title domain="11" number="168">传感器忙
+</Title>
+    <Title domain="11" number="169">传感器不能识别的指令
+</Title>
+    <Title domain="11" number="170">传感器内的非法变量或数据块编号
+</Title>
+    <Title domain="11" number="171">传感器的外部警报
+</Title>
+    <Title domain="11" number="172">传感器相机警报
+</Title>
+    <Title domain="11" number="173">传感器温度警报
+</Title>
+    <Title domain="11" number="174">传感器值超出范围
+</Title>
+    <Title domain="11" number="175">相机检验失败
+</Title>
+    <Title domain="11" number="176">传感器通信超时
+</Title>
+    <Title domain="11" number="177">跟踪器校准错误</Title>
+    <Title domain="11" number="178">跟踪器验证错误</Title>
+    <Title domain="11" number="179">左接搭点的定义不正确</Title>
+    <Title domain="11" number="180">“传感器校准数据”已更新</Title>
+</ExtractTitles>

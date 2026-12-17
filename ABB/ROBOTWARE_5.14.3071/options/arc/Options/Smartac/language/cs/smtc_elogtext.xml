@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="cs" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>Chyba konfigurace SmarTac</Title>
+    <Description>Názvy signálů uvedené v procesu se nemohou vyskytovat v konfiguraci EIO.</Description>
+    <Actions>Zkontrolujte konfigurace procesu a EIO.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>Chyba konfigurace SmarTac</Title>
+    <Description>Došlo k chybě při pokusu o navázání spojení s V/V modulem.</Description>
+    <Actions>Zkontrolujte konfigurace procesu a EIO.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>Chyba konfigurace SmarTac</Title>
+    <Description>Modul SmarTac nenalezl v konfiguraci procesu objekt<p /><arg format="%s" ordinal="1" /><p />.</Description>
+    <Causes>Konfigurační soubor procesu byl načten s chybami.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>Chyba konfigurace SmarTac</Title>
+    <Description>Modul SmarTac se pokusil o přístup k neplatnému typu<p /><arg format="%s" ordinal="1" /><p />v konfiguraci procesu.</Description>
+    <Causes>Konfigurační soubor procesu byl načten s chybami.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>Chyba konfigurace SmarTac</Title>
+    <Description>V modulu SmarTac došlo k neznámé chybě při pokusu o přístupu k objektu:<p /><arg format="%s" ordinal="1" /><p />v konfiguraci procesu.</Description>
+    <Causes>Konfigurační soubor procesu byl načten s chybami.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac - výsledek</Title>
+    <Description>Výsledek hledání: <arg format="%s" ordinal="1" /><p /><p />Typ hledání: Search 1D<p />Název hledání: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac - přepsání hledání</Title>
+    <Description>Při hledání typu Search_1D byl překročen nepovinný limit!<p /><p />Název hledání: <arg format="%s" ordinal="1" /><p />Velikost posunutí = <arg format="%s" ordinal="2" /><p />Přednastavený limit = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac - přepsání hledání</Title>
+    <Description>Po selhání vyhledávání byl vybrán výchozí výsledek hledání.<p />Bylo vybráno ruční přepsání.<p /><p />Typ hledání: Search 1D<p />Název hledání: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac - výsledek</Title>
+    <Description>Byla detekována část.<p /><p />Typ hledání: Hledání části</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac - přepsání hledání</Title>
+    <Description>By vybrán výchozí výsledek hledání.<p />Hledání části nevrátilo žádný výsledek.<p /><p />Byla vybrána volba ručního přepsání 'TRUE'.<p /><p />Typ hledání: Hledání části</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac - přepsání hledání</Title>
+    <Description>By vybrán výchozí výsledek hledání.<p />Hledání části nevrátilo žádný výsledek.<p /><p />Byla vybrána volba ručního přepsání 'FALSE'.<p /><p />Typ hledání: Hledání části</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac - výsledek</Title>
+    <Description>Výsledek umístění: <arg format="%s" ordinal="1" /><p />Výsledný šířka: <arg format="%s" ordinal="2" /><p /><p />Typ hledání: Groove<p />Název hledání: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac - přepsání hledání</Title>
+    <Description>Po selhání vyhledávání typu Groove byl vybrán výchozí výsledek hledání.<p />Bylo vybráno ruční přepsání.<p /><p />Typ hledání: Groove<p />Název hledání: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac - textová chyba</Title>
+    <Description>Modul SmarTac nemá přístup k textu.<p />Poskytnutý index: <arg format="%s" ordinal="1" /><p />Textová tabulka: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Modul SmarTac nebude moci správně zobrazovat zprávy.</Consequences>
+    <Actions>Ohlašte problém společnosti ABB.</Actions>
+  </Message>
+</Domain>

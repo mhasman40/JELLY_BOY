@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="de" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Navigator-Konfigurationsfehler </Title>
+    <Description>Navigator-Konfigurationsfehler.<p />E/A <arg format="%s" ordinal="1" /> nicht gefunden. </Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Navigator-Konfigurationsfehler </Title>
+    <Description>Navigator-Konfigurationsfehler.<p />Navigator konnte:<p /><arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /><p />in der PROC-Konfiguration nicht finden. </Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Navigator-Konfigurationsfehler </Title>
+    <Description>Navigator-Konfigurationsfehler.<p />Navigator wollte auf unzulässigen Typ:<p /><arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /><p />in PROC-Konfiguration zugreifen. </Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Navigator-Konfigurationsfehler </Title>
+    <Description>Navigator-Konfigurationsfehler.<p />Unbekannter Fehler beim Zugreifen von Navigator auf:<p /><arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /><p />in der PROC-Konfiguration. </Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Navigator-Fehler </Title>
+    <Description>Kugel mit Name <arg format="%s" ordinal="1" /> konnte nicht lokalisiert werden. </Description>
+    <Causes>Nennpunkt ist nicht genügend genau.<p />Suchradius ist zu klein. </Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Navigator-Konfigurationswarnung </Title>
+    <Description>Navigator hat unkonfigurierte E/A. </Description>
+  </Message>
+</Domain>

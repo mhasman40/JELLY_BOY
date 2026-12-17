@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+  <Text resourceID="gappm10">Process</Text>
+  <Text resourceID="gappm20">Production Monitor GAP Settings</Text>
+  <Text resourceID="gappm30">Name</Text>
+  <Text resourceID="gappm50">GAP Event Table</Text>
+  <Text resourceID="gappm60">Log all events</Text>
+  <Text resourceID="gappm70">Disable logging</Text>
+  <Text resourceID="gappm80">Unused</Text>
+  <Text resourceID="gappm90">Cycle Event Table</Text>
+  <Text resourceID="gappm100">Log all events</Text>
+  <Text resourceID="gappm110">Disable logging</Text>
+  <Text resourceID="gappm120">Unused</Text>
+</Resources>

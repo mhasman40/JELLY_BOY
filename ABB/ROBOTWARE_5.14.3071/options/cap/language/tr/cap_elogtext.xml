@@ -1,0 +1,395 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.1 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="tr" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>PRE Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />PRE işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>PRE_START Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />PRE_START işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>START Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />START işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>MAIN Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />MAIN işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>END_MAIN Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />END_MAIN işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>POST1 Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />POST1 işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>END_POST1 Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />END_POST1 işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>POST2 Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />POST2 işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>END_POST2 Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />END_POST2 işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı işlemek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Hareket başlangıcı zaman aşımı</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />İşleme başlangıcı ile Robot hareketi arasındaki (<arg format="%s" ordinal="2" /> saniye) süre çok uzun.<p /></Description>
+    <Actions> İşleme ekipmanınızı kontrol edin.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Uygulama işleme kesintiye uğradı</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Uygulama işlemi düzgün sonlandırılmadı.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Nihai hareket sonrası aşamalar yürütülmedi.</Consequences>
+    <Causes>1. Uygulama hareket dizisindeki mantıksal RAPID komutları çok fazla yürütme zamanı alıyor.<p />2. Sıra sonunu belirtmeyen uygulama hareket komutları sırasındaki son komut.<p />3. İşlemin uç noktasına çok yakın bir işleme hatası gerçekleşti: işlem yeniden başlatma gerçekleştirilmedi.<p /></Causes>
+    <Actions>Gecikmeye neden olan mantıksal komutları kaldırın<p />veya<p />son uygulama hareketi komutunun sonuncu olup olmadığını belirttiğini kontrol edin.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>'Optik İzleme' veya 'Kaynak Kılavuzu' seçeneği eksik</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Opsiyonel '\Track' değişkeni, 'Optik İzleme' veya 'Kaynak kılavuzu' seçeneği olmadan kullanılamaz.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>'\Track' opsiyonel değişkenini kaldırın<p />veya<p />ekipmanınıza bağlı olarak 'Optik İzleme' ya da 'Kaynak Kılavuzu' seçeneği içeren bir RobotWare anahtarı isteyin.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Yol Telafi Seçeneği eksik</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Yol Telafisi seçeneği olmadan '\Corr' anahtarı kullanılamaz.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>'\Corr' anahtarını kaldırın<p />veya<p />'Yol Telafisi' seçeneğini içeren bir RobotWare anahtarı isteyin.</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Güvensiz uçan uç</Title>
+    <Description>Komut işleme tamamlanmadan önce program yürütme bir sonraki RAPID komutuna ilerledi.</Description>
+    <Consequences>Bir işleme hatası görülürse, uygulama işleme hareket halindeyken durdurulacak ancak robot hareketi durdurulmayacak.</Consequences>
+    <Causes>Bölge boyutu ve uçan uç komutu fly_end mesafesi birbirine uymuyor.</Causes>
+    <Actions>Fly_end mesafesini arttırın veya uçan uç komutuyla bölge boyutunu azaltın.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>İşleme verileri tamponu dolu</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />İşleme verileri tamponu dolu. Son işleme veri kümesi ve robtarget, aktif komutun veri kümesi ve robtarget verileriyle değiştirildi.</Description>
+    <Consequences>İşleme verileri ve robtarget kümesi atlanır. Yol kısayollarına ve yetersiz işleme verilerine neden olabilir.</Consequences>
+    <Causes>RAPID programı sırada çok fazla kısa sürekli işleme komutuna sahiptir.</Causes>
+    <Actions>Sürekli işleme komutları uzunluğunu arttırın<p />veya<p />işleme hızını azaltın.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Çok sayıda eş zamanlı hareketli kaynak</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Hareketli başlangıcı ve hareketli sonu olan ve yüksek işlem hızı ile programlanmış seride uygulama işlemi gerektiren çok sayıda kısa hareket var.</Description>
+    <Consequences>Robot kontrolörü kaynakları yeterli olmadığından, kontrolör hata durumuna girdi.</Consequences>
+    <Causes>1. Çok yüksek işleme hızı.<p />2. Hareketli başlangıç ve sonu oan çok fazla kısa işleme hareketi.</Causes>
+    <Actions>Yapabileceğiniz işlemler:<p />1. İşleme hızını düşürün.<p />2. Hareketli başlangıç ve/veya bitiş kaldırın.<p />3. İşleme hareketleri uzunluğunu arttırın.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Denetim limiti</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Denetlenecek maksimum sinyal sayısı (maks. 32) denetim fazlarından birinde aşıldı.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>32 sınırlamasını karşılamak için <arg format="%s" ordinal="3" /> fazı denetiminden sinyalleri kaldırın.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Bilinmeyen denetim listesi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p /><arg format="%.3s" ordinal="3" /> denetim listesi tipi bilinmiyor.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Denetim ayarlanmamış veya kaldırılmış.</Consequences>
+    <Actions>Denetim listesi tipini değiştirin.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Aktif CAP işlemi yok</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Bu komut için aktif CAP işlemi yok.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>
+      <arg format="%s" ordinal="3" /> değişkenin dokümantasyona göre kullanıldığını kontrol edin.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>İşleme başlangıcına izin verilmiyor</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Mevcut komutla işleme başlanamıyor<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>capdata.first_instr için değerin DOĞRU olarak ayarlanmadığı bir CAP komutunda işlem başlatmaya çalıştınız.</Causes>
+    <Actions>capdata.first_instr için değeri DOĞRU ayarlayın<p />  veya<p />PP'yi capdata.first_instr = DOĞRU ile CAP komutuna taşıyın<p />  veya<p />PP'yi CAP komutu olmayan bir komuta taşıyın.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Robot hareketi bloke</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Robot hareketi başlatılamıyor.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>RAPID komutu 'StopMove' bu hareket komutundan önce yürütüldü.</Causes>
+    <Actions>Robot hareketi engelini kaldırmak için 'StartMove' veya 'StartMoveRetry' RAPID komutunu yürütmelisiniz.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Geçersiz ICap Olayı</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" />, ICap komutu için olay olarak geçersiz.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>CAP başvuru kılavuzunda belirtilen geçerli ICap olaylarından birini kullanın.</Actions>
+  </Message>
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>CAP_STOP için TUZAK altprogramı yok</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />CAP, CAP_STOP olayı için bir RAPID TUZAK altprogramı tanımlanmasını gerektiriyor.<p />Bu, RAPID yürütmesi durduğunda harici ekipmanı durdurmak için gerekli.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>RAPID koduna CAP_STOP için TUZAK altprogramı ekleyin.</Actions>
+  </Message>
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>İşleme tamamlanmadan atlama</Title>
+    <Description>Aktif uygulama işlemi olmadan robot, hareket etmesi istenen mesafenin sonuna ulaştı.</Description>
+    <Actions>Kurtarma:<p />Hata düzelticide <arg format="%s" ordinal="1" /> numaralý hatayý düzeltmek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>END_PRE Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />END_PRE işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı düzeltmek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>START_POST1 Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />START_POST1 işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı düzeltmek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>START_POST2 Aşaması İşleme Denetimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />START_POST2 işleme aşaması için denetim başarısız.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Başarısız sinyalleri kontrol edin:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Kurtarma:<p />Hata düzelticide <arg format="%.16s" ordinal="5" /> numaralı hatayı düzeltmek isteyebilirsiniz.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Onulmaz işleme hatası</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Onulmaz işleme hatası bildirildi. Hata nedeniyle ilgili daha fazla bilgi için önceki mesajı kontrol edin.</Description>
+    <Actions>Sistemin yeniden başlatılması veya program işaretleyicinin hareket ettirilmesi önerilir.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Geçersiz örgü şekli</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü şekli geçersiz:<p />[Şekil yok = 0, Zig-zag şekli = 1, V şekli = 2, Üçgen şekli = 3]<p /></Description>
+    <Actions>Şekil bileşenini düzeltin.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Geçersiz örgü uzunluğu</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü uzunluğu geçersiz:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Bileşen uzunluğunu düzeltin.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Geçersiz örgü çevrimi süresi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü çevrimi süresi geçersiz:<p />(0 - 100) [s]<p /></Description>
+    <Actions>Bileşen cycle_time düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Geçersiz örgü genişliği</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü genişliği geçersiz:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Bileşen genişliği düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Geçersiz örgü yüksekliği</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü yüksekliği geçersiz:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Bileşen yüksekliği düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Örgü bekleme sol geçersiz</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan dwell_left geçersiz:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Bileşen dwell_left düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Örgü bekleme orta geçersiz</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan dwell_center geçersiz:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Bileşen dwell_center düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Örgü bekleme sağ geçersiz</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan dwell_right geçersiz:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Bileşen dwell_right düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Geçersiz örgü eğimi</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü eğimi geçersiz:<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Bileşen eğimi düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Geçersiz örgü yönü açısı</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü yönü açısı geçersiz:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Bileşen yönü düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Geçersiz örgü eğimi açısı</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü eğim açısı geçersiz:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Bileşen eğimi düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Geçersiz örgü dönüş açısı</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Kullanılan örgü dönüş açısı geçersiz:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Bileşen dönüşü düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Geçersiz yatay örgü telafisi</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Yatay örgü telafisi geçersiz:</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Geçersiz dikey örgü telafisi</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Dikey örgü telafisi geçersiz:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Örgü senkronizasyonu sol geçersiz</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Örgü senkronizasyonu sol değeri geçersiz:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Capweavedata’da ptrn_sync_left bileşeni düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Örgü senkronizasyonu sağ geçersiz</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Örgü senkronizasyonu sağ değeri geçersiz:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Capweavedata’da ptrn_sync_right bileşeni düzeltilmelidir.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Örgü eğimine izin verilmiyor</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Zig-zag (=1) dışındaki şekiller için eğim kullanılmasına izin verilmiyor.<p /></Description>
+    <Actions>Capweavedata’da 'eğim' ve/veya 'şekil' bileşenlerini düzeltin.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Örgü eğimi çok büyük</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Yarı genişlikten büyük eğim kullanılmasına izin verilmiyor.<p /></Description>
+    <Actions>Capweavedata’da 'eğim' ve/veya 'genişlik' bileşenlerini düzeltin.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Örgü bekleme çok büyük</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Uzunluktan büyük bir bekleme kullanılmasına izin verilmiyor.<p />Rampa eğimi (şiddet/uzunluk) sınırlı.<p /></Description>
+    <Actions>Capweavedata’da dwell_right/center/left'  ve/veya 'uzunluk' bileşenlerini düzeltin.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Örgü eğimi değişimi çok büyük</Title>
+    <Description>İşlem: <arg format="%f" ordinal="1" /><p />Örgü eğimi değişimi izin verilenden büyük.<p />Maks. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Örgü eğimi ayarlama artışını ayarlayın ve/veya eğim değişiminin maksimumdan küçük olup olmadığını kontrol edin.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Örgü genişliği ayarlama hatası</Title>
+    <Description>İşlem: <arg format="%f" ordinal="1" /><p />Örgü genişliği değişimi izin verilenden büyük.<p />Maks. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Örgü genişliği ayarlama artışını ayarlayın ve/veya genişlik değişiminin maksimumdan küçük olup olmadığını kontrol edin.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Örgü yüksekliği ayarlama hatası</Title>
+    <Description>İşlem: <arg format="%f" ordinal="1" /><p />Örgü yüksekliği değişimi izin verilenden büyük.<p />Maks. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Örgü yüksekliği ayarlama artışını ayarlayın ve/veya yükseklik değişiminin maksimumdan küçük olup olmadığını kontrol edin.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Sinyal tanımlı değil</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p /><arg format="%16s" ordinal="3" /> sinyali tanımlı değil.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>
+      <arg format="%16s" ordinal="3" /> sinyali eio.cfg’de tanımlanmalıdır.</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Sinyal tanımlı değil</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sinyal belirtilmedi!<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Bir DI sinyali belirtin</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Dahili hata görüldü</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>'Dahili' hata kaydını kontrol edin.</Actions>
+  </Message>
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Yanlış yol seviyesi</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Bu yol seviyesinde (<arg format="%d" ordinal="3" />) bu komuta izin verilmiyor.</Description>
+    <Actions>0 yol seviyesini değiştirmek için RestoPath kullanın.</Actions>
+  </Message>
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Hassas yerine z0 değiştirme</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />İşleme ortasında 'hassas' noktaya izin verilmez.<p />Bölge verielri 'hassas' yerine 'z0' olarak değiştirildi.</Description>
+    <Actions>RAPID komutu bölge verilerini düzeltin.</Actions>
+  </Message>
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>İzleme hatası</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />İzleme hatası.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Eklem tanımını kontrol edin.<p />Kurtarma: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>İzleme başlatma hatası</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />İzleme başlatma hatası.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Captrackdata’da eklem tanımını kontrol edin.<p />Kurtarma: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>İzleme maksimum yol düzeltme hatası</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />İzleme maksimum yol düzeltme hatası.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Captrackdata’da eklem tanımını ve max_corr değerini kontrol edin.<p />Kurtarma: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>İzleme iletişimi hatası</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Sensör ve kontrolör arasında iletişim yok.</Description>
+    <Actions>Donanımı kontrol edin</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>İzleme düzeltme kaybı</Title>
+    <Description>İşlem: <arg format="%.16s" ordinal="1" /><p />Güç kesintisinden dolayı izleme kaybı. <p /><p /><arg format="%.40s" ordinal="2" /><p /><p /></Description>
+    <Actions>PP’yi ana konuma getirin veya CAP işleminin kalan adımlarını takip edin.</Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Sensör Ölçümü Yok</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör ölçümü mevcut değil.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Sensör hazır değil</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör hazır değil.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Sensörden genel hata</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Genel sensör hatası.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Sensör meşgul</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör meşgul.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Sensöre bilinmeyen komut</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör için bazı bilinmeyen komutlar gönderildi.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Sensörde geçersiz değiken veya blok numarası</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Değişken numarası veya blok numarası sensör tarafından bilinmiyor.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Sensörden harici alarm</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Harici bir sensör alarmı görüldü.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Sensörden kamera alarmı</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör kamerası bir alarm gönderdi.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Sensörden sıcaklık alarmı</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör sıcaklığı izin verilen sınırlar dışında.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Sensör değeri aralık dışı</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensöre gönderilen değer sınırlar dışında.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Kamera kontrolü başarısız</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör kamera kontrolü gerçekleştirilemedi.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Sensör iletişimi zaman aşımı</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensörle iletişim kurarken zaman aşımı görüldü.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>İzleyici kalibrasyonu hatası</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör: <arg format="%s" ordinal="4" /><p />Geçerli bir izleyici kalibrasyonu gerçekleştirilemedi.<p /></Description>
+    <Consequences>
+      <arg format="%s" ordinal="4" /> sensörü kalibre edilmiş değil, bu nedenle izleme için kullanılmamalıdır.</Consequences>
+    <Causes>Sensör aletinin x-, y-, z- yönlerinde elde edilen ortalama kalibrasyon hassasiyetleri: <arg format="%s" ordinal="2" />. İstenenler: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Kalibrasyon plakasının sökülüp sökülmediğini kontrol edin. Sensör ayarlarını kontrol edin. Manuel kalibrasyon ayarlaması ve ardından yeni bir kalibrasyon için LTC’yi başlatın.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>İzleyici doğrulama hatası</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör: <arg format="%s" ordinal="4" /><p />Geçerli bir izleyici kalibrasyonu doğrulaması gerçekleştirilemedi.<p /></Description>
+    <Consequences>
+      <arg format="%s" ordinal="4" /> sensörü, kalibrasyon hassasiyetini karşılamıyor ve bu nedenle izleme için güvenilir olmayacak.</Consequences>
+    <Causes>Sensör aletinin x-, y-, z- yönlerinde elde edilen ortalama doğrulama hassasiyetleri: <arg format="%s" ordinal="2" />. İstenenler: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Farklı bir dizi ölçümle manuel doğrulama yürütmek için LTC’yi başlatın. Sorun devam ederse, LTC’den yeni bir manuel kalibrasyon gerçekleştirin.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Sol etap eklem tanımı doğru değil</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p />Sensör: <arg format="%s" ordinal="4" /><p />Sol eklem tanımı (number <arg format="%s" ordinal="3" />) doğru değil.<p /></Description>
+    <Consequences>Sensör kalibrasyonu gerçekleştirilemedi.</Consequences>
+    <Causes>Sensör aletinin y yönünde elde edilen ölçüm: <arg format="%s" ordinal="2" /> mm. Değer pozitif olmalıdır.</Causes>
+    <Actions>Sensröün (<arg format="%s" ordinal="4" />) PC arayüzünde sol etap eklem tanımını (<arg format="%s" ordinal="3" />) kontrol edin. Sağ ve sol etap eklem tanımları arasında geçiş yapın.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Sensör Kalibrasyon Verileri güncellendi</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> ve <arg format="%s" ordinal="4" />) için sensör kalibrasyonu verileri güncellendi.<p />İşlem: <arg format="%s" ordinal="2" /></Description>
+    <Actions>CAP’i RW Arc olmadan kullanırsanız, RAPID komutu <p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />yeniden çalıştırılarak, CAP’in güncellenen sensör kalibrasyon verilerini kullanması sağlanmalıdır.</Actions>
+  </Message>
+</Domain>

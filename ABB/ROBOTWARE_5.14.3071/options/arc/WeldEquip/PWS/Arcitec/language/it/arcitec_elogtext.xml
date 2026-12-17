@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="it" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>Parametro di regolazione non valido</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Contesto: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> non è un parametro di regolazione valido.<p /><p />Arcitune consente solo i parametri da 20 a 29 e da 31 a 41.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Numero di pianificazione non valido</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Contesto: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> non è un numero di pianificazione valido.<p /><p />Arcitune consente solo pianificazioni da 1 a 99.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>Versione file SID non supportata</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Contesto: <arg format="%s" ordinal="2" /><p /><p />La versione del file SID non è supportata.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Unità di I/O predefinita non specificata</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><p />Nessuna unità di I/O predefinita specificata<p />InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Attributo: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Dati di configurazione non trovati</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attributo: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>Errore EPROM</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>Errore RAM</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Errore RAM esterno</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Errore tensione di alimentazione 5 V</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Errore tensione CC alta</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Errore di temperatura alta</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Errore corrente primaria alta</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>Errore tensione CC</Title>
+    <Description>WDU: 3 V (batteria)<p />PS: +15 VC<p /><p />Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>Errore tensione CC</Title>
+    <Description>PS: -15 VC<p /><p />Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>Errore tensione CC</Title>
+    <Description>PS: +15 VB<p /><p />Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Errore corrente servo / Velocità filo servo</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Errore di comunicazione</Title>
+    <Description>Avviso bus interno<p /><p />Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Errore di comunicazione</Title>
+    <Description>Bus interno disattivato.<p /><p />Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Messaggio perduto</Title>
+    <Description>È stato perduto un messaggio nel bus interno.<p /><p />Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Contatto perduto con MEK</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Contatto perduto con LUD</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Errore di memoria causato dalla batteria</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Impostazioni non accettate</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Impostazioni incompatibili</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Overflow nel buffer di trasmissione</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Overflow nel buffer di ricezione</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Formato incompatibile dei dati di saldatura</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Errore watchdog</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Overflow dello stack</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Nessun flusso d'acqua</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Contatto perduto con scheda TIG</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice di errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

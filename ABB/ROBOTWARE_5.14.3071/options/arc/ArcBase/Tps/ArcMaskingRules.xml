@@ -1,0 +1,80 @@
+<ArcWare>
+   <arcdata>
+      <sched relation="{uses_sched}" unit=""/>
+      <mode relation="{uses_mode}" unit=""/>
+      <voltage relation="{uses_voltage}" unit=""/>
+      <wirefeed relation="{uses_wirefeed}" unit="feed_unit"/>
+      <control relation="{uses_tuning}" unit=""/>
+      <current relation="{uses_current}" unit=""/>
+      <voltage2 relation="{uses_twinwire}" unit=""/>
+      <wirefeed2 relation="{uses_twinwire}" unit="feed_unit"/>
+      <control2 relation="{uses_twinwire} AND {uses_tuning}" unit=""/>
+   </arcdata>
+   <arctrackdata>
+      <track_type relation="" unit=""/>
+      <gain_y relation="" unit=""/>
+      <gain_z relation="" unit=""/>
+      <weld_penetration relation="" unit=""/>
+      <track_bias relation="" unit=""/>
+      <min_weave relation="" unit="length_unit"/>
+      <max_weave relation="" unit="length_unit"/>
+      <min_speed relation="" unit="velocity_unit"/>
+      <max_speed relation="" unit="velocity_unit"/>
+   </arctrackdata>
+   <opttrackdata>
+      <joint_no relation="" unit=""/>
+      <filter relation="" unit=""/>
+      <seamoffs_y relation="" unit="length_unit"/>
+      <seamoffs_z relation="" unit="length_unit"/>
+      <seamadapt_y relation="" unit=""/>
+      <seamadapt_z relation="" unit=""/>
+      <track_mode relation="" unit=""/>
+   </opttrackdata>
+   <seamdata>
+      <purge_time relation=""  unit=""/>
+      <preflow_time relation="" unit=""/>
+      <ign_arc relation="{ignition_on}" unit=""/>
+      <ign_move_delay relation="{ignition_on} AND {ign_mov_delay_on}" unit=""/>
+      <scrape_start relation="{scrape_on} AND {scrape_opt_on}" unit=""/>
+      <heat_speed relation="{heat_on}" unit="velocity_unit"/>
+      <heat_time relation="{heat_on} AND {heat_as_time}" unit=""/>
+      <heat_distance relation="{heat_on} AND NOT {heat_as_time}" unit="length_unit"/>
+      <heat_arc relation="{heat_on}" unit=""/>
+      <cool_time relation="{cool_time_on} AND {fill_on}" unit=""/>
+      <fill_time relation="{fill_on}" unit=""/>
+      <fill_arc relation="{fill_on}" unit=""/>
+      <bback_time relation="{burnback_on}" unit=""/>
+      <rback_time relation="{rollback_on}" unit=""/>
+      <bback_arc relation="{burnb_volt_on} AND {burnback_on}" unit=""/>
+      <postflow_time relation="" unit=""/>
+   </seamdata>
+   <welddata>
+      <weld_speed relation="" unit="velocity_unit"/>
+      <org_weld_speed relation="{override_on}" unit="velocity_unit"/>
+      <main_arc relation="" unit=""/>
+      <org_arc relation="{override_on}" unit=""/>
+   </welddata>
+   <weavedata>
+      <weave_shape relation="" unit=""/>
+      <weave_type relation="" unit=""/>
+      <weave_length relation="" unit="length_unit"/>
+      <weave_width relation="" unit="length_unit"/>
+      <weave_height relation="" unit="length_unit"/>
+      <dwell_left relation="" unit="length_unit"/>
+      <dwell_center relation="" unit="length_unit"/>
+      <dwell_right relation="" unit="length_unit"/>
+      <weave_dir relation="" unit=""/>
+      <weave_tilt relation="" unit=""/>
+      <weave_ori relation="" unit=""/>
+      <weave_bias relation="" unit="length_unit"/>
+      <org_weave_width relation="{override_on}" unit="length_unit"/>
+      <org_weave_height relation="{override_on}" unit="length_unit"/>
+      <org_weave_bias relation="{override_on}" unit="length_unit"/>
+   </weavedata>
+   <trackdata>
+      <track_system relation="" unit=""/>
+      <store_path relation="" unit=""/>
+      <arctrack relation="" unit=""/>
+      <opttrack relation="" unit=""/>
+   </trackdata>
+</ArcWare>

@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ro" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>Eroare configurare SmarTac</Title>
+    <Description>Numele de semnal furnizate în PROC nu pot fi găsite în I/O.</Description>
+    <Actions>Vă rugăm verificaţi configuraţia PROC şi configuraţia I/O.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>Eroare configurare SmarTac</Title>
+    <Description>S-a produs o eroare în timpul încercării de stabilire a conexiunilor la I/O.</Description>
+    <Actions>Vă rugăm verificaţi configuraţia PROC şi configuraţia I/O.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>Eroare configurare SmarTac</Title>
+    <Description>
+      SmarTac nu a putut găsi: <p /><arg format="%s" ordinal="1" /><p />în configuraţia PROC.
+    </Description>
+    <Causes>Un fişier de configurare PROC a fost încărcat cu erori.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>Eroare configurare SmarTac</Title>
+    <Description>
+      SmarTac a încercat să acceseze un tip ilegal: <p /><arg format="%s" ordinal="1" /><p />în configuraţia PROC.
+    </Description>
+    <Causes>Un fişier de configurare PROC a fost încărcat cu erori.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>Eroare configurare SmarTac</Title>
+    <Description>
+      SmarTac a întâlnit o eroare necunoscută încercând să acceseze:<p /><arg format="%s" ordinal="1" /><p />în configuraţia PROC.
+    </Description>
+    <Causes>Un fişier de configurare PROC a fost încărcat cu erori.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>Rezultat SmarTac</Title>
+    <Description>
+      Rezultat căutare:  <arg format="%s" ordinal="1" /><p /><p />Tip căutare:  Căutare 1D<p />Nume căutare: <arg format="%s" ordinal="2" />
+    </Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>Depăşire căutare SmarTac</Title>
+    <Description>
+      Limită opţională depăşită în Search_1D!<p /><p />Nume căutare: <arg format="%s" ordinal="1" /><p />Amplitudinea decalajului = <arg format="%s" ordinal="2" /><p />Limita presetată = <arg format="%s" ordinal="3" />
+    </Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>Depăşire căutare SmarTac</Title>
+    <Description>
+      Rezultat căutare implicită selectat după o căutare eşuată.<p />Anulare manuală selectată.<p /><p />Tip căutare:  Căutare 1D<p />Nume căutare:  <arg format="%s" ordinal="1" />
+    </Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>Rezultat SmarTac</Title>
+    <Description>
+      Piesă detectată.<p /><p />Tip căutare: Căutare piesă
+    </Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>Depăşire căutare SmarTac</Title>
+    <Description>
+      Rezultat căutare implicită selectat.<p />Nicio piesă găsită în timpul căutării de piese.<p /><p />Anulare manuală 'TRUE' selectată.<p /><p />Tip căutare:  Căutare piesă
+    </Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>Depăşire căutare SmarTac</Title>
+    <Description>
+      Rezultat căutare implicită selectat.<p />Nicio piesă găsită în timpul căutării de piese.<p /><p />Anulare manuală 'FALSE' selectată.<p /><p />Tip căutare:  Căutare piesă
+    </Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>Rezultat SmarTac</Title>
+    <Description>
+      Rezultat locaţie:  <arg format="%s" ordinal="1" /><p />Rezultat lăţime:  <arg format="%s" ordinal="2" /><p /><p />Tip căutare:  Canelură<p />Nume căutare:  <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>Depăşire căutare SmarTac</Title>
+    <Description>
+      Rezultat căutare implicită selectat după o căutare canelură eşuată.<p />Anulare manuală selectată.<p /><p />Tip căutare:  Canelură<p />Nume căutare:  <arg format="%s" ordinal="1" /><p /><p /><p /><p />
+    </Description>
+  </Message>
+  <Message number="1564" eDefine=""><Title>Eroare text SmarTac</Title><Description> SmarTac nu a putut accesa textul.<p />Index dat: <arg format="%s" ordinal="1" /><p />Tabel text: <arg format="%s" ordinal="2" /></Description><Consequences>SmarTac nu va putea afişa mesajele corect.</Consequences><Actions>Semnalaţi către ABB.</Actions></Message>
+</Domain>

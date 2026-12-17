@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="401">Kaasun valvonta</Title>
+    <Title domain="11" number="402">Veden valvonta</Title>
+    <Title domain="11" number="403">Kaaren valvonta</Title>
+    <Title domain="11" number="404">Jännitteen valvonta</Title>
+    <Title domain="11" number="405">Virran valvonta</Title>
+    <Title domain="11" number="406">Langan syötön valvonta</Title>
+    <Title domain="11" number="407">Langan juuttumisen valvonta</Title>
+    <Title domain="11" number="408">Kaaren syttymisvirhe</Title>
+    <Title domain="11" number="409">Strobon ajastusta ei määritetty</Title>
+    <Title domain="11" number="410">Ajastuksen siirtovirhe</Title>
+    <Title domain="11" number="411">Käsittely pysäytetty</Title>
+    <Title domain="11" number="412">Kaaren täytön syttymisvirhe</Title>
+    <Title domain="11" number="413">Polttimen valvonta</Title>
+    <Title domain="11" number="414">Hitsauksen valvonta</Title>
+    <Title domain="11" number="415">Hitsaus Pois -valvonta aikakatkaisu</Title>
+    <Title domain="11" number="416">Hitsaus Pois-valvonta aikakatkaisu</Title>
+    <Title domain="11" number="421">Kaasun valvonta</Title>
+    <Title domain="11" number="422">Veden valvonta</Title>
+    <Title domain="11" number="423">Kaaren valvonta</Title>
+    <Title domain="11" number="424">Jännitteen valvonta</Title>
+    <Title domain="11" number="425">Virran valvonta</Title>
+    <Title domain="11" number="426">Langan syötön valvonta</Title>
+    <Title domain="11" number="427">Käsittely pysäytetty</Title>
+    <Title domain="11" number="428">Polttimen valvonta</Title>
+    <Title domain="11" number="429">Kaaren syttymisvirhe</Title>
+    <Title domain="11" number="430">Kaaren täytön syttymisvirhe</Title>
+    <Title domain="11" number="431">Hitsauksen valvonta</Title>
+    <Title domain="11" number="432">Kaaren syttymisvirhe</Title>
+    <Title domain="11" number="433">Kaaren täytön syttymisvirhe</Title>
+    <Title domain="11" number="435">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="436">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="437">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="438">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="439">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="440">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="441">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="442">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="443">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="444">Käyttäjän määrittämän signaalin valvonta</Title>
+    <Title domain="11" number="445">Kaasun valvonta</Title>
+    <Title domain="11" number="446">Veden valvonta</Title>
+    <Title domain="11" number="447">Kaaren valvonta</Title>
+    <Title domain="11" number="448">Jännitteen valvonta</Title>
+    <Title domain="11" number="449">Virran valvonta</Title>
+    <Title domain="11" number="450">Langan syötön valvonta</Title>
+    <Title domain="11" number="451">Polttimen valvonta</Title>
+    <Title domain="11" number="460">Hitsausvirheestä toipuminen</Title>
+    <Title domain="11" number="461">Hitsausvirheestä toipuminen</Title>
+    <Title domain="11" number="462">Hitsausvirheestä toipuminen</Title>
+    <Title domain="11" number="463">Hitsausvirheestä toipuminen epäonnistui</Title>
+    <Title domain="11" number="464">EquipmentClass-virhe</Title>
+    <Title domain="11" number="465">EquipmentClass-virhe</Title>
+    <Title domain="11" number="466">RW Arc -asennus</Title>
+    <Title domain="11" number="467">RW Arc -asennus</Title>
+    <Title domain="11" number="468">RW Arc -asennus</Title>
+    <Title domain="11" number="469">RW Arc -asennus</Title>
+    <Title domain="11" number="470">Virhe kokoonpanoparametrissä</Title>
+    <Title domain="11" number="471">Määrittämättömän signaalin virhe</Title>
+    <Title domain="11" number="472">Virhe kokoonpanoparametrissä</Title>
+    <Title domain="11" number="473">Hitsauslaitevirhe</Title>
+    <Title domain="11" number="474">RW Arc EIO -signaalivirhe</Title>
+    <Title domain="11" number="475">Kalibrointimuuttuja puuttuu</Title>
+    <Title domain="11" number="476">Kalibrointi muuttujavirhe</Title>
+    <Title domain="11" number="477">Laitteen nimiristiriita</Title>
+    <Title domain="11" number="478">Prosessi pysäytetty WDM-vakausvirheen vuoksi</Title>
+    <Title domain="11" number="479">Prosessi pysäytetty WDM Signature virheen vuoksi</Title>
+    <Title domain="11" number="480">Kaarihitsaus Taski varattu</Title>
+    <Title domain="11" number="481">Järjestelmä Uudelleenyritys raja-arvo</Title>
+    <Title domain="11" number="482">Sensorin kalibrointidata on päivitetty</Title>
+    <Title domain="11" number="490">Hitsausvirheestä toipumisen IO-virhe</Title>
+    <Title domain="11" number="491">Hitsausvirheestä toipumisen IO-virhe</Title>
+    <Title domain="11" number="492">Hitsausvirheestä toipumisen IO-virhe</Title>
+    <Title domain="11" number="493">Hitsausvirheestä toipumisen IO-virhe</Title>
+    <Title domain="11" number="494">Hitsausvirheestä toipumisen IO-virhe</Title>
+    <Title domain="11" number="495">Hitsausvirheestä toipumisen IO-liityntä</Title>
+    <Title domain="11" number="500">Seurantavirhe</Title>
+    <Title domain="11" number="501">Seurannan aloitusvirhe</Title>
+    <Title domain="11" number="502">Seurannan oikaisuvirhe</Title>
+    <Title domain="11" number="503">Virheellinen arcflydata määritetty</Title>
+    <Title domain="11" number="504">Virheellinen flydata-yhdistelmä</Title>
+    <Title domain="11" number="505">Virheellinen nolla-alue määritetty</Title>
+    <Title domain="11" number="506">Virheellinen arcflydata-yhdistelmä</Title>
+    <Title domain="11" number="507">RW Arc EIO -signaalivirhe</Title>
+    <Title domain="11" number="508">Langan juuttumisen valvonta</Title>
+    <Title domain="11" number="1501">BullsEye-tekstivirhe</Title>
+    <Title domain="11" number="1502">Vanha BullsEye-sanoma</Title>
+    <Title domain="11" number="1503">BullsEye-virhe</Title>
+    <Title domain="11" number="1504">BullsEye-virhe</Title>
+    <Title domain="11" number="1505">BullsEye-virhe</Title>
+    <Title domain="11" number="1506">BullsEye-tiedot on ladattu</Title>
+    <Title domain="11" number="1507">BullsEye-virhe</Title>
+    <Title domain="11" number="1508">BullsEye-virhe</Title>
+    <Title domain="11" number="1509">BullsEye-virhe</Title>
+    <Title domain="11" number="1510">BullsEye-virhe</Title>
+    <Title domain="11" number="1511">BullsEye-tiedot on tallennettu</Title>
+    <Title domain="11" number="1512">BullsEye-virhe</Title>
+    <Title domain="11" number="1513">BullsEye-työkalu alustettu</Title>
+    <Title domain="11" number="1514">BullsEye-työkalu lisätty</Title>
+    <Title domain="11" number="1515">BullsEye-työkalu poistettu</Title>
+    <Title domain="11" number="1516">BullsEye I/O-virhe</Title>
+    <Title domain="11" number="1517">BullsEye-virhe</Title>
+    <Title domain="11" number="1518">BullsEye I/O-virhe</Title>
+    <Title domain="11" number="1519">BullsEye RangeCheck epäonnistui</Title>
+    <Title domain="11" number="1520">BullsEye RangeCheck epäonnistui</Title>
+    <Title domain="11" number="1521">BullsEye RangeCheck epäonnistui</Title>
+    <Title domain="11" number="1522">BullsEye RangeCheck epäonnistui</Title>
+    <Title domain="11" number="1523">BullsEye BaseFrame lukuvirhe</Title>
+    <Title domain="11" number="1524">BullsEye TKP on pidennetty</Title>
+    <Title domain="11" number="1525">BullsEye määritys valmis</Title>
+    <Title domain="11" number="1526">BullsEye määritys epäonnistui</Title>
+    <Title domain="11" number="1527">BullsEye-virhe</Title>
+    <Title domain="11" number="1528">BullsEye-säde on siirtynyt</Title>
+    <Title domain="11" number="1529">BullsEye päivitti TKP:n</Title>
+    <Title domain="11" number="1530">BullsEye-virhe</Title>
+    <Title domain="11" number="1531">BullsEye-virhe</Title>
+    <Title domain="11" number="1532">BullsEye-virhe</Title>
+    <Title domain="11" number="1533">BullsEye-virhe</Title>
+    <Title domain="11" number="1534">BullsEye Päivä 1 TKP on päivitetty</Title>
+    <Title domain="11" number="1535">BullsEye Päivä 1 TKP on päivitetty</Title>
+    <Title domain="11" number="1536">BullsEye Uusi TKP on hylätty</Title>
+    <Title domain="11" number="1537">BullsEye päivitti TKP:n</Title>
+    <Title domain="11" number="1538">BullsEye-virheenkorjaus on käytössä</Title>
+    <Title domain="11" number="1539">BullsEye-virheenkorjaus ei ole käytössä</Title>
+    <Title domain="11" number="1540">BullsEye-virhe</Title>
+    <Title domain="11" number="1541">BullsEyen TKP on kunnossa</Title>
+    <Title domain="11" number="1551">SmarTac-kokoonpanovirhe</Title>
+    <Title domain="11" number="1552">SmarTac-kokoonpanovirhe</Title>
+    <Title domain="11" number="1553">SmarTac-kokoonpanovirhe</Title>
+    <Title domain="11" number="1554">SmarTac-kokoonpanovirhe</Title>
+    <Title domain="11" number="1555">SmarTac-kokoonpanovirhe</Title>
+    <Title domain="11" number="1556">SmarTac-tulos</Title>
+    <Title domain="11" number="1557">SmarTac-haun ohitus</Title>
+    <Title domain="11" number="1558">SmarTac-haun ohitus</Title>
+    <Title domain="11" number="1559">SmarTac-tulos</Title>
+    <Title domain="11" number="1560">SmarTac-haun ohitus</Title>
+    <Title domain="11" number="1561">SmarTac-haun ohitus</Title>
+    <Title domain="11" number="1562">SmarTac-tulos</Title>
+    <Title domain="11" number="1563">SmarTac-haun ohitus</Title>
+    <Title domain="11" number="1564">SmarTac-tekstivirhe</Title>
+    <Title domain="11" number="1601">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1602">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1603">Production Monitor -virhe</Title>
+    <Title domain="11" number="1604">Production Monitor -virhe</Title>
+    <Title domain="11" number="1605">Production Monitor -virhe</Title>
+    <Title domain="11" number="1606">Production Monitor -virhe</Title>
+    <Title domain="11" number="1607">Production Monitor -tietokanta</Title>
+    <Title domain="11" number="1608">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1609">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1610">Production Monitor -tietokanta</Title>
+    <Title domain="11" number="1611">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1612">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1613">Production Monitor -tietokanta</Title>
+    <Title domain="11" number="1614">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1615">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1616">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1617">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1618">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1619">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1620">Production Monitor -ristiriita</Title>
+    <Title domain="11" number="1621">Production Monitor -virhe</Title>
+    <Title domain="11" number="1622">Production Monitor -virhe</Title>
+    <Title domain="11" number="1623">Production Monitor -virhe</Title>
+    <Title domain="11" number="1624">Production Monitor -virhe</Title>
+    <Title domain="11" number="1625">Production Monitor -tiedot on tallennettu</Title>
+    <Title domain="11" number="1626">Production Monitor -virhe</Title>
+    <Title domain="11" number="1627">Production Monitor -ajastimen nollaus</Title>
+    <Title domain="11" number="1628">Production Monitor -ajastimen nollaus</Title>
+    <Title domain="11" number="1629">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1630">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1631">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1632">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1633">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1634">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1635">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1636">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1637">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1638">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1639">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1640">Tietokantataulu luotu</Title>
+    <Title domain="11" number="1641">Tietokantataulun luominen epäonnistui</Title>
+    <Title domain="11" number="1751">Navigaattorin kokoonpanovirhe</Title>
+    <Title domain="11" number="1752">Navigaattorin kokoonpanovirhe</Title>
+    <Title domain="11" number="1753">Navigaattorin kokoonpanovirhe</Title>
+    <Title domain="11" number="1754">Navigaattorin kokoonpanovirhe</Title>
+    <Title domain="11" number="1755">Navigaattorin virhe</Title>
+    <Title domain="11" number="1756">Navigaattorin kokoonpanovaroitus</Title>
+    <Title domain="11" number="1701">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1702">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1703">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1704">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1705">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1706">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1707">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1708">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1709">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1710">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1711">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1712">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1713">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1714">Liekkipalveluiden virhe</Title>
+    <Title domain="11" number="1715">Liekkipalveluiden varoitus
+</Title>
+    <Title domain="11" number="1716">Liekkipalveluiden varoitus
+</Title>
+    <Title domain="11" number="1717">Liekkipalveluiden varoitus
+</Title>
+    <Title domain="11" number="1800">Ei sallittu säätöparametri</Title>
+    <Title domain="11" number="1801">Luvaton Taulukko numero</Title>
+    <Title domain="11" number="1802">SID-tiedoston versio, jota ei tueta</Title>
+    <Title domain="11" number="1803">Oletus I/O-yksikköä ei ole määritelty</Title>
+    <Title domain="11" number="1804">Konfig. Dataa ei löydy</Title>
+    <Title domain="11" number="1805">EPROM-virhe</Title>
+    <Title domain="11" number="1806">RAM-virhe</Title>
+    <Title domain="11" number="1807">Ulkoinen RAM -virhe</Title>
+    <Title domain="11" number="1808">Virtalähde jännite 5 V -virhe</Title>
+    <Title domain="11" number="1809">Korkea DC-jännite virhe</Title>
+    <Title domain="11" number="1810">Korkea lämpötila virhe</Title>
+    <Title domain="11" number="1811">Korkea ensiövirta -virhe</Title>
+    <Title domain="11" number="1812">DC-jännitevirhe</Title>
+    <Title domain="11" number="1813">DC-jännitevirhe</Title>
+    <Title domain="11" number="1814">DC-jännitevirhe</Title>
+    <Title domain="11" number="1815">Virta -servo / Langannopeus -servo virhe</Title>
+    <Title domain="11" number="1816">Yhteysvirhe</Title>
+    <Title domain="11" number="1818">Yhteysvirhe</Title>
+    <Title domain="11" number="1819">Sanoma menetetty</Title>
+    <Title domain="11" number="1821">MEK-yhteys on menetetty</Title>
+    <Title domain="11" number="1822">LUD-yhteys on menetetty</Title>
+    <Title domain="11" number="1823">Akusta johtuva muistivirhe</Title>
+    <Title domain="11" number="1824">Asetuksia ei hyväksytä</Title>
+    <Title domain="11" number="1825">Asetukset eivät ole yhteensopivat</Title>
+    <Title domain="11" number="1826">Lähetyspuskurin ylivuoto</Title>
+    <Title domain="11" number="1827">Vastaanottopuskurin ylivuoto</Title>
+    <Title domain="11" number="1829">Hitsausdatan muoto ei ole yhteensopiva</Title>
+    <Title domain="11" number="1830">Valvontavirhe</Title>
+    <Title domain="11" number="1832">Pinon ylivuoto</Title>
+    <Title domain="11" number="1833">Ei veden virtausta</Title>
+    <Title domain="11" number="1834">Yhteys TIG-korttiin on menetetty</Title>
+    <Title domain="11" number="1850">Virheellinen säätöparametri</Title>
+    <Title domain="11" number="1851">Virheellinen taulukkonumero</Title>
+    <Title domain="11" number="1852">Ei tuettu SID-tiedosto</Title>
+    <Title domain="11" number="1853">I/O-oletusyksikköä ei ole määritetty</Title>
+    <Title domain="11" number="1854">Konfiguraatiodataa ei löydy</Title>
+    <Title domain="11" number="1855">Taulukkoa ei ole olemassa.</Title>
+    <Title domain="11" number="1856">Ohjelmamuistivirhe (EPROM)</Title>
+    <Title domain="11" number="1857">Mikroprosessori RAM-virhe</Title>
+    <Title domain="11" number="1858">Ulkoinen RAM-virhe</Title>
+    <Title domain="11" number="1859">5 V -virtalähde heikko</Title>
+    <Title domain="11" number="1860">Välipiirin DC jännite on rajojen ulkopuolella</Title>
+    <Title domain="11" number="1861">Korkea lämpötila</Title>
+    <Title domain="11" number="1862">Korkea ensiövirta</Title>
+    <Title domain="11" number="1863">Matala akun jännite tai heikko virtalähde</Title>
+    <Title domain="11" number="1864">-15 V -virtalähde</Title>
+    <Title domain="11" number="1865">+24 V -virtalähde</Title>
+    <Title domain="11" number="1866">Virtaservon / langan nopeusservon virhe</Title>
+    <Title domain="11" number="1867">Yhteysvirhe (varoitus)</Title>
+    <Title domain="11" number="1869">Yhteysvirhe</Title>
+    <Title domain="11" number="1870">Sanomat menetetty</Title>
+    <Title domain="11" number="1872">MEK-yhteys on menetetty</Title>
+    <Title domain="11" number="1873">Yhteys menetetty</Title>
+    <Title domain="11" number="1874">Muistivirhe akusta virtansa saavassa RAM-datamuistissa</Title>
+    <Title domain="11" number="1875">Ei-sallittuja määritysarvoja tallennettu RAM-muistiin</Title>
+    <Title domain="11" number="1876">Ei-yhteensopivia määritysarvoja tallennettu RAM-muistiin</Title>
+    <Title domain="11" number="1877">Lähetyspuskurin ylivuoto</Title>
+    <Title domain="11" number="1878">Vastaanottopuskurin ylivuoto</Title>
+    <Title domain="11" number="1880">Hitsausdatan muoto ei ole yhteensopiva</Title>
+    <Title domain="11" number="1881">Ohjelmavirhe</Title>
+    <Title domain="11" number="1883">Kadonnut ohjelmadata</Title>
+    <Title domain="11" number="1884">Ei veden virtausta</Title>
+    <Title domain="11" number="1885">Yhteys TIG-korttiin on menetetty</Title>
+    <Title domain="11" number="2400">Virheellinen säätöparametri</Title>
+    <Title domain="11" number="2401">Taulukkonumero ei ole sallituissa rajoissa</Title>
+    <Title domain="11" number="2402">SID-tiedosto ei ole yhteensopiva</Title>
+    <Title domain="11" number="2403">I/O-oletusyksikköä ei ole määritetty</Title>
+    <Title domain="11" number="2404">Konfiguraatiodataa ei löydy</Title>
+    <Title domain="11" number="2405">SID-tiedosto on viallinen</Title>
+    <Title domain="11" number="2406">Virheellinen säätöparametri</Title>
+    <Title domain="11" number="2407">Taulukkoa ei ole olemassa.</Title>
+    <Title domain="11" number="2410">Ohjelman muistivirhe (EPROM)</Title>
+    <Title domain="11" number="2411">Mikroprosessorin RAM-virhe</Title>
+    <Title domain="11" number="2412">Ulkoinen RAM-virhe</Title>
+    <Title domain="11" number="2413">5 V -virtalähde heikko</Title>
+    <Title domain="11" number="2414">Välipiirin tasavirtajännite yli rajojen</Title>
+    <Title domain="11" number="2415">Korkea lämpötila</Title>
+    <Title domain="11" number="2416">Korkea ensiövirta</Title>
+    <Title domain="11" number="2417">Matala akun jännite tai heikko jännitesyöttö</Title>
+    <Title domain="11" number="2418">-15 V  jännitesyöttö</Title>
+    <Title domain="11" number="2419">+24 V jännitesyöttö</Title>
+    <Title domain="11" number="2420">Virtaservo / langan nopeusservo -virhe</Title>
+    <Title domain="11" number="2421">Yhteysvirhe (varoitus)</Title>
+    <Title domain="11" number="2423">Yhteysvirhe</Title>
+    <Title domain="11" number="2424">Sanomat menetetty</Title>
+    <Title domain="11" number="2426">MEK-yhteys on menetetty</Title>
+    <Title domain="11" number="2427">Yhteys menetetty</Title>
+    <Title domain="11" number="2428">Muistivirhe akusta virtansa saavassa RAM-datamuistissa</Title>
+    <Title domain="11" number="2429">Ei-sallittuja määritysarvoja tallennettu RAM-muistiin</Title>
+    <Title domain="11" number="2430">Ei-yhteensopivia määritysarvoja tallennettu RAM-muistiin</Title>
+    <Title domain="11" number="2431">Lähetyspuskurin ylivuoto</Title>
+    <Title domain="11" number="2432">Vastaanottopuskurin ylivuoto</Title>
+    <Title domain="11" number="2434">Hitsausdatan formaatti ei ole yhteensopiva</Title>
+    <Title domain="11" number="2435">Ohjelmavirhe</Title>
+    <Title domain="11" number="2436">Ei lankaa</Title>
+    <Title domain="11" number="2437">Ohjelmadata kadonnut</Title>
+    <Title domain="11" number="2438">Ei veden virtausta</Title>
+    <Title domain="11" number="2439">Yhteys TIG-korttiin on menetetty</Title>
+    <Title domain="11" number="2441">Ei kaasun virtausta</Title>
+    <Title domain="11" number="2500">Hitsaus Data Monitori</Title>
+    <Title domain="11" number="2501">WDM Konfiguraatiovirhe</Title>
+    <Title domain="11" number="2502">WDM Alias IO-virhe</Title>
+    <Title domain="11" number="2503">WDM ei voinut lukea WDM_SETTINGS-tietoja</Title>
+    <Title domain="11" number="2504">WDM ei voinut lukea WDM_SETTINGS-tietoja</Title>
+    <Title domain="11" number="2505">WDM ei voinut lukea WDM_STABILITY-tietoja</Title>
+    <Title domain="11" number="2506">WDM ei voinut lukea WDM_STABILITY-tietoja</Title>
+    <Title domain="11" number="2507">WDM ei voinut lukea WDM_SIGNATURE-tietoja</Title>
+    <Title domain="11" number="2508">WDM ei voinut lukea WDM_SIGNATURE-tietoja</Title>
+    <Title domain="11" number="2509">WDM ei voinut lukea WDM_TOLERANCE-tietoja</Title>
+    <Title domain="11" number="2510">WDM-oppimistulokset tallennettu</Title>
+    <Title domain="11" number="2511">WDM-oppiminen suoritettu</Title>
+    <Title domain="11" number="2512">WDM-allekirjoitustiedostoa ei voi käyttää</Title>
+    <Title domain="11" number="2513">WDM-allekirjoitustiedostoa ei voi käyttää</Title>
+    <Title domain="11" number="2514">WDM-tulostiedostoa ei voi käyttää</Title>
+    <Title domain="11" number="2515">WDM-datan lukemisen aikakatkaisu</Title>
+    <Title domain="11" number="2516">WDM-data tarkistussummavirhe</Title>
+    <Title domain="11" number="2517">Tuntematon WDM-virhe</Title>
+    <Title domain="11" number="2518">Tuntematon WDM-virhe</Title>
+    <Title domain="11" number="2519">WDM-allekirjoitustiedosto on liian lyhyt</Title>
+    <Title domain="11" number="2520">WDM-tiedoston pääsyvirhe</Title>
+    <Title domain="11" number="2521">WDM-tiedoston pääsyvirhe</Title>
+    <Title domain="11" number="2522">WDM-tiedoston pääsyvirhe</Title>
+    <Title domain="11" number="2523">WDM-näytteen kokovirhe</Title>
+    <Title domain="11" number="2524">WDM Hitsauksen lopetusvirhe</Title>
+    <Title domain="11" number="2525">WDM Hitsauksen käynnistysvirhe</Title>
+    <Title domain="11" number="2526">WDM Oppiminen aloitettu</Title>
+    <Title domain="11" number="2527">WDM Tekstiresurssin virhe</Title>
+    <Title domain="11" number="2528">WDM Vähäinen poikkeama</Title>
+    <Title domain="11" number="2529">WMD Merkittävä poikkeama</Title>
+    <Title domain="11" number="2530">WDM-virhe</Title>
+    <Title domain="11" number="2531">WDM Triggaus valmiina</Title>
+    <Title domain="11" number="2532">WDM Triggaus kuvaukset epäonnistuivat</Title>
+    <Title domain="11" number="2533">WDM Triggerin IO-määritykset epäonnistuivat</Title>
+    <Title domain="11" number="2534">WDM Vaaputus taajuusvirhe</Title>
+    <Title domain="11" number="2535">WDM Vaaputus taajuusvirhe</Title>
+    <Title domain="11" number="2536">WDM Vaaputus Muutosvirhe</Title>
+    <Title domain="11" number="2537">WDM Nopeus Muutosvirhe</Title>
+    <Title domain="11" number="2538">WDM Sauman pituus muuttunut</Title>
+    <Title domain="11" number="2539">WDM Näyte Taajuusvirhe</Title>
+    <Title domain="11" number="2540">WDM Näyte Taajuusvirhe</Title>
+    <Title domain="11" number="2541">WDM Hitsausdata Muutosvirhe</Title>
+    <Title domain="11" number="2542">WDM Synkronointi Näytteet</Title>
+    <Title domain="11" number="2543">WDM Synkronointi Näytteet</Title>
+    <Title domain="11" number="2544">WDM Näyte Etäisyys muuttunut</Title>
+</ExtractTitles>

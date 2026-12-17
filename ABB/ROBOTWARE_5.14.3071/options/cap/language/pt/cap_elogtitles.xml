@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Fase PRE de Supervisão do Processo</Title>
+    <Title domain="11" number="2">Fase PRE_START de Supervisão do Processo</Title>
+    <Title domain="11" number="3">Fase START de Supervisão do Processo</Title>
+    <Title domain="11" number="4">Fase MAIN de Supervisão do Processo</Title>
+    <Title domain="11" number="5">Fase END_MAIN de Supervisão do Processo</Title>
+    <Title domain="11" number="6">Fase POST 1 de Supervisão do Processo</Title>
+    <Title domain="11" number="7">Fase END_POST 1 de Supervisão do Processo</Title>
+    <Title domain="11" number="8">Fase POST 2 de Supervisão do Processo</Title>
+    <Title domain="11" number="9">Fase END_POST 2 de Supervisão do Processo</Title>
+    <Title domain="11" number="12">Tempo esgotado para o início do movimento</Title>
+    <Title domain="11" number="13">O processo do aplicativo foi interrompido</Title>
+    <Title domain="11" number="14">Falta a opção 'Optical Tracking' ou 'Weldguide'</Title>
+    <Title domain="11" number="15">Falta a opção Desvio do Caminho 
+</Title>
+    <Title domain="11" number="16">Extremidade móvel não segura</Title>
+    <Title domain="11" number="17">Buffer de dados de processo cheio</Title>
+    <Title domain="11" number="18">Soldas móveis concorrentes demais</Title>
+    <Title domain="11" number="20">Limite de Supervisão</Title>
+    <Title domain="11" number="21">Lista de supervisão desconhecida</Title>
+    <Title domain="11" number="25">Nenhum processo CAP ativo</Title>
+    <Title domain="11" number="26">Início do processo não permitido</Title>
+    <Title domain="11" number="27">O movimento do robô está bloqueado</Title>
+    <Title domain="11" number="30">Evento ICap Inválido
+</Title>
+    <Title domain="11" number="32">Nenhuma rotina de INTERRUPÇÃO para CAP_STOP
+</Title>
+    <Title domain="11" number="34">Ignore sem que o processo tenha terminado
+</Title>
+    <Title domain="11" number="40">Fase END_PRE de Supervisão do Processo</Title>
+    <Title domain="11" number="41">Fase START_POST1 de Supervisão do Processo</Title>
+    <Title domain="11" number="42">Fase START_POST2 de Supervisão do Processo</Title>
+    <Title domain="11" number="100">Erro de processo fatal</Title>
+    <Title domain="11" number="101">Formato de combinação inválido</Title>
+    <Title domain="11" number="102">Comprimento da combinação inválido</Title>
+    <Title domain="11" number="103">Tempo do ciclo da combinação inválido</Title>
+    <Title domain="11" number="104">Largura da combinação inválida</Title>
+    <Title domain="11" number="105">Altura da combinação inválido</Title>
+    <Title domain="11" number="106">Weave dwell esquerdo inválido</Title>
+    <Title domain="11" number="107">Weave dwell central inválido</Title>
+    <Title domain="11" number="108">Weave dwell direito inválido</Title>
+    <Title domain="11" number="109">Bias de combinação inválido</Title>
+    <Title domain="11" number="110">Ângulo de direção da combinação inválido</Title>
+    <Title domain="11" number="111">Ângulo de inclinação da combinação inválido</Title>
+    <Title domain="11" number="112">Ângulo de rotação da combinação inválido</Title>
+    <Title domain="11" number="113">O desvio da combinação horizontal é inválido
+</Title>
+    <Title domain="11" number="114">O desvio da combinação vertical é inválido
+</Title>
+    <Title domain="11" number="115">Weave sync esquerdo inválido</Title>
+    <Title domain="11" number="116">Weave sync direito inválido</Title>
+    <Title domain="11" number="117">Bias da combinação não permitido</Title>
+    <Title domain="11" number="118">Bias da combinação muito grande</Title>
+    <Title domain="11" number="119">Weave dwell muito grande</Title>
+    <Title domain="11" number="120">Alteração de bias da combinação muito grande</Title>
+    <Title domain="11" number="121">Erro no ajuste da largura da combinação</Title>
+    <Title domain="11" number="122">Erro no ajuste da altura da combinação</Title>
+    <Title domain="11" number="130">Sinal não definido
+</Title>
+    <Title domain="11" number="131">Nenhum Sinal foi especificado
+</Title>
+    <Title domain="11" number="132">Ocorreu um erro interno
+</Title>
+    <Title domain="11" number="133">Nível de trajetória errado</Title>
+    <Title domain="11" number="134">Altere de fino para z0</Title>
+    <Title domain="11" number="160">Erro de trilha</Title>
+    <Title domain="11" number="161">Erro de início de trilha</Title>
+    <Title domain="11" number="162">Erro máx de correção de caminho da trilha</Title>
+    <Title domain="11" number="163">Erro de comunicação com a trilha</Title>
+    <Title domain="11" number="164">Correção da trilha perdida</Title>
+    <Title domain="11" number="165">Nenhuma Medição do Sensor
+</Title>
+    <Title domain="11" number="166">O Sensor ainda não está pronto
+</Title>
+    <Title domain="11" number="167">Erro geral do sensor
+</Title>
+    <Title domain="11" number="168">O sensor está ocupado
+</Title>
+    <Title domain="11" number="169">Comando desconhecido para o sensor
+</Title>
+    <Title domain="11" number="170">Número de variável ou de bloco está ilegal no sensor
+</Title>
+    <Title domain="11" number="171">Alarme externo ao sensor
+</Title>
+    <Title domain="11" number="172">Alarme da câmera que está no sensor
+</Title>
+    <Title domain="11" number="173">Alarme de temperatura do sensor
+</Title>
+    <Title domain="11" number="174">O valor para o sensor está fora do intervalo
+</Title>
+    <Title domain="11" number="175">Falha ao verificar a câmera
+</Title>
+    <Title domain="11" number="176">Tempo limite de comunicação do sensor
+</Title>
+    <Title domain="11" number="177">Erro de calibragem do rastreador</Title>
+    <Title domain="11" number="178">Erro de verificação do rastreador</Title>
+    <Title domain="11" number="179">A definição da articulação-capa esquerda não está correta</Title>
+    <Title domain="11" number="180">Dados de Calibração do Sensor atualizados</Title>
+</ExtractTitles>

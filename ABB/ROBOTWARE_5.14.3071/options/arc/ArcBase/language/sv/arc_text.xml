@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="arc_text" Language="sv">
+  <Text Name="1">
+    <Value>Återställningsmeny</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Välj något:</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>- Avbryt processen och stoppa.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>- Hoppa fram en liten bit och fortsätt där.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>- Hoppa till nästa svetsfog och fortsätt där.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>- Hoppa till nästa del och fortsätt där.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>- Återuppta svetsningen vid felets plats.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Avbryt</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Hoppa fram</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Hoppa över fog</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Hoppa över del</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Återuppta</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Följande svetsfel har</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>uppstått:</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Välj något:</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Okänt fel</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Flytta ut</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>Avsluta</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>RobotWare Arc-fel</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Gå/Hoppa fram, avstånd</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>Du har valt att hoppa fram ett kort</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>avstånd innan du åter börjar svetsa.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Välj ett lämpligt </Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>avstånd.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Svetsfelsåterställning</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Roboten har tagits bort från</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>felets plats. Roboten kommer att försöka</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>återgå till felets plats.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>brytpunkt. Roboten kommer att försöka</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>återgå till brytpunkt.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Signalen för gasövervakning är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Kontrollera gassystemet.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Signalen för vattenövervakning är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Kontrollera kylsystemet.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Signalen för bågövervakning är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Signalen för spänningsövervakning är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Signalen för strömövervakning är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Signalen för övervakning av trådmatning är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>Signalen för trådövervakning inställd </Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>Bågtändning misslyckades.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>Bågtändning misslyckades under kraterfyllning.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Signalen för övervakning av svetslåga är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Kontrollera svetslågan.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Signalen för svetsövervakning är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Signalen för övervakning av svets av är inte inställd.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Kontrollera svetsutrustningen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Processen stoppades under svetsning av</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="56">
+    <Value>den digitala ingångens 'stopprocess'.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Spårar fel.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Svetsutrustningsfel</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Servicerutin kunde inte</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="60">
+    <Value>hittas</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="61">
+    <Value>Kontrollera</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="62">
+    <Value>instruktion</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Arc</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Torch</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Gas</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Vatten</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Spänning</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Ström</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Okänd</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="70">
+    <Value> vid svetsningsstart.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="71">
+    <Value> vid svetsningsslut.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="72">
+    <Value>Användarrutin kunde inte</Value>
+    <Comment>WER</Comment>
+  </Text>
+</Resource>

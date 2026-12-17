@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="en" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="2400" max="2441">
+  <Message number="2400" eDefine="">
+    <Title>Invalid tuning parameter</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> is not a valid tuning parameter. <p /></Description>
+  </Message>
+  <Message number="2401" eDefine="">
+    <Title>Schedule number out of range</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> is not a valid schedule number. <p /><p />Valid schedules numbers are in the range: <arg format="%s" ordinal="4" /> to <arg format="%s" ordinal="5" />.<p /></Description>
+  </Message>
+  <Message number="2402" eDefine="">
+    <Title>SID file is not compatible</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p />The SID file version is not compatible.<p /></Description>
+    <Consequences>The SID file has not been loaded into power source memory.</Consequences>
+    <Causes>The SID file was saved from a different power source type or the SID file has become corrupted.</Causes>
+    <Actions>If the file has been transfered with FTP program. Are you sure that the FTP program uses binary transfer mode for this SID file?<p /><p />If possible, try to recreate the SID file from the origin.</Actions>
+  </Message>
+  <Message number="2403" eDefine="">
+    <Title>Default I/O unit not defined</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p />The default I/O unit is not defined in configuration.<p />InstancePath: /PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribute: use_default_io</Description>
+  </Message>
+  <Message number="2404" eDefine="">
+    <Title>Configuration data not found</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attribute: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2405" eDefine="">
+    <Title>SID file corrupt</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p />The SID file is not in the correct format or the file size is incorrect.<p /></Description>
+    <Consequences>All the data was not recovered from the file.</Consequences>
+    <Actions>Verify the schedules in the power source. All data might not be recovered.</Actions>
+  </Message>
+  <Message number="2406" eDefine="">
+    <Title>Invalid tuning parameter</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> is not a valid tuning parameter in instance <arg format="%s" ordinal="4" />. <p /></Description>
+  </Message>
+  <Message number="2407" eDefine="">
+    <Title>Schedule does not exist</Title>
+    <Description>The schedule <arg format="%s" ordinal="2" /> does not exist in the power source <arg format="%s" ordinal="3" />, in <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>The welding results will not be as expected.</Consequences>
+    <Actions>Make sure that the schedule has been created before using it in a weld instruction.</Actions>
+  </Message>
+  <Message number="2410" eDefine="">
+    <Title>Program memory error (EPROM)</Title>
+    <Description>The program memory is damaged in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Restart the machine. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2411" eDefine="">
+    <Title>Microprocessor RAM error</Title>
+    <Description>The microprocessor is unable to print/read to the internal memory in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Restart the machine. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2412" eDefine="">
+    <Title>External RAM error</Title>
+    <Description>The microprocessor is unable to print/read to the external memory in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Restart the machine. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2413" eDefine="">
+    <Title>5V power supply low</Title>
+    <Description>The power supply voltage is too low in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The current welding process is stopped and starting is prevented.</Consequences>
+    <Actions>Turn off the mains power supply to reset the unit. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2414" eDefine="">
+    <Title>Intermediate DC voltage outside limits</Title>
+    <Description>The voltage is too high or too low in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The power unit is stopped and cannot be started.</Consequences>
+    <Causes>Too high a voltage can be due to severe transients on the mains power supply or to a weak power supply (high inductance of the supply or a phase missing).</Causes>
+    <Actions>Turn off the mains power supply to reset the unit. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2415" eDefine="">
+    <Title>High temperature</Title>
+    <Description>The thermal overload-cut has tripped in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The current welding process is stopped and cannot be restarted until the cut-out has reset.</Consequences>
+    <Actions>Check that the cooling air inlets or outlets are not blocked or clogged with dirt. Check the duty cycle being used, to make sure that the equipment is not being overloaded.</Actions>
+  </Message>
+  <Message number="2416" eDefine="">
+    <Title>High primary current</Title>
+    <Description>The power unit <arg format="%s" ordinal="1" /> takes too much current from the DC voltage that supplies it.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The power unit is stopped and cannot be started.</Consequences>
+    <Actions>Turn off the mains power supply to reset the unit. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2417" eDefine="">
+    <Title>Low battery voltage or power supply</Title>
+    <Description>Unit: <arg format="%s" ordinal="1" /><p />See description corresponding to the internal unit: <arg format="%s" ordinal="3" /><p /><p />WDU: Low battery voltage +3 V<p />Battery voltage too low in unit <arg format="%s" ordinal="1" />. If the battery is not replaced, all stored data will be lost.<p /><p />PS: +15 V power supply<p />The power supply is too high or too low in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Send for a service technician.</Actions>
+  </Message>
+  <Message number="2418" eDefine="">
+    <Title>-15 V power supply</Title>
+    <Description>The power supply is too high or too low in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Send for a service technician.</Actions>
+  </Message>
+  <Message number="2419" eDefine="">
+    <Title>+24 V power supply</Title>
+    <Description>The power supply is too high or too low in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Send for a service technician.</Actions>
+  </Message>
+  <Message number="2420" eDefine="">
+    <Title>Current-servo / wire speed-servo error</Title>
+    <Description>I/O unit: <arg format="%s" ordinal="1" /><p />Error code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2421" eDefine="">
+    <Title>Communication error (warning)</Title>
+    <Description>The load on the system's CAN-bus is temporarily too high in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The power unit/wire feed unit has lost contact with the welding data unit.</Consequences>
+    <Actions>Check that all the equipment is correctly connected. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2423" eDefine="">
+    <Title>Communication error</Title>
+    <Description>The system's CAN-bus has temporarily stopped working due to the load being too high.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The current welding process stops.</Consequences>
+    <Actions>Check that all the equipment is correctly connected. Turn off the mains power supply to reset the unit. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2424" eDefine="">
+    <Title>Messages lost</Title>
+    <Description>The microprocessor is unable to process incoming messages sufficiently quickly and information has been lost in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Turn off the mains power supply to reset the unit. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2426" eDefine="">
+    <Title>Lost contact with MEK</Title>
+    <Description>Unit: <arg format="%s" ordinal="1" /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2427" eDefine="">
+    <Title>Lost contact</Title>
+    <Description>The welding data unit(WDU) has lost contact with the power unit(PS) in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The current welding process stops.</Consequences>
+    <Actions>Check the cables. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2428" eDefine="">
+    <Title>Memory error in battery-supplied data memory RAM</Title>
+    <Description>The battery has lost voltage in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Turn off the mains power supply to reset the unit. The welding data unit is reset.</Actions>
+  </Message>
+  <Message number="2429" eDefine="">
+    <Title>Non-permitted set values stored in RAM</Title>
+    <Description>Non-permitted values have been discovered at start-up in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Delete all data contained in the welding data unit.<p />Turn off the mains power supply to reset the unit. The welding unit is reset.</Actions>
+  </Message>
+  <Message number="2430" eDefine="">
+    <Title>Incompatible set values stored in RAM</Title>
+    <Description>Non-permitted welding data combinations have been specified in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Turn off the mains power supply to reset the unit. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2431" eDefine="">
+    <Title>Transmit buffer overflow</Title>
+    <Description>The welding data unit does not manage to transmit information to the other units sufficiently quickly in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Turn off the mains power supply to reset the unit.</Actions>
+  </Message>
+  <Message number="2432" eDefine="">
+    <Title>Receiver buffer overflow</Title>
+    <Description>The welding data unit does not manage to process information from the other units sufficiently quickly.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Turn off the mains power supply to reset the unit.</Actions>
+  </Message>
+  <Message number="2434" eDefine="">
+    <Title>Incompatible weld data format</Title>
+    <Description>I/O unit: <arg format="%s" ordinal="1" /><p />Error code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2435" eDefine="">
+    <Title>Program error</Title>
+    <Description>Something has prevented the processor from performing its normal duties in the program in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The program restarts automatically. The current welding process will be stopped.</Consequences>
+    <Actions>Review the handling of welding programs during welding. If the fault is repeated, send for a service technician.</Actions>
+  </Message>
+  <Message number="2436" eDefine="">
+    <Title>No wire</Title>
+    <Description>I/O unit: <arg format="%s" ordinal="1" /><p />Error code: <arg format="%s" ordinal="2" /><p />Internal unit:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2437" eDefine="">
+    <Title>Lost program data</Title>
+    <Description>Program execution does not work in unit <arg format="%s" ordinal="1" />.<p /><p />Fault code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Turn off the mains power supply to reset the unit. If the fault persists, send for a service technician.</Actions>
+  </Message>
+  <Message number="2438" eDefine="">
+    <Title>No water flow</Title>
+    <Description>I/O unit: <arg format="%s" ordinal="1" /><p />Error code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2439" eDefine="">
+    <Title>Lost contact with TIG card</Title>
+    <Description>I/O unit: <arg format="%s" ordinal="1" /><p />Error code: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2441" eDefine="">
+    <Title>No gas flow</Title>
+    <Description>I/O unit: <arg format="%s" ordinal="1" /><p />Error code: <arg format="%s" ordinal="2" /><p />Internal unit:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+</Domain>

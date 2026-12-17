@@ -1,0 +1,562 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="fronEq_1" cfgRulesVersion="1.3">
+<!--========================-->
+<!--=== ARC_EQUIP_PROP   ===-->
+<!--========================-->
+<Type cfgName="FRONIUS_EQUIP_PROP" resourceID="fronEq_2" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="fronEq_3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="use_arc_equip_stnd_io" resourceID="fronEq_4" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_EQUIP_STND_IO" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  <Parameter cfgName="use_fronius_equip_io" resourceID="fronEq_5" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_EQUIP_IO_DI" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  <Parameter cfgName="Mode" resourceID="fronEq_6" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="JobModeWithCorr">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_7">ProgramMode</CfgValue>
+      <CfgValue resourceID="fronEq_8">JobMode</CfgValue>
+      <CfgValue resourceID="fronEq_9">JobModeWithCorr</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="ignition_on" resourceID="fronEq_10" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_67">1</CfgValue>
+      <CfgValue resourceID="fronEq_68">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="heat_on" resourceID="fronEq_12" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_67">1</CfgValue>
+      <CfgValue resourceID="fronEq_68">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="heat_as_time" resourceID="fronEq_63" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_67">1</CfgValue>
+      <CfgValue resourceID="fronEq_68">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="cool_time_on" resourceID="fronEq_13" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_67">1</CfgValue>
+      <CfgValue resourceID="fronEq_68">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="fill_on" resourceID="fronEq_14" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_67">1</CfgValue>
+      <CfgValue resourceID="fronEq_68">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="arc_preset" resourceID="fronEq_69" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="3" minVal="0" initVal="0"/>
+  <Parameter cfgName="ign_timeout" resourceID="fronEq_15" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="300" minVal="0" initVal="3"/>
+  <Parameter cfgName="weld_off_timeout" resourceID="fronEq_66" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="30" minVal="0" initVal="10"/>
+  <Parameter cfgName="override_on" resourceID="fronEq_64" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_67">1</CfgValue>
+      <CfgValue resourceID="fronEq_68">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="autoinhib_on" resourceID="fronEq_65" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_67">1</CfgValue>
+      <CfgValue resourceID="fronEq_68">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="FeedDistTime" resourceID="fronEq_16" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="5" minVal="0" initVal="1"/>
+  <Parameter cfgName="SupervisionOnVc" resourceID="fronEq_17" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_67">1</CfgValue>
+      <CfgValue resourceID="fronEq_68">0</CfgValue>
+    </ListValue>
+  </Parameter>
+</Type>
+<!--==============================-->
+<!--=== Fronius Arc equipment  ===-->
+<!--==============================-->
+<Type cfgName="FRONIUS_EQUIP_IO"  resourceID="fronEq_18"  addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="fronEq_3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="ArcEst" resourceID="fronEq_20" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WaterOk" resourceID="fronEq_22" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="GasOk" resourceID="fronEq_23" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WirestickErr" resourceID="fronEq_24" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WirestickErrDO" resourceID="fronEq_61" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WelderReady" resourceID="fronEq_25" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WelderCommOk" resourceID="fronEq_26" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WelderRdyDI" resourceID="fronEq_27" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+<!--========================-->
+<!--=== DO ===-->
+<!--========================-->
+  <Parameter cfgName="GasOn" resourceID="fronEq_28" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WeldOn" resourceID="fronEq_29" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="FeedOn" resourceID="fronEq_30" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="FeedOnBwd" resourceID="fronEq_31" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="RobotReady" resourceID="fronEq_33" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WelderErrReset" resourceID="fronEq_34" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WelderRdyDO" resourceID="fronEq_35" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+ <Parameter cfgName="TouchSenseDO" resourceID="fronEq_60" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+ </Parameter>
+ <Parameter cfgName="UpdateSched" resourceID="fronEq_62" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+ </Parameter>
+ <Parameter cfgName="SupervWelder" resourceID="fronEq_36" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="SupervArc" resourceID="fronEq_37" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="SupervWater" resourceID="fronEq_38" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="SupervGas" resourceID="fronEq_39" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="SupWireStick" resourceID="fronEq_40" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+<!--========================-->
+<!--=== AO  ===-->
+<!--========================-->
+  <Parameter cfgName="VoltReference" resourceID="fronEq_41" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="FeedReference" resourceID="fronEq_42" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="ControlPort" resourceID="fronEq_43" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="BurnBackCorr" resourceID="fronEq_44" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+<!--========================-->
+<!--=== AI ===-->
+<!--========================-->
+  <Parameter cfgName="VoltageMeas" resourceID="fronEq_45" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="CurrentMeas" resourceID="fronEq_46" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="SynWireFeed" resourceID="fronEq_47" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="MotorCurrMeas" resourceID="fronEq_48" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="fronEq_21">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+<!--========================-->
+<!--=== GO  ===-->
+<!--========================-->
+  <Parameter cfgName="JobPort" resourceID="fronEq_49" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="ProgramPort" resourceID="fronEq_50" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="ModePort" resourceID="fronEq_51" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+<!--========================-->
+<!--=== GI ===-->
+<!--========================-->
+  <Parameter cfgName="WelderErrCodes" resourceID="fronEq_52" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+</Type>
+<!--========================-->
+<!--=== Fronius weld schedules  ===-->
+<!--========================-->
+<Type cfgName="FRONIUS_WELD_SCHEDULES" resourceID="fronEq_53"  addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="fronEq_54" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modWriteEnabled" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="Description" resourceID="fronEq_55" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modWriteEnabled" maxVal=" " minVal=" " initVal="NotKnown"/>
+  <Parameter cfgName="WireFeedLow" resourceID="fronEq_56" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modWriteEnabled" maxVal="10000" minVal="0" initVal="0"/>
+  <Parameter cfgName="WireFeedHigh" resourceID="fronEq_57" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modWriteEnabled" maxVal="10000" minVal="0" initVal="100"/>
+  <Parameter cfgName="CurrentLow" resourceID="fronEq_58" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modWriteEnabled" maxVal="10000" minVal="0" initVal="0"/>
+  <Parameter cfgName="CurrentHigh" resourceID="fronEq_59" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modWriteEnabled" maxVal="10000" minVal="0" initVal="500"/>
+</Type>
+</Domain>

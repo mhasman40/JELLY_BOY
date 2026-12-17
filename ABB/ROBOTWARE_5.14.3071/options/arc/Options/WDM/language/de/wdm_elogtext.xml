@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="de" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Weld Data Monitor</Title>
+    <Description>Die Konfiguration für <arg format="%s" ordinal="1" /> ist abgeschlossen.</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM-Konfigurationsfehler</Title>
+    <Description>Die Konfiguration für <arg format="%s" ordinal="1" /> ist fehlgeschlagen.</Description>
+    <Consequences>Weld Data Monitor kann nicht ausgeführt werden.</Consequences>
+    <Actions>PROC-Einstellungen korrigieren.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDM-Alias-E/A-Fehler</Title>
+    <Description>Die in PROC definierten Signale sind ungültig.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kann nicht ausgeführt werden.</Consequences>
+    <Actions>PROC-Einstellungen korrigieren.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM kann WDM_SETTINGS nicht lesen</Title>
+    <Description>Die Einstellung "chart" im Abschnitt WDM_SETTINGS von PROC konnte nicht gelesen werden.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor speichert keine Diagrammdateien.</Consequences>
+    <Actions>PROC-Einstellungen korrigieren.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM kann WDM_SETTINGS nicht lesen</Title>
+    <Description>Die Einstellung "IO signal" im Abschnitt WDM_SETTINGS von PROC konnte nicht gelesen werden.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kann nicht ausgeführt werden.</Consequences>
+    <Actions>PROC-Einstellungen korrigieren.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM kann WDM_STABILITY nicht lesen</Title>
+    <Description>Der Abschnitt WDM_STABILITY von PROC wurde nicht gefunden.<p />Es wurden Standardwerte übernommen.<p />Task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM kann WDM_STABILITY nicht lesen</Title>
+    <Description>Der Abschnitt WDM_STABILITY von PROC konnte nicht gelesen werden.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kann möglicherweise nicht ausgeführt werden.</Consequences>
+    <Actions>PROC-Einstellungen korrigieren.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM kann WDM_SIGNATURE nicht lesen</Title>
+    <Description>Der Abschnitt WDM_SIGNATURE oder WDM_SIGNATURE_DATA von PROC wurde nicht gefunden.<p />Es wurden Standardwerte übernommen.<p />Task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM kann WDM_SIGNATURE nicht lesen</Title>
+    <Description>Der Abschnitt WDM_STABILITY oder WDM_SIGNATURE_DATA von PROC konnte nicht gelesen werden.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kann möglicherweise nicht ausgeführt werden.</Consequences>
+    <Actions>PROC-Einstellungen korrigieren.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM kann WDM_TOLERANCE nicht lesen</Title>
+    <Description>Der Abschnitt WDM_TOLERANCE von PROC konnte nicht gelesen werden.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kann möglicherweise nicht ausgeführt werden.</Consequences>
+    <Actions>PROC-Einstellungen korrigieren.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM-Lernergebnisse gespeichert</Title>
+    <Description>Ein Lernzyklus für <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> wurde beendet.<p /><arg format="%s" ordinal="3" /> von <arg format="%s" ordinal="4" /> Lernzyklen abgeschlossen.<p />Abtastgröße: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM-Lernen abgeschlossen</Title>
+    <Description>Lernen für <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> wurde abgeschlossen.<p /><arg format="%s" ordinal="3" /> von <arg format="%s" ordinal="4" /> Lernzyklen abgeschlossen.<p />Probengröße: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Die Überwachung ist beim nächsten Schweißen dieser Naht aktiviert.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>Kein Zugriff auf WDM-Signaturdatei</Title>
+    <Description>Die gespeicherte Signatur konnte nicht gelesen werden.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Die Datei wurde möglicherweise von einer anderen Anwendung nicht geschlossen.</Description>
+    <Consequences>Weld Data Monitor kann diese Schweißnaht nicht auswerten.</Consequences>
+    <Actions>Eventuell wird das Problem durch einen Warmstart der Steuerung und Start von main für den nächsten Lernzyklus gelöst.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>Kein Zugriff auf WDM-Signaturdatei</Title>
+    <Description>In die gespeicherte Signatur konnte nicht geschrieben werden.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Die Datei wurde möglicherweise von einer anderen Anwendung nicht geschlossen.</Description>
+    <Consequences>Weld Data Monitor kann diese Schweißnaht nicht auswerten.</Consequences>
+    <Actions>Eventuell wird das Problem durch einen Warmstart der Steuerung und Start von main für den nächsten Lernzyklus gelöst.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>Kein Zugriff auf WDM-Ergebnisdatei</Title>
+    <Description>Die gemessenen Ergebnisse konnten nicht gelesen werden.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Die Datei wurde möglicherweise von einer anderen Anwendung nicht geschlossen.</Description>
+    <Consequences>Weld Data Monitor kann diese Schweißnaht nicht auswerten.</Consequences>
+    <Actions>Eventuell wird das Problem durch einen Warmstart der Steuerung und Start von main für den nächsten Lernzyklus gelöst.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Timeout für Lesen von WDM-Daten</Title>
+    <Description>Daten konnten nicht in angemessener Zeit aus der Binärdatei gelesen werden.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Timeout: <arg format="%s" ordinal="3" /> Sekunden</Description>
+    <Consequences>Weld Data Monitor kann diese Schweißnaht nicht auswerten.</Consequences>
+    <Actions>Gespeicherte WDM-Dateien löschen und Lernen wiederholen.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Prüfsummenfehler für WDM-Daten</Title>
+    <Description>Aus der Binärdatei gelesene Daten stimmen nicht mit der erwarteten Größe überein.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kann diese Schweißnaht nicht auswerten.</Consequences>
+    <Actions>Gespeicherte WDM-Dateien löschen und Lernen wiederholen.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Unbekannter WDM-Fehler</Title>
+    <Description>In WriteSigData ist ein unerwarteter Fehler aufgetreten.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kann diese Schweißnaht nicht auswerten.</Consequences>
+    <Actions>Melden Sie bitte das Problem der ABB-Vertretung.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Unbekannter WDM-Fehler</Title>
+    <Description>In EvalSigData ist ein unerwarteter Fehler aufgetreten.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kann diese Schweißnaht nicht auswerten.</Consequences>
+    <Actions>Melden Sie bitte das Problem der ABB-Vertretung.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM-Signaturdatei zu kurz</Title>
+    <Description>Das Ende der Signaturdatei wurde vor dem Beenden des Schweißvorgangs erreicht.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Aktuelle Anzahl von Proben: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Weld Data Monitor kann diese Schweißnaht nicht auswerten.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Fehler bei Zugriff auf WDM-Datei</Title>
+    <Description>Die unten angegebene Binärdatei konnte nicht geöffnet werden.<p />Datei: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Die Datei wurde möglicherweise von einer anderen Anwendung nicht geschlossen.</Description>
+    <Consequences>Weld Data Monitor kann nicht ausgeführt werden.</Consequences>
+    <Actions>Eventuell wird das Problem durch einen Warmstart der Steuerung und Start von main für den nächsten Lernzyklus gelöst. Möglicherweise wird das Problem auch durch das Löschen der Datei gelöst.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Fehler bei Zugriff auf WDM-Datei</Title>
+    <Description>Eine Binärdatei konnte nicht geschlossen werden.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kann möglicherweise nicht ausgeführt werden.</Consequences>
+    <Actions>Eventuell wird das Problem durch einen Warmstart der Steuerung und Start von main für den nächsten Lernzyklus gelöst. Möglicherweise wird das Problem auch durch das Löschen der Datei gelöst.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Fehler bei Zugriff auf WDM-Datei</Title>
+    <Description>Die unten angegebene Binärdatei konnte nicht geschlossen werden.<p />Datei: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kann nicht ausgeführt werden.</Consequences>
+    <Actions>Eventuell wird das Problem durch einen Warmstart der Steuerung und Start von main für den nächsten Lernzyklus gelöst. Möglicherweise wird das Problem auch durch das Löschen der Datei gelöst.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Fehler bei WDM-Probengröße</Title>
+    <Description>Die Anzahl der in der letzten Schweißnaht gespeicherten Punkte stimmt nicht mit der in der Signaturdatei gespeicherten Anzahl überein.<p />Nahtname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Gemessene Proben: <arg format="%s" ordinal="3" /><p />Signaturproben: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Weld Data Monitor kann die Daten aus dieser Schweißnaht nicht auswerten.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM-Fehler am Ende der Schweißnaht</Title>
+    <Description>Am Ende der Naht ist ein nicht angegebener Fehler aufgetreten.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kann möglicherweise nicht ausgeführt werden.</Consequences>
+    <Actions>Wenden Sie sich bitte an die ABB-Vertretung.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM-Fehler am Anfang der Schweißnaht</Title>
+    <Description>Am Anfang der Naht ist ein nicht angegebener Fehler aufgetreten.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kann möglicherweise nicht ausgeführt werden.</Consequences>
+    <Actions>Wenden Sie sich bitte an die ABB-Vertretung.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM-Lernen gestartet</Title>
+    <Description>Für <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> ist keine zuvor gespeicherte Signatur vorhanden. Der Lernvorgang beginnt jetzt.<p />Erforderliche Lernzyklen: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM-Textressourcenfehler</Title>
+    <Description>Textressourcenfehler.<p />Weld Data Monitor konnte nicht auf Text zugreifen.<p />Index: <arg format="%s" ordinal="1" /><p />Datei: <arg format="%s" ordinal="2" /><p />Task: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Wenden Sie sich bitte an die ABB-Vertretung.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Geringfügige Überschreitung in WDM</Title>
+    <Description>In Naht <arg format="%s" ordinal="2" /> ist eine geringfügige <arg format="%s" ordinal="1" />-Überschreitung aufgetreten. <p /><p />Messwert: <arg format="%s" ordinal="3" /><p />Obergrenze: <arg format="%s" ordinal="4" /><p />Untergrenze: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Bedeutende Überschreitung in WDM</Title>
+    <Description>In Naht <arg format="%s" ordinal="2" /> ist eine bedeutende <arg format="%s" ordinal="1" />-Überschreitung aufgetreten. <p /><p />Messwert: <arg format="%s" ordinal="3" /><p />Obergrenze: <arg format="%s" ordinal="4" /><p />Untergrenze: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM-Fehler</Title>
+    <Description>In Weld Data Monitor ist für Task <arg format="%s" ordinal="1" /> ein nicht angegebener Fehler aufgetreten.</Description>
+    <Actions>Wenden Sie sich bitte an die ABB-Vertretung.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM-Auslöser bereit</Title>
+    <Description>Weld Data Monitor ist zum Erfassen von Daten für Task <arg format="%s" ordinal="1" /> bereit.</Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM Auslöser-Abonnement fehlgeschlagen</Title>
+    <Description>Abonnement von Auslösern für Weld Data Monitor für Task <arg format="%s" ordinal="1" /> fehlgeschlagen.</Description>
+    <Consequences>Weld Data Monitor kann nicht ausgeführt werden.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM Auslöser-E/A-Konfiguration fehlgeschlagen</Title>
+    <Description>E/A-Verbindungen für Auslöser von Weld Data Monitor für Task <arg format="%s" ordinal="1" /> fehlgeschlagen.</Description>
+    <Consequences>Weld Data Monitor kann nicht ausgeführt werden.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>Fehler bei WDM-Pendelfrequenz</Title>
+    <Description>Pendelfrequenz ist zu hoch für <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>WDM verringert die Abtastrate auf einen Bruchteil der Pendelfrequenz.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Fehler bei WDM-Pendelfrequenz</Title>
+    <Description>Pendelfrequenz ist zu hoch für <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Es erfolgt keine Überwachung.</Consequences>
+    <Actions>Pendelfrequenz verringern, um Weld Data Monitoring zu aktivieren.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM - Fehler Pendelparameteränderung</Title>
+    <Description>Die Pendelparameter wurden seit dem Lernen von Naht <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> geändert.</Description>
+    <Consequences>Es erfolgt keine Überwachung.</Consequences>
+    <Actions>Gespeicherte Signatur entfernen und Lernen mit neuen Parametern wiederholen. Oder alte Parameter wiedereinsetzen.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM - Fehler Geschwindigkeitsänderung</Title>
+    <Description>Die Schweißbewegungsgeschwindigkeit wurde seit dem Lernen von Naht <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> geändert.</Description>
+    <Consequences>Es erfolgt keine Überwachung.</Consequences>
+    <Actions>Gespeicherte Signatur entfernen und Lernen mit neuen Parametern wiederholen. Oder alte Parameter wiedereinsetzen.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>Geänderte WDM-Nahtlänge</Title>
+    <Description>Die Schweißnahtlänge wurde seit dem Lernen von Naht <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> geändert. </Description>
+    <Consequences>Es erfolgt keine Überwachung.</Consequences>
+    <Actions>Wenn die Positionen für die Definition der Naht absichtlich geändert wurden, gespeicherte Signatur entfernen und Lernen mit neuen Positionen wiederholen.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM - Fehler Abtastfrequenz</Title>
+    <Description>Abtastfrequenz ist zu hoch für <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Weld Data Monitoring verringert die Abtastrate auf einen Bruchteil der angeforderten Frequenz.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM - Fehler Abtastfrequenz</Title>
+    <Description>Abtastfrequenz ist zu hoch für <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Es erfolgt keine Überwachung.</Consequences>
+    <Actions>Abtastfrequenz verringern, um Weld Data Monitoring zu aktivieren.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM - Fehler Schweißdatenänderung</Title>
+    <Description>Die Schweißparameter wurden seit dem Lernen von Naht <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> geändert.</Description>
+    <Consequences>Es erfolgt keine Überwachung.</Consequences>
+    <Actions>Gespeicherte Signatur entfernen und Lernen mit neuen Parametern wiederholen. Oder alte Parameter wiedereinsetzen.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM - Synchronisierungs-Stichproben</Title>
+    <Description>Die Segmentzahl der gespeicherten Daten liegt hinter der tatsächlichen Stichprobe zurück. In Verbindung mit Abarbeitungsstopps ist das normal.<p />SeamName: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Einige Stichproben wurden möglicherweise beim Übergang zwischen den Segmenten ignoriert.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM - Synchronisierungs-Stichproben</Title>
+    <Description>Die Segmentzahl der tatsächlichen Stichprobe liegt hinter den gespeicherten Daten zurück. In Verbindung mit Abarbeitungsstopps ist das normal.<p />SeamName: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Einige Stichproben wurden möglicherweise beim Übergang zwischen den Segmenten ignoriert.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM - Stichprobenabstand verändert</Title>
+    <Description>Die Pendelparameter oder der Kein-Pendel-Stichprobenabstand haben sich seit dem Lernen von Naht <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> geändert.</Description>
+    <Consequences>Es erfolgt keine Überwachung.</Consequences>
+    <Actions>Gespeicherte Signatur entfernen und Lernen mit neuen Parametern wiederholen. Oder alte Parameter wiedereinsetzen.</Actions>
+  </Message>
+</Domain>

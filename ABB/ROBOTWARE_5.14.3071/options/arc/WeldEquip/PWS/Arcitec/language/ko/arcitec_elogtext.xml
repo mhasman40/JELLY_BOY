@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ko" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>잘못된 조정 파라미터</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />컨텍스트: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> 이(가) 유효한 조정 파라미터가 아닙니다.<p /><p />Arcitune에서는 20 ~ 29와 31 ~ 41의 파라미터만 사용할 수 있습니다.</Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>잘못된 스케줄 번호</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />컨텍스트: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> 이(가) 유효한 스케줄 번호가 아닙니다.<p /><p />Arcitune에서는 1 ~ 99의 스케줄만 사용할 수 있습니다.</Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>지원되지 않는 SID 파일 버전</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />컨텍스트: <arg format="%s" ordinal="2" /><p /><p />SID 파일 버전이 지원되지 않습니다.</Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>기본 I/O 장치가 지정되지 않았습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><p />지정된 경로에 기본 IO 장치가 없습니다.<p />경로: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />속성: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>구성 데이터를 찾지 못했습니다.</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><p />경로: <arg format="%s" ordinal="2" /><p />속성: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROM 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAM 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>내부 RAM 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>파워 서플라이 전압 5V 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>높은 DC 전압 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>높은 온도 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>높은 1차 전류 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>DC 전압 오류</Title>
+    <Description>WDU: 3V(배터리)<p />PS: +15 VC<p /><p />I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>DC 전압 오류</Title>
+    <Description>PS: -15 VC<p /><p />I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>DC 전압 오류</Title>
+    <Description>PS: +15 VB<p /><p />I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>전류 서보 / 와이어 속도 서보 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>통신 오류</Title>
+    <Description>내부 버스 경고<p /><p />I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>통신 오류</Title>
+    <Description>내부 버스가 꺼졌습니다.<p /><p />I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>메시지 손실</Title>
+    <Description>내부 버스에서 메시지가 손실되었습니다.<p /><p />I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>MEK 연결 손실</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>LUD 연결 손실</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>배터리 구동 메모리 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>적용할 수 없는 설정</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>호환되지 않는 설정</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>전송 버퍼의 오버플로</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>수신 버퍼의 오버플로</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>호환되지 않는 용접 데이터 형식</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>감시 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>스택 오버플로</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>용수 흐름 없음</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>TIG 카드 연결 손실</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="nl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>Ongeldige tuning-parameter</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> is geen geldige tuning-parameter.<p /><p />Arcitune laat uitsluitend parameters 20 tot 29 en 31 tot 41 toe.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Ongeldig schemanummer</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> is geen geldig schemanummer.<p /><p />Arcitune laat uitsluitend schema’s 1 tot 99 toe.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>Niet ondersteunde SID-bestandsversie</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p />context <arg format="%s" ordinal="2" /><p /><p /> De SID-bestandsversie wordt niet ondersteund,<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Standaard I/O-eenheid is niet opgegegeven</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p /><p />Geen standaard I/O-eenheid opgegeven<p />InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribuut: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Configuratiegegevens konden niet gevonden worden</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attribuut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROM-fout</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAM-fout</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Externe RAM-fout</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Fout vermogentoevoer voltage 5V</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Fout hoge DC-voltage</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Hoge temperatuurfout</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Hoge primaire spanningsfout</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>DC-voltagefout</Title>
+    <Description>WDU: 3 V (batterij)<p />PS: +15 VC<p /><p />I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>DC-voltagefout</Title>
+    <Description>PS: -15 VC<p /><p />I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>DC-voltagefout</Title>
+    <Description>PS: +15 VB<p /><p />I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Huidige servo / Foute voorloopsnelheid bij bedrading van servo</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Communicatiefout</Title>
+    <Description>Interne buswaarschuwing<p /><p />I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Communicatiefout</Title>
+    <Description>Interne bus is uit.<p /><p />I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Bericht is verloren gegaan</Title>
+    <Description>In de interne bus is een bericht verloren gegaan.<p /><p />I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Het contact met MEK is verloren</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Het contact met LUD is verloren</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Fout bij op batterij aangedreven geheugen</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Ongeaccepteerde instellingen</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Incompatibele instellingen</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Overloop in zendgeheugen</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Overloop in ontvangstgeheugen</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Incompatibele lasgegevensformaat</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Watchdog-fout</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Stack-overloop</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Geen watertoevoer</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Contact met TIG-kaart verloren</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

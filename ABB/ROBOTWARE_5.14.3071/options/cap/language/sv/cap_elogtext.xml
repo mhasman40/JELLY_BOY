@@ -1,0 +1,426 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Processövervakning fas PRE</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Processövervakning fas PRE_START</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen PRE_START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Processövervakning fas START</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Processövervakning fas MAIN</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Processövervakning fas END_MAIN</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen END_MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Processövervakning fas POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Processövervakning fas END_POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen END_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Processövervakning fas POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Processövervakning fas END_POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen END_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Tiden gick ut för rörelsestart</Title>
+    <Description>Task:  <arg format="%.16s" ordinal="1" /><p />Tiden (<arg format="%s" ordinal="2" /> sekund(er)) mellan start av processen och robotrörelsen är för lång.<p /></Description>
+    <Actions> Kontrollera processutrustningen.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Tillämpningsprocess avbruten</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Tillämpningsprocessen avslutades inte korrekt.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Slutlig efterrörelsefas utfördes inte.</Consequences>
+    <Causes>1. Logiska RAPID-instruktioner i en sekvens av tillämpningsrörelseinstruktioner förbrukar för mycket körtid.<p />2. Den sista rörelseinstruktionen i sekvensen anger inte att sekvensen är slut.<p />3. Ett processfel inträffade för nära processens slutpunkt: en omstart av processen har inte utförts.<p /></Causes>
+    <Actions>Ta bort de logiska instruktioner som orsakar fördröjningen,<p />eller <p />kontrollera att den sista rörelseinstruktionen anger att det är den sista.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Alternativet 'Optical Tracking' eller 'Weldguide' saknas</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Det valfria argumentet '\Track' får inte användas utan alternativet 'Optical Tracking' eller 'Weldguide'.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ta bort det valfria argumentet '\Track'<p />eller<p />beställ en RobotWare-nyckel som, beroende på din utrustning, innehåller alternativet 'Optical Tracking' eller 'Weldguide'.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Alternativet Path Offset saknas
+</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Växeln '\Corr' får inte användas utan alternativet Path Offset.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ta bort  växeln '\Corr'<p />eller<p />beställ en RobotWare-nyckel som innehåller alternativet 'Path Offset'.
+</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Osäkert avbrott under rörelse</Title>
+    <Description>Programexekveringen har gått vidare till nästa RAPID-instruktion innan programprocessen slutförts.</Description>
+    <Consequences>Om ett processfel inträffar stoppas programprocessen i farten, men robotrörelsen stoppas inte.</Consequences>
+    <Causes>Zonens storlek och fly_end-avståndet i instruktionen för avbrott under rörelse passar inte ihop.</Causes>
+    <Actions>Öka fly_end-avståndet eller minska zonstorleken i instruktionen för avbrott under rörelse.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Processdatabufferten är full</Title>
+    <Description>Task:  <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Processdatabufferten är full. Den senaste processdatauppsättningen och robtarget har ersatts av datauppsättningen och robtarget från den aktiva instruktionen.</Description>
+    <Consequences>En processdatauppsättning och ett robtarget hoppas över. Detta kan resultera i bangenvägar och otillräckliga processdata.</Consequences>
+    <Causes>RAPID-programmet innehåller för många korta kontinuerliga processinstruktioner i rad.</Causes>
+    <Actions>Antingen ökar du längden på de kontinuerliga processinstruktionerna<p />eller<p />så sänker du processhastigheten.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>För många samtidiga flygande svetsningar</Title>
+    <Description>Task:  <arg format="%s" ordinal="1" /><p />Det finns för många korta rörelser med tillämpningsprocess i följd som har flygande start och flygande slut och som programmerats med hög processhastighet.</Description>
+    <Consequences>Eftersom robotstyrenheten inte har tillräckliga resurser har robotstyrenheten intagit ett felläge.</Consequences>
+    <Causes>1. För hög processhastighet.<p />2. För korta processrörelser med flygande start och slut.</Causes>
+    <Actions>Du kan:<p />1. Sänka processhastigheten.<p />2. Ta bort flygande start och/eller slut.<p />3. Öka längden på processrörelserna.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Övervakningsgräns</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Det maximala antalet signaler som kan övervakas (max. 32) har överskridits i en av övervakningsfaserna.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ta bort signaler från övervakning för fas <arg format="%s" ordinal="3" /> så att du kommer under gränsen 32.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Okänd övervakningslista</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakningslisttypen <arg format="%.3s" ordinal="3" /> är okänd.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Övervakningen är borttagen eller inte installerad.</Consequences>
+    <Actions>Byt typ av övervakningslista.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Ingen aktiv CAP-process</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Det finns ingen aktiv CAP-process för denna instruktion.<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Verifiera att <arg format="%s" ordinal="3" /> används enligt dokumentationen.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Processtart är inte tillåten</Title>
+    <Description>Task:  <arg format="%s" ordinal="1" /><p />Det går inte att starta processen vid aktuell instruktion<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Du kan prova att starta processen vid en CAP-instruktion där värdet för capdata.first_instr inte angetts till TRUE.</Causes>
+    <Actions>Du kan antingen ange värdet för capdata.first_instr till TRUE<p />  eller<p />Flytta PP till en CAP-instruktion med capdata.first_instr = TRUE<p />  eller<p />Flytta PP till en instruktion som inte är en CAP-instruktion.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Robotrörelsen är blockerad</Title>
+    <Description>Task:  <arg format="%s" ordinal="1" /><p />Det går inte att starta robotrörelsen.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>RAPID-instruktionen 'StopMove' har körts innan den här rörelseinstruktionen.</Causes>
+    <Actions>Du måste köra RAPID-instruktionen 'StartMove' eller 'StartMoveRetry' för att ta bort robotrörelsens blockering.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Ogiltig ICap-händelse
+</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> är ogiltig som händelse för instruktionen ICap.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Använd en av de giltiga ICap-händelser som beskrivs i referenshandboken för CAP.
+</Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Ingen avbrottsrutin för CAP_STOP
+</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />CAP kräver att en RAPID-avbrottsrutin definieras för händelsen CAP_STOP.<p />Detta är nödvändigt för att stoppa extern utrustning när RAPID-körningen stoppar.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Lägg till en avbrottsrutin för CAP_STOP i RAPID-koden.
+</Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Hoppa över utan att processen är klar
+</Title>
+    <Description>Roboten har nått slutet på den sträcka den skulle röra sig utan aktiv tillämpningsprocess.
+</Description>
+    <Actions>Återhämtning:<p />Du kanske vill hantera errno <arg format="%s" ordinal="1" /> i felhanteraren
+</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Processövervakning fas END_PRE</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen END_PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Processövervakning fas START_POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen START_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Processövervakning fas START_POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Övervakning misslyckades för processfasen START_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera signalen/-erna som misslyckades:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Återställning:<p />Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Allvarligt processfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ett allvarligt processfel har rapporterats. Kontrollera tidigare felmeddelanden om du vill ha mer information om orsaken till felet.</Description>
+    <Actions>Omstart av systemet eller flyttning av programpekaren rekommenderas starkt.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Ogiltig pendlingsform</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Pendlingsformen är ogiltig:<p />[Ingen form = 0, Zig-zag-form = 1, V-form = 2, Triangelform = 3]<p /></Description>
+    <Actions>Korrigera formkomponenten.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Ogiltig pendlingslängd</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /> Pendlingslängden är ogiltig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Korrigera komponentlängden.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Ogiltig cykeltid för pendling</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /> Cykeltiden för pendling är ogiltig:<p />(0 -100) [s]<p /></Description>
+    <Actions>Korrigera cycle_time för komponenten.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Ogiltig bredd för pendling</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /> Bredden för pendling är ogiltig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Korrigera komponentbredden.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Ogiltig höjd för pendling</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /> Höjden för pendling är ogiltig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Korrigera komponenthöjden.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Ogiltig pendlingsfördröjning vänster</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /> Pendlingens dwell_left är ogiltig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Korrigera komponentens dwell_left</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Ogiltig pendlingsfördröjning center</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /> Pendlingens dwell_center är ogiltig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Korrigera komponentens dwell_center</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Ogiltig pendlingsfördröjning höger</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /> Pendlingens dwell_right är ogiltig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Korrigera komponentens dwell_right</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Ogiltig pendlingsbias</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /> Den pendlingsbias som används är ogiltig:<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Korrigera komponent-bias</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Ogiltig vinkel för pendlingsriktning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Vinkeln för pendlingsriktning är ogiltig:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Korrigera komponentriktning</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Ogiltig vinkel för pendlingslutning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Vinkeln för pendlingslutning är ogiltig:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Korrigera komponentlutning</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Ogiltig vinkel för pendlingsrotation</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Vinkeln för pendlingsrotation är ogiltig:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Korrigera komponentrotation</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Ogiltig horisontell pendlingsoffset
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ogiltig horisontell pendlingsoffset:
+</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Ogiltig vertikal pendlingsoffset
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ogiltig vertikal pendlingsoffset:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Ogiltigt synkvillkor för vänster pendling</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Värdet för synkvillkor för vänster pendling är ogiltigt:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Korrigera komponentens ptrn_sync_left i capweavedata.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Ogiltigt synkvillkor för höger pendling</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Värdet för synkvillkor för höger pendling är ogiltigt::<p />(0 - 100) [%]<p /></Description>
+    <Actions>Korrigera komponentens ptrn_sync_right i capweavedata.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Weave bias är inte tillåtet</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Det är inte tillåtet att använda bias för andra former än Zig-zag (=1).<p /></Description>
+    <Actions>Korrigera komponentens 'bias' och/eller 'shape' i capweavedata.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Weave bias är för stor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Det är inte tillåtet att använda bias som är större än halva bredden.<p /></Description>
+    <Actions>Korrigera komponentens 'bias' och/eller 'width' i capweavedata.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Pendlingsfördröjningen är för stor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Det är inte tillåtet att använda en dwell som är större än längden.<p />Rampens lutning (bredd/längd) är begränsad.<p /></Description>
+    <Actions>Korrigera komponentens 'dwell_right/center/left' och/eller 'length' i capweavedata.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Ändringen av weave bias är för stor</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />Ändringen av  pendlingsbias är större än tillåtet.<p />Max <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Justera trimning av pendlingsökning för bias, och/eller kontrollera att ändringen av bias är mindre än maximum.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Trimningsfel för pendlingsbredd</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />Ändringen av  pendlingsbredd är större än tillåtet.<p />Max <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Justera trimningen av pendlingsökning för bredd, och/eller kontrollera att ändringen av bredden är mindre än maximum.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Trimningsfel för pendlingshöjd</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />Ändringen av pendlingshöjd är större än tillåtet.<p />Max <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Justera trimningen av ökning av pendlingshöjd, och/eller kontrollera att ändringen av höjden är mindre än maximum.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Signal ej definierad
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Signalen <arg format="%16s" ordinal="3" /> är inte definierad.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Definiera signalen <arg format="%16s" ordinal="3" /> in .cfg
+</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Ingen signal angiven
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ingen signal angiven!<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Ange en DI-signal
+</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Ett internt fel uppstod
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" />.
+</Description>
+    <Actions>Kontrollera den 'interna' loggen.
+</Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Fel bannivå</Title>
+    <Description>Task:  <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Den här instruktionen är inte tillåten på den här bannivån (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Använd RestoPath för att ändra till bannivå 0.</Actions>
+  </Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Ändra från fine till z0</Title>
+    <Description>Task:  <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />En 'fine' punkt är inte tillåten mitt i en processekvens.<p />Zondata ändrades från 'fine' till 'z0'.</Description>
+    <Actions>Rätta till RAPID-instruktionens zondata.</Actions>
+  </Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Spårningsfel</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Spårningsfel.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera definitionen av axel.<p />Återställning: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Fel vid start av spårning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Fel vid start av spårning.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera definitionen av axel i captrackdata.<p />Återställning: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Det maximala värdet för bankorrektur är överstiget</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Det maximala värdet för bankorrektur är överstiget.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontrollera definitionen av axel och max_corr i captrackdata.<p />Återställning: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Spåra kommunikationsfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ingen kommunikation mellan givare och styrenhet.</Description>
+    <Actions>Kontrollera maskinvaran</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Spårningskorrigering förlorades</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Spårning förlorades p.g.a. strömavbrott.<p /><p /></Description>
+    <Actions>Flytta PP till main, eller gå stegvis igenom resten av programmet <arg format="%.40s" ordinal="2" />. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Inget givarmätvärde
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Inget givarmätvärde tillgängligt.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Givare inte redo än
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Givaren är inte redo.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Allmänt fel från givare
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Allmänt givarfel.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Givaren upptagen
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Givaren är upptagen.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Okänt kommando till givare
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ett kommando som är okänt för givaren skickades.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Ogiltig variabel eller ogiltigt blocknummer i givare
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Variabelnumret eller blocknumret är okänt för givaren.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Externt larm från givare
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ett externt givarlarm inträffade.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Kameralarm från givare
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Givarens kamera skickade ett larm.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Temperaturlarm från givare
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Givartemperaturen ligger utanför tillåtna gränser.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Värdet till givaren ligger utanför intervallet
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Det värde som skickats till givaren ligger utanför gränsvärdena.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Kamerakontroll misslyckades
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Det gick inte att utföra en kontroll av givarens kamera.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Time-out för givarkommunikation
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Tidsgränsen överskreds vid kommunikation med givaren.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Tracker-kalibreringsfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Givare: <arg format="%s" ordinal="4" /><p />Det gick inte att utföra en riktig tracker-kalibrering.<p /></Description>
+    <Consequences>Givaren <arg format="%s" ordinal="4" /> är inte kalibrerad, och ska därför inte användas för spårning.</Consequences>
+    <Causes>De genomsnittliga kalibreringsprecisionerna i x-, y-, z-riktning för givarverktyget är: <arg format="%s" ordinal="2" />. De önskade är: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Kontrollera att kalibreringplåten inte har flyttats. Kontrollera givarinställningarna. Starta LTC och kör en manuell kalibreringsinställning följt av en ny kalibrering.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Tracker-verifieringsfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Givare: <arg format="%s" ordinal="4" /><p />Det gick inte att utföra en riktig tracker-kalibreringsverifiering.<p /></Description>
+    <Consequences>Givaren <arg format="%s" ordinal="4" /> uppfyller inte kalibreringsprecisionen och är därför inte pålitlig för spårning.</Consequences>
+    <Causes>De genomsnittliga verifieringsprecisionerna i x-, y-, z-riktning för givarverktyget är: <arg format="%s" ordinal="2" />. De önskade är: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Starta LTC och kör en manuell verifiering med ett annat antal mätningar. Om problemen kvarstår, kör en ny manuell kalibrering från LTC.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Vänster leddefinition är inte korrekt</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Givare: <arg format="%s" ordinal="4" /><p />Definitionen av den vänstra leden (nummer <arg format="%s" ordinal="3" />) är inte korrekt.<p /></Description>
+    <Consequences>Det kommer inte att gå att utföra en givarkalibrering.</Consequences>
+    <Causes>Det mått som fås i y-led för givarverktyget på vänster led är: <arg format="%s" ordinal="2" /> mm. Värdet ska vara positivt.</Causes>
+    <Actions>Kontrollera den vänstra ledens definition (<arg format="%s" ordinal="3" />) i givarens (<arg format="%s" ordinal="4" />) PC-gränssnitt. Växla eventuellt mellan höger och vänster leddefinition.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Givarkalibreringsdata uppdaterade</Title>
+    <Description>Givarkalibreringsdata för <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> och <arg format="%s" ordinal="4" />) är uppdaterade.<p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Om du använder CAP utan RW Arc måste du köra om RAPID-instruktionen<p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />så att CAP använder uppdaterade givarkalibreringsdata.</Actions>
+  </Message>
+</Domain>

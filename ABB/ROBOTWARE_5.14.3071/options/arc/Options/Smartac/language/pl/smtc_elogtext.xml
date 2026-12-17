@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="pl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac — błąd konfiguracji</Title>
+    <Description>W EIO nie można znaleźć nazw sygnałów podanych w PROC.</Description>
+    <Actions>Sprawdź konfigurację PROC i EIO.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac — błąd konfiguracji</Title>
+    <Description>Wystąpił błąd podczas próby ustanowienia połączeń z WE/WY.</Description>
+    <Actions>Sprawdź konfigurację PROC i EIO.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac — błąd konfiguracji</Title>
+    <Description>SmarTac nie może znaleźć: <p /><arg format="%s" ordinal="1" /><p />w konfiguracji PROC.</Description>
+    <Causes>Plik konfiguracji PROC został załadowany z błędami.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac — błąd konfiguracji</Title>
+    <Description>SmarTac próbował uzyskać dostęp do niedozwolonego typu: <p /><arg format="%s" ordinal="1" /><p />w konfiguracji PROC.</Description>
+    <Causes>Plik konfiguracji PROC został załadowany z błędami.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac — błąd konfiguracji</Title>
+    <Description>Wystąpił nieznany błąd podczas próby uzyskania przez SmarTac dostępu do:<p /><arg format="%s" ordinal="1" /><p />w konfiguracji PROC.</Description>
+    <Causes>Plik konfiguracji PROC został załadowany z błędami.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac — wynik</Title>
+    <Description>SmarTac — wynik:  <arg format="%s" ordinal="1" /><p /><p />Typ wyszukiwania:  Wyszukaj 1D<p />Wyszukaj nazwę: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac — pominięcie wyszukiwania</Title>
+    <Description>Przekroczono opcjonalny limit w Search_1D!<p /><p />Wyszukaj nazwę: <arg format="%s" ordinal="1" /><p />Rozmiar przesunięcia = <arg format="%s" ordinal="2" /><p />Wstępnie ustawiony limit = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac — pominięcie wyszukiwania</Title>
+    <Description>Domyślne wyniki wyszukiwania wybrane po niepowodzeniu wyszukiwania.<p />Wybrano ręczne pominięcie.<p /><p />Typ wyszukiwania:  Wyszukaj 1D<p />Wyszukaj nazwę:  <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac — wynik</Title>
+    <Description>Wykryto część.<p /><p />Typ wyszukiwania: Wyszukiwanie części</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac — pominięcie wyszukiwania</Title>
+    <Description>Wybrano domyślne wyniki wyszukiwania.<p />Nie znaleziono części podczas wyszukiwania części.<p /><p />Wybrano wartość „TRUE” dla pomijania ręcznego.<p /><p />Typ wyszukiwania:  Wyszukiwanie części</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac — pominięcie wyszukiwania</Title>
+    <Description>Wybrano domyślne wyniki wyszukiwania.<p />Nie znaleziono części podczas wyszukiwania części.<p /><p />Wybrano wartość „FALSE” dla pomijania ręcznego.<p /><p />Typ wyszukiwania:  Wyszukiwanie części</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac — wynik</Title>
+    <Description>Wynik położenia:  <arg format="%s" ordinal="1" /><p />Wynik szerokości:  <arg format="%s" ordinal="2" /><p /><p />Typ wyszukiwania:  Wyżłobienie<p />Nazwa wyszukiwania:  <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac — pominięcie wyszukiwania</Title>
+    <Description>Domyślne wyniki wyszukiwania zostały wybrane po niepowodzeniu wyszukiwania wyżłobienia.<p />Wybrano ręczne pominięcie.<p /><p />Typ wyszukiwania:  Wyżłobienie<p />Nazwa wyszukiwania:  <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac — błąd tekstu</Title>
+    <Description>Narzędzie SmarTac nie uzyskało dostępu do tekstu.<p />Podany indeks: <arg format="%s" ordinal="1" /><p />Tabela tekstowa: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Narzędzie SmarTac nie będzie poprawnie wyświetlać komunikatów.</Consequences>
+    <Actions>Zgłoś do ABB.</Actions>
+  </Message>
+</Domain>

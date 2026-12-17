@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+  <Text resourceID="pm10">Process</Text>
+  <Text resourceID="pm12">Production Monitor System Settings</Text>
+  <Text resourceID="pm14">Name</Text>
+  <Text resourceID="pm16">Settings Name</Text>
+  <Text resourceID="pm20">Production Monitor Settings</Text>
+  <Text resourceID="pm30">Name</Text>
+  <Text resourceID="pm45">Log to WebWare</Text>
+  <Text resourceID="pm47">Allow WebWare in Manual</Text>
+  <Text resourceID="pm50">Log to CSV File</Text>
+  <Text resourceID="pm60">Path to CSV Files</Text>
+  <Text resourceID="pm70">Notify at cycle end</Text>
+  <Text resourceID="pm80">Complete Indicator Output 1</Text>
+  <Text resourceID="pm90">Incomplete Indicator Output 1</Text>
+  <Text resourceID="pm100">Indicator Reset Input 1</Text>
+  <Text resourceID="pm110">Complete Indicator Output 2</Text>
+  <Text resourceID="pm120">Incomplete Indicator Output 2</Text>
+  <Text resourceID="pm130">Indicator Reset Input 2</Text>
+  <Text resourceID="pm140">Complete Indicator Output 3</Text>
+  <Text resourceID="pm150">Incomplete Indicator Output 3</Text>
+  <Text resourceID="pm160">Indicator Reset Input 3</Text>
+  <Text resourceID="pm170">Complete Indicator Output 4</Text>
+  <Text resourceID="pm180">Incomplete Indicator Output 4</Text>
+  <Text resourceID="pm190">Indicator Reset Input 4</Text>
+  <Text resourceID="pm200">TRUE</Text>
+  <Text resourceID="pm210">FALSE</Text>
+</Resources>

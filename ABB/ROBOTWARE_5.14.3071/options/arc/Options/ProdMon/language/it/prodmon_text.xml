@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="prodmon_text" Language="it">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Il modulo è stato creato dal programma.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Data di creazione</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Ora di creazione</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Alcune saldature su questa parte sono incomplete o sono state</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>contrassegnate di qualità scadente. Contrassegnare la parte per la revisione.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Parte</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Conteggio cordolo previsto</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Lunghezza saldata</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Elenco cordoli difettosi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Production Monitor</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>saldature</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>di</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>totali</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

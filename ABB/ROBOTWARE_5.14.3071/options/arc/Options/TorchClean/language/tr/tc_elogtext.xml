@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="tr" elogTextVersion="1.0" min="1700" max="1749">
+	<Message number="1701" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri MechClean yapılandırma hatası. IO <arg format="%s" ordinal="1" /> bulunamadı.</Description>
+	</Message>
+	<Message number="1702" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri MechClean yapılandırma hatası. PROC cfg etki alanını kontrol edin.</Description>
+	</Message>
+	<Message number="1703" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri MechClean yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> bulamadı.</Description>
+	</Message>
+	<Message number="1704" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri MechClean yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> geçersiz tipine erişmeye çalıştı.</Description>
+	</Message>
+	<Message number="1705" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri MechClean yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> erişmeye çalışırken bilinmeyen hatayla karşılaştı.</Description>
+	</Message>
+	<Message number="1706" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri Wirecut yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> bulamadı.</Description>
+	</Message>
+	<Message number="1707" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri Wirecut yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> geçersiz tipine erişmeye çalıştı.</Description>
+	</Message>
+	<Message number="1708" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri Wirecut yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> erişmeye çalışırken bilinmeyen hatayla karşılaştı.</Description>
+	</Message>
+	<Message number="1709" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri Wirecut yapılandırma hatası. IO <arg format="%s" ordinal="1" /> bulunamadı.</Description>
+	</Message>
+	<Message number="1710" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri MechClean yapılandırma hatası. PROC cfg etki alanını kontrol edin.</Description>
+	</Message>
+	<Message number="1711" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri Spray yapılandırma hatası. PROC cfg etki alanını kontrol edin.</Description>
+	</Message>
+	<Message number="1712" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri Spray yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> bulamadı.</Description>
+	</Message>
+	<Message number="1713" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri Spray yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> geçersiz tipine erişmeye çalıştı.</Description>
+	</Message>
+	<Message number="1714" eDefine="">
+		<Title>Hamlaç Servisleri Hatası</Title>
+		<Description>Hamlaç servisleri Spray yapılandırma hatası. Hamlaç Servisleri, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> erişmeye çalışırken bilinmeyen hatayla karşılaştı.</Description>
+	</Message>
+	<Message number="1715" eDefine="">
+		<Title>Hamlaç Servisleri Uyarısı</Title>
+		<Description>Hamlaç servisleri Spray, yapılandırılmamış IO’ya sahip.</Description>
+	</Message>
+	<Message number="1716" eDefine="">
+		<Title>Hamlaç Servisleri Uyarısı</Title>
+		<Description>Hamlaç servisleri Wirecut, yapılandırılmamış IO’ya sahip.</Description>
+	</Message>
+	<Message number="1717" eDefine="">
+		<Title>Hamlaç Servisleri Uyarısı</Title>
+		<Description>Hamlaç servisleri MechClean, yapılandırılmamış IO’ya sahip.</Description>
+	</Message>
+</Domain>

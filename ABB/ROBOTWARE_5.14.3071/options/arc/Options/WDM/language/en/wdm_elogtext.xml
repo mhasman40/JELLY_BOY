@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="en" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="2500" max="2599">
+  <Message number="2500" eDefine="">
+    <Title>Weld Data Monitor</Title>
+    <Description>The configuration is complete for <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM Configuration Error</Title>
+    <Description>The configuration failed for <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor will be inoperable.</Consequences>
+    <Actions>Please review PROC settings to correct.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDM Alias IO Error</Title>
+    <Description>The signals defined in the PROC are invalid.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor will be inoperable.</Consequences>
+    <Actions>Please review PROC settings to correct.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM Failed to Read WDM_SETTINGS</Title>
+    <Description>The 'chart' setting in the WDM_SETTINGS section<p />of the PROC could not be read.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor not save charting files.</Consequences>
+    <Actions>Please review PROC settings to correct.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM Failed to Read WDM_SETTINGS</Title>
+    <Description>The IO signal setting in the WDM_SETTINGS section<p />of the PROC could not be read.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor will be inoperable.</Consequences>
+    <Actions>Please review PROC settings to correct.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM Failed to Read WDM_STABILITY</Title>
+    <Description>The WDM_STABILITY section of the PROC could not be found.<p />Default values have been applied.<p />Task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM Failed to Read WDM_STABILITY</Title>
+    <Description>The WDM_STABILITY section of the PROC could not be read.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor may be inoperable.</Consequences>
+    <Actions>Please review PROC settings to correct.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM Failed to Read WDM_SIGNATURE</Title>
+    <Description>The WDM_SIGNATURE or WDM_SIGNATURE_DATA section of the PROC could not be found.<p />Default values have been applied.<p />Task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM Failed to Read WDM_SIGNATURE</Title>
+    <Description>The WDM_SIGNATURE or WDM_SIGNATURE_DATA section of the PROC could not be read.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor may be inoperable.</Consequences>
+    <Actions>Please review PROC settings to correct.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM Failed to Read WDM_TOLERANCE</Title>
+    <Description>The WDM_TOLERANCE section of the PROC could not be read.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor may be inoperable.</Consequences>
+    <Actions>Please review PROC settings to correct.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM Learning Results Stored</Title>
+    <Description>A learning cycle has finished for <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> of <arg format="%s" ordinal="4" /> learning cycles completed.<p />Sample size: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM Learning Complete</Title>
+    <Description>Learning is complete for <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> of <arg format="%s" ordinal="4" /> learning cycles completed.<p />Sample size: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Monitoring will be active the next time this seam is welded.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>WDM Signature File Inaccessible</Title>
+    <Description>The stored signature could not be read.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />The file may have been left open by another application.</Description>
+    <Consequences>Weld Data Monitor is unable to evaluate this weld seam.</Consequences>
+    <Actions>Warm starting the controller and starting from the main may resolve the problem for the next learning cycle.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>WDM Signature File Inaccessible</Title>
+    <Description>The stored signature could not be written to.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />The file may have been left open by another application.</Description>
+    <Consequences>Weld Data Monitor is unable to evaluate this weld seam.</Consequences>
+    <Actions>Warm starting the controller and starting from the main may resolve the problem for the next learning cycle.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>WDM Results File Inaccessible</Title>
+    <Description>The measured results could not be read.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />The file may have been left open by another application.</Description>
+    <Consequences>Weld Data Monitor is unable to evaluate this weld seam.</Consequences>
+    <Actions>Warm starting the controller and starting from the main may resolve the problem for the next learning cycle.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>WDM Data Reading Timeout</Title>
+    <Description>Data could not be read from the binary file within a reasonable time.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Timeout: <arg format="%s" ordinal="3" /> seconds</Description>
+    <Consequences>Weld Data Monitor is unable to evaluate this weld seam.</Consequences>
+    <Actions>Delete the stored WDM files and relearn.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>WDM Data Checksum Error</Title>
+    <Description>Data read from the binary file did not match the expected size.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor is unable to evaluate this weld seam.</Consequences>
+    <Actions>Delete the stored WDM files and relearn.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>WDM Unknown Error</Title>
+    <Description>An unexpected error occurred in WriteSigData.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor is unable to evaluate this weld seam.</Consequences>
+    <Actions>Please report to your ABB representative.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>WDM Unknown Error</Title>
+    <Description>An unexpected error occurred in EvalSigData.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor is unable to evaluate this weld seam.</Consequences>
+    <Actions>Please report to your ABB representative.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM Signature File Too Short</Title>
+    <Description>The end of the signature file was reached before welding stopped.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Current number of samples: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Weld Data Monitor is unable to evaluate this weld seam.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDM File Access Error</Title>
+    <Description>Could not open the binary data file described below.<p />File: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />The file may have been left open by another application.</Description>
+    <Consequences>Weld Data Monitor will be inoperable.</Consequences>
+    <Actions>Warm starting the controller and starting from the main may resolve the problem for the next learning cycle.  Deleting the file may also resolve the problem.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDM File Access Error</Title>
+    <Description>Could not close a binary data file.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor may be inoperable.</Consequences>
+    <Actions>Warm starting the controller and starting from the main may resolve the problem for the next learning cycle.  Deleting the file may also resolve the problem.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDM File Access Error</Title>
+    <Description>Could not seal the binary data file described below.<p />File: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor will be inoperable.</Consequences>
+    <Actions>Warm starting the controller and starting from the main may resolve the problem for the next learning cycle.  Deleting the file may also resolve the problem.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM Sample Size Error</Title>
+    <Description>The number of points stored in the last weld seam does not match the number stored in the existing signature file.<p />Seam Name: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Measured samples: <arg format="%s" ordinal="3" /><p />Signature samples: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Weld Data Monitor will be unable to evaluate the data from this seam.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM Weld End Error</Title>
+    <Description>An unspecified error occurred at the end of the seam.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor may be inoperable.</Consequences>
+    <Actions>Please contact your ABB representative.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM Weld Start Error</Title>
+    <Description>An unspecified error occurred at the start of the seam.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor may be inoperable.</Consequences>
+    <Actions>Please contact your ABB representative.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM Learning Started</Title>
+    <Description>No previously stored signature exists for <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.  Learning will begin now.<p />Learning cycles required: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM Text Resource Error</Title>
+    <Description>Text Resource Error.<p />Weld Data Monitor could not access text.<p />Index:  <arg format="%s" ordinal="1" /><p />File:  <arg format="%s" ordinal="2" /><p />Task:  <arg format="%s" ordinal="3" /></Description>
+    <Actions>Please contact your ABB representative.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDM Minor Infraction</Title>
+    <Description>A minor <arg format="%s" ordinal="1" /> infraction has occurred in seam <arg format="%s" ordinal="2" />.<p /><p />Measured value: <arg format="%s" ordinal="3" /><p />Maximum limit: <arg format="%s" ordinal="4" /><p />Minimum limit: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WDM Major Infraction</Title>
+    <Description>A major <arg format="%s" ordinal="1" /> infraction has occurred in seam <arg format="%s" ordinal="2" />.<p /><p />Measured value: <arg format="%s" ordinal="3" /><p />Maximum limit: <arg format="%s" ordinal="4" /><p />Minimum limit: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM Error</Title>
+    <Description>An unspecified error has occurred in the Weld Data Monitor for task <arg format="%s" ordinal="1" /></Description>
+    <Actions>Please contact your ABB representative.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM Trigger Ready</Title>
+    <Description>Weld Data Monitor is ready to sample data for task <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM Trigger Subscriptions Failed</Title>
+    <Description>Weld Data Monitor trigger subscriptions failed for task <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor will be inoperable.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM Trigger IO Setup Failed</Title>
+    <Description>Weld Data Monitor trigger IO connections failed for task <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor will be inoperable.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM Weave Frequency Error</Title>
+    <Description>Weave frequency is too fast for <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM will reduce sampling rate to a fraction of the weave frequency.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM Weave Frequency Error</Title>
+    <Description>Weave frequency is too fast for <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No monitoring will occur.</Consequences>
+    <Actions>Please reduce weave frequency to enable Weld Data Monitoring.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM Weave Change Error</Title>
+    <Description>The weave parameters have changed since learning of seam <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No monitoring will occur.</Consequences>
+    <Actions>Please remove the stored signature and relearn with new parameters.  Or, reinstate old parameters.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM Speed Change Error</Title>
+    <Description>The weld travel speed has changed since learning of seam <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No monitoring will occur.</Consequences>
+    <Actions>Please remove the stored signature and relearn with new parameters.  Or, reinstate old parameters.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM Seam Length Changed</Title>
+    <Description>The weld seam length has changed since learning of seam <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No monitoring will occur.</Consequences>
+    <Actions>If the targets defining the seam were intentionally modified, please remove the stored signature and relearn with the new targets.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM Sample Frequency Error</Title>
+    <Description>Sampling frequency is too fast for <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM will reduce sampling rate to a fraction of the requested frequency.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM Sample Frequency Error</Title>
+    <Description>Sampling frequency is too fast for <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No monitoring will occur.</Consequences>
+    <Actions>Please reduce sampling frequency to enable Weld Data Monitoring.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM welddata Change Error</Title>
+    <Description>The weld parameters have changed since learning of seam <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No monitoring will occur.</Consequences>
+    <Actions>Please remove the stored signature and relearn with new parameters.  Or, reinstate old parameters.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM Synchronizing Samples</Title>
+    <Description>The segment number of the stored data is lagging the actual sample.  This is normal behavior associated with execution stops.<p />Seamname: <arg format="%s" ordinal="1" /> <p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Some samples may have been ignored during the transition between segments.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM Synchronizing Samples</Title>
+    <Description>The segment number of the actual sample is lagging the stored data.  This is normal behavior associated with execution stops.<p />Seamname: <arg format="%s" ordinal="1" /> <p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Some samples may have been ignored during the transition between segments.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM Sample Distance Changed</Title>
+    <Description>The weave parameters, or no-weave sample distance, have changed since learning was finished for seam <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No monitoring will occur.</Consequences>
+    <Actions>Please remove the stored signature and relearn with new parameters.  Or, reinstate old parameters.</Actions>
+  </Message>
+</Domain>

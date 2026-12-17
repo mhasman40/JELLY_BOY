@@ -1,0 +1,436 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages  -->
+<!-- $Revision: 1.7 $                            -->
+<!--                                             -->
+<!--  Arc:         (400-599)                     -->
+<!--  BullsEye:    (1500-1549)                   -->
+<!--  Smartac:     (1550-1599)                   -->
+<!--  ProdMon:     (1600-1699)                   -->
+<!--  TorchClean:  (1700-1749)                   -->
+<!--  Navigator:   (1750-1799)                   -->
+<!--  Arcitec:     (1800-1849)                   -->
+<!--  MigRob:      (1850-1899)                   -->
+<!--  AristoMig:   (2400-2449)                   -->
+<!--  WeldGuide:   (2450-2499)                   -->
+<!--  WDM:         (2500-2599)                   -->
+<!--                                             -->
+<!--  Booking list:                              -->
+<!--  Y:\Projects\syspool\sys\classlib\errtxt    -->
+<!--  proc_edef.h                                -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="es" elogTextVersion="1.0" min="401" max="508">
+  <Message number="401" eDefine="SYS_ERR_AWD_GAS_SUPERVISION">
+    <Title>Supervisión de gas</Title>
+    <Description>Tarea:<arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de gas no se activa en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe el equipo de gas.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_AWD_WATER_SUPERVISION">
+    <Title>Supervisión de agua</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de agua no se activa en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe el equipo de refrigeración de agua.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Supervisión de arco</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de ignición de arco no se activa en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe la fuente de alimentación.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_AWD_VOLTAGE_SUPERVISION">
+    <Title>Supervisión de tensión</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de tensión no se activa en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe la fuente de alimentación.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.<p /><p /></Actions>
+  </Message>
+  <Message number="405" eDefine="SYS_ERR_AWD_CURRENT_SUPERVISION">
+    <Title>Supervisión de intensidad</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de intensidad no se activa en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe la fuente de alimentación.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.<p /><p /></Actions>
+  </Message>
+  <Message number="406" eDefine="SYS_ERR_AWD_WIREFEED_SUPERVISION">
+    <Title>Supervisión de alimentación de material</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de alimentación de material no se activa en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe la unidad de alimentación de material.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="407" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Supervisión de adherencia de hilo</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de adherencia de hilo se ha activado en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe si el hilo se ha pegado a la pieza.<p />Recuperación: Es posible que desee gestionar el número de error <arg format="%s" ordinal="3" /> en su gestor de errores.<p /><p /></Actions>
+  </Message>
+  <Message number="408" eDefine="SYS_ERR_AWD_ARC_IGNITION">
+    <Title>Fallo de ignición de arco</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La ignición del arco ha fallado en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="409" eDefine="SYS_ERR_AWD_SCHED_STROBE_UNDEF">
+    <Title>Muestreo de planificación no definido</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Muestreo de planificación no definido.<p /></Description>
+    <Actions>Defina una entrada de muestreo de planificación de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.<p /><p /></Actions>
+  </Message>
+  <Message number="410" eDefine="SYS_ERR_AWD_SCHED_BUSY">
+    <Title>Error de transferencia de planificación</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />No es posible transferir la planificación.<p /></Description>
+    <Causes>El puerto de planificación estaba ocupado con una transferencia anterior.</Causes>
+    <Actions>Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="411" eDefine="SYS_ERR_AWD_PROC_STOPPED">
+    <Title>Proceso detenido</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />El proceso ha sido detenido por la entrada digital 'stop process'.<p /><p /></Description>
+    <Actions>Compruebe la señal <arg format="%s" ordinal="3" />. <p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="4" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="412" eDefine="SYS_ERR_AWD_ARC_FILL_IGNITION">
+    <Title>Fallo de ignición de relleno de arco</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Fallo de ignición de relleno de arco.<p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="413" eDefine="SYS_ERR_AWD_TORCH_SUPERVISION">
+    <Title>Supervisión de antorcha</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de antorcha cambió al nivel bajo durante la soldadura.<p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="414" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Supervisión de soldadura
+</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de ignición de soldadura no se activa en el momento de iniciar la soldadura.<p /></Description>
+    <Actions>Compruebe la fuente de potencia.<p />Recuperación: Es posible que desee manejar el número de error <arg format="%s" ordinal="3" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="415" eDefine="SYS_ERR_AWD_WELD_OFF_ARCOK">
+    <Title>Tiempo límite de supervisión de Weld Off</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />La señal ArcEst no fue restablecida al final de la soldadura dentro del intervalo especificado (<arg format="%s" ordinal="3" /> segundos).</Description>
+    <Actions>Compruebe el equipo de soldadura y/o ajuste el valor de tiempo límite de soldadura<p />desactivado, que aparece en Propiedades de equipo de arco.</Actions>
+  </Message>
+  <Message number="416" eDefine="SYS_ERR_AWD_WELD_OFF_WELDOK">
+    <Title>Tiempo límite de supervisión de soldadura desactivado</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />La señal WeldOK no fue restablecida al final de la soldadura dentro del intervalo especificado <p />(<arg format="%s" ordinal="3" /> segundos).</Description>
+    <Actions>Compruebe el equipo de soldadura y/o ajuste el valor de tiempo límite de soldadura<p />desactivado, que aparece en Propiedades de equipo de arco.</Actions>
+  </Message>
+  <Message number="421" eDefine="SYS_ERR_AWD_TIME_GAS_SUP">
+    <Title>Supervisión de gas</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de gas cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" /> min.<p /></Description>
+    <Actions>Compruebe el equipo de gas.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="422" eDefine="SYS_ERR_AWD_TIME_WATER_SUP">
+    <Title>Supervisión de agua</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de agua cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Compruebe el equipo de refrigeración de agua.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="423" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Supervisión de arco</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de arco cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="424" eDefine="SYS_ERR_AWD_TIME_VOLTAGE_SUP">
+    <Title>Supervisión de tensión</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de tensión cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="425" eDefine="SYS_ERR_AWD_TIME_CURRENT_SUP">
+    <Title>Supervisión de intensidad</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de intensidad cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" /><p />.</Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="426" eDefine="SYS_ERR_AWD_TIME_WIREFEED_SUP">
+    <Title>Supervisión de alimentación de material</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de alimentación de material cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" /><p />.</Description>
+    <Actions>Compruebe la unidad de alimentación de material.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="427" eDefine="SYS_ERR_AWD_TIME_PROC_STOPPED">
+    <Title>Proceso detenido</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />El proceso ha sido detenido durante la soldadura por la entrada digital 'detener proceso'.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="428" eDefine="SYS_ERR_AWD_TIME_TORCH_SUP">
+    <Title>Supervisión de antorcha</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de antorcha cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.</Actions>
+  </Message>
+  <Message number="429" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Fallo de ignición de arco</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /><p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="430" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Fallo de ignición de relleno de arco</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La ignición del arco falló durante el relleno de cráter.<p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="5" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="431" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Supervisión de soldadura
+</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de soldadura cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" />.<p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Compruebe el equipo de soldadura.<p />Recuperación: Es posible que desee manejar el número de error <arg format="%s" ordinal="5" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="432" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Fallo de ignición de arco
+</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Nombre de cordón: <arg format="%s" ordinal="3" />.<p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Compruebe el equipo de soldadura. Señal WeldOK.<p />Recuperación: Es posible que desee manejar el número de error <arg format="%s" ordinal="5" /> en su gestor de errores.<p /><p /></Actions>
+  </Message>
+  <Message number="433" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Fallo de ignición de relleno de arco
+</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La ignición del arco falló con la señal WeldOk durante el relleno de cráter.<p />Nombre de cordón: <arg format="%s" ordinal="3" />.<p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+  </Message>
+  <Message number="435" eDefine="SYS_ERR_AWD_USER_SIG1_ERROR">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Una señal de usuario definida por USERIO1 cambió al nivel bajo durante la soldadura.<p /><p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Recuperación: Es posible que desee manejar el número de error <arg format="%.16s" ordinal="5" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="436" eDefine="SYS_ERR_AWD_USER_SIG2_ERROR">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Una señal de usuario definida por USERIO2 cambió al nivel bajo durante la soldadura.<p /><p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Recuperación: Es posible que desee manejar el número de error <arg format="%.16s" ordinal="5" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="437" eDefine="SYS_ERR_AWD_USER_SIG3_ERROR">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Una señal de usuario definida por USERIO3 cambió al nivel bajo durante la soldadura.<p /><p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Recuperación: Es posible que desee manejar el número de error <arg format="%.16s" ordinal="5" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="438" eDefine="SYS_ERR_AWD_USER_SIG4_ERROR">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Una señal de usuario definida por USERIO4 cambió al nivel bajo durante la soldadura.<p /><p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Recuperación: Es posible que desee manejar el número de error <arg format="%.16s" ordinal="5" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="439" eDefine="SYS_ERR_AWD_USER_SIG5_ERROR">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Una señal de usuario definida por USERIO5 cambió al nivel bajo durante la soldadura.<p /><p />Nombre de cordón: <arg format="%s" ordinal="3" />. <p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Recuperación: Es posible que desee manejar el número de error <arg format="%.16s" ordinal="5" /> en su gestor de errores.<p /></Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_AWD_USER_SIG1_INFO">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><p />Una señal de usuario <arg format="%s" ordinal="2" /> definida por USERIO1 cambió al nivel bajo durante la soldadura.<p /></Description>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_AWD_USER_SIG2_INFO">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><p />Una señal de usuario <arg format="%s" ordinal="2" /> definida por USERIO2 cambió al nivel bajo durante la soldadura.<p /></Description>
+  </Message>
+  <Message number="442" eDefine="SYS_ERR_AWD_USER_SIG3_INFO">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><p />Una señal de usuario <arg format="%s" ordinal="2" /> definida por USERIO3 cambió al nivel bajo durante la soldadura.<p /></Description>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_AWD_USER_SIG4_INFO">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><p />Una señal de usuario <arg format="%s" ordinal="2" /> definida por USERIO4 cambió al nivel bajo durante la soldadura.<p /></Description>
+  </Message>
+  <Message number="444" eDefine="SYS_ERR_AWD_USER_SIG5_INFO">
+    <Title>Supervisión de señal definida por el usuario</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><p />Una señal de usuario <arg format="%s" ordinal="2" /> definida por USERIO5 cambió al nivel bajo durante la soldadura.<p /></Description>
+  </Message>
+  <Message number="445" eDefine="SYS_ERR_AWD_GAS_SUP_INFO">
+    <Title>Supervisión de gas</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de gas cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="446" eDefine="SYS_ERR_AWD_WATER_SUP_INFO">
+    <Title>Supervisión de agua</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de agua cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="447" eDefine="SYS_ERR_AWD_ARC_SUP_INFO">
+    <Title>Supervisión de arco</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de arco cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="448" eDefine="SYS_ERR_AWD_VOLTAGE_SUP_INFO">
+    <Title>Supervisión de tensión</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de tensión cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="449" eDefine="SYS_ERR_AWD_CURRENT_SUP_INFO">
+    <Title>Supervisión de intensidad</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de intensidad cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_AWD_WIREFEED_SUP_INFO">
+    <Title>Supervisión de alimentación de material</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de alimentación de material cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_AWD_TORCH_SUP_INFO">
+    <Title>Supervisión de antorcha</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de antorcha cambió al nivel bajo durante la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="3" /><p />Tiempo desde el inicio de la soldadura: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="460" eDefine="">
+    <Title>Recuperación en caso de error de soldadura</Title>
+    <Description>Los parámetros de PROC fueron cargados por <arg format="%s" ordinal="1" />.<p />La configuración de la recuperación de error en caso de soldadura está completa.</Description>
+  </Message>
+  <Message number="461" eDefine="">
+    <Title>Recuperación en caso de error de soldadura</Title>
+    <Description>No se pudieron cargar los parámetros de PROC de la recuperación en caso de error de soldadura en la tarea <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_AWD_WER_3">
+    <Title>Recuperación en caso de error de soldadura</Title>
+    <Description>El robot <arg format="%s" ordinal="1" /> se ha movido desde la posición del error.<p />El robot intentará regresar a la posición del error.</Description>
+  </Message>
+  <Message number="463" eDefine="">
+    <Title>Fallo de recuperación en caso de error de soldadura</Title>
+    <Description>Uso incorrecto de recuperación de error de soldadura.<p />Una rutina de servicio definida por el usuario debe devolver el robot a una distancia máxima de 50 mm del punto de interrupción.</Description>
+    <Actions>Reprograme su rutina de servicio.</Actions>
+  </Message>
+  <Message number="464" eDefine="">
+    <Title>Error de EquipmentClass</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p />No se pudo cargar la clase EquipmentClass <arg format="%s" ordinal="5" /> especificada.</Description>
+  </Message>
+  <Message number="465" eDefine="">
+    <Title>Error de EquipmentClass</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p />No se encuentra la clase EquipmentClass <arg format="%s" ordinal="5" /> especificada.<p /></Description>
+  </Message>
+  <Message number="466" eDefine="">
+    <Title>Instalación de RW Arc</Title>
+    <Description>Sistema de soldadura <arg format="%s" ordinal="3" /> (de <arg format="%s" ordinal="4" /> instalados) iniciado en la tarea <arg format="%s" ordinal="1" /><p />Active EquipmentClass <arg format="%s" ordinal="5" /><p />Estado correcto</Description>
+  </Message>
+  <Message number="467" eDefine="">
+    <Title>Instalación de RW Arc</Title>
+    <Description>Fallo de desactivación y descarga de la clase EquipmentClass <arg format="%s" ordinal="5" />.</Description>
+  </Message>
+  <Message number="468" eDefine="">
+    <Title>Instalación de RW Arc</Title>
+    <Description>Sistema de soldadura <arg format="%s" ordinal="3" /> desactivado en la tarea <arg format="%s" ordinal="1" /><p />Estado correcto</Description>
+  </Message>
+  <Message number="469" eDefine="">
+    <Title>Instalación de RW Arc</Title>
+    <Description>Fallo de carga e inicio de la clase EquipmentClass <arg format="%s" ordinal="3" />.</Description>
+  </Message>
+  <Message number="470" eDefine="">
+    <Title>Error de parámetro de configuración</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p />No se encuentra en parámetro de configuración de PROC <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />en la base de datos cfg.</Description>
+    <Actions>Compruebe la instalación de los parámetros de dominio de PROC.</Actions>
+  </Message>
+  <Message number="471" eDefine="">
+    <Title>Error de señal no definido</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />
+      <p />No se pudo determinar qué señal falló durante la fase de soldadura <arg format="%s" ordinal="3" />.</Description>
+  </Message>
+  <Message number="472" eDefine="">
+    <Title>Error de parámetro de configuración
+</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p />El parámetro de configuración de PROC <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />es un parámetro obligatorio.
+</Description>
+    <Actions>Compruebe la instalación de los parámetros de dominio de PROC.
+</Actions>
+  </Message>
+  <Message number="473" eDefine="SYS_ERR_AWD_FRON_1">
+    <Title>Error de equipo de soldadura</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Error: <arg format="%s" ordinal="3" /><p />(formato: CódigoError TextoError)<p /></Description>
+    <Actions>Compruebe la fuente de alimentación.</Actions>
+  </Message>
+  <Message number="474" eDefine="">
+    <Title>Error de señal de E/S de RW Arc
+</Title>
+    <Description>No hay comunicación con la señal <arg format="%s" ordinal="3" /> en la unidad <arg format="%s" ordinal="4" />.
+</Description>
+    <Consequences>La soldadura no será posible sin la comunicación con esta unidad de E/S.
+</Consequences>
+    <Actions>Compruebe el enlace de comunicación con la unidad de E/S.
+</Actions>
+  </Message>
+  <Message number="475" eDefine="SYS_ERR_AWD_CAL_1">
+    <Title>Falta una variable de calibración</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p />No se ha especificado ninguna variable de calibración en las propiedades de Arc Sensor. <p />Se usarán los datos de calibración predeterminados. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Los datos de calibración son necesarios para un funcionamiento óptimo del sensor.</Consequences>
+  </Message>
+  <Message number="476" eDefine="SYS_ERR_AWD_CAL_2">
+    <Title>Error de variable de calibración</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p />La variable de calibración especificada <arg format="%s" ordinal="3" /> en las propiedades de Arc Sensor no se encuentra en ninguno de los módulos de RAPID cargados. <p />Se usarán los datos de calibración predeterminados. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Los datos de calibración son necesarios para un funcionamiento óptimo del sensor.</Consequences>
+    <Actions>Compruebe el nombre de la variable en las propiedades de Arc Sensor y asegúrese de que el programa de calibración del sensor esté cargado. </Actions>
+  </Message>
+  <Message number="477" eDefine="SYS_ERR_AWD_CAL_3">
+    <Title>Nombre de dispositivo no coincidente</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p />El nombre de dispositivo <arg format="%s" ordinal="3" /> no es el mismo en las propiedades de Arc Sensor que en la configuración de la comunicación.</Description>
+    <Consequences>Para que el sensor funcione correctamente, es necesario especificar el mismo nombre de dispositivo tanto en las propiedades de Arc Sensor como en la configuración de la comunicación.</Consequences>
+  </Message>
+  <Message number="478" eDefine="">
+    <Title>Paro de proceso debido a un error de estabilidad de WDM</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>RW Arc ha detenido el proceso de soldadura debido a una infracción de estabilidad del monitor de datos de soldadura.<p /><p /></Consequences>
+    <Actions>Consulte el registro de eventos del monitor de datos de soldadura para obtener más información.</Actions>
+  </Message>
+  <Message number="479" eDefine="">
+    <Title>Paro de proceso debido a un error de firma de WDM</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /></Description>
+    <Consequences>RW Arc ha detenido el proceso de soldadura debido a una infracción de firma del monitor de datos de soldadura.<p /></Consequences>
+    <Actions>Consulte el registro de eventos del monitor de datos de soldadura para obtener más información.</Actions>
+  </Message>
+  <Message number="480" eDefine="">
+    <Title>Tarea de soldadura al arco ocupada</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Se ha detectado un problema grave en el sistema de archivos.</Description>
+    <Actions>Debe arrancar en caliente el controlador para resolver el problema.</Actions>
+  </Message>
+  <Message number="481" eDefine="">
+    <Title>Límite de reintentos del sistema</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Se ha alcanzado el número máximo de reintentos en el nivel el sistema.<p />System Misc, NoOfRetry=<arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>Aumente el valor del parámetro para evitar alcanzar el límite.</Actions>
+  </Message>
+  <Message number="482" eDefine="">
+    <Title>Datos de calibración de sensor actualizados</Title>
+    <Description>Datos de calibración de sensor actualizados en la tarea: <arg format="%s" ordinal="3" /><p />Datos de calibración activos: <arg format="%s" ordinal="4" />=<arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="490" eDefine="">
+    <Title>Error de E/S de recuperación de errores de soldadura</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Se dejó activada la señal de ruptura. El dispositivo externo debe restablecer la señal. <p />La interfaz de E/S de recuperación de errores de soldadura está desactivada. Responda al FlexPendant.</Description>
+  </Message>
+  <Message number="491" eDefine="">
+    <Title>Error de E/S de recuperación de errores de soldadura</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Suministrada una respuesta no válida <arg format="%s" ordinal="3" /> ante la señal agiWER_Response.<p />Rango válido: (<arg format="%s" ordinal="4" />)<p />La solicitud ha sido cambiada a Abort.<p /></Description>
+  </Message>
+  <Message number="492" eDefine="">
+    <Title>Error de E/S de recuperación de errores de soldadura</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />La opción de escape no está disponible. La solicitud ha sido cambiada a MoveOut.</Description>
+  </Message>
+  <Message number="493" eDefine="">
+    <Title>Error de E/S de recuperación de errores de soldadura</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />El sistema está esperando a que la entrada diWERAck cambie al nivel bajo.</Description>
+  </Message>
+  <Message number="494" eDefine="">
+    <Title>Error de E/S de recuperación de errores de soldadura</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />El valor suministrado en giWER_Response (<arg format="%s" ordinal="3" />) está fuera de rango: (<arg format="%s" ordinal="4" />)<p />La solicitud ha sido cambiada a: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="495" eDefine="">
+    <Title>Interfaz de E/S de recuperación de errores de soldadura</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><p />La interfaz de E/S de recuperación de errores de soldadura ha sido configurada correctamente para <arg format="%s" ordinal="3" /><p />y está lista para su uso.<p /></Description>
+  </Message>
+  <Message number="500" eDefine="SYS_ERR_AWD_TRACK_ERROR">
+    <Title>Error de seguimiento</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />El controlador de robot ha solicitado 'blindcount'(trackdata) veces los datos de corrección del sensor, pero no recibió ninguno.   </Description>
+    <Actions>Compruebe la configuración del sensor y los datos de seguimiento. Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.  </Actions>
+  </Message>
+  <Message number="501" eDefine="SYS_ERR_AWD_TRACKSTA_ERROR">
+    <Title>Error de inicio de track</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />No se recibió ningún dato de corrección válido del sensor durante la ejecución de la instrucción ArcX actual.  </Description>
+    <Actions>Compruebe la configuración del sensor y los datos de seguimiento. Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.   </Actions>
+  </Message>
+  <Message number="502" eDefine="SYS_ERR_AWD_TRACK_CORR_ERROR">
+    <Title>Error de corrección de seguimiento</Title>
+    <Description>Tarea: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />La corrección es excesiva.  </Description>
+    <Actions>1. Compruebe que las definiciones de cordón del programa se corresponden con los cordones reales. 2. Aumente 'max_corr' en 'trackdata'.  Recuperación: Es posible que desee manejar el error errno <arg format="%s" ordinal="3" /> en su gestor de errores.  </Actions>
+  </Message>
+  <Message number="503" eDefine="">
+    <Title>Especificado un arcflydata no válido</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />El valor del parámetro <arg format="%s" ordinal="3" /> de arcflydata es <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>El paso por <arg format="%s" ordinal="5" /> no funcionará correctamente con este valor.</Consequences>
+    <Actions>Incremente el valor de <arg format="%s" ordinal="3" /> en arcflydata a un valor mayor que cero.</Actions>
+  </Message>
+  <Message number="504" eDefine="">
+    <Title>Combinación no válida de flydata</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />El paso por <arg format="%s" ordinal="3" /> no es posible con punto fino.</Description>
+    <Consequences>No se producirá ningún paso por <arg format="%s" ordinal="3" /></Consequences>
+    <Actions>Cambie a punto de zona en la instrucción ArcX<arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="505" eDefine="">
+    <Title>Especificado un punto de zona no válido</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Se utiliza un punto de zona en una instrucción de soldadura <arg format="%s" ordinal="3" /> sin ningún dato arcflydata opcional en la instrucción.</Description>
+    <Consequences>El punto de zona será convertido a un punto fino.</Consequences>
+    <Actions>Añada el argumento opcional arcflydata a la instrucción ArcX<arg format="%s" ordinal="3" /> si desea un paso por <arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="506" eDefine="">
+    <Title>Combinación no válida de arcflydata</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />El parámetro arcflydata <arg format="%s" ordinal="3" /> tiene un valor mayor que el valor del parámetro <arg format="%s" ordinal="4" />. </Description>
+    <Consequences>El valor de <arg format="%s" ordinal="3" /> se reducirá al valor de <arg format="%s" ordinal="4" />.</Consequences>
+    <Actions>Reduzca el valor del parámetro <arg format="%s" ordinal="3" /> de forma que el valor sea inferior o igual al valor del parámetro <arg format="%s" ordinal="4" />.<p /></Actions>
+  </Message>
+  <Message number="507" eDefine="">
+    <Title>Error de señal de E/S de RW Arc</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />El valor del argumento <arg format="%s" ordinal="4" /> de la señal <arg format="%s" ordinal="3" /> es inferior a su valor lógico mínimo (<arg format="%s" ordinal="5" />).<p /></Description>
+    <Consequences>El valor de la señal <arg format="%s" ordinal="3" /> será cambiado al valor mínimo <arg format="%s" ordinal="5" />.</Consequences>
+    <Actions>Compruebe los valores de los componentes <arg format="%s" ordinal="3" /> de seamdata y welddata. Cambie el valor o cambie el parámetro lógico min de la señal <arg format="%s" ordinal="3" /> para evitar este mensaje. </Actions>
+  </Message>
+  <Message number="508" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Supervisión de pegado del hilo</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />La señal de supervisión de pegado del hilo se activa en el momento de finalizar la soldadura.</Description>
+    <Actions>Compruebe si el hilo se ha pegado a la pieza.<p />Recuperación: Es posible que desee gestionar el número de error <arg format="%s" ordinal="3" /> en su gestor de errores.</Actions>
+  </Message>
+</Domain>

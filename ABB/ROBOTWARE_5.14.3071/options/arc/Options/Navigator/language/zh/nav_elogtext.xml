@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="zh" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>浏览器配置错误
+</Title>
+    <Description>浏览器配置错误。未找到 IO <arg format="%s" ordinal="1" /> 。
+</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>浏览器配置错误
+</Title>
+    <Description>浏览器配置错误。浏览器无法找到：PROC 配置中的 <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> 。
+</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>浏览器配置错误
+</Title>
+    <Description>浏览器配置错误。浏览器试图访问非法类型：PROC 配置中的 <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> 。
+</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>浏览器配置错误
+</Title>
+    <Description>浏览器配置错误。浏览器试图访问：PROC 配置中的 <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> 时遇到未知错误。
+</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>浏览器错误
+</Title>
+    <Description>带有名称的 Sphere <arg format="%s" ordinal="1" /> 无法定位。
+</Description>
+    <Causes>标称点的精确度不够。<p />搜索半径过小。
+</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>浏览器配置警告
+</Title>
+    <Description>浏览器具有未配置的 IO。
+</Description>
+  </Message>
+</Domain>

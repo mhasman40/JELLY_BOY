@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1600" max="1699">
+  <Message number="1601" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblBullsEye</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblBullsEye táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>Konfigurációs hiba.<p />A Termelésfigyelő nem tudta megtalálni ezt:<p /><arg format="%s" ordinal="1" /><p />a PROC konfigurációban.</Description>
+    <Actions>Ellenőrizze a PROC konfigurációs fájl hibáit.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>Konfigurációs hiba.<p />A Termelésfigyelő megpróbált hozzáférni a következő illegális típushoz:<p /><arg format="%s" ordinal="1" /><p />a PROC konfigurációban.</Description>
+    <Actions>Ellenőrizze a PROC konfigurációs fájl hibáit.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>Konfigurációs hiba.<p />A Termelésfigyelő ismeretlen hibát észlelt, miközben megpróbált hozzáférni a következőhöz:<p /><arg format="%s" ordinal="1" /><p />a PROC konfigurációban.</Description>
+    <Actions>Ellenőrizze a PROC konfigurációs fájl hibáit.</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>Szövegforrás hiba.<p />A Termelésfigyelő nem tudott hozzáférni szöveghez.<p />Index:  <arg format="%s" ordinal="1" /><p />Fájl:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Jelentse az ABB-nek.</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Termelésfigyelő adatbázis</Title>
+    <Description>A tblCycRes táblázat létrehozása a WebWare adatbázisban...</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblCycRes</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblCycRes táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Termelésfigyelő adatbázis</Title>
+    <Description>A tblSeamRes táblázat létrehozása a WebWare adatbázisban...</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblSeamRes</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblSeamRes táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Termelésfigyelő adatbázis</Title>
+    <Description>A tblSeamEv táblázat létrehozása a WebWare adatbázisban...</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblSeamEv</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblSeamEv táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblCycleEv</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblCycleEv táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblGapEv</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblGapEv táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Termelésfigyelő eltérés</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> alkatrész-információja megváltozott a(z) <arg format="%s" ordinal="2" /> feladatban.<p /></Description>
+    <Consequences>Az alkatrész esetében tárolt referenciaadatok többé nem kapcsolhatók össze az alkatrészprogrammal.</Consequences>
+    <Actions>Törölje a referenciafájlt az új adatok tárolása érdekében.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> alkatrész referenciaadat-modulja már be van töltve.<p />Kísérlet történik a modul eltávolítására és újratöltésére.<p />Feladat neve: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> alkatrész referenciaadat-modulja már be van töltve.  A modul eltávolítási kísérlete nem sikerült.  <p />Feladat neve: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Olyan rendellenes állapot van, amely megakadályozza a Termelésfigyelő megfelelő működését a probléma megoldásáig.</Consequences>
+    <Actions>Törölje a referenciamodult a feladatból és indítsa újra a program végrehajtását a főrutinból.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> alkatrész referenciaadat-modulját nem lehetett eltávolítani.<p />Feladat neve: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Indítsa újra a program végrehajtását a főrutinból.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> alkatrész referenciaadatait nem lehetett beolvasni a tárolt adatfájlból.<p />Feladat neve:  <arg format="%s" ordinal="2" /></Description>
+    <Causes>Lehet, hogy az adatfájl szintaktikai hibákat tartalmaz.</Causes>
+    <Actions>Törölje a referenciaadat-fájlt, hogy az új adatok tárolhatók legyenek.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Monitoradatok mentve</Title>
+    <Description>Névleges adatok sikeresen mentve lettek a(z) <arg format="%s" ordinal="1" /> esetében.<p />Feladat neve: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Termelésfigyelő hiba</Title>
+    <Description>Hiba történt a(z) <arg format="%s" ordinal="1" /> alkatrész referenciaadat-fájljának mentése közben.<p />Feladat neve:  <arg format="%s" ordinal="2" /></Description>
+    <Consequences>A Termelésfigyelő nem lesz képes ellátni a figyelési tevékenységét.</Consequences>
+    <Actions>Jelentse az ABB-nek.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>A termelésfigyelő időzítésének visszaállítása</Title>
+    <Description>A ciklusidőzítő alaphelyzetbe állt az esetleges túlcsordulás megakadályozása érdekében.  <p />Feladat neve:  <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>A termelésfigyelő időzítésének visszaállítása</Title>
+    <Description>Az ívidőzítő alaphelyzetbe állt az esetleges túlcsordulás megakadályozása érdekében. <p />Feladat neve:  <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblSmtc1D</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblSmtc1D táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblSmtcPart</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblSmtcPart táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblSmtcGroove</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblSmtcGroove táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblTchClean</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblTchClean táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblNavigSrchSp.</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblNavigSrchSp táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>Nem sikerült létrehozni ezt a WebWare táblázatot: tblNavigMeas1D</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Ellenőrizze a WebWare szervert.</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Adatbázis táblázat létrehozva</Title>
+    <Description>A tblNavigMeas1D táblázat sikeresen hozzá lett adva a WebWare adatbázishoz.</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Nem sikerült létrehozni az adatbázis táblázatot</Title>
+    <Description>A WebWare adatbázis-táblázatokat automatikus üzemmódban kell létrehozni.</Description>
+    <Consequences>A Production Monitor nem tudja naplózni az adatot az adatbázisban.</Consequences>
+    <Actions>Váltson át automatikus üzemmódra és próbálja újból.</Actions>
+  </Message>
+</Domain>

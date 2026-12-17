@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="1550" max="1599">
+	<Message number="1551" eDefine="">
+		<Title>Ошибка конфигурации SmarTac</Title>
+		<Description>Имена сигналов, поддерживаемые PROC, не могут быть найдены в EIO.</Description>
+		<Actions>Проверьте конфигурации PROC и EIO.</Actions>
+	</Message>
+	<Message number="1552" eDefine="">
+		<Title>Ошибка конфигурации SmarTac</Title>
+		<Description>При попытке установления соединения с вводом-выводом произошла ошибка.</Description>
+		<Actions>Проверьте конфигурации PROC и EIO.</Actions>
+	</Message>
+	<Message number="1553" eDefine="">
+		<Title>Ошибка конфигурации SmarTac</Title>
+		<Description>SmarTac не удалось найти: <p /><arg format="%s" ordinal="1" /><p />в конфигурации PROC.</Description>
+		<Causes>Файл конфигурации PROC был загружен с ошибками.</Causes>
+	</Message>
+	<Message number="1554" eDefine="">
+		<Title>Ошибка конфигурации SmarTac</Title>
+		<Description>SmarTac пытался получить доступ к неразрешенному типу: <p /><arg format="%s" ordinal="1" /><p />в конфигурации PROC.</Description>
+		<Causes>Файл конфигурации PROC был загружен с ошибками.</Causes>
+	</Message>
+	<Message number="1555" eDefine="">
+		<Title>Ошибка конфигурации SmarTac</Title>
+		<Description>SmarTac возвратил неизвестную ошибку попытки доступа:<p /><arg format="%s" ordinal="1" /><p />в конфигурации PROC.</Description>
+		<Causes>Файл конфигурации PROC был загружен с ошибками.</Causes>
+	</Message>
+	<Message number="1556" eDefine="">
+		<Title>Результат SmarTac</Title>
+		<Description>Результат поиска: <arg format="%s" ordinal="1" /><p /><p />Тип поиска: Поиск 1D<p />Имя поиска: <arg format="%s" ordinal="2" /></Description>
+	</Message>
+	<Message number="1557" eDefine="">
+		<Title>Переопределение поиска SmarTac</Title>
+		<Description>Превышен необязательный предел в Search_1D.<p /><p />Имя поиска: <arg format="%s" ordinal="1" /><p />Величина превышения = <arg format="%s" ordinal="2" /><p />Предустановленный предел = <arg format="%s" ordinal="3" /></Description>
+	</Message>
+	<Message number="1558" eDefine="">
+		<Title>Переопределение поиска SmarTac</Title>
+		<Description>После неудачного поиска выбраны стандартные результаты поиска.<p />Выбрано ручное переопределение.<p /><p />Тип поиска: Поиск 1D<p />Имя поиска:  <arg format="%s" ordinal="1" /></Description>
+	</Message>
+	<Message number="1559" eDefine="">
+		<Title>Результат SmarTac</Title>
+		<Description>Обнаружен компонент.<p /><p />Тип поиска: Поиск компонента</Description>
+	</Message>
+	<Message number="1560" eDefine="">
+		<Title>Переопределение поиска SmarTac</Title>
+		<Description>Выбраны стандартные результаты поиска.<p />При проведении поиска компонент не найден.<p /><p />Выбрано ручное переопределение TRUE.<p /><p />Тип поиска: Поиск компонента</Description>
+	</Message>
+	<Message number="1561" eDefine="">
+		<Title>Переопределение поиска SmarTac</Title>
+		<Description>Выбраны стандартные результаты поиска.<p />При проведении поиска компонент не найден.<p /><p />Выбрано ручное переопределение FALSE .<p /><p />Тип поиска: Поиск компонента</Description>
+	</Message>
+	<Message number="1562" eDefine="">
+		<Title>Результат SmarTac</Title>
+		<Description>Положение результата: <arg format="%s" ordinal="1" /><p />Ширина результата: <arg format="%s" ordinal="2" /><p /><p />Тип поиска: Максимальный<p />Имя поиска: <arg format="%s" ordinal="3" /><p /></Description>
+	</Message>
+	<Message number="1563" eDefine="">
+		<Title>Переопределение поиска SmarTac</Title>
+		<Description>После неудачного максимального поиска выбраны стандартные результаты поиска. <p />Выбрано ручное переопределение.<p /><p />Тип поиска: Максимальный<p />Имя поиска:  <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+	</Message>
+	<Message number="1564" eDefine="">
+		<Title>Ошибка текста SmarTac</Title>
+		<Description>SmarTac не может получить доступ к тексту.<p />Присвоенный индекс: <arg format="%s" ordinal="1" /><p />Текстовая таблица: <arg format="%s" ordinal="2" /></Description>
+		<Consequences>SmarTac не сможет правильно отображать сообщения.</Consequences>
+		<Actions>Сообщите в компанию ABB.</Actions>
+	</Message>
+</Domain>

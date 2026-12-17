@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="tc_text" Language="dk">
+  <Text Name="100">
+    <Value>Svejsebrænderservicefejl</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>Udblokkeren er udvidet</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>IO er ikke konfigureret</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="114">
+    <Value>OK for at flytte, brænderen er IKKE fastspændt.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="115">
+    <Value>Aktiver/deaktiver TC for at rydde fejlen.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="116">
+    <Value>"Stop" udførelsen.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="117">
+    <Value>Fejl ved mekanisk rengøring af svejsebrænderservices</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="119">
+    <Value> - Udfør udblokkerhandling</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="120">
+    <Value> - Udfør udblokkerhandling, og fortsæt derefter</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="121">
+    <Value> - Fortsæt uden udblokning</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="122">
+    <Value>Åbn og luk klampe</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="123">
+    <Value>Udblok</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="124">
+    <Value>Udblok, og fortsæt</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="125">
+    <Value>Fortsæt</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="126">
+    <Value>Robot i rengøringsposition</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="127">
+    <Value>Enhed</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="129">
+    <Value>Robot i beskæringsposition</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="130">
+    <Value> - Udfør spray-handling</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="131">
+    <Value> - Udfør spray-handling, og fortsæt derefter</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="132">
+    <Value> - Fortsæt uden spray-handling</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="133">
+    <Value>Spray</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="134">
+    <Value>Spray, og fortsæt</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="135">
+    <Value>Robot i spray-position</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="136">
+    <Value>WireCut-fejl for svejsebrænderservices</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="137">
+    <Value>OK for at flytte, beskæringsenheden er ikke åben.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="138">
+    <Value>Aktiver/deaktiver beskæringsenheden for at rydde fejlen.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="139">
+    <Value>OK for at flytte, beskæringsenheden er ikke lukket.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="140">
+    <Value> - Udfør beskæringshandling</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="141">
+    <Value> - Udfør beskæringshandling, og fortsæt derefter</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="142">
+    <Value>Beskær</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="143">
+    <Value>Beskær, og fortsæt</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="144">
+    <Value>Klemme ikke åben</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="145">
+    <Value>Ingen rengøring udført</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

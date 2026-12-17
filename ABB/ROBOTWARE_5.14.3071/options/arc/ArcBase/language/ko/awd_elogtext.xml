@@ -1,0 +1,434 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages  -->
+<!-- $Revision: 1.7 $                            -->
+<!--                                             -->
+<!--  Arc:         (400-599)                     -->
+<!--  BullsEye:    (1500-1549)                   -->
+<!--  Smartac:     (1550-1599)                   -->
+<!--  ProdMon:     (1600-1699)                   -->
+<!--  TorchClean:  (1700-1749)                   -->
+<!--  Navigator:   (1750-1799)                   -->
+<!--  Arcitec:     (1800-1849)                   -->
+<!--  MigRob:      (1850-1899)                   -->
+<!--  AristoMig:   (2400-2449)                   -->
+<!--  WeldGuide:   (2450-2499)                   -->
+<!--  WDM:         (2500-2599)                   -->
+<!--                                             -->
+<!--  Booking list:                              -->
+<!--  Y:\Projects\syspool\sys\classlib\errtxt    -->
+<!--  proc_edef.h                                -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ko" elogTextVersion="1.0" min="401" max="508">
+  <Message number="401" eDefine="SYS_ERR_AWD_GAS_SUPERVISION">
+    <Title>가스 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 시작 시 가스 감시 신호가 설정되지 않았습니다.<p /></Description>
+    <Actions>가스 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_AWD_WATER_SUPERVISION">
+    <Title>용수 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 시작 시 용수 감시 신호가 설정되지 않았습니다.<p /></Description>
+    <Actions>냉각수 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>아크 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 시작 시 아크 점화 감시 신호가 설정되지 않았습니다.<p /></Description>
+    <Actions>전원 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_AWD_VOLTAGE_SUPERVISION">
+    <Title>전압 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 시작 시 전압 감시 신호가 설정되지 않았습니다.<p /></Description>
+    <Actions>전원 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.<p /><p /></Actions>
+  </Message>
+  <Message number="405" eDefine="SYS_ERR_AWD_CURRENT_SUPERVISION">
+    <Title>전류 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 시작 시 전류 감시 신호가 설정되지 않았습니다.<p /></Description>
+    <Actions>전원 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.<p /><p /></Actions>
+  </Message>
+  <Message number="406" eDefine="SYS_ERR_AWD_WIREFEED_SUPERVISION">
+    <Title>와이어 공급 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 시작 시 와이어 공급 감시 신호가 설정되지 않았습니다.<p /></Description>
+    <Actions>와이어 공급 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="407" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>와이어 스틱 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 작업 시작 시 와이어스틱 감시 신호 설정.</Description>
+    <Actions>와이어가 물체에 막히지 않았는지 확인합니다.<p />복구: 오류 핸들러에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="408" eDefine="SYS_ERR_AWD_ARC_IGNITION">
+    <Title>아크 점화 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 시작 시 아크 점화를 하지 못했습니다.<p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="409" eDefine="SYS_ERR_AWD_SCHED_STROBE_UNDEF">
+    <Title>스케줄 스트로브 미정</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />스케줄 스트로브가 정의되지 않았습니다.<p /></Description>
+    <Actions>용접 스케줄 스트로브 입력을 정의합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.<p /><p /></Actions>
+  </Message>
+  <Message number="410" eDefine="SYS_ERR_AWD_SCHED_BUSY">
+    <Title>스케줄 전송 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />스케줄을 전송할 수 없습니다.<p /></Description>
+    <Causes>이전 전송에서 스케줄 포트를 사용하고 있습니다.</Causes>
+    <Actions>복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="411" eDefine="SYS_ERR_AWD_PROC_STOPPED">
+    <Title>프로세스 정지</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />디지털 입력 'stop process'에 의해 프로세스가 정지되었습니다.<p /><p /></Description>
+    <Actions>
+      <arg format="%s" ordinal="3" /> 신호를 확인합니다. <p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="412" eDefine="SYS_ERR_AWD_ARC_FILL_IGNITION">
+    <Title>아크 충전 점화 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />아크 충전 점화를 하지 못했습니다.<p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="413" eDefine="SYS_ERR_AWD_TORCH_SUPERVISION">
+    <Title>토치 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 토치 감시 신호가 저하되었습니다.<p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="414" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>용접 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 시작 시 용접 점화 감시 신호가 설정되지 않았습니다.</Description>
+    <Actions>전력 장치를 확인합니다.<p />복구: 오류 핸들러에서 errno <arg format="%.16s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="415" eDefine="SYS_ERR_AWD_WELD_OFF_ARCOK">
+    <Title>Weld Off 감시 시간 초과</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />ArcEst 신호가 용접이 끝날 때 지정 시간 내에 리셋되지 않았습니다. <p />(<arg format="%s" ordinal="3" /> 초)</Description>
+    <Actions>용접 장치를 확인하거나 아크 장치 속성에서 Weld Off 시간 초과 값을 조정합니다.</Actions>
+  </Message>
+  <Message number="416" eDefine="SYS_ERR_AWD_WELD_OFF_WELDOK">
+    <Title>Weld Off 감시 시간 초과</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />WeldOK 신호가 용접이 끝날 때 지정 시간 내에 리셋되지 않았습니다.<p />(<arg format="%s" ordinal="3" /> 초)</Description>
+    <Actions>용접 장치를 확인하거나 아크 장치 속성에서 Weld Off 시간 초과 값을 조정합니다.</Actions>
+  </Message>
+  <Message number="421" eDefine="SYS_ERR_AWD_TIME_GAS_SUP">
+    <Title>가스 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 가스 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" />. <p />용접작업 경과시간: <arg format="%s" ordinal="4" /> 분.<p /></Description>
+    <Actions>가스 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="422" eDefine="SYS_ERR_AWD_TIME_WATER_SUP">
+    <Title>용수 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 용수 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" />. <p />용접작업 경과시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>냉각수 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="423" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>아크 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 아크 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" />. <p />용접작업 경과시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="424" eDefine="SYS_ERR_AWD_TIME_VOLTAGE_SUP">
+    <Title>전압 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 전압 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접작업 경과시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="425" eDefine="SYS_ERR_AWD_TIME_CURRENT_SUP">
+    <Title>전류 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 전류 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접작업 경과시간: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="426" eDefine="SYS_ERR_AWD_TIME_WIREFEED_SUP">
+    <Title>와이어 공급 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 와이어 공급 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접작업 경과시간: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>와이어 공급 장치를 확인합니다.<p />복구: 오류 천리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="427" eDefine="SYS_ERR_AWD_TIME_PROC_STOPPED">
+    <Title>프로세스 정지</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 디지털 입력 'stop process'에 의해 프로세스가 정지하였습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접작업 경과시간: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="428" eDefine="SYS_ERR_AWD_TIME_TORCH_SUP">
+    <Title>토치 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 토치 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" />. <p />용접작업 경과시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="3" />을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="429" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>아크 점화 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />심 이름: <arg format="%s" ordinal="3" />. <p />용접작업 경과시간: <arg format="%s" ordinal="4" />. <p /><p /><p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="5" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="430" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>아크 충전 점화 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />크레이터를 충전하는 동안 아크를 점화하지 못했습니다.<p />심 이름: <arg format="%s" ordinal="3" />. <p />용접작업 경과시간: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 처리기에서 errno <arg format="%s" ordinal="5" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="431" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>용접 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 용접 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" />.<p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>용접 장치를 확인합니다.<p />복구: 오류 핸들러에서 errno <arg format="%s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="432" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>아크 점화 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />심 이름: <arg format="%s" ordinal="3" />.<p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>용접 장치를 확인합니다. WeldOK 신호.<p />복구: 오류 핸들러에서 errno <arg format="%s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="433" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>아크 충전 점화 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />크레이터를 충전하는 동안 아크 점화가 WeldOk 신호와 함께 실패했습니다.<p />심 이름: <arg format="%s" ordinal="3" />.<p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />.</Description>
+  </Message>
+  <Message number="435" eDefine="SYS_ERR_AWD_USER_SIG1_ERROR">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 USERIO1에 의해 정의된 사용자 정의 신호가 저하되었습니다.<p /><p />심 이름: <arg format="%s" ordinal="3" />. <p />용접작업 경과시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>복구: 오류 처리기에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="436" eDefine="SYS_ERR_AWD_USER_SIG2_ERROR">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 USERIO2에 의해 정의된 사용자 정의 신호가 저하되었습니다.<p /><p />심 이름: <arg format="%s" ordinal="3" />. <p />용접작업 경과시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>복구: 오류 처리기에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="437" eDefine="SYS_ERR_AWD_USER_SIG3_ERROR">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 USERIO3에 의해 정의된 사용자 정의 신호가 저하되었습니다.<p /><p />심 이름: <arg format="%s" ordinal="3" />. <p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>복구: 오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="438" eDefine="SYS_ERR_AWD_USER_SIG4_ERROR">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 USERIO4에 의해 정의된 사용자 정의 신호가 저하되었습니다.<p /><p />심 이름: <arg format="%s" ordinal="3" />. <p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>복구: 오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="439" eDefine="SYS_ERR_AWD_USER_SIG5_ERROR">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 USERIO5에 의해 정의된 사용자 정의 신호가 저하되었습니다.<p /><p />심 이름: <arg format="%s" ordinal="3" />. <p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>복구: 오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.<p /></Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_AWD_USER_SIG1_INFO">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><p />용접을 하는 동안 USERIO1에 의해 정의된 사용자 정의 신호 <arg format="%s" ordinal="2" /> 이(가) 저하되었습니다.<p /></Description>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_AWD_USER_SIG2_INFO">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><p />용접을 하는 동안 USERIO2에 의해 정의된 사용자 정의 신호 <arg format="%s" ordinal="2" /> 이(가) 저하되었습니다.<p /></Description>
+  </Message>
+  <Message number="442" eDefine="SYS_ERR_AWD_USER_SIG3_INFO">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><p />용접을 하는 동안 USERIO3에 의해 정의된 사용자 정의 신호 <arg format="%s" ordinal="2" /> 이(가) 저하되었습니다.<p /></Description>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_AWD_USER_SIG4_INFO">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><p />용접을 하는 동안 USERIO4에 의해 정의된 사용자 정의 신호 <arg format="%s" ordinal="2" /> 이(가) 저하되었습니다.<p /></Description>
+  </Message>
+  <Message number="444" eDefine="SYS_ERR_AWD_USER_SIG5_INFO">
+    <Title>사용자 정의 신호 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><p />용접을 하는 동안 USERIO5에 의해 정의된 사용자 정의 신호 <arg format="%s" ordinal="2" /> 이(가) 저하되었습니다.<p /></Description>
+  </Message>
+  <Message number="445" eDefine="SYS_ERR_AWD_GAS_SUP_INFO">
+    <Title>가스 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 가스 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="446" eDefine="SYS_ERR_AWD_WATER_SUP_INFO">
+    <Title>용수 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 용수 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="447" eDefine="SYS_ERR_AWD_ARC_SUP_INFO">
+    <Title>아크 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 아크 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="448" eDefine="SYS_ERR_AWD_VOLTAGE_SUP_INFO">
+    <Title>전압 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 전압 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="449" eDefine="SYS_ERR_AWD_CURRENT_SUP_INFO">
+    <Title>전류 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 전류 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접 시작 기준 시간: <arg format="%s" ordinal="4" /><p /><p /></Description>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_AWD_WIREFEED_SUP_INFO">
+    <Title>와이어 공급 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 와이어 공급 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접 시작 기준 시간: <arg format="%s" ordinal="4" /><p /><p /></Description>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_AWD_TORCH_SUP_INFO">
+    <Title>토치 감시</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접을 하는 동안 토치 감시 신호가 저하되었습니다.<p />심 이름: <arg format="%s" ordinal="3" /><p />용접 시작 기준 시간: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="460" eDefine="">
+    <Title>용접 오류 복구</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />에 의해 PROC 파라미터가 로드되었습니다.<p />용접 오류 복구 구성이 완료됩니다.</Description>
+  </Message>
+  <Message number="461" eDefine="">
+    <Title>용접 오류 복구</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 태스크에서 용접 오류 복구의 PROC 파라미터를 로드할 수 없습니다.</Description>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_AWD_WER_3">
+    <Title>용접 오류 복구</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 로봇이 오류 위치에서 이동하였습니다.<p />로봇이 오류 위치로 돌아가려 합니다.</Description>
+  </Message>
+  <Message number="463" eDefine="">
+    <Title>용접 오류 복구 실패</Title>
+    <Description>용접 오류 복구 사용 방법이 잘못되었습니다.<p />사용자 정의 서비스 루틴에서 로봇을 중단 지점 50mm 이내로 되돌려야 합니다.</Description>
+    <Actions>서비스 루틴을 다시 프로그래밍하십시오.</Actions>
+  </Message>
+  <Message number="464" eDefine="">
+    <Title>EquipmentClass 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />지정된 EquipmentClass <arg format="%s" ordinal="5" />을(를) 언로드할 수 없습니다.</Description>
+  </Message>
+  <Message number="465" eDefine="">
+    <Title>EquipmentClass 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />지정된 EquipmentClass <arg format="%s" ordinal="5" />을(를) 찾을 수 없습니다.<p /></Description>
+  </Message>
+  <Message number="466" eDefine="">
+    <Title>RW Arc 설치</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 태스크에서 <arg format="%s" ordinal="3" /> 용접 시스템(설치된 <arg format="%s" ordinal="4" /> 형식)이 시작되었습니다.<p />활성 EquipmentClass <arg format="%s" ordinal="5" /><p />상태 정상</Description>
+  </Message>
+  <Message number="467" eDefine="">
+    <Title>RW Arc 설치</Title>
+    <Description>EquipmentClass <arg format="%s" ordinal="5" /> 비활성화 및 언로드가 실패했습니다.</Description>
+  </Message>
+  <Message number="468" eDefine="">
+    <Title>RW Arc 설치</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 태스크에서 <arg format="%s" ordinal="3" /> 용접 시스템이 비활성화되었습니다.<p />상태 정상</Description>
+  </Message>
+  <Message number="469" eDefine="">
+    <Title>RW Arc 설치</Title>
+    <Description>EquipmentClass <arg format="%s" ordinal="3" /> 로드 및 초기화가 실패했습니다.</Description>
+  </Message>
+  <Message number="470" eDefine="">
+    <Title>구성 파라미터 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />PROC 구성 파라미터 <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />cfg 데이터베이스에서 찾을 수 없습니다.</Description>
+    <Actions>PROC 도메인 파라미터의 설치를 확인하십시오.</Actions>
+  </Message>
+  <Message number="471" eDefine="">
+    <Title>정의되지 않은 신호 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />
+      <p />
+      <arg format="%s" ordinal="3" /> 용접 단계 중에 실패 신호를 결정할 수 없습니다.</Description>
+  </Message>
+  <Message number="472" eDefine="">
+    <Title>구성 파라미터 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />PROC 구성 파라미터 <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />은(는) 필수 파라미터입니다. </Description>
+    <Actions>PROC 도메인 파라미터의 설치를 확인하십시오.</Actions>
+  </Message>
+  <Message number="473" eDefine="SYS_ERR_AWD_FRON_1">
+    <Title>용접 장치 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />오류: <arg format="%s" ordinal="3" /><p />(형식: ErrorCode ErrorText)<p /></Description>
+    <Actions>용접 전원장치를 확인하세요.</Actions>
+  </Message>
+  <Message number="474" eDefine="">
+    <Title>RW Arc EIO 신호 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="4" /> 장치에 <arg format="%s" ordinal="3" /> 신호 통신이 없습니다.</Description>
+    <Consequences>이 IO 장치와 통신하지 못하면 용접을 할 수 없습니다.</Consequences>
+    <Actions>IO 장치의 통신 연결을 확인하십시오.</Actions>
+  </Message>
+  <Message number="475" eDefine="SYS_ERR_AWD_CAL_1">
+    <Title>영점 조정 변수가 없음</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />아크 센서 등록 정보에서 영점 조정 변수를 지정하지 않았습니다. <p />기본 영점 조정 데이터를 사용합니다. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>최적의 센서 성능을 얻으려면 영점 조정 데이터가 필요합니다.</Consequences>
+  </Message>
+  <Message number="476" eDefine="SYS_ERR_AWD_CAL_2">
+    <Title>영점 조정 변수 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />아크 센서 등록 정보에서 지정된 영점 조정 변수 <arg format="%s" ordinal="3" /> 을(를) 로드된 모든 RAPID 모듈에서 찾을 수 없습니다. <p />기본 영점 조정 데이터를 사용합니다. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>최적의 센서 성능을 얻으려면 영점 조정 데이터가 필요합니다.</Consequences>
+    <Actions>아크 센서 등록 정보에서 변수 이름을 확인하고 센서 영점 조정 프로그램이 로드되었는지 확인하십시오. </Actions>
+  </Message>
+  <Message number="477" eDefine="SYS_ERR_AWD_CAL_3">
+    <Title>장치 이름이 일치하지 않습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />아크 센서 등록 정보 및 통신 설정에서 장치 이름 <arg format="%s" ordinal="3" /> 이(가) 일치하지 않습니다.</Description>
+    <Consequences>센서가 올바로 작동하려면 아크 센서 등록 정보와 통신 설정에 동일한 장치 이름을 지정해야 합니다.</Consequences>
+  </Message>
+  <Message number="478" eDefine="">
+    <Title>WDM 안정성 오류로 인한 프로세스 정지</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Weld Data Monitor 안정성 문제때문에 RW 아크에서 용접 프로세스를 정지시켰습니다.</Consequences>
+    <Actions>자세한 내용은 Weld Data Monitor elog를 참조하십시오.</Actions>
+  </Message>
+  <Message number="479" eDefine="">
+    <Title>WDM 서명 오류로 인한 프로세스 정지</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor 서명 문제때문에 RW 아크에서 용접 프로세스를 정지시켰습니다.</Consequences>
+    <Actions>자세한 내용은 Weld Data Monitor elog를 참조하십시오.</Actions>
+  </Message>
+  <Message number="480" eDefine="">
+    <Title>아크 용접 태스크 사용 중</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />심각한 파일 시스템 문제가 발생했습니다.</Description>
+    <Actions>문제를 해결하려면 컨트롤러를 재기동해야 합니다.</Actions>
+  </Message>
+  <Message number="481" eDefine="">
+    <Title>시스템 재시도 한계</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />시스템 수준에서 최대 재시도 횟수에 도달했습니다.<p />시스템 Misc, NoOfRetry=<arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>한계에 도달하지 않도록 파라미터 값을 증가시키세요.</Actions>
+  </Message>
+  <Message number="482" eDefine="">
+    <Title>센서 영점 조정 데이터가 갱신되었음</Title>
+    <Description>태스크에서 업데이트된 센서 영점 조정 데이터: <arg format="%s" ordinal="3" /><p />활성 영점 조정 데이터: <arg format="%s" ordinal="4" />=<arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="490" eDefine="">
+    <Title>용접 오류 복구신호 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />브레이크아웃 입력이 남아 있습니다. 외부 장치가 신호를 재설정해야 합니다. <p />용접 오류 복구 IO 인터페이스가 비활성 상태입니다. FlexPendant에 응답합니다.</Description>
+  </Message>
+  <Message number="491" eDefine="">
+    <Title>용접 오류 복구신호 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />agiWER_Response 신호에 잘못된 <arg format="%s" ordinal="3" /> 응답이 제공되었습니다.<p />유효한 범위: (<arg format="%s" ordinal="4" />)<p />요청이 취소로 변경되었습니다.</Description>
+  </Message>
+  <Message number="492" eDefine="">
+    <Title>용접 오류 복구신호 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />이스케이프 옵션을 사용할 수 없습니다. 요청이 MoveOut으로 변경되었습니다.</Description>
+  </Message>
+  <Message number="493" eDefine="">
+    <Title>용접 오류 복구신호 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />시스템이 diWERAck 입력신호가 0 이 되기를 기다리고 있습니다.</Description>
+  </Message>
+  <Message number="494" eDefine="">
+    <Title>용접 오류 복구신호 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />giWER_Response(<arg format="%s" ordinal="3" />)에 제공된 값이 범위에 있지 않습니다. (<arg format="%s" ordinal="4" />)<p />요청이 다음으로 변경되었습니다. <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="495" eDefine="">
+    <Title>용접 오류 복구신호 인터페이스</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><p />용접 오류 복구 IO 인터페이스가 <arg format="%s" ordinal="3" /> 에 구성되어 있고 사용할 준비가 되었습니다.</Description>
+  </Message>
+  <Message number="500" eDefine="SYS_ERR_AWD_TRACK_ERROR">
+    <Title>추적 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />로봇 컨트롤러에서 센서의 보정 데이터에 대한 'blindcount'(trackdata) 횟수를 요청했지만 응답이 없습니다.</Description>
+    <Actions>센서 설정 및 trackdata를 확인합니다.복구: 오류 핸들러에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="501" eDefine="SYS_ERR_AWD_TRACKSTA_ERROR">
+    <Title>추적 시작 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />현재 ArcX 명령어를 실행하는 동안 센서의 유효한 보정 데이터가 없습니다.</Description>
+    <Actions>센서 설정 및 trackdata를 확인합니다.복구: 오류 핸들러에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="502" eDefine="SYS_ERR_AWD_TRACK_CORR_ERROR">
+    <Title>추적 보정 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />보정이 너무 큽니다.</Description>
+    <Actions>1. 프로그램의 심 정의가 실제 심을 반영하는지 확인합니다.2. 'trackdata'에서 'max_corr'을 늘립니다.복구: 오류 핸들러에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="503" eDefine="">
+    <Title>잘못된 arcflydata가 지정됨</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />arcflydata의 <arg format="%s" ordinal="3" /> 파라미터 값이 <arg format="%s" ordinal="4" />입니다.<p /></Description>
+    <Consequences>이 값으로 플라잉 <arg format="%s" ordinal="5" /> 이(가) 제대로 작동하지 않습니다.</Consequences>
+    <Actions>arcflydata의 <arg format="%s" ordinal="3" /> 값을 0보다 큰 값으로 늘리십시오.</Actions>
+  </Message>
+  <Message number="504" eDefine="">
+    <Title>잘못된 flydata 조합</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />플라잉 <arg format="%s" ordinal="3" /> 을(를) 정밀 포인트와 함께 사용할 수 없습니다.</Description>
+    <Consequences>플라잉 <arg format="%s" ordinal="3" />이(가) 없습니다.</Consequences>
+    <Actions>ArcX<arg format="%s" ordinal="3" /> 명령어의 영역 포인트로 변경하십시오.</Actions>
+  </Message>
+  <Message number="505" eDefine="">
+    <Title>잘못된 영역 포인트가 지정됨</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />명령어에 옵션 arcflydata 없이 영역 포인트가 용접 <arg format="%s" ordinal="3" /> 명령어에서 사용됩니다.</Description>
+    <Consequences>영역 포인트가 정밀 포인트로 변환됩니다.</Consequences>
+    <Actions>플라잉 <arg format="%s" ordinal="3" /> 을(를) 사용하려는 경우 ArcX<arg format="%s" ordinal="3" /> 명령어에 옵션 독립 변수 arcflydata를 추가하십시오.</Actions>
+  </Message>
+  <Message number="506" eDefine="">
+    <Title>잘못된 arcflydata 조합</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />arcflydata 파라미터 <arg format="%s" ordinal="3" /> 에 파라미터 <arg format="%s" ordinal="4" />보다 큰 값이 있습니다. </Description>
+    <Consequences>
+      <arg format="%s" ordinal="3" /> 의 값이 <arg format="%s" ordinal="4" /> 값으로 축소됩니다.</Consequences>
+    <Actions>값이 파라미터 <arg format="%s" ordinal="4" /> 값보다 작거나 같아지도록 파라미터 <arg format="%s" ordinal="3" /> 의 값을 줄이십시오.<p /></Actions>
+  </Message>
+  <Message number="507" eDefine="">
+    <Title>RW Arc EIO 신호 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />신호 <arg format="%s" ordinal="3" /> 에 대한 <arg format="%s" ordinal="4" /> 값이 최소 논리값보다 작습니다(<arg format="%s" ordinal="5" />)<p /></Description>
+    <Consequences>신호 <arg format="%s" ordinal="3" /> 의 값이 최소값 <arg format="%s" ordinal="5" />(으)로 설정됩니다.</Consequences>
+    <Actions>seamdata 및 welddata에서 <arg format="%s" ordinal="3" /> 구성 요소의 값을 확인하십시오. 이 메시지가 표시되지 않게 하려면 신호 <arg format="%s" ordinal="3" /> 에 대한 값 또는 최소 논리 파라미터를 변경하십시오. </Actions>
+  </Message>
+  <Message number="508" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>와이어 스틱 감시</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />용접 작업 종료 시 와이어스틱 감시 신호 설정.</Description>
+    <Actions>와이어가 물체에 막히지 않았는지 확인합니다.<p />복구: 오류 핸들러에서 errno <arg format="%s" ordinal="3" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+</Domain>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+  <Text resourceID="arcpm10">Process</Text>
+  <Text resourceID="arcpm20">Production Monitor Arc Settings</Text>
+  <Text resourceID="arcpm30">Name</Text>
+  <Text resourceID="arcpm40">Length Comparison Factor</Text>
+  <Text resourceID="arcpm50">Seam Results Table</Text>
+  <Text resourceID="arcpm60">Log seams with stops only</Text>
+  <Text resourceID="arcpm70">Log all seams</Text>
+  <Text resourceID="arcpm80">Disable logging</Text>
+  <Text resourceID="arcpm90">Seam Event Table</Text>
+  <Text resourceID="arcpm100">Log unscheduled stops only</Text>
+  <Text resourceID="arcpm110">Log all events</Text>
+  <Text resourceID="arcpm120">Disable logging</Text>
+  <Text resourceID="arcpm130">Cycle Results Table</Text>
+  <Text resourceID="arcpm140">Log all cycles</Text>
+  <Text resourceID="arcpm150">Log cycles with faulty seams only</Text>
+  <Text resourceID="arcpm160">Disable logging</Text>
+</Resources>

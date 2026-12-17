@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="de">
+  <Text Name="10">
+    <Value>Nicht verfügbar.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Bauteilerkennung simuliert.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Keine Bauteilerkennung simuliert.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Bauteil erkannt.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Kein Bauteil erkannt.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>SmarTac-Aktivierung fehlgeschlagen.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>ERNEUT: Versucht erneute Aktivierung</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>        und Suche.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>ZURÜCK: Setzt Programm mit Standard-</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>        suchergebnis fort.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ABBRUCH: Sendet Fehler an Routine.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Aktion wählen:</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Erkannt mit Brenner und Draht.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Bauteil nicht gefunden.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>ERNEUT: Versucht erneute Suche mit</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>        um 50 % verschobenem Endpunkt. </Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Bauteil beim Start der Suche erkannt.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>        um 50 % verschobenem Startpunkt.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Spalt nicht gefunden.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Spaltsuche fehlgeschlagen.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>ERNEUT: Versucht erneute Suche.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Suchergebnis außerhalb angegebenem</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Offset =</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Größe des Offset =</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Voreingestellter Grenzwert =</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK: Setzt Programmausführung fort.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>SUCHEN: Setzt Programm mit</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>        Erkennung TRUE fort.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>ABWEISEN: Setzt Programm mit</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>          Erkennung FALSE fort.</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>ERNEUT</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>SUCHEN</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>ABWEISEN</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>ABBRUCH</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>ZURÜCK</Value>
+    <Comment>kein</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>kein</Comment>
+  </Text>
+</Resource>

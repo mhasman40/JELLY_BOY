@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ja" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>不正な調整パラメータ</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p />コンテキスト： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> は有効な調整パラメータではありません。<p /><p />Arcitune では、20から29と31から41のパラメータしか使用できません。<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>不正なスケジュール番号</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p />コンテキスト： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> は有効なスケジュール番号ではありません。<p /><p />Arcitune では、1から99しか使用できません。<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>サポートされていないSIDファイルバージョン</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p />コンテキスト： <arg format="%s" ordinal="2" /><p /><p />このSIDファイルのバージョンはサポートされていません。<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>デフォルトの入出力ユニットが指定されていません</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p /><p />デフォルトのユニットが指定されていません<p />InstancePath： /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />属性： use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>設定データが見つかりません</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p /><p />インスタンスパス： <arg format="%s" ordinal="2" /><p />属性： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROMエラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAMエラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>外部RAMエラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>電源の電圧5Vエラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>DC高電圧エラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>高温エラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>高プライマリカレントエラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>DC電圧エラー</Title>
+    <Description>WDU：3V（電池）<p />PS：+15VC<p /><p />I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>DC電圧エラー</Title>
+    <Description>PS：-15VC<p /><p />I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>DC電圧エラー</Title>
+    <Description>PS：+15VB<p /><p />I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>カレントサーボ／ワイヤー速度サーボエラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>通信エラー</Title>
+    <Description>内部バスの警告です。<p /><p />I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>通信エラー</Title>
+    <Description>内部バスがオフです。<p /><p />I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>メッセージが失われました</Title>
+    <Description>内部バスでメッセージが失われました。<p /><p />I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>MEKとの交信が切断されました</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>LUDとの交信が切断されました</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>電池によるメモリエラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>受諾できない設定</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>互換性のない設定</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>転送バッファのオーバーフロー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>受信バッファのオーバーフロー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>互換性のない溶接データフォーマット</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>ウォッチドッグエラー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>スタックオーバーフロー</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>ウォーターマークがありません</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>TIGカードとの交信が切断されました</Title>
+    <Description>I/Oユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

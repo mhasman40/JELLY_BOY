@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Prosessinvalvontavaihe PRE</Title>
+    <Title domain="11" number="2">Prosessinvalvontavaihe PRE_START</Title>
+    <Title domain="11" number="3">Prosessinvalvontavaihe START</Title>
+    <Title domain="11" number="4">Prosessinvalvontavaihe MAIN</Title>
+    <Title domain="11" number="5">Prosessinvalvontavaihe END_MAIN</Title>
+    <Title domain="11" number="6">Prosessinvalvontavaihe POST1</Title>
+    <Title domain="11" number="7">Prosessinvalvontavaihe END_POST1</Title>
+    <Title domain="11" number="8">Prosessinvalvontavaihe POST2</Title>
+    <Title domain="11" number="9">Prosessinvalvontavaihe END_POST2</Title>
+    <Title domain="11" number="12">Liikkeen aloituksen aikakatkaisu</Title>
+    <Title domain="11" number="13">Sovellusprosessi keskeytyi</Title>
+    <Title domain="11" number="14">Optical Tracking- tai Weldguide-optio puuttuu</Title>
+    <Title domain="11" number="15">Path Offset -optio puuttuu</Title>
+    <Title domain="11" number="16">Pysäytys vauhdissa ei ole turvallinen</Title>
+    <Title domain="11" number="17">Prosessin datapuskuri on täynnä</Title>
+    <Title domain="11" number="18">Liian monta samanaikaista vauhdissa tapahtuvaa liikettä</Title>
+    <Title domain="11" number="20">Valvontaraja</Title>
+    <Title domain="11" number="21">Tuntematon valvontaluettelo</Title>
+    <Title domain="11" number="25">Ei aktiivista CAP-prosessia</Title>
+    <Title domain="11" number="26">Prosessin aloitus ei sallita</Title>
+    <Title domain="11" number="27">Robotin liike on estetty</Title>
+    <Title domain="11" number="30">ICap-tapahtuma ei kelpaa</Title>
+    <Title domain="11" number="32">Ei TRAP-rutiinia kohteelle CAP_STOP</Title>
+    <Title domain="11" number="34">Ohitus lopettamatta prosessia</Title>
+    <Title domain="11" number="40">Prosessinvalvontavaihe END_PRE</Title>
+    <Title domain="11" number="41">Prosessinvalvontavaihe START_POST1</Title>
+    <Title domain="11" number="42">Prosessinvalvontavaihe START_POST2</Title>
+    <Title domain="11" number="100">Vakava prosessivirhe</Title>
+    <Title domain="11" number="101">Sivuttaisliikekuvio ei kelpaa</Title>
+    <Title domain="11" number="102">Sivuttaisliikkeen pituus ei kelpaa</Title>
+    <Title domain="11" number="103">Sivuttaisliikkeen kiertoaika ei kelpaa</Title>
+    <Title domain="11" number="104">Sivuttaisliikkeen leveys ei kelpaa</Title>
+    <Title domain="11" number="105">Sivuttaisliikkeen korkeus ei kelpaa</Title>
+    <Title domain="11" number="106">Sivuttaisliikkeen vasemman reunan pysäytysarvo ei kelpaa</Title>
+    <Title domain="11" number="107">Sivuttaisliikkeen keskipisteen pysäytysarvo ei kelpaa</Title>
+    <Title domain="11" number="108">Sivuttaisliikkeen oikean reunan pysäytysarvo ei kelpaa</Title>
+    <Title domain="11" number="109">Sivuttaisliikkeen poikkeama ei kelpaa</Title>
+    <Title domain="11" number="110">Sivuttaisliikkeen suuntakulma ei kelpaa</Title>
+    <Title domain="11" number="111">Sivuttaisliikkeen kallistuskulma ei kelpaa</Title>
+    <Title domain="11" number="112">Sivuttaisliikkeen kiertokulma ei kelpaa</Title>
+    <Title domain="11" number="113">Virheellinen vaakasuuntainen sivuttaisliikkeen poikkeama</Title>
+    <Title domain="11" number="114">Virheellinen pystysuuntainen sivuttaisliikkeen poikkeama</Title>
+    <Title domain="11" number="115">Sivuttaisliikkeen vasen synkronointiarvo ei kelpaa</Title>
+    <Title domain="11" number="116">Sivuttaisliikkeen oikea synkronointiarvo ei kelpaa</Title>
+    <Title domain="11" number="117">Sivuttaisliikkeen poikkeama ei sallittu</Title>
+    <Title domain="11" number="118">Sivuttaisliikkeen poikkeama on liian suuri</Title>
+    <Title domain="11" number="119">Sivuttaisliikkeen pysäytysarvo on liian suuri</Title>
+    <Title domain="11" number="120">Sivuttaisliikkeen poikkeaman muutos on liian suuri</Title>
+    <Title domain="11" number="121">Sivuttaisliikkeen leveyden hienosäätövirhe</Title>
+    <Title domain="11" number="122">Sivuttaisliikkeen korkeuden hienosäätövirhe</Title>
+    <Title domain="11" number="130">Signaalia ei määritetty</Title>
+    <Title domain="11" number="131">Signaalia ei ole määritetty</Title>
+    <Title domain="11" number="132">Sisäinen virhe</Title>
+    <Title domain="11" number="133">Väärä liikeradan taso</Title>
+    <Title domain="11" number="134">Vaihda fine-piste z0-pisteeksi</Title>
+    <Title domain="11" number="160">Seurantavirhe</Title>
+    <Title domain="11" number="161">Seurannan aloitusvirhe</Title>
+    <Title domain="11" number="162">Radan enimmäiskorjausten seurantavirhe</Title>
+    <Title domain="11" number="163">Tietoliikenteen seurantavirhe</Title>
+    <Title domain="11" number="164">Seuranta menetetty</Title>
+    <Title domain="11" number="165">Ei mittaa anturista</Title>
+    <Title domain="11" number="166">Anturi ei vielä ole valmis</Title>
+    <Title domain="11" number="167">Yleinen anturin virhe</Title>
+    <Title domain="11" number="168">Anturi varattu</Title>
+    <Title domain="11" number="169">Tuntematon komento anturiin</Title>
+    <Title domain="11" number="170">Virheellinen muuttuja tai lohkonumero anturissa</Title>
+    <Title domain="11" number="171">Ulkoinen hälytys anturista</Title>
+    <Title domain="11" number="172">Kamerahälytys anturista</Title>
+    <Title domain="11" number="173">Lämpötilahälytys anturista</Title>
+    <Title domain="11" number="174">Anturiin tuleva arvo ei sallitulla alueella</Title>
+    <Title domain="11" number="175">Kameran tarkistus epäonnistui</Title>
+    <Title domain="11" number="176">Anturin tietoliikenteen aikakatkaisu</Title>
+    <Title domain="11" number="177">Seurannan kalibrointivirhe</Title>
+    <Title domain="11" number="178">Seurannan varmistusvirhe</Title>
+    <Title domain="11" number="179">Vasemman levyliitoksen määritys on virheellinen</Title>
+    <Title domain="11" number="180">Anturin kalibrointidata on päivitetty</Title>
+</ExtractTitles>

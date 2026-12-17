@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="prodmon_text" Language="ro">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Acest modul a fost creat prin programare.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Data creare</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Ora creare</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Unele suduri ale acestei piese sunt incomplete sau au fost</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>semnalate ca fiind de slaba calitate. Va rugam marcati piesa pentru revizie.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Piesa</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Numar de cordoane asteptat</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Lungime sudata</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Lista de cordoane defecte</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Monitor de productie</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>suduri</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>din</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>total</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="es" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>Error de configuración de SmarTac</Title>
+    <Description>Los nombres de señal indicados en PROC no se encuentran en las E/S.</Description>
+    <Actions>Compruebe la configuración de PROC y la de las E/S.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>Error de configuración de SmarTac</Title>
+    <Description>Se ha producido un error al intentar establecer conexiones a las E/S.</Description>
+    <Actions>Compruebe la configuración de PROC y la de las E/S.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>Error de configuración de SmarTac</Title>
+    <Description>SmarTac no pudo encontrar:<p /><arg format="%s" ordinal="1" /><p />en la configuración de PROC.</Description>
+    <Causes>Se ha cargado un archivo de configuración de PROC que contenía errores.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>Error de configuración de SmarTac</Title>
+    <Description>SmarTac intentó utilizar un tipo no válido:<p /><arg format="%s" ordinal="1" /><p />en la configuración de PROC.</Description>
+    <Causes>Se ha cargado un archivo de configuración de PROC que contenía errores.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>Error de configuración de SmarTac</Title>
+    <Description>SmarTac detectó un error desconocido al intentar utilizar:<p /><arg format="%s" ordinal="1" /><p />en la configuración de PROC.</Description>
+    <Causes>Se ha cargado un archivo de configuración de PROC que contenía errores.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>Resultado de SmarTac</Title>
+    <Description>Resultado de búsqueda: <arg format="%s" ordinal="1" /><p /><p />Tipo de búsqueda: Buscar 1D<p />Nombre de búsqueda: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>Redefinición de búsqueda de SmarTac</Title>
+    <Description>¡Se ha excedido el límite opcional en Search_1D!<p /><p />Nombre de búsqueda: <arg format="%s" ordinal="1" /><p />La magnitud del offset = <arg format="%s" ordinal="2" /><p />El límite preestablecido = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>Redefinición de búsqueda de SmarTac</Title>
+    <Description>Se ha seleccionado el resultado de búsqueda predeterminado tras una búsqueda fallida.<p />Se ha seleccionado la redefinición manual.<p /><p />Tipo de búsqueda: Buscar 1D<p />Nombre de búsqueda: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>Resultado de SmarTac</Title>
+    <Description>Pieza detectada.<p /><p />Tipo de búsqueda: Búsqueda de pieza</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>Redefinición de búsqueda de SmarTac</Title>
+    <Description>Se ha seleccionado el resultado de búsqueda predeterminado.<p />No se ha encontrado ninguna pieza durante la búsqueda de pieza.<p /><p />Redefinición manual 'TRUE' seleccionada.<p /><p />Tipo de búsqueda: Búsqueda de pieza</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>Redefinición de búsqueda de SmarTac</Title>
+    <Description>Se ha seleccionado el resultado de búsqueda predeterminado.<p />No se ha encontrado ninguna pieza durante la búsqueda de pieza.<p /><p />Redefinición manual 'FALSE' seleccionada.<p /><p />Tipo de búsqueda: Búsqueda de pieza</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>Resultado de SmarTac</Title>
+    <Description>Resultado de ubicación: <arg format="%s" ordinal="1" /><p />Resultado de anchura: <arg format="%s" ordinal="2" /><p /><p />Tipo de búsqueda: Acanaladura<p />Nombre de búsqueda: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>Redefinición de búsqueda de SmarTac</Title>
+    <Description>Se ha seleccionado el resultado de búsqueda predeterminado tras una búsqueda de acanaladura fallida.<p />Se ha seleccionado la redefinición manual.<p /><p />Tipo de búsqueda: Acanaladura<p />Nombre de búsqueda: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>Error de texto de SmarTac</Title>
+    <Description>SmarTac no pudo utilizar el texto.<p />Índice indicado: <arg format="%s" ordinal="1" /><p />Tabla de textos: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac no podrá mostrar correctamente los mensajes.</Consequences>
+    <Actions>Informe del problema a ABB.</Actions>
+  </Message>
+</Domain>

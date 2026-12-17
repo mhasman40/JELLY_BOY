@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="smtc_text" Language="tr">
+  <Text Name="10">
+    <Value>Mevcut Degil</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Parça seçimi simüle edildi.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Parça tespiti simüle edilmedi.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Parça Tespit Edildi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Parça Tespit Edilmedi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>        SmarTac Etkinlestirme Basarisiz.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>YENIDEN DENE:  Etkinlestirme ve aramaya çalisir</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>        Tekrar.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>GERI DÖN: Programa varsayilan</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>        arama sonucuyla devam eder.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>IPTAL:  Çagiran altprograma hata gönderir</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Eylem seç:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>        Baslik ve telle tespit edilir.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>        Parça bulunamadi.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>YENIDEN DENE:  Aramayi yeniden</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>        %50 hareket ettirilmis uç noktasiyla dener</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>        Arama sonucunda parça tespit edildi.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>        %50 hareket ettirilmis baslangiç noktasi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>        Groove bulunamadi.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>        Groove arama basarisiz.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>YENIDEN DENE:  Aramayi yeniden dener.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Arama sonucu teknik özellikler disinda.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Ofset = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Ofset büyüklügü = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Ön ayar limiti = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>TAMAM:  Program yürütmeye devam eder.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>TESPIT ET: Programa tespit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>        DOGRU olarak devam eder.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>REDDET: Programa tespit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>        YANLIS olarak devam eder.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>YENIDEN DENE</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>TESPIT ET</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>REDDET</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>IPTAL</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>TAMAM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>GERI DÖN</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

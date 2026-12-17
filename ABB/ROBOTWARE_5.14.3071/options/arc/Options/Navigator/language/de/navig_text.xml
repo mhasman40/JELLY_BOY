@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="navig_text" Language="de">
+  <Text Name="100">
+    <Value>Roboter ist
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>mm über Punkt:
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>Zu diesem Punkt verfahren?
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="103">
+    <Value>Kugel suchen.
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="104">
+    <Value>Oberfläche wurde verschoben!</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="105">
+    <Value>Kein Name ToPoint.
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="106">
+    <Value>Roboter ist über Punkt:
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="108">
+    <Value>Messergebnis Oberfläche
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="109">
+    <Value>im Vergleich zum Nennwert.
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<Resource Name="wdm_text" Language="en">
+	<Text Name="0">
+		<Value>xxx</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="1">
+		<Value>WDM</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="2">
+		<Value>Weld Data Monitor</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="3">
+		<Value>Voltage</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="4">
+		<Value>V</Value>
+		<Comment>voltage unit</Comment>		
+	</Text>
+	<Text Name="5">
+		<Value>voltage</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="6">
+		<Value>Current</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="7">
+		<Value>A</Value>
+		<Comment>current unit</Comment>		
+	</Text>
+	<Text Name="8">
+		<Value>current</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="9">
+		<Value>Auxillary</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="10">
+		<Value>auxillary</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="11">
+		<Value>Aux_1</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="12">
+		<Value>Aux_2</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="13">
+		<Value>minor</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="14">
+		<Value>Minor</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="15">
+		<Value>major</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="16">
+		<Value>Major</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="17">
+		<Value>Signature</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="18">
+		<Value>signature</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="19">
+		<Value>stability</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="20">
+		<Value>Stability</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="21">
+		<Value>quality</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="22">
+		<Value>Quality</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="23">
+		<Value>Flatness</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="24">
+		<Value>flatness</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="25">
+		<Value>Learning</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="26">
+		<Value>cycles learned</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="27">
+		<Value>Cycles Learned</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="28">
+		<Value>tolerance</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="29">
+		<Value>Tolerance</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="30">
+		<Value>WDM configuration started</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="31">
+		<Value>WDM configuration complete</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="32">
+		<Value>first auxillary signal</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="33">
+		<Value>second auxillary signal</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="34">
+		<Value>Weld Data Monitor has detected a voltage</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="35">
+		<Value>Weld Data Monitor has detected a current</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="36">
+		<Value>Weld Data Monitor has detected an auxillary 1</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="37">
+		<Value>Weld Data Monitor has detected an auxillary 2</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="38">
+		<Value>infraction in</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="39">
+		<Value>in task</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="40">
+		<Value>Measured value</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="41">
+		<Value>Minimum limit</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="42">
+		<Value>Maximum limit</Value>
+		<Comment>none</Comment>		
+	</Text>
+</Resource>

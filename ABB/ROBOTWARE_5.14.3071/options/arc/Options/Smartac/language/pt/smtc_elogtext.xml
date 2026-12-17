@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="pt" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>Erro de configuração SmarTac </Title>
+    <Description>Não foi possível encontrar no EIO os nomes de sinais fornecidos em PROC.</Description>
+    <Actions>Verifique as configurações PROC e EIO.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>Erro de configuração SmarTac </Title>
+    <Description>Ocorreu um erro ao tentar estabelecer conexões com E/S.</Description>
+    <Actions>Verifique as configurações PROC e EIO.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>Erro de configuração SmarTac </Title>
+    <Description>SmarTac não conseguiu encontrar:<p /><arg format="%s" ordinal="1" /><p />na configuração PROC.</Description>
+    <Causes>Um arquivo de configuração PROC foi carregado com erros.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>Erro de configuração SmarTac </Title>
+    <Description>SmarTac tentou acessar um tipo ilegal:<p /><arg format="%s" ordinal="1" /><p />na configuração PROC.</Description>
+    <Causes>Um arquivo de configuração PROC foi carregado com erros.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>Erro de configuração SmarTac </Title>
+    <Description>SmarTac passou por erro desconhecido ao tentar acessar:<p /><arg format="%s" ordinal="1" /><p />na configuração PROC.</Description>
+    <Causes>Um arquivo de configuração PROC foi carregado com erros.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>Resultado do SmarTac </Title>
+    <Description>Resultado da pesquisa: <arg format="%s" ordinal="1" /><p /><p />Tipo de pesquisa: Pesquisa 1D<p />Nome da pesquisa: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>Substituição da pesquisa SmarTac</Title>
+    <Description>Limite opcional excedido na Search_1D!<p /><p />Nome da pesquisa: <arg format="%s" ordinal="1" /><p />Magnitude do desvio = <arg format="%s" ordinal="2" /><p />Limite predefinido = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>Substituição da pesquisa SmarTac</Title>
+    <Description>Resultado da pesquisa padrão selecionado depois de falha da pesquisa.<p />Substituição manual selecionada.<p /><p />Tipo de pesquisa: Pesquisa 1D<p />Nome da pesquisa: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>Resultado do SmarTac </Title>
+    <Description>Peça detectada.<p /><p />Tipo de pesquisa: Pesquisa de peça</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>Substituição da pesquisa SmarTac</Title>
+    <Description>Resultado de pesquisa padrão selecionado.<p />Nenhum peça foi encontrada durante a pesquisa.<p /><p />Substituição manual 'VERDADEIRO' selecionada.<p /><p />Tipo de pesquisa: Pesquisa de peça</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>Substituição da pesquisa SmarTac</Title>
+    <Description>Resultado de pesquisa padrão selecionado.<p />Nenhum peça foi encontrada durante a pesquisa.<p /><p />Substituição manual 'FALSO' selecionada.<p /><p />Tipo de pesquisa: Pesquisa de peça</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>Resultado do SmarTac </Title>
+    <Description>Resultado da localização: <arg format="%s" ordinal="1" /><p />Resultado da largura: <arg format="%s" ordinal="2" /><p /><p />Tipo de pesquisa: Chanfro<p />Nome da pesquisa: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>Substituição da pesquisa SmarTac</Title>
+    <Description>Resultado da pesquisa padrão selecionado depois de falha da pesquisa de chanfro.<p />Substituição manual selecionada.<p /><p />Tipo de pesquisa: Chanfro<p />Nome da pesquisa: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>Erro de texto SmarTac </Title>
+    <Description>SmarTac não conseguiu acessar o texto.<p />Índice informado: <arg format="%s" ordinal="1" /><p />Tabela de texto: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac não conseguirá exibir as mensagens corretamente.</Consequences>
+    <Actions>Informe a ABB.</Actions>
+  </Message>
+</Domain>

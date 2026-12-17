@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fi" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac-kokoonpanovirhe</Title>
+    <Description>PROC-tiedoissa olevia signaalien nimiä ei löydy EIO-kohteesta.</Description>
+    <Actions>Tarkista PROC- ja EIO-kokoonpanot.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac-kokoonpanovirhe</Title>
+    <Description>Virhe yritettäessä muodostaa I/O-yhteyksiä.</Description>
+    <Actions>Tarkista PROC- ja EIO-kokoonpanot.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac-kokoonpanovirhe</Title>
+    <Description>SmarTac ei löydä kohdetta:<p /><arg format="%s" ordinal="1" /><p />PROC-kokoonpanosta.</Description>
+    <Causes>PROC-kokoonpanotiedosto latautui, mutta siinä on virheitä.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac-kokoonpanovirhe</Title>
+    <Description>SmarTac yritti käyttää virheellistä tyyppiä:<p /><arg format="%s" ordinal="1" /><p />(PROC-kokoonpanossa).</Description>
+    <Causes>PROC-kokoonpanotiedosto latautui, mutta siinä on virheitä.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac-kokoonpanovirhe</Title>
+    <Description>Tuntematon SmarTac-virhe yritettäessä käyttää kohdetta:<p /><arg format="%s" ordinal="1" /><p />(PROC-kokoonpanossa).</Description>
+    <Causes>PROC-kokoonpanotiedosto latautui, mutta siinä on virheitä.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac-tulos</Title>
+    <Description>Hakutulos: <arg format="%s" ordinal="1" /><p /><p />Hakutyyppi: Hae yksiulotteisesti<p />Hakunimi: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac-haun ohitus</Title>
+    <Description>Valinnainen raja ylitetty (Search_1D).<p /><p />Hakunimi: <arg format="%s" ordinal="1" /><p />Siirtymän suuruus = <arg format="%s" ordinal="2" /><p />Esiasetettu rajoite = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac-haun ohitus</Title>
+    <Description>Oletushakutulos valittu epäonnistuneen haun jälkeen.<p />Manuaalinen ohitus valittu.<p /><p />Hakutyyppi: Hae yksiulotteisesti<p />Hakunimi: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac-tulos</Title>
+    <Description>Työ tunnistettu.<p /><p />Hakutyyppi: Työhaku</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac-haun ohitus</Title>
+    <Description>Oletushakutulos valittu.<p />Työhaku ei löydä työtä.<p /><p />Manuaalinen korvaus (TOSI) valittu.<p /><p />Hakutyyppi: Työhaku</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac-haun ohitus</Title>
+    <Description>Oletushakutulos valittu.<p />Työhaku ei löydä työtä.<p /><p />Manuaalinen korvaus (EPÄTOSI) valittu.<p /><p />Hakutyyppi: Työhaku</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac-tulos</Title>
+    <Description>Sijainnin tulos: <arg format="%s" ordinal="1" /><p />Leveyden tulos: <arg format="%s" ordinal="2" /><p /><p />Hakutyyppi: railo<p />Hakunimi: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac-haun ohitus</Title>
+    <Description>Oletushakutulos valittiin epäonnistuneen railohaun jälkeen.<p />Manuaalinen ohitus valittu.<p /><p />Hakutyyppi: railo<p />Hakunimi: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac-tekstivirhe</Title>
+    <Description>SmarTac ei pysty hakemaan tekstiä.<p />Annettu indeksi: <arg format="%s" ordinal="1" /><p />Tekstitaulukko: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac ei pysty näyttämään sanomia oikein.</Consequences>
+    <Actions>Ilmoita ABB:lle.</Actions>
+  </Message>
+</Domain>

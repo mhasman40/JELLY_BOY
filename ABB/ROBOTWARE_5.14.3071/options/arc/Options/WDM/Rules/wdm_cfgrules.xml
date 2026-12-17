@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="wdm10" cfgRulesVersion="1.3">
+  <Type cfgName="WDM_SETTINGS" resourceID="wdm20" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="wdm30" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal="default"/>
+    <Parameter cfgName="chart" resourceID="wdm40" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modWriteEnabled" maxVal=" " minVal=" " initVal="FALSE">
+      <ListValue userEdit="false">
+        <CfgValue resourceID="wdm580">1</CfgValue>
+        <CfgValue resourceID="wdm590">0</CfgValue>
+      </ListValue>
+    </Parameter>
+    <Parameter cfgName="start_delay" resourceID="wdm560" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="10" minVal="0" initVal="2"/>
+    <Parameter cfgName="restart_delay" resourceID="wdm570" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="30" minVal="0" initVal="5"/>
+    <Parameter cfgName="noweave_sample_dist" resourceID="wdm575" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="30" minVal="0.1" initVal="10"/>
+    <Parameter cfgName="weave_sample_period" resourceID="wdm577" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="5" minVal="1" initVal="1"/>
+    <Parameter cfgName="voltage_signal" resourceID="wdm50" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="true">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AO" operand="valNotEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="voltage_scaling_factor" resourceID="wdm55" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10000" minVal="0.0001" initVal="1"/>
+    <Parameter cfgName="current_signal" resourceID="wdm60" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="true">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AO" operand="valNotEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="current_scaling_factor" resourceID="wdm65" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10000" minVal="0.0001" initVal="1"/>
+    <Parameter cfgName="auxillary_1_signal" resourceID="wdm70" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="true">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AO" operand="valNotEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="aux_1_scaling_factor" resourceID="wdm75" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10000" minVal="0.0001" initVal="1"/>
+    <Parameter cfgName="auxillary_2_signal" resourceID="wdm80" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="true">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="AO" operand="valNotEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="aux_2_scaling_factor" resourceID="wdm85" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10000" minVal="0.0001" initVal="1"/>
+  </Type>
+  <Type cfgName="WDM_SIGNATURE" resourceID="wdm300" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="wdm310" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" "/>
+    <Parameter cfgName="uses_data" resourceID="wdm320" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    	<LookupParameterValue domainCfgName="PROC" typeCfgName="WDM_SIGNATURE_DATA" parameterCfgName="name" userEdit="false"/>
+    </Parameter>
+  </Type>
+  <Type cfgName="WDM_SIGNATURE_DATA" resourceID="wdm400" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="wdm410" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+    <Parameter cfgName="learn_cycles" resourceID="wdm420" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="20" minVal="3" initVal="3"/>
+    <Parameter cfgName="quality" resourceID="wdm440" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="85"/>
+    <Parameter cfgName="voltage_data" resourceID="wdm240" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    	<LookupParameterValue domainCfgName="PROC" typeCfgName="WDM_TOLERANCE" parameterCfgName="name" userEdit="false"/>
+    </Parameter>
+    <Parameter cfgName="current_data" resourceID="wdm250" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    	<LookupParameterValue domainCfgName="PROC" typeCfgName="WDM_TOLERANCE" parameterCfgName="name" userEdit="false"/>
+    </Parameter>
+    <Parameter cfgName="auxillary_1_data" resourceID="wdm260" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    	<LookupParameterValue domainCfgName="PROC" typeCfgName="WDM_TOLERANCE" parameterCfgName="name" userEdit="false"/>
+    </Parameter>
+    <Parameter cfgName="auxillary_2_data" resourceID="wdm270" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    	<LookupParameterValue domainCfgName="PROC" typeCfgName="WDM_TOLERANCE" parameterCfgName="name" userEdit="false"/>
+    </Parameter>
+  </Type>
+  <Type cfgName="WDM_TOLERANCE" resourceID="wdm500" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="wdm510" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+    <Parameter cfgName="minor_variation_filter" resourceID="wdm520" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="30" minVal="0" initVal="0"/>
+    <Parameter cfgName="minor_variation_allowance" resourceID="wdm530" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="5" minVal="0.1" initVal="1"/>
+    <Parameter cfgName="major_variation_allowance" resourceID="wdm540" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10" minVal="0.1" initVal="3"/>
+    <Parameter cfgName="flatness" resourceID="wdm550" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="50"/>
+  </Type>
+</Domain>
+
+
+
+
+
+

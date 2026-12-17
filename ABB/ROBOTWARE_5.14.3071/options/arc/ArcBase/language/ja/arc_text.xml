@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<Resource Name="arc_text" Language="en">
+  <Text Name="1">
+    <Value>Recovery Menu</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="2">
+    <Value>Please make a selection:</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="3">
+    <Value>- Abort the process and stop.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="4">
+    <Value>- Skip forward a short distance and resume.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="5">
+    <Value>- Skip to the next weld seam and resume.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="6">
+    <Value>- Skip to the next part and resume.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="7">
+    <Value>- Resume welding at the error location.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="8">
+    <Value>Abort</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="9">
+    <Value>Skip Forward</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="10">
+    <Value>Skip Seam</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="11">
+    <Value>Skip Part</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="12">
+    <Value>Resume</Value>
+    <Comment>PROC RecoveryMenu()</Comment>    
+  </Text>
+  <Text Name="13">
+    <Value>The following welding error has</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>    
+  </Text>
+  <Text Name="14">
+    <Value>occurred: </Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>    
+  </Text>
+  <Text Name="15">
+    <Value>Please make a selection...</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>    
+  </Text>
+  <Text Name="16">
+    <Value>Unknown Error</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>    
+  </Text>
+  <Text Name="17">
+    <Value>Move Out</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>    
+  </Text>
+  <Text Name="18">
+    <Value>Escape</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>    
+  </Text>
+  <Text Name="19">
+    <Value>RobotWare Arc Error</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>    
+  </Text>
+  <Text Name="20">
+    <Value>Forward-Skip Distance</Value>
+    <Comment>RecoveryMenu</Comment>   
+  </Text>
+  <Text Name="21">
+    <Value>You have chosen to skip forward a short</Value>
+    <Comment>RecoveryMenu</Comment>   
+  </Text>
+  <Text Name="22">
+    <Value>distance before restarting the weld.</Value>
+    <Comment>RecoveryMenu</Comment>   
+  </Text>
+  <Text Name="23">
+    <Value>Please select an appropriate skip </Value>
+    <Comment>RecoveryMenu</Comment>   
+  </Text>
+  <Text Name="24">
+    <Value>distance.</Value>
+    <Comment>RecoveryMenu</Comment>   
+  </Text>
+  <Text Name="25">
+    <Value>Weld Error Recovery</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="26">
+    <Value>Robot has been moved from the</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="27">
+    <Value>error location.  Robot will attempt</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="28">
+    <Value>to return to the error location.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="29">
+    <Value>break point.  Robot will attempt</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="30">
+    <Value>to return to the break point.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="31">
+    <Value>Gas supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="32">
+    <Value>Check gas system.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="33">
+    <Value>Water supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="34">
+    <Value>Check coolant system.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="35">
+    <Value>Arc supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="36">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="37">
+    <Value>Voltage supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="38">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="39">
+    <Value>Current supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="40">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="41">
+    <Value>Wirefeed supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="42">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="43">
+    <Value>Wirestick supervision signal set </Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="44">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="45">
+    <Value>Arc ignition failed.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="46">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="47">
+    <Value>Arc ignition failed at crater fill.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="48">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="49">
+    <Value>Torch supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="50">
+    <Value>Check welding torch.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="51">
+    <Value>Weld supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="52">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="53">
+    <Value>Weld off supervision signal not set.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="54">
+    <Value>Check welding equipment.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="55">
+    <Value>Process was stopped during welding by</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="56">
+    <Value>the digital input 'stop process'.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="57">
+    <Value>Tracking error.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="58">
+    <Value>Weld equipment error.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="59">
+    <Value>Service routine could not be</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="60">
+    <Value>found</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="61">
+    <Value>Check</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="62">
+    <Value>instruction</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="63">
+    <Value>Arc</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="64">
+    <Value>Torch</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="65">
+    <Value>Gas</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="66">
+    <Value>Water</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="67">
+    <Value>Voltage</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="68">
+    <Value>Current</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="69">
+    <Value>Unknown</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="70">
+    <Value> at the start of the weld.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+  <Text Name="71">
+    <Value> at the end of the weld.</Value>
+    <Comment>WER</Comment>    
+  </Text>
+	<Text Name="72">
+    <Value>User routine could not be</Value>
+    <Comment>WER</Comment>    
+  </Text>
+</Resource>

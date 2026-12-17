@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="arc_text" Language="en">
+  <Text Name="1">
+    <Value>Helyreállítás menü</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Válasszon:</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>- A folyamat megszakítása és leállás.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>- Elõrelépés egy kis távolságra és folytatás.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>- A következõ hegesztési varratra lépés és folytatás.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>- A következõ alkatrészre lépés és folytatás.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>- A következõ alkatrészre lépés és folytatás.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Megszakítás</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Kihagyás elõre</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Varrat kihagyása</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Alkatrész kihagyása</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Folytatás</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Az alábbi hegesztési hiba</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>történt: </Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Válasszon...</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Ismeretlen hiba</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Elhagyás</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>Kilépés</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>RobotWare Arc hiba</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Elõrelépési távolság</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>Azt választotta, hogy elõrelép egy rövid</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>távolságot a hegesztés újraindítása elõtt.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Válasszon egy megfelelõ kihagyási</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>távolságot.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Hegesztési hiba helyreállítása</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>A robot elmozdult a</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>hiba helyérõl.  A robot megpróbál</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>visszatérni a hiba helyére.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>megszakadás pontjáról.  A robot megpróbál</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>visszatérni a megszakadás pontjára.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Gázfelügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Ellenõrizze a gázrendszert.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Vízfelügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Ellenõrizze a vízrendszert.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Ívfelügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Ellenõrizze a hegesztõ berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Feszültség-felügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Ellenorizze a hegeszto berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Áramerosség-felügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Ellenorizze a hegeszto berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Huzaladagolás-felügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Ellenorizze a hegeszto berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>Huzalberagadás-felügyeleti jel be lett állítva </Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>Ellenorizze a hegeszto berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>Ív gyújtása sikertelen.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>Ellenorizze a hegeszto berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>Az ív gyújtása nem sikerült a kráter kitöltése közben.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>Ellenorizze a hegeszto berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Fáklyafelügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Ellenorizze a hegesztofáklyát.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Hegesztésfelügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Ellenorizze a hegeszto berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Hegesztés ki felügyeleti jel nincs beállítva.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Ellenorizze a hegeszto berendezést.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="55">
+    <Value>A processzt hegesztés közben leállította</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="56">
+    <Value>a 'processz leállítása' digitális bemenet.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Nyomkövetési hiba.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Hegesztoberendezés hiba.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="59">
+    <Value>A kiszolgáló rutin nem</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="60">
+    <Value>található</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="61">
+    <Value>Ellenorizze</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="62">
+    <Value>az utasítást</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Ív</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Pisztoly</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Gáz</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Víz</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Feszültség</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Áramerõsség</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Ismeretlen</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="70">
+    <Value> a hegesztés elindításakor.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="71">
+    <Value> a hegesztés befejezésekor.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="72">
+    <Value>A felhasználói rutin nem</Value>
+    <Comment>WER</Comment>
+  </Text>
+</Resource>

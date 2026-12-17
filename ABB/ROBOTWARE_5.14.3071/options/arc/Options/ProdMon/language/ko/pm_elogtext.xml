@@ -1,0 +1,213 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ko" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblBullsEye를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblBullsEye 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>구성 오류.<p />Production Monitor가 PROC 구성에서<p /><arg format="%s" ordinal="1" /><p />항목을 찾지 못했습니다.</Description>
+    <Actions>PROC 구성 파일에 오류가 없는지 확인하십시오.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>구성 오류.<p />Production Monitor가 PROC 구성에서<p /><arg format="%s" ordinal="1" /><p />잘못된 형식을 액세스하려 했습니다.</Description>
+    <Actions>PROC 구성 파일에 오류가 없는지 확인하십시오.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>구성 오류.<p />Production Monitor가 PROC 구성에서<p /><arg format="%s" ordinal="1" /><p />항목을 액세스하는 중에 알 수 없는 오류가 발생했습니다.</Description>
+    <Actions>PROC 구성 파일에 오류가 없는지 확인하십시오.</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>텍스트 리소스 오류.<p />Production Monitor에서 텍스트를 액세스할 수 없습니다.<p />인덱스: <arg format="%s" ordinal="1" /><p />파일: <arg format="%s" ordinal="2" /></Description>
+    <Actions>ABB에 보고합니다.</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Production Monitor DB </Title>
+    <Description>WebWare 데이터베이스에 tblCycRes 테이블 만드는 중...</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblCycRes를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblCycRes 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Production Monitor DB</Title>
+    <Description>WebWare 데이터베이스에 tblSeamRes 테이블 만드는 중...</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblSeamRes를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblSeamRes 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Production Monitor DB</Title>
+    <Description>WebWare 데이터베이스에 tblSeamEv 테이블 만드는 중...</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblSeamEv를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblSeamEv 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblCycleEv를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblCycleEv 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblGapEv를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblGapEv 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Production Monitor 불일치</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />에 대한 부품 정보가 <arg format="%s" ordinal="2" /> 태스트에서 변경되었습니다. <p /></Description>
+    <Consequences>이 부품에 저장된 참조 데이터를 더 이상 부품 프로그램에 연결할 수 없습니다.</Consequences>
+    <Actions>참조 파일을 삭제하고 새 데이터를 저장하십시오.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 부품의 참조 데이터 모듈이 이미 로드되었습니다.<p />모듈을 언로드하고 다시 로드합니다.<p />태스크 이름: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 부품의 참조 데이터 모듈이 이미 로드되었습니다. 모듈을 언로드하지 못했습니다. <p />태스크 이름: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>문제가 해결되지 않으면 Production Monitor가 올바르게 작동하지 못하는 비정상 상태입니다.</Consequences>
+    <Actions>이 태스크에서 참조 모듈을 삭제하고 메인 루틴에서 프로그램을 다시 실행하십시오.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 부품의 참조 데이터 모듈을 언로드할 수 없습니다.<p />태스크 이름: <arg format="%s" ordinal="2" /></Description>
+    <Actions>메인 루틴에서 프로그램을 다시 실행하십시오.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 부품의 참조 데이터를 저장된 데이터 파일에서 읽어오지 못했습니다.<p />태스크 이름: <arg format="%s" ordinal="2" /></Description>
+    <Causes>데이터 파일에 구문 오류가 있습니다.</Causes>
+    <Actions>새 데이터 파일을 저장할 수 있도록 참조 데이터를 삭제하십시오.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>감시 데이터가 저장되었습니다.</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />의 명목 데이터가 성공적으로 저장되었습니다. <p />태스크 이름: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Production Monitor 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 부품의 참조 데이터 파일을 저장하는 동안 오류가 발생했습니다. <p />태스크 이름: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Production Monitor에서 감시 작업을 수행할 수 없습니다.</Consequences>
+    <Actions>ABB에 보고합니다.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Production Monitor 타이머 재설정</Title>
+    <Description>오버플로를 방지하기 위해 사이클 타이머가 재설정되었습니다. <p />태스크 이름: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Production Monitor 타이머 재설정</Title>
+    <Description>오버플로를 방지하기 위해 아크 타이머가 재설정되었습니다.<p />태스크 이름: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblSmtc1D를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblSmtc1D 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblSmtcPart를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblSmtcPart 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblSmtcGroove를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblSmtcGroove 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblTchClean을 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblTchClean 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblNavigSrchSp를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblNavigSrchSp 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 테이블: tblNavigMeas1D를 생성하지 못했습니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>WebWare 서버를 확인하십시오.</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>DB 테이블 생성</Title>
+    <Description>WebWare 데이터베이스에 tblNavigMeas1D 테이블이 성공적으로 추가되었습니다.</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>DB 테이블 생성 실패</Title>
+    <Description>WebWare 데이터베이스 테이블은 자동 모드에서 생성해야 합니다.</Description>
+    <Consequences>Production Monitor에서 데이터베이스에 데이터를 기록할 수 없습니다.</Consequences>
+    <Actions>자동 모드로 전환하고 다시 시도하십시오.</Actions>
+  </Message>
+</Domain>

@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<Resource Name="fron_text" Language="en">
+  <Text Name="0">
+    <Value>Power Source is OK</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="1">
+    <Value>No Program</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Over-temperature in secondary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Over-temperature in secondary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Over-temperature in secondary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="5">
+    <Value>Over-temperature in primary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Over-temperature in primary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Over-temperature in primary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Over-temperature in primary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Over-temperature in primary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Over-temperature in primary circuit of the machine</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Temperature sensor fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Temperature sensor fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Temperature sensor fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Temperature sensor fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Temperature sensor fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Temperature sensor fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="17">
+    <Value>DSP error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="18">
+    <Value>DSP error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="19">
+    <Value>DSP error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="20">
+    <Value>DSP error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="21">
+    <Value>DSP error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="22">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="23">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="24">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="25">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="26">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="27">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="28">
+    <Value>Cooling unit temp sensor bad</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="29">
+    <Value>DSP error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="30">
+    <Value>Fault in wirefeeding system</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="31">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="32">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Over-temperature in the control circuit</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Temperature sensor fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="35">
+    <Value>DSP error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="36">
+    <Value>DSP error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="37">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Robot not ready</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Flow watchdog</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="40">
+    <Value>The licence key is faulty</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Phase failure</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Intermediate circuit-balance error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Intermediate circuit undervoltage</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Intermediate circuit overvoltage</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Ground (earth) fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Wire stick control</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Ignition time-out</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="56">
+    <Value>Out of welding wire</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Gas pressure error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Arc Break Fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Secondary overvoltage</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="60">
+    <Value>SITRE1A has activated the safety cut-out</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="61">
+    <Value>DSP detected several unwanted arcs in quick succession</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="62">
+    <Value>TP08 overtemperature</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Interface fault</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Faulty cooling unit temperature sensor</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Overtemperature in cooling system</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="66">
+    <Value>JobMaster overtemperature</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Jobmaster temperature sensor faulty</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Secondary safety cut-out</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Illegal mode change during welding</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="70">
+    <Value>Digital gas sensor error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="71">
+    <Value>Limit Error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="72">
+    <Value>Configuration change</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="73">
+    <Value>Host computer not found</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="74">
+    <Value>Internal dummy for the Touchsensing display on the RCU</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="75">
+    <Value>MMArc error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="77">
+    <Value>Motor overcurrent</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="78">
+    <Value>Emergency stop</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="79">
+    <Value>VRD error Limitation of open-circuit voltage</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="80">
+    <Value>Wirefeeder error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="100">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="101">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="102">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="103">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="104">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="105">
+    <Value>HOST error</Value>
+    <Comment> </Comment>
+  </Text>
+  <Text Name="106">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="107">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="108">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="109">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="110">
+    <Value>HOST error</Value>
+    <Comment></Comment>
+  </Text>
+  <Text Name="150">
+    <Value>No power at welder</Value>
+    <Comment></Comment>
+  </Text>
+</Resource>
+
+
+
+
+
+
+
+

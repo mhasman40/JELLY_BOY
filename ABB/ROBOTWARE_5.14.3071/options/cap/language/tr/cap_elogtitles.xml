@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">PRE Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="2">PRE_START Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="3">START Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="4">MAIN Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="5">END_MAIN Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="6">POST1 Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="7">END_POST1 Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="8">POST2 Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="9">END_POST2 Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="12">Hareket başlangıcı zaman aşımı</Title>
+    <Title domain="11" number="13">Uygulama işleme kesintiye uğradı</Title>
+    <Title domain="11" number="14">'Optik İzleme' veya 'Kaynak Kılavuzu' seçeneği eksik</Title>
+    <Title domain="11" number="15">Yol Telafi Seçeneği eksik</Title>
+    <Title domain="11" number="16">Güvensiz uçan uç</Title>
+    <Title domain="11" number="17">İşleme verileri tamponu dolu</Title>
+    <Title domain="11" number="18">Çok sayıda eş zamanlı hareketli kaynak</Title>
+    <Title domain="11" number="20">Denetim limiti</Title>
+    <Title domain="11" number="21">Bilinmeyen denetim listesi</Title>
+    <Title domain="11" number="25">Aktif CAP işlemi yok</Title>
+    <Title domain="11" number="26">İşleme başlangıcına izin verilmiyor</Title>
+    <Title domain="11" number="27">Robot hareketi bloke</Title>
+    <Title domain="11" number="30">Geçersiz ICap Olayı</Title>
+    <Title domain="11" number="32">CAP_STOP için TUZAK altprogramı yok</Title>
+    <Title domain="11" number="34">İşleme tamamlanmadan atlama</Title>
+    <Title domain="11" number="40">END_PRE Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="41">START_POST1 Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="42">START_POST2 Aşaması İşleme Denetimi</Title>
+    <Title domain="11" number="100">Onulmaz işleme hatası</Title>
+    <Title domain="11" number="101">Geçersiz örgü şekli</Title>
+    <Title domain="11" number="102">Geçersiz örgü uzunluğu</Title>
+    <Title domain="11" number="103">Geçersiz örgü çevrimi süresi</Title>
+    <Title domain="11" number="104">Geçersiz örgü genişliği</Title>
+    <Title domain="11" number="105">Geçersiz örgü yüksekliği</Title>
+    <Title domain="11" number="106">Örgü bekleme sol geçersiz</Title>
+    <Title domain="11" number="107">Örgü bekleme orta geçersiz</Title>
+    <Title domain="11" number="108">Örgü bekleme sağ geçersiz</Title>
+    <Title domain="11" number="109">Geçersiz örgü eğimi</Title>
+    <Title domain="11" number="110">Geçersiz örgü yönü açısı</Title>
+    <Title domain="11" number="111">Geçersiz örgü eğimi açısı</Title>
+    <Title domain="11" number="112">Geçersiz örgü dönüş açısı</Title>
+    <Title domain="11" number="113">Geçersiz yatay örgü telafisi</Title>
+    <Title domain="11" number="114">Geçersiz dikey örgü telafisi</Title>
+    <Title domain="11" number="115">Örgü senkronizasyonu sol geçersiz</Title>
+    <Title domain="11" number="116">Örgü senkronizasyonu sağ geçersiz</Title>
+    <Title domain="11" number="117">Örgü eğimine izin verilmiyor</Title>
+    <Title domain="11" number="118">Örgü eğimi çok büyük</Title>
+    <Title domain="11" number="119">Örgü bekleme çok büyük</Title>
+    <Title domain="11" number="120">Örgü eğimi değişimi çok büyük</Title>
+    <Title domain="11" number="121">Örgü genişliği ayarlama hatası</Title>
+    <Title domain="11" number="122">Örgü yüksekliği ayarlama hatası</Title>
+    <Title domain="11" number="130">Sinyal tanımlı değil</Title>
+    <Title domain="11" number="131">Sinyal tanımlı değil</Title>
+    <Title domain="11" number="132">Dahili hata görüldü</Title>
+    <Title domain="11" number="133">Yanlış yol seviyesi</Title>
+    <Title domain="11" number="134">Hassas yerine z0 değiştirme</Title>
+    <Title domain="11" number="160">İzleme hatası</Title>
+    <Title domain="11" number="161">İzleme başlatma hatası</Title>
+    <Title domain="11" number="162">İzleme maksimum yol düzeltme hatası</Title>
+    <Title domain="11" number="163">İzleme iletişimi hatası</Title>
+    <Title domain="11" number="164">İzleme düzeltme kaybı</Title>
+    <Title domain="11" number="165">Sensör Ölçümü Yok</Title>
+    <Title domain="11" number="166">Sensör hazır değil</Title>
+    <Title domain="11" number="167">Sensörden genel hata</Title>
+    <Title domain="11" number="168">Sensör meşgul</Title>
+    <Title domain="11" number="169">Sensöre bilinmeyen komut</Title>
+    <Title domain="11" number="170">Sensörde geçersiz değiken veya blok numarası</Title>
+    <Title domain="11" number="171">Sensörden harici alarm</Title>
+    <Title domain="11" number="172">Sensörden kamera alarmı</Title>
+    <Title domain="11" number="173">Sensörden sıcaklık alarmı</Title>
+    <Title domain="11" number="174">Sensör değeri aralık dışı</Title>
+    <Title domain="11" number="175">Kamera kontrolü başarısız</Title>
+    <Title domain="11" number="176">Sensör iletişimi zaman aşımı</Title>
+    <Title domain="11" number="177">İzleyici kalibrasyonu hatası</Title>
+    <Title domain="11" number="178">İzleyici doğrulama hatası</Title>
+    <Title domain="11" number="179">Sol etap eklem tanımı doğru değil</Title>
+    <Title domain="11" number="180">Sensör Kalibrasyon Verileri güncellendi</Title>
+</ExtractTitles>

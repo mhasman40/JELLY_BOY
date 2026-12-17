@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="stna10" cfgRulesVersion="1.3">
+  <Type cfgName="SMARTAC_SIGNALS" resourceID="stna80" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="stna90" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+    <Parameter cfgName="detect_input" resourceID="stna100" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="reference_set_output" resourceID="stna110" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="wire_select_output" resourceID="stna120" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="true">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="sensor_on_output" resourceID="stna130" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+  </Type>
+</Domain>
+
+
+
+  
+
+

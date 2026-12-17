@@ -1,0 +1,366 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.1 $																	-->
+<!--																						 -->
+<Domain elogDomain="PROC" domainNo="11" lang="ro" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP"><Title>Proces monitorizare - faza PRE</Title><Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza PRE a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description><Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions></Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP"><Title>Proces monitorizare - faza PRE_START</Title><Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza PRE_START a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description><Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions></Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP"><Title>Proces monitorizare - faza START</Title><Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza START a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description><Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions></Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP"><Title>Proces monitorizare - faza MAIN</Title><Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza MAIN a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description><Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions></Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP"><Title>Proces monitorizare - faza END_MAIN</Title><Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza END_MAIN a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description><Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions></Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP"><Title>Proces monitorizare - faza POST1</Title><Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza POST1 a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description><Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions></Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Proces monitorizare - faza END_POST1</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza END_POST1 a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Proces monitorizare - faza POST2</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza POST2 a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Proces monitorizare - faza END_POST2</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza END_POST2 a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Time-out pornire mişcare</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Timpul (<arg format="%s" ordinal="2" /> secund(a/ele)) dintre pornirea procesului şi mişcarea robotului este prea lung.<p /></Description>
+    <Actions> Verificaţi-vă echipamentul de proces.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Proces aplicaţie întrerupt</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Procesul de aplicaţie nu s-a terminat corect.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Fazele de post-mişcare finale nu au fost executate.</Consequences>
+    <Causes>1. Instrucţiunile logice RAPID dintr-o secvenţă de instrucţiuni de mişcare a aplicaţiei consumă prea mult timp de execuţie.<p />2. Ultima instrucţiune din secvenţa de instrucţiuni de mişcare a aplicaţiei nu indică sfârşitul secvenţei.<p />3. O eroare de proces s-a produs prea aproape de punctul de sfârşit al procesului: nu se efectuează repornirea procesului.<p /></Causes>
+    <Actions>Eliminaţi instrucţiunile logice care provoacă întârzierea <p />sau<p />verificaţi dacă ultima instrucţiune de mişcare a aplicaţiei indică faptul că este ultima.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Opţiune 'Optical Tracking' sau 'Weldguide' lipsă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Argumentul opţional '\Track' nu poate fi utilizat fără opţiunea 'Optical Tracking' sau 'Weldguide'.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Eliminaţi argumentul opţional '\Track'<p />sau<p />comandaţi o cheie RobotWare care, în funcţie de echipamentul dvs., conţine opţiunea 'Optical Tracking' sau 'Weldguide'.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Opţiune Path Offset lipsă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Comutatorul '\Corr' nu poate fi utilizat fără opţiunea Path Offset.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Eliminaţi comutatorul '\Corr'<p />sau<p />comandaţi o cheie RobotWare care conţine opţiunea 'Path Offset'.</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Sfârşit de survol nesigur</Title>
+    <Description>Executarea programului a trecut la următoarea instrucţiune RAPID înainte să se termine procesul de aplicaţie.</Description>
+    <Consequences>Dacă se produce o eroare de proces, procesul de aplicaţie va fi oprit la nivel de survol, dar mişcarea robotului nu va fi oprită.</Consequences>
+    <Causes>Dimensiunea zonei nu corespunde cu distanţa fly_end a instrucţiunii de terminare a survolului.</Causes>
+    <Actions>Măriţi distanţa fly_end sau micşoraţi dimensiunea zonei pentru instrucţiunea de terminare a survolului.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Memorie tampon date proces plină</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Memoria tampon a datelor de proces e plină Ultimul set de date de proces şi robtarget-ul au fost înlocuite de setul de date şi robtarget-ul instrucţiunii active.</Description>
+    <Consequences>Un set de date de proces şi un robtarget sunt omise. Acest lucru poate duce la scurtcircuitarea căii şi la date de proces inadecvate.</Consequences>
+    <Causes>Programul RAPID conţine prea multe instrucţiuni de proces continue scurte în secvenţă.</Causes>
+    <Actions>Măriţi lungimea instrucţiunilor de proces continue<p />sau<p />micşoraţi viteza procesului.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Prea multe suduri în secvenţă pe punctele de trecere</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Există prea multe mişcări de proces de aplicaţie scurte cu începuturi şi sfârşituri de proces pe punctele de trecere, programate cu o viteză mare de proces.</Description>
+    <Consequences>Din cauză că resursele controlerului robotului sunt insuficiente, controlerul a intrat într-o stare de eroare.</Consequences>
+    <Causes>1. Viteză proces prea mare.<p />2. Mişcări de proces prea scurte cu puncte de început şi sfârşit de proces pe punctele de trecere.</Causes>
+    <Actions>Puteţi:<p />1. Micşora viteza procesului.<p />2. Elimina punctele de început şi/sau de sfârşit pe puncte de trecere.<p />3. Mări lungimea mişcărilor de proces.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Limită monitorizare</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Numărul maxim de semnale de monitorizat (max. 32) a fost depăşit într-una dintre fazele de monitorizare.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Eliminaţi monitorizarea anumitor semnale pentru faza <arg format="%s" ordinal="3" /> ca să respectaţi limita de 32.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Listă monitorizare necunoscută</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Tipul de listă de monitorizare <arg format="%.3s" ordinal="3" /> este necunoscut.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Monitorizarea nu este configurată sau este eliminată.</Consequences>
+    <Actions>Modificaţi tipul listei de monitorizare.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Niciun  proces CAP activ</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Nu există niciun proces CAP activ pentru această instrucţiune.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>Verificaţi dacă utilizarea <arg format="%s" ordinal="3" /> este conformă cu documentaţia.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Pornire proces nepermisă</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Imposibil de pornit procesul cu instrucţiunea curentă.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Încercaţi să porniţi procesul în baza unei instrucţiuni CAP, unde valoarea pentru capdata.first_instr nu este setată pe TRUE.</Causes>
+    <Actions>Setaţi valoarea pentru capdata.first_instr pe TRUE<p />  sau<p />Mutaţi PP-ul pe o instrucţiune CAP cu capdata.first_instr = TRUE<p />  sau<p />Mutaţi PP-ul pe o instrucţiune care nu este o instrucţiune CAP.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Mişcarea robotului este blocată</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Este imposibil de pornit mişcarea robotului.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Instrucţiunea RAPID 'StopMove' a fost executată înainte de această instrucţiune de mişcare.</Causes>
+    <Actions>Trebuie să executaţi instrucţiunea RAPID 'StartMove' sau 'StartMoveRetry' pentru a debloca mişcarea robotului.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Eveniment ICap nevalid</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> nu este valid ca eveniment pentru instrucţiunea ICap.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Folosiţi unul dintre evenimentele ICap valide descrise în manualul de referinţă pentru CAP.</Actions>
+  </Message>
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Nicio rutină TRAP pentru CAP_STOP</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />CAP cere definirea unei rutine TRAP RAPID pentru evenimentul CAP_STOP.<p />Aceasta este necesară pentru oprirea echipamentului extern odată cu oprirea executării programului RAPID.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Adăugaţi o rutină TRAP pentru CAP_STOP în codul dvs. RAPID.</Actions>
+  </Message>
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Omitere fără proces terminat</Title>
+    <Description>Robotul a ajuns la sfârşitul distanţei pe care i s-a cerut s-o parcurgă fără un proces de aplicaţie activ.</Description>
+    <Actions>Recuperare:<p />Puteţi gestiona eroarea <arg format="%s" ordinal="1" /> într-o rutină de tratare a erorilor.</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Proces monitorizare - faza END_PRE</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza END_PRE a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Proces monitorizare - faza START_POST1</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza START_POST1 a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Proces monitorizare - faza START_POST2</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Monitorizare eşuată pentru faza START_POST2 a procesului.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi semnal(ul/ele) care a(u) eşuat:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recuperare:<p />Puteţi gestiona eroarea <arg format="%.16s" ordinal="5" /> într-o rutină de tratare a erorilor.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Eroare proces fatală</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />A fost raportată o eroare de proces fatală. Verificaţi mesajele de eroare precedente pentru informaţii suplimentare privind cauza erorii.</Description>
+    <Actions>Este foarte recomandabilă repornirea sistemului sau deplasarea indicatorului de program.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Formă oscilaţie nevalidă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Forma oscilaţiei nu este validă:<p />[Nicio formă = 0, Formă zig-zag = 1, Formă V = 2, Formă triangulară = 3]<p /></Description>
+    <Actions>Corectaţi componenta 'shape'.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Lungime oscilaţie nevalidă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Lungimea oscilaţiei nu este validă:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corectaţi componenta 'length'.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Perioadă oscilaţie nevalidă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Perioada oscilaţiei nu este validă:<p />(0 - 100) [s]<p /></Description>
+    <Actions>Corectaţi componenta 'cycle_time'.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Lăţime oscilaţie nevalidă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Lăţimea oscilaţiei nu este validă:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corectaţi componenta 'width'.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Înălțime oscilaţie nevalidă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Înălţimea oscilaţiei nu este validă:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corectaţi componenta 'height'.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Palier stânga oscilaţie nevalid</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Palierul stânga al oscilaţiei nu este valid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corectaţi componenta 'dwell_left'.</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Palier central oscilaţie nevalid</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Palierul central al oscilaţiei nu este valid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corectaţi componenta 'dwell_center'.</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Palier dreapta oscilaţie nevalid</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Palierul dreapta al oscilaţiei nu este valid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corectaţi componenta 'dwell_right'.</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Decalaj lateral oscilație nevalid</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Decalajul lateral al oscilaţiei nu este valid:<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Corectaţi componenta 'bias'.</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Unghi direcţie oscilaţie nevalid</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Unghiul de direcţie a oscilaţiei nu este valid:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corectaţi componenta 'dir'.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Unghi înclinare oscilaţie nevalid</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Unghiul de înclinare a oscilaţiei nu este valid:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corectaţi componenta 'tilt'.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Unghi rotaţie oscilaţie nevalid</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Unghiul de rotaţie a oscilaţiei nu este valid:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corectaţi componenta 'rot'.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Decalaj orizontal oscilaţie nevalid</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Decalajul orizontal al oscilaţiei nu este valid:</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Decalaj vertical oscilaţie nevalid</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Decalajul vertical al oscilaţiei nu este valid:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Sincronizare stânga oscilaţie nevalidă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Sincronizarea stânga a oscilaţiei nu este validă:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Corectaţi componenta ptrn_sync_left în capweavedata.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Sincronizare dreapta oscilaţie nevalidă</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Sincronizarea dreapta a oscilaţiei nu este validă:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Corectaţi componenta ptrn_sync_right în capweavedata.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Decalaj lateral oscilaţie nepermis</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Nu este permisă utilizarea decalajului lateral decât pentru forme în zig-zag (=1).<p /></Description>
+    <Actions>Corectaţi componentele 'bias' şi/sau 'shape' în capweavedata.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Decalaj lateral oscilaţie prea mare</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Nu este permisă utilizarea unui decalaj lateral mai mare de jumătate din lăţime.<p /></Description>
+    <Actions>Corectaţi componentele 'bias' şi/sau 'width' în capweavedata.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Palier oscilaţie prea mare</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Nu este permisă utilizarea unui palier mai mare ca lungimea.<p />Panta rampei (amplitudine/lungime) este limitată.<p /></Description>
+    <Actions>Corectaţi componentele 'dwell_right/center/left' şi/sau 'length' în capweavedata.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Modificare decalaj lateral oscilaţie prea mare</Title>
+    <Description>Sarcină: <arg format="%f" ordinal="1" /><p />Modificarea decalajului lateral este mai mare decât cea admisă.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Modificaţi incrementul de reglare a decalajului lateral al oscilaţiei şi/sau verificaţi dacă modificarea decalajului nu depăşeşte valoarea maximă.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Eroare reglare lăţime oscilaţie</Title>
+    <Description>Sarcină: <arg format="%f" ordinal="1" /><p />Modificarea lăţimii oscilaţiei este mai mare decât cea admisă.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Modificaţi incrementul de reglare a lăţimii oscilaţiei şi/sau verificaţi dacă modificarea lăţimii nu depăşeşte valoarea maximă.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Eroare reglare înălţime oscilaţie</Title>
+    <Description>Sarcină: <arg format="%f" ordinal="1" /><p />Modificarea înălţimii oscilaţiei este mai mare decât cea admisă.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Modificaţi incrementul de reglare a înălţimii oscilaţiei şi/sau verificaţi dacă modificarea înălţimii nu depăşeşte valoarea maximă.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Semnal nedefinit</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Semnalul <arg format="%16s" ordinal="3" /> nu este definit.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Definiţi semnalul <arg format="%16s" ordinal="3" /> în eio.cfg</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Niciun semnal specificat</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Niciun semnal specificat!<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Specificaţi un semnal de intrare digitală</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>S-a produs o eroare internă</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Verificaţi jurnalul 'Internal'.</Actions>
+  </Message>
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Nivel traiectorie incorect</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Această instrucţiune nu este permisă la acest nivel de cale (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Utilizaţi RestoPath pentru a schimba pe nivelul de traiectorie 0.</Actions>
+  </Message>
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Schimbare din fin pe z0</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Un punct 'fine' nu este permis în mijlocul unei secvenţe de proces.<p />Datele de zonă au fost schimbate din 'fine' pe 'z0'.</Description>
+    <Actions>Corectaţi datele de zonă ale instrucţiunii dvs. RAPID.</Actions>
+  </Message>
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Eroare urmărire</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Eroare urmărire.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi definiţia articulaţiei.<p />Recuperare: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Eroare pornire urmărire</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Eroare pornire urmărire.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi definiţia articulaţiei în captrackdata.<p />Recuperare: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Eroare corecţie maximă urmărire traiectorie</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Eroare corecţie maximă urmărire traiectorie.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verificaţi definiţia articulaţiei şi max_corr în captrackdata.<p />Recuperare: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Eroare comunicare urmărire</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Lipsă comunicare între senzor şi controler.</Description>
+    <Actions>Verificaţi hardware-ul</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Corecţie urmărire pierdută</Title>
+    <Description>Sarcină: <arg format="%.16s" ordinal="1" /><p />Urmărire pierdută din cauza unei pene de alimentare. <p /><p /><arg format="%.40s" ordinal="2" /><p /><p /></Description>
+    <Actions>Deplasaţi PP-ul la rutina principală sau parcurgeţi restul secvenţei CAP.</Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Lipsă măsurătoare senzor</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Nicio măsurătoare senzor disponibilă.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Senzor încă nepregătit</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Senzorul nu este pregătit.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Eroare generală de la senzor</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Eroare generală senzor.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Senzor ocupat</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Senzorul este ocupat.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Comandă necunoscută către senzor</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />O comandă necunoscută a fost trimisă către senzor.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Variabilă sau număr de bloc ilegal în senzor</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Numărul variabilei sau numărul blocului este necunoscut pentru senzor.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Alarmă externă de la senzor</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />S-a declanşat o alarmă externă de la senzor.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Alarmă cameră senzor</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Camera senzorului a trimis o alarmă.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Alarmă temperatură senzor</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Temperatura senzorului este în afara intervalului admis.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Valoare către senzor în afara intervalului</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Valoarea trimisă către senzor este în afara intervalului.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Verificare cameră eşuată</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Nu a fost posibilă efectuarea verificării camerei senzorului.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Time-out comunicare senzor</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />S-a produs un time-out în comunicarea cu senzorul.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Eroare calibrare instrument urmărire</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Senzor: <arg format="%s" ordinal="4" /><p />Nu a fost posibilă efectuarea calibrării instrumentului de urmărire.<p /></Description>
+    <Consequences>Senzorul <arg format="%s" ordinal="4" /> nu este calibrat şi prin urmare nu trebuie utilizat pentru urmărire.</Consequences>
+    <Causes>Preciziile medii de calibrare obţinute în direcţiile x-, y-, z- ale senzorului sunt: <arg format="%s" ordinal="2" />. Cele dorite sunt: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Verificaţi dacă placa de calibrare nu a fost îndepărtată. Verificaţi setările senzorului. Porniţi LTC pentru a executa configurarea manuală a calibrării, după care faceţi o nouă calibrare.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Eroare verificare instrument urmărire</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Senzor: <arg format="%s" ordinal="4" /><p />Nu a fost posibilă efectuarea verificării calibrării instrumentului de urmărire.<p /></Description>
+    <Consequences>Senzorul <arg format="%s" ordinal="4" /> nu are precizia de calibrare necesară şi prin urmare nu se va dovedi fiabil ca instrument de urmărire.</Consequences>
+    <Causes>Preciziile medii de verificare obţinute în direcţiile x-, y-, z- ale senzorului sunt: <arg format="%s" ordinal="2" />. Cele dorite sunt: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Porniţi LTC pentru a executa o verificare manuală, cu un număr de măsurători diferit. Dacă problema persistă, executaţi o nouă calibrare manuală pornind de la LTC.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Definiţie incorectă articulaţie suprapusă stânga</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p />Senzor: <arg format="%s" ordinal="4" /><p />Definiţia articulaţiei stânga (numărul <arg format="%s" ordinal="3" />) nu este corectă.<p /></Description>
+    <Consequences>Nu va fi posibilă efectuarea calibrării senzorului.</Consequences>
+    <Causes>Măsura obţinută în direcţia y- a senzorului pe articulaţia suprapusă stânga este: <arg format="%s" ordinal="2" /> mm. Valoarea trebuie să fie pozitivă.</Causes>
+    <Actions>Verificaţi definiţia articulaţiei stânga suprapuse (<arg format="%s" ordinal="3" />) în interfaţa PC (<arg format="%s" ordinal="4" />) a senzorului. Eventual comutaţi între definiţiile articulaţiei suprapuse dreapta şi stânga.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Date calibrare senzor actualizate</Title>
+    <Description>Datele de calibrare a senzorului pentru <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> şi <arg format="%s" ordinal="4" />) sunt actualizate.<p />Sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Dacă utilizaţi CAP fără arc RW, trebuie să executaţi din nou instrucţiunea RAPID<p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />pentru a determina CAP să utilizeze datele de calibrare a senzorului actualizate.</Actions>
+  </Message>
+</Domain>

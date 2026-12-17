@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="1750" max="1799">
+	<Message number="1751" eDefine="">
+		<Title>Ошибка конфигурации навигатора</Title>
+		<Description>Ошибка конфигурации навигатора. Ввод-вывод <arg format="%s" ordinal="1" /> не найден.</Description>
+	</Message>
+	<Message number="1752" eDefine="">
+		<Title>Ошибка конфигурации навигатора</Title>
+		<Description>Ошибка конфигурации навигатора. Навигатор не смог найти <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1753" eDefine="">
+		<Title>Ошибка конфигурации навигатора</Title>
+		<Description>Ошибка конфигурации навигатора. Навигатор пытался получить доступ к недопустимому значению <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1754" eDefine="">
+		<Title>Ошибка конфигурации навигатора</Title>
+		<Description>Ошибка конфигурации навигатора. Навигатор возвратил неизвестную ошибку при попытке доступа к <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1755" eDefine="">
+		<Title>Ошибка навигатора</Title>
+		<Description>Не удается локализовать сферу с именем <arg format="%s" ordinal="1" />.</Description>
+		<Causes>Номинальная точка не имеет достаточной точности.<p />Радиус поиска слишком мал.</Causes>
+	</Message>
+	<Message number="1756" eDefine="">
+		<Title>Предупреждение конфигурации навигатора</Title>
+		<Description>Не настроен ввод-вывод навигатора.</Description>
+	</Message>
+</Domain>

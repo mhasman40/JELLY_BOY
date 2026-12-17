@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="fr">
+  <Text Name="10">
+    <Value>Non disponible</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Détection de pièce simulée.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Aucune détection de pièce simulée.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Pièce détectée</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Aucune pièce détectée</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> Échec de l'activation de SmarTac.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>RETRY : Tente d'activer et de</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> chercher de nouveau.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>RETURN : Continue le programme avec</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> le résultat de recherche par défaut.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ABORT : Envoie l'erreur à la routine d'appel.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Sélectionnez l'action :</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Détecté avec coupelle et fil.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Pièce introuvable.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>RETRY : Tente de chercher de nouveau avec</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> le point final déplacé à 50 %.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Pièce détectée au démarrage de la recherche.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> le point de départ déplacé à 50 %.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Rainure introuvable.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Échec de la recherche de rainure.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>RETRY : Tente de chercher de nouveau.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Le résultat de recherche est en dehors des spécifications.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Décalage =</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Amplitude du décalage =</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Limite prédéfinie =</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK : Continue l'exécution du programme.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>DETECT : Continue le programme avec</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> la détection TRUE.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>REJECT : Continue le programme avec</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> la détection FALSE.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>RETRY</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>DETECT</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>REJECT</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>ABORT</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>RETURN</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>aucun</Comment>
+  </Text>
+</Resource>

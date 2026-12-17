@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="it">
+  <Text Name="10">
+    <Value>Non disponibile</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Rilevazione parte simulata.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Rilevazione parte mancante simulata.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Parte rilevata</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Nessuna parte rilevata</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> Attivazione SmarTac non riuscita.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>RETRY: tenta di attivare ed eseguire la ricerca</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> di nuovo.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>RETURN: continua il programma con</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> il risultato di ricerca predefinito.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ABORT: invia l'errore alla routine chiamante</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Seleziona azione:</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Rilevata con cono gas e filo.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Parte non trovata.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>RETRY: tenta di ripetere la ricerca con</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> il punto finale spostato del 50%</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Parta rilevata all'inizio della ricerca.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> il punto iniziale spostato del 50%</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Scanalatura non trovata.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Ricerca scanalatura non riuscita.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>RETRY: tenta di ripetere la ricerca.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Il risultato della ricerca è esterno alla specifica.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Offset =</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>La grandezza dell'offset =</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Il limite prestabilito =</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK: continua l'esecuzione del programma.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>DETECT: continua il programma con</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> la rilevazione TRUE.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>REJECT: continua il programma con</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> la rilevazione FALSE.</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>RETRY</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>DETECT</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>REJECT</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>ABORT</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>RETURN</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>nessuno</Comment>
+  </Text>
+</Resource>

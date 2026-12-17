@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="arcStndIO_1" cfgRulesVersion="1.3">
+<!--========================-->
+<!--=== ARC_EQUIP_STND_IO  ===-->
+<!--========================-->
+<Type cfgName="ARC_EQUIP_STND_IO"  resourceID="arcStndIO_4"  addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="arcStndIO_2" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="StopProc" resourceID="arcStndIO_5" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="ProcStopped" resourceID="arcStndIO_6" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="ManFeedInput" resourceID="arcStndIO_7" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WeldInhib" resourceID="arcStndIO_8" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WeaveInhib" resourceID="arcStndIO_9" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="TrackInhib" resourceID="arcStndIO_10" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="GunOk" resourceID="arcStndIO_11" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="SupervGun" resourceID="arcStndIO_12" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="AWError" resourceID="arcStndIO_13" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="arcStndIO_3">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+</Type>
+</Domain>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="navig1" cfgRulesVersion="1.3">
+	<Type cfgName="NAVIGATOR_PROP" resourceID="navig2" addRemoveInstances="false" instanceVisibility="showAll">
+        <Parameter cfgName="name" resourceID="navig3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+        <Parameter cfgName="probe_radius" resourceID="navig4" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="3.75"/>
+        <Parameter cfgName="course_speed" resourceID="navig5" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="50" minVal="0.1" initVal="15"/>
+        <Parameter cfgName="fine_speed" resourceID="navig6" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10" minVal="0.1" initVal="3"/>
+        <Parameter cfgName="max_course_error" resourceID="navig10" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="50" minVal="0.1" initVal="1"/>
+        <Parameter cfgName="max_fine_error" resourceID="navig11" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="50" minVal="0.1" initVal="0.2"/>
+    	<Parameter cfgName="detect_input" resourceID="navig7" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+            <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+                <ParamValueFilterGroup condition="valAnd">
+                    <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+                    <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+                </ParamValueFilterGroup>
+            </LookupParameterValue>
+        </Parameter>
+        <Parameter cfgName="act_sensor_proc" resourceID="navig8" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="ActSmarTac"/>
+        <Parameter cfgName="deact_sensor_proc" resourceID="navig9" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="DeActSmarTac"/>        
+	</Type>
+</Domain>
+
+	
+
+

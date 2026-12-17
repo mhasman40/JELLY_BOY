@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ro" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Parametru de reglare nevalid</Title>
+    <Description>Sarcină:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nu este valid ca parametru de reglare. <p /><p />MigRobeTune permite doar parametrii 20 la 29 şi 31 la 41.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Număr secvenţă nevalid</Title>
+    <Description>Sarcină:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nu este un număr de secvenţă valid. <p /><p />MigRobTune permite doar secvenţele 1 la 99.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>Fişier SID neacceptat</Title>
+    <Description>Sarcină:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p />Versiunea de fişier SID nu este acceptată.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>Unitatea I/O implicită nu este specificată</Title>
+    <Description>Sarcină: <arg format="%s" ordinal="1" /><p /><p />Unitatea I/O implicită nu este specificată.<p />InstancePath: /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Atribut: use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Date configurare negăsite</Title>
+    <Description>Sarcină:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Atribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>Secvenţa nu există</Title>
+    <Description>Secvenţa <arg format="%s" ordinal="2" /> nu există în sursa de alimentare <arg format="%s" ordinal="3" />, în <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Rezultatele sudurii nu vor fi conform aşteptărilor.</Consequences>
+    <Actions>Asiguraţi-vă că secvenţa a fost creată înainte de a o folosi într-o instrucţiune de sudură.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Eroare memorie program (EPROM)</Title>
+    <Description>Memoria programului este deteriorată în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Reporniţi maşina. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>Eroare RAM microprocesor</Title>
+    <Description>Microprocesorul nu poate tipări/citi în memoria internă din unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Reporniţi maşina. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Eroare RAM extern</Title>
+    <Description>Microprocesorul nu poate tipări/citi în memoria externă din unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Reporniţi maşina. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>Tensiune alimentare 5V scăzută</Title>
+    <Description>Tensiunea de alimentare este prea mică în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Procesul de sudură curent s-a oprit şi pornirea este împiedicată.</Consequences>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>Tensiune CC intermediară în afara limitelor</Title>
+    <Description>Tensiunea este prea mare sau prea mică în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Blocul de alimentare este oprit şi nu poate fi pornit.</Consequences>
+    <Causes>O tensiune prea mare poate fi din cauza unor curenţi tranzitorii severi la sursa de alimentare sau a unei alimentări deficitare (inductanţă înaltă a alimentării sau o fază lipsă).</Causes>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Temperatură înaltă</Title>
+    <Description>Disjunctorul termic s-a declanşat în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Procesul de sudură curent s-a oprit şi nu poate fi repornit înainte de resetarea protecţiei.</Consequences>
+    <Actions>Verificaţi să nu fie blocate sau ancrasate cu mizerie orificiile de admisie sau de evacuare a aerului de răcire. Verificaţi ciclul de serviciu utilizat, pentru a vă asigura că echipamentul nu este supraîncărcat.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Curent primar înalt</Title>
+    <Description>Blocul de alimentare <arg format="%s" ordinal="1" /> preia prea mult curent din sursa de alimentare CC.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Blocul de alimentare este oprit şi nu poate fi pornit.</Consequences>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Tensiune scăzută baterie sau sursă</Title>
+    <Description>Unitate: <arg format="%s" ordinal="1" /><p />Vedeţi descrierea corespunzătoare a unităţii interne: <arg format="%s" ordinal="3" /><p /><p />WDU: Tensiune scăzută baterie +3 V<p />Tensiune baterie prea scăzută în unitatea <arg format="%s" ordinal="1" />. Dacă nu se înlocuieşte bateria, toate datele stocate se vor pierde.<p /><p />PS: alimentare +15 V<p />Tensiunea de alimentare este prea mare sau prea mică în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /> </Description>
+    <Actions>Apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>alimentare -15 V</Title>
+    <Description>Tensiunea de alimentare este prea mare sau prea mică în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>alimentare +24 V</Title>
+    <Description>Tensiunea de alimentare este prea mare sau prea mică în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Eroare curent servo / viteză transmisie servo</Title>
+    <Description>Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Eroare comunicare (avertizare)</Title>
+    <Description>Sarcina asupra magistralei CAN a sistemului este temporar prea mare în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Blocul de alimentare/unitatea capului de sudură a pierdut contactul cu unitatea de date de sudură.</Consequences>
+    <Actions>Verificaţi dacă întregul echipament este conectat corect. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1869" eDefine="">
+    <Title>Eroare comunicare</Title>
+    <Description>Magistrala CAN a sistemului a încetat temporar să funcţioneze, din cauza unei sarcini prea mari.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Procesul de sudură curent se opreşte.</Consequences>
+    <Actions>Verificaţi dacă întregul echipament este conectat corect. Opriţi alimentarea de la reţea pentru a reseta unitatea. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Mesaje pierdute</Title>
+    <Description>Microprocesorul nu poate să proceseze suficient de rapid mesajele intrate şi s-au pierdut informaţii în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1872" eDefine="">
+    <Title>Contact pierdut cu MEK</Title>
+    <Description>Unitate: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Contact pierdut</Title>
+    <Description>Unitatea de date de sudură (WDU) a pierdut contactul cu blocul de alimentare (PS) din unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Procesul de sudură curent se opreşte.</Consequences>
+    <Actions>Verificaţi cablurile. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Eroare memorie în memoria RAM furnizată de baterie</Title>
+    <Description>Bateria a pierdut tensiune în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea. Unitatea de date de sudură este resetată.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>Valori setate nepermise stocate în RAM</Title>
+    <Description>La pornire s-au depistat valori nepermise în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Ştergeţi toate datele din unitatea datelor de sudură.<p />Opriţi alimentarea de la reţea pentru a reseta unitatea. Unitatea de sudură este resetată.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>Valori setate incompatibile stocate în RAM</Title>
+    <Description>S-au specificat combinaţii de date de sudură nepermise în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Depăşire tampon de transmisie</Title>
+    <Description>Unitatea datelor de sudură nu reuşeşte să transmită informaţii către celelalte unităţi suficient de rapid în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Depăşire tampon de recepţie</Title>
+    <Description>Unitatea datelor de sudură nu reuşeşte să proceseze informaţiile de la celelalte unităţi suficient de rapid.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea.</Actions>
+  </Message>
+  <Message number="1880" eDefine="">
+    <Title>Format date sudură incompatibil</Title>
+    <Description>Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Eroare program</Title>
+    <Description>Ceva a împiedicat procesorul să-şi îndeplinească sarcinile obişnuite în program în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Programul reporneşte automat. Procesul de sudură curent se va opri.</Consequences>
+    <Actions>Revedeţi manevrarea programelor de sudură în timpul sudurii. Dacă eroarea se repetă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1883" eDefine="">
+    <Title>Date program pierdute</Title>
+    <Description>Execuţia programului nu funcţionează în unitatea <arg format="%s" ordinal="1" />.<p /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Opriţi alimentarea de la reţea pentru a reseta unitatea. Dacă eroarea persistă, apelaţi la un tehnician de service.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>Lipsă flux apă</Title>
+    <Description>Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine=""><Title>Pierdut contactul cu cardul TIG</Title><Description>Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p /></Description></Message>
+</Domain>

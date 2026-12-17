@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="prodmon_text" Language="nl">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Deze module is door het programma gemaakt.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Aanmaakdatum:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Aanmaaktijd</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Sommige lassingen zijn op dit deel onvoltooid of zijn</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>gemarkeerd als hebbende een slechte kwaliteit. Markeer het deel voor controle.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Onderdeel</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Verwachte naadtelling</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Gelaste lengte</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Lijst met verkeerde naden</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Productiemonitor</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>lassingen</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>uit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>totaal</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

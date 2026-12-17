@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="wdm_text" Language="nl">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>WDM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Monitor lasgegevens</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Spanning</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>V </Value>
+    <Comment>voltage unit</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>spanning</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Stroom</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>A </Value>
+    <Comment>current unit</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>huidig</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Hulpmiddel</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>hulpmiddel</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Aux_1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Aux_2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>klein</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Klein</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>groot</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Groot</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Handtekening</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>handtekening</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>stabiliteit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Stabiliteit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>kwaliteit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Kwaliteit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Vlakte</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>vlakte</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Leren</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>geleerde cycli</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Geleerde cycli</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>tolerantie</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Tolerantie</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>WDM-configuratie gestart</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>WDM-configuratie voltooid</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>eerste hulpsignaal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>tweede hulpsignaal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Weld Data Monitor heeft een spanning ontdekt</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Weld Data Monitor heeft stroom ontdekt</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Weld Data Monitor heeft hulpmiddel 1 ontdekt </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Weld Data Monitor heeft hulpmiddel 2 ontdekt </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>overtreding in</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>in taak</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Gemeten waarde</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Minimum limiet</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Maximum limiet</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

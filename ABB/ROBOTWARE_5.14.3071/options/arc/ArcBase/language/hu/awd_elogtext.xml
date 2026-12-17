@@ -1,0 +1,425 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages  -->
+<!-- $Revision: 1.7 $                            -->
+<!--                                             -->
+<!--  Arc:         (400-599)                     -->
+<!--  BullsEye:    (1500-1549)                   -->
+<!--  Smartac:     (1550-1599)                   -->
+<!--  ProdMon:     (1600-1699)                   -->
+<!--  TorchClean:  (1700-1749)                   -->
+<!--  Navigator:   (1750-1799)                   -->
+<!--  Arcitec:     (1800-1849)                   -->
+<!--  MigRob:      (1850-1899)                   -->
+<!--  AristoMig:   (2400-2449)                   -->
+<!--  WeldGuide:   (2450-2499)                   -->
+<!--  WDM:         (2500-2599)                   -->
+<!--                                             -->
+<!--  Booking list:                              -->
+<!--  Y:\Projects\syspool\sys\classlib\errtxt    -->
+<!--  proc_edef.h                                -->
+<!--                                             -->
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="401" max="508">
+  <Message number="401" eDefine="SYS_ERR_AWD_GAS_SUPERVISION">
+    <Title>Gázfelügyelet</Title>
+    <Description>Feladat:<arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A gázfelügyeleti jel nincs beállítva a hegesztés indításakor.<p /></Description>
+    <Actions>Ellenőrizze a gázberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_AWD_WATER_SUPERVISION">
+    <Title>Vízfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A vízfelügyeleti jel nincs beállítva a hegesztés indításakor.<p /></Description>
+    <Actions>Ellenőrizze a vízhűtő berendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Ívfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az ívfelügyeleti jel nincs beállítva a hegesztés indításakor.<p /></Description>
+    <Actions>Ellenőrizze az áramforrást.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_AWD_VOLTAGE_SUPERVISION">
+    <Title>Feszültség-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A feszültség-felügyeleti jel nincs beállítva a hegesztés indításakor.<p /></Description>
+    <Actions>Ellenőrizze az áramforrást.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.<p /><p /></Actions>
+  </Message>
+  <Message number="405" eDefine="SYS_ERR_AWD_CURRENT_SUPERVISION">
+    <Title>Áramerősség-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az áramerősség-felügyeleti jel nincs beállítva a hegesztés indításakor.<p /></Description>
+    <Actions>Ellenőrizze az áramforrást.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.<p /><p /></Actions>
+  </Message>
+  <Message number="406" eDefine="SYS_ERR_AWD_WIREFEED_SUPERVISION">
+    <Title>Huzaladagoló-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A huzaladagoló-felügyeleti jel nincs beállítva a hegesztés indításakor.<p /></Description>
+    <Actions>Ellenőrizze a huzaladagoló egységet.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="407" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Huzalberagadás-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A huzalberagadás-felügyeleti jel beállítva a hegesztés indításakor.<p /></Description>
+    <Actions>Ellenőrizze, hogy nem ragadt-e be a huzal az objektumnál.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.<p /><p /></Actions>
+  </Message>
+  <Message number="408" eDefine="SYS_ERR_AWD_ARC_IGNITION">
+    <Title>Ív gyújtása sikertelen</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Nem sikerült az ív begyújtása a hegesztés kezdetekor.<p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="409" eDefine="SYS_ERR_AWD_SCHED_STROBE_UNDEF">
+    <Title>Definiálatlan stroboszkóp ütem</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Definiálatlan stroboszkóp ütem.<p /></Description>
+    <Actions>Definiáljon egy hegesztés-ütemezési stroboszkóp bemenetet.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.<p /><p /></Actions>
+  </Message>
+  <Message number="410" eDefine="SYS_ERR_AWD_SCHED_BUSY">
+    <Title>Hegesztési programszám átadási hiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Nem lehetett továbbítani a programszámot.<p /></Description>
+    <Causes>A portot lefoglalta az előző üzenet.</Causes>
+    <Actions>Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="411" eDefine="SYS_ERR_AWD_PROC_STOPPED">
+    <Title>A folyamat leállt</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A digitális bemenet „stop process” leállította a folyamatot.</Description>
+    <Actions>Ellenőrizze a(z) <arg format="%s" ordinal="3" /> jelet.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="4" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="412" eDefine="SYS_ERR_AWD_ARC_FILL_IGNITION">
+    <Title>Krátertöltési ívgyújtás sikertelen</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Krátertöltésnél az ívgyújtás sikertelen.<p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="413" eDefine="SYS_ERR_AWD_TORCH_SUPERVISION">
+    <Title>Hegesztő pisztoly felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A hegesztő fej áramerősség-felügyeleti jele alacsony lett hegesztés közben.<p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="414" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Hegesztési felügyelet</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A hegesztés-felügyeleti jel nincs beállítva a hegesztés indításakor.<p /></Description>
+    <Actions>Ellenőrizze az áramforrást.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="415" eDefine="SYS_ERR_AWD_WELD_OFF_ARCOK">
+    <Title>Hegesztés ki felügyelet időtúllépés</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Az ArcEst jel nem lett visszaállítva a hegesztés végén a megadott időn belül. (<arg format="%s" ordinal="3" /> másodperc) </Description>
+    <Actions>Ellenőrizze a hegesztőberendezést és/vagy állítsa be a hegesztés ki időtúllépési értéket,<p />amely az Ívberendezés jellemzői között található.</Actions>
+  </Message>
+  <Message number="416" eDefine="SYS_ERR_AWD_WELD_OFF_WELDOK">
+    <Title>Hegesztés ki felügyelet időtúllépés</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Az  WeldOK jel nem lett visszaállítva a hegesztés végén a megadott időn belül. <p />(<arg format="%s" ordinal="3" /> másodperc)</Description>
+    <Actions>Ellenőrizze a hegesztőberendezést és/vagy állítsa be a hegesztés ki időtúllépési értéket,<p />amely az Ívberendezés jellemzői között található.</Actions>
+  </Message>
+  <Message number="421" eDefine="SYS_ERR_AWD_TIME_GAS_SUP">
+    <Title>Gázfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A gázfelügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" /> perc.<p /></Description>
+    <Actions>Ellenőrizze a gázberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="422" eDefine="SYS_ERR_AWD_TIME_WATER_SUP">
+    <Title>Vízfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A vízfelügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Ellenőrizze a hűtővíz berendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="423" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Ívfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az ívfelügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="424" eDefine="SYS_ERR_AWD_TIME_VOLTAGE_SUP">
+    <Title>Feszültség-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A feszültség-felügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="425" eDefine="SYS_ERR_AWD_TIME_CURRENT_SUP">
+    <Title>Áramerősség-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az áramerősség-felügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="426" eDefine="SYS_ERR_AWD_TIME_WIREFEED_SUP">
+    <Title>Huzaladagoló-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A huzaladagoló áramerősség-felügyeleti jele alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Ellenőrizze a huzaladagoló egységet.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="427" eDefine="SYS_ERR_AWD_TIME_PROC_STOPPED">
+    <Title>A folyamat leállt</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A digitális bemenet „stop process” leállította a folyamatot hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" /></Description>
+    <Actions>Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="428" eDefine="SYS_ERR_AWD_TIME_TORCH_SUP">
+    <Title>Hegesztő pisztoly felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A fáklya áramerősség-felügyeleti jele alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="429" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Ív gyújtása sikertelen</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="430" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Krátertöltési Ívgyújtás sikertelen</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az ív gyújtása nem sikerült a kráter feltöltése közben.<p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="431" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Hegesztési felügyelet</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A hegesztés-felügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="432" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Ív gyújtása sikertelen</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Ellenőrizze a hegesztőberendezést. WeldOK jel.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="5" /> errno-t a hibakezelőben.<p /><p /></Actions>
+  </Message>
+  <Message number="433" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Krátertöltési ívgyújtás sikertelen</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az ív gyújtása a WeldOK jellel nem sikerült a kráter kitöltése közben.<p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+  </Message>
+  <Message number="435" eDefine="SYS_ERR_AWD_USER_SIG1_ERROR">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az USERIO1 révén a felhasználó által definiált jel alacsony lett hegesztés közben.<p /><p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="436" eDefine="SYS_ERR_AWD_USER_SIG2_ERROR">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az USERIO2 révén a felhasználó által definiált jel alacsony lett hegesztés közben.<p /><p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="437" eDefine="SYS_ERR_AWD_USER_SIG3_ERROR">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az USERIO3 révén a felhasználó által definiált jel alacsony lett hegesztés közben.<p /><p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="438" eDefine="SYS_ERR_AWD_USER_SIG4_ERROR">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az USERIO4 révén a felhasználó által definiált jel alacsony lett hegesztés közben.<p /><p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="439" eDefine="SYS_ERR_AWD_USER_SIG5_ERROR">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az USERIO5 révén a felhasználó által definiált jel alacsony lett hegesztés közben.<p /><p />Varrat neve: <arg format="%s" ordinal="3" />.<p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.<p /></Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_AWD_USER_SIG1_INFO">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><p />Az USERIO1 révén a felhasználó által definiált <arg format="%s" ordinal="2" /> jel alacsony lett hegesztés közben.<p />Varrat neve:</Description>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_AWD_USER_SIG2_INFO">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><p />Az USERIO2 révén a felhasználó által definiált <arg format="%s" ordinal="2" /> jel alacsony lett hegesztés közben.<p />Varrat neve:</Description>
+  </Message>
+  <Message number="442" eDefine="SYS_ERR_AWD_USER_SIG3_INFO">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><p />Az USERIO3 révén a felhasználó által definiált <arg format="%s" ordinal="2" /> jel alacsony lett hegesztés közben.<p />Varrat neve:</Description>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_AWD_USER_SIG4_INFO">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><p />Az USERIO4 révén a felhasználó által definiált <arg format="%s" ordinal="2" /> jel alacsony lett hegesztés közben.<p />Varrat neve:</Description>
+  </Message>
+  <Message number="444" eDefine="SYS_ERR_AWD_USER_SIG5_INFO">
+    <Title>Felhasználó által definiált jelfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><p />Az USERIO5 révén a felhasználó által definiált <arg format="%s" ordinal="2" /> jel alacsony lett hegesztés közben.<p />Varrat neve:</Description>
+  </Message>
+  <Message number="445" eDefine="SYS_ERR_AWD_GAS_SUP_INFO">
+    <Title>Gázfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A gázfelügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="446" eDefine="SYS_ERR_AWD_WATER_SUP_INFO">
+    <Title>Vízfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A vízfelügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="447" eDefine="SYS_ERR_AWD_ARC_SUP_INFO">
+    <Title>Ívfelügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az ívfelügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="448" eDefine="SYS_ERR_AWD_VOLTAGE_SUP_INFO">
+    <Title>Feszültség-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A feszültség-felügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="449" eDefine="SYS_ERR_AWD_CURRENT_SUP_INFO">
+    <Title>Áramerősség-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Az áramerősség-felügyeleti jel alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_AWD_WIREFEED_SUP_INFO">
+    <Title>Huzaladagoló-felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A huzaladagoló áramerősség-felügyeleti jele alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_AWD_TORCH_SUP_INFO">
+    <Title>Hegesztő pisztoly felügyelet</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A fáklya áramerősség-felügyeleti jele alacsony lett hegesztés közben.<p />Varrat neve: <arg format="%s" ordinal="3" /><p />A hegesztés kezdete óta eltelt idő: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="460" eDefine="SYS_ERR_AWD_WER_1">
+    <Title>Hegesztési hiba helyreállítása</Title>
+    <Description>A PROC paramétereket betöltötte a(z) <arg format="%s" ordinal="1" /><p />A hegesztési hibaelhárítás konfigurálása kész.</Description>
+  </Message>
+  <Message number="461" eDefine="SYS_ERR_AWD_WER_2">
+    <Title>Hegesztési hiba helyreállítása</Title>
+    <Description>A hegesztési hibaelhárítás PROC paramétereit nem lehetett betölteni a(z) <arg format="%s" ordinal="1" /> feladatban.</Description>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_AWD_WER_3">
+    <Title>Hegesztési hiba helyreállítása</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> robot elmozdult a hiba helyéről.<p />A robot megpróbál visszakerülni a hiba helyére.</Description>
+  </Message>
+  <Message number="463" eDefine="SYS_ERR_AWD_EQ_CLASS_1">
+    <Title>Hegesztési hiba helyreállítása sikertelen</Title>
+    <Description>A hegesztési hibaelhárítás helytelen használata.<p />Egy felhasználó által definiált kiszolgáló rutinnak vissza kell vinnie a robotot 50 mm-re a leállási pont közelébe.</Description>
+    <Actions>Programozza át a kiszolgáló rutint.</Actions>
+  </Message>
+  <Message number="464" eDefine="SYS_ERR_AWD_EQ_CLASS_2">
+    <Title>EquipmentClass hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A megadott <arg format="%s" ordinal="3" /> EquipmentClasst nem lehetett eltávolítani.</Description>
+  </Message>
+  <Message number="465" eDefine="SYS_ERR_AWD_EQ_CLASS_3">
+    <Title>EquipmentClass hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A megadott <arg format="%s" ordinal="3" /> EquipmentClasst nem lehetett megtalálni ezen az útvonalon:<p /><arg format="%s" ordinal="4" /><p /></Description>
+  </Message>
+  <Message number="466" eDefine="SYS_ERR_AWD_INSTALL_1">
+    <Title>RW ív (Arc) telepítése </Title>
+    <Description>A(z) <arg format="%s" ordinal="3" /> hegesztési rendszer (a telepített <arg format="%s" ordinal="4" /> esetében) elindult ebben a feladatban: <arg format="%s" ordinal="1" /><p />Aktív EquipmentClass <arg format="%s" ordinal="5" /><p />Állapot OK</Description>
+  </Message>
+  <Message number="467" eDefine="SYS_ERR_AWD_INSTALL_2">
+    <Title>RW ív telepítése </Title>
+    <Description>A(z) <arg format="%s" ordinal="5" /> EquipmentClass deaktiválása és eltávolítása nem sikerült.</Description>
+  </Message>
+  <Message number="468" eDefine="SYS_ERR_AWD_INSTALL_3">
+    <Title>RW ív telepítése </Title>
+    <Description>A(z) <arg format="%s" ordinal="3" /> hegesztési rendszer deaktiválva lett ebben a feladatban: <arg format="%s" ordinal="1" /><p />Állapot OK</Description>
+  </Message>
+  <Message number="469" eDefine="SYS_ERR_AWD_INSTALL_4">
+    <Title>RW ív telepítése </Title>
+    <Description>A(z) <arg format="%s" ordinal="3" /> EquipmentClass betöltése és inicializálása nem sikerült.</Description>
+  </Message>
+  <Message number="470" eDefine="SYS_ERR_AWD_CONFIG_1">
+    <Title>Konfigurációs paraméter hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A(z) <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p /> PROC konfigurációs paraméter nem található a cfg adatbázisban.  </Description>
+    <Actions>Ellenőrizze a PROC tartomány paramétereinek telepítését. </Actions>
+  </Message>
+  <Message number="471" eDefine="SYS_ERR_AWD_UNDEF_SIG">
+    <Title>Definiálatlan jel hiba</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />
+      <p />Nem lehetett megállapítani a hibás jelet a(z) <arg format="%s" ordinal="3" /> hegesztési fázisban.</Description>
+  </Message>
+  <Message number="472" eDefine="SYS_ERR_AWD_CONFIG_2">
+    <Title>Konfigurációs paraméter hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A(z) <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p /> PROC konfigurációs paraméter kötelező paraméter.  </Description>
+    <Actions>Ellenőrizze a PROC tartomány paramétereinek telepítését. </Actions>
+  </Message>
+  <Message number="473" eDefine="SYS_ERR_AWD_FRON_1">
+    <Title>Hegesztőberendezés hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Hiba: <arg format="%s" ordinal="3" /><p />(formátum: ErrorCode ErrorText)<p /></Description>
+    <Actions>Ellenőrizze az áramforrást.</Actions>
+  </Message>
+  <Message number="474" eDefine="SYS_ERR_AWD_SIGNAL_1">
+    <Title>RW ív EIO jel hiba</Title>
+    <Description>Nincs kommunikáció a(z) <arg format="%s" ordinal="3" /> jellel a(z) <arg format="%s" ordinal="4" /> egységen. </Description>
+    <Consequences>A hegesztés nem lehetséges az EIO egységgel való kommunikáció nélkül. </Consequences>
+    <Actions>Ellenőrizze a kommunikációt az EIO egységgel.</Actions>
+  </Message>
+  <Message number="475" eDefine="SYS_ERR_AWD_CAL_1">
+    <Title>Kalibrálási változó hiányzik</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Nincs megadva kalibrálási változó az ívérzékelő tulajdonságai között. <p />Alapértelmezett kalibrálási adatok vannak használatban. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Kalibrálási adatokra van szükség az érzékelő optimális működéséhez.</Consequences>
+  </Message>
+  <Message number="476" eDefine="SYS_ERR_AWD_CAL_2">
+    <Title>Kalibrálási változó hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Az ívérzékelő tulajdonságai között megadott <arg format="%s" ordinal="3" /> kalibrálási változóz egyetlen betöltött RAPID modulban sem lehetett megtalálni. <p />Alapértelmezett kalibrálási adatok vannak használatban. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Kalibrálási adatokra van szükség az érzékelő optimális működéséhez.</Consequences>
+    <Actions>Ellenőrizze a változó nevét az ívérzékelő tulajdonságai között és ellenőrizze, hogy be van-e töltve az érzékelő-kalibrálási program. </Actions>
+  </Message>
+  <Message number="477" eDefine="SYS_ERR_AWD_CAL_3">
+    <Title>Eszköznév-eltérés</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A(z) <arg format="%s" ordinal="3" /> eszköz neve nem egyezik az ívérzékelő tulajdonságaiban és a kommunikációs beállításokban.</Description>
+    <Consequences>A megfelelő működéshez ugyanazt az eszköznevet kell megadni mind az ívérzékelő tulajdonságaiban, mint a kommunikációs beállításokban az érzékelő esetében. </Consequences>
+  </Message>
+  <Message number="478" eDefine="">
+    <Title>Processzleállás WDM stabilitási hiba miatt</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Az RW ív leállította a hegesztési processzt a hegesztési adatfigyelő stabilitási szabálysértése miatt.<p /><p /></Consequences>
+    <Actions>Bővebb tájékoztatásért lásd a hegesztési adatfigyelőt.</Actions>
+  </Message>
+  <Message number="479" eDefine="">
+    <Title>Processzleállás WDM aláírás hiba miatt</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /></Description>
+    <Consequences>Az RW ív leállította a hegesztési processzt a hegesztési adatfigyelő aláírási szabálysértése miatt.<p /></Consequences>
+    <Actions>Bővebb tájékoztatásért lásd a hegesztési adatfigyelőt.</Actions>
+  </Message>
+  <Message number="480" eDefine="">
+    <Title>Ívhegesztési feladat foglalt</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Súlyos probléma történt a fájlrendszerben.</Description>
+    <Actions>A vezérlőn melegindítást kell végrehajtani a probléma megoldásához.</Actions>
+  </Message>
+  <Message number="481" eDefine="">
+    <Title>Rendszer újrapróbálási határ</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Elérte az újbóli próbák legnagyobb számát rendszerszinten. <p />Rendszer Misc, NoOfRetry=<arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>Növelje a paraméter értékét a határérték elérésének elkerülése érdekében.</Actions>
+  </Message>
+  <Message number="482" eDefine="">
+    <Title>Érzékelő kalibrálási adatai frissítve</Title>
+    <Description>Az érzékelő kalibrálási adatai frissítve ebben a feladatban: <arg format="%s" ordinal="3" /><p />Aktív kalibrálási adatok:  <arg format="%s" ordinal="4" />=<arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="490" eDefine="">
+    <Title>Hegesztési hiba helyreállítási I/O hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A breakout bemenet bekapcsolva maradt. A külső eszköznek vissza kell állítania a jelet. <p />A hegesztési hibaelhárítás I/O interfésze ki van kapcsolva. Válaszoljon a FlexPendant-nak.</Description>
+  </Message>
+  <Message number="491" eDefine="">
+    <Title>Hegesztési hiba helyreállítási I/O hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Érvénytelen <arg format="%s" ordinal="3" /> válasz küldve az agiWER_Response jelen.<p />Érvényes tartomány: (<arg format="%s" ordinal="4" />)<p />A kérelem Abort-ra módosult.<p /></Description>
+  </Message>
+  <Message number="492" eDefine="">
+    <Title>Hegesztési hiba helyreállítási I/O hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Az escape opció nem érhető el. A kérelem MoveOut-ra módosult.</Description>
+  </Message>
+  <Message number="493" eDefine="">
+    <Title>Hegesztési hiba helyreállítási I/O hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A rendszer arra vár, hogy a diWERAck bemenet lecsökkenjen.</Description>
+  </Message>
+  <Message number="494" eDefine="">
+    <Title>Hegesztési hiba helyreállítási I/O hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A giWER_Response-on küldött érték (<arg format="%s" ordinal="3" />) nincs a tartományon belül: (<arg format="%s" ordinal="4" />)<p />A kérelem erre módosult: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="495" eDefine="">
+    <Title>Hegesztési hiba helyreállítási I/O interfész</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><p />A hegesztési hibaelhárítási I/O interfész sikeresen konfigurálva lett a(z) <arg format="%s" ordinal="3" /><p />esetében és használatra kész.<p /></Description>
+  </Message>
+  <Message number="500" eDefine="SYS_ERR_AWD_TRACK_ERROR">
+    <Title>Varratkövetési hiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A robotvezérlőtől „blindcount”(trackdata) alkalommal kérdezték le az érzékelő korrekciós adatait, de az semmit sem küldött. </Description>
+    <Actions>Ellenőrizze az érzékelő beállítási és sáv adatait. Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben. </Actions>
+  </Message>
+  <Message number="501" eDefine="SYS_ERR_AWD_TRACKSTA_ERROR">
+    <Title>Varratkövetés indítási hiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Az érzékelőtől kapott korrekciós adatok nem mindegyike érvényes az ArcX utasítás végrehajtása közben. </Description>
+    <Actions>Ellenőrizze az érzékelő beállítási és sáv adatait. Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben. </Actions>
+  </Message>
+  <Message number="502" eDefine="SYS_ERR_AWD_TRACK_CORR_ERROR">
+    <Title>Varratkövető korrekciós hiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A korrekció túl nagy. </Description>
+    <Actions>1. Ellenőrizze, hogy a programban lévő varratdefiníciók a tényleges varratokat tükrözik-e. 2. Növelje a „max_corr” értékét a „trackdata” esetében. Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben. </Actions>
+  </Message>
+  <Message number="503" eDefine="">
+    <Title>Illegális arcflydata megadva</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A(z) <arg format="%s" ordinal="3" /> paraméter értéke az arcflydata-ban <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>A(z) <arg format="%s" ordinal="5" /> repítése nem fog megfelelően működni ezzel az értékkel.</Consequences>
+    <Actions>Növelje a(z) <arg format="%s" ordinal="3" /> értékét az arcflydata-ban 0-nál nagyobb értékre.</Actions>
+  </Message>
+  <Message number="504" eDefine="">
+    <Title>Illegális flydata kombináció</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A(z) <arg format="%s" ordinal="3" /> repítés nem lehetséges a finepoint nélkül.</Description>
+    <Consequences>Nem lesz <arg format="%s" ordinal="3" /> repítés</Consequences>
+    <Actions>Módosítsa zonepoint-ra az ArcX<arg format="%s" ordinal="3" /> utasításban.</Actions>
+  </Message>
+  <Message number="505" eDefine="">
+    <Title>Illegális zonepoint megadva</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Zonepoint használata történik a(z) <arg format="%s" ordinal="3" /> hegesztési utasításban az utasításban lévő opcionális arcflydata nélkül.</Description>
+    <Consequences>A zonepoint átalakul finepoint-tá.</Consequences>
+    <Actions>Adja hozzá az opcionális arcflydata argumentumot az ArcX<arg format="%s" ordinal="3" /> utasításhoz, ha a(z) <arg format="%s" ordinal="3" /> repítésére van szükség.</Actions>
+  </Message>
+  <Message number="506" eDefine="">
+    <Title>Illegális arcflydata kombináció</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A(z) <arg format="%s" ordinal="3" /> arcflydata paraméter értéke nagyobb, mint a(z) <arg format="%s" ordinal="4" /> paraméter értéke. </Description>
+    <Consequences>A(z) <arg format="%s" ordinal="3" /> értéke a(z) <arg format="%s" ordinal="4" /> értékére csökken.</Consequences>
+    <Actions>Csökkentse a(z) <arg format="%s" ordinal="3" /> paraméter értékét, hogy az érték kisebb vagy egyenlő legyen, mint a(z) <arg format="%s" ordinal="4" /> paraméter értéke.<p /></Actions>
+  </Message>
+  <Message number="507" eDefine="">
+    <Title>RW ív EIO jel hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A(z) <arg format="%s" ordinal="3" /> jel esetében a(z) <arg format="%s" ordinal="4" /> értéke kisebb, mint a minimális logikai érték.<arg format="%s" ordinal="5" />Program hiv.: <p /></Description>
+    <Consequences>A(z) <arg format="%s" ordinal="3" /> jel értéke a(z) <arg format="%s" ordinal="5" /> minimális értékre állítódik.</Consequences>
+    <Actions>Ellenőrizze a(z) <arg format="%s" ordinal="3" /> komponensek értékeit a seamdata és a welddata között. Az üzenet elkerülése érdekében módosítsa az értéket vagy módosítsa a min logikai paramétert a(z) <arg format="%s" ordinal="3" /> jel esetében. </Actions>
+  </Message>
+  <Message number="508" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Huzalberagadás-felügyelet</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />A huzalberagadás-felügyeleti jel beállítva a hegesztés indításakor.</Description>
+    <Actions>Ellenőrizze, hogy nem ragadt-e be a vezeték az objektumnál.<p />Elhárítás: Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="3" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+</Domain>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+<Text resourceID="tsmc1">Process</Text>
+<Text resourceID="tsmc2">Torch services mech clean properties</Text>
+<Text resourceID="tsmc3">Name</Text>
+<Text resourceID="tsmc4">Ream time</Text>
+<Text resourceID="tsmc5">Clamp open</Text>
+<Text resourceID="tsmc6">Start</Text>
+<Text resourceID="tsmc7">Air blast</Text>
+<Text resourceID="tsmc8">Use ordered value for external axis one</Text>
+<Text resourceID="tsmc9">Use ordered value for external axis two</Text>
+<Text resourceID="tsmc10">Use ordered value for external axis three</Text>
+<Text resourceID="tsmc11">Use ordered value for external axis four</Text>
+<Text resourceID="tsmc12">Use ordered value for external axis five</Text>
+<Text resourceID="tsmc13">Use ordered value for external axis six</Text>
+</Resources>

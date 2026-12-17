@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">フェーズPREのプロセス監視</Title>
+    <Title domain="11" number="2">フェーズPRE_STARTのプロセス監視</Title>
+    <Title domain="11" number="3">フェーズSTARTのプロセス監視</Title>
+    <Title domain="11" number="4">フェーズMAINのプロセス監視</Title>
+    <Title domain="11" number="5">フェーズEND_MAINのプロセス監視</Title>
+    <Title domain="11" number="6">フェーズPOST1のプロセス監視</Title>
+    <Title domain="11" number="7">フェーズEND__POST1のプロセス監視</Title>
+    <Title domain="11" number="8">フェーズPOST2のプロセス監視</Title>
+    <Title domain="11" number="9">フェーズEND_POST2のプロセス監視</Title>
+    <Title domain="11" number="12">動作開始タイムアウト</Title>
+    <Title domain="11" number="13">アプリケーションプロセスが中断されました</Title>
+    <Title domain="11" number="14">オプションの光学トラッキングまたは溶接ガイドが見つかりません。</Title>
+    <Title domain="11" number="15">オプションの［Path Offset］が見つかりません。
+</Title>
+    <Title domain="11" number="16">フライエンドが安全ではない</Title>
+    <Title domain="11" number="17">プロセスデータバッファがいっぱいです</Title>
+    <Title domain="11" number="18">同時フライ溶接が多すぎます</Title>
+    <Title domain="11" number="20">監視限界</Title>
+    <Title domain="11" number="21">未知の監視リスト</Title>
+    <Title domain="11" number="25">アクティブなCAP processがありません。</Title>
+    <Title domain="11" number="26">プロセスを開始することはできません</Title>
+    <Title domain="11" number="27">ロボットの動作がブロックされました</Title>
+    <Title domain="11" number="30">無効な ICap イベント
+</Title>
+    <Title domain="11" number="32">CAP_STOP のトラップルーチンがありません
+</Title>
+    <Title domain="11" number="34">完了していない処理をスキップします
+</Title>
+    <Title domain="11" number="40">フェーズEND_PREのプロセス監視</Title>
+    <Title domain="11" number="41">フェーズEND__POST1のプロセス監視</Title>
+    <Title domain="11" number="42">フェーズEND__POST2のプロセス監視</Title>
+    <Title domain="11" number="100">重大なプロセスエラー</Title>
+    <Title domain="11" number="101">無効な織り形状</Title>
+    <Title domain="11" number="102">無効な織りの長さ</Title>
+    <Title domain="11" number="103">無効な織り循環時間</Title>
+    <Title domain="11" number="104">無効な織りの幅</Title>
+    <Title domain="11" number="105">無効な織りの高さ</Title>
+    <Title domain="11" number="106">無効な織りドエル左</Title>
+    <Title domain="11" number="107">無効な織りドエル中央</Title>
+    <Title domain="11" number="108">無効な織りドエル右</Title>
+    <Title domain="11" number="109">無効な織りのバイアス</Title>
+    <Title domain="11" number="110">無効な織り方向角度</Title>
+    <Title domain="11" number="111">無効な織り傾斜角度</Title>
+    <Title domain="11" number="112">無効な織り回転角度</Title>
+    <Title domain="11" number="113">無効な横織りオフセット
+</Title>
+    <Title domain="11" number="114">無効な縦織りオフセット
+</Title>
+    <Title domain="11" number="115">無効な織り同期左</Title>
+    <Title domain="11" number="116">無効な織り同期右</Title>
+    <Title domain="11" number="117">織りのバイアスの使用不可</Title>
+    <Title domain="11" number="118">織りのバイアスが長すぎます。</Title>
+    <Title domain="11" number="119">織りのドエルが長すぎます。</Title>
+    <Title domain="11" number="120">織りのバイアス変更が大きすぎます。</Title>
+    <Title domain="11" number="121">織りの幅同調エラー</Title>
+    <Title domain="11" number="122">織りの高さ同調エラー</Title>
+    <Title domain="11" number="130">定義されていない信号
+</Title>
+    <Title domain="11" number="131">信号の指定なし
+</Title>
+    <Title domain="11" number="132">内部エラーが発生しました
+</Title>
+    <Title domain="11" number="133">パスレベルが誤っています</Title>
+    <Title domain="11" number="134">「ファイン」から「z0」への変更</Title>
+    <Title domain="11" number="160">追跡エラー</Title>
+    <Title domain="11" number="161">追跡開始エラー</Title>
+    <Title domain="11" number="162">追跡最大パス補正エラー</Title>
+    <Title domain="11" number="163">追跡通信エラー</Title>
+    <Title domain="11" number="164">追跡補正の消失</Title>
+    <Title domain="11" number="165">センサー測定なし
+</Title>
+    <Title domain="11" number="166">センサーは準備できていません
+</Title>
+    <Title domain="11" number="167">センサーの一般エラー
+</Title>
+    <Title domain="11" number="168">センサーがビジーです
+</Title>
+    <Title domain="11" number="169">センサーへの未知のコマンド
+</Title>
+    <Title domain="11" number="170">センサーの不正な変数かブロック番号
+</Title>
+    <Title domain="11" number="171">センサーからの外部アラームエラー
+</Title>
+    <Title domain="11" number="172">センサーからのカメラアラームエラー
+</Title>
+    <Title domain="11" number="173">センサーの温度アラーム
+</Title>
+    <Title domain="11" number="174">センサーへの値が範囲外です。
+</Title>
+    <Title domain="11" number="175">カメラのチェックに失敗しました。
+</Title>
+    <Title domain="11" number="176">センサー通信のタイムアウト
+</Title>
+    <Title domain="11" number="177">追跡キャリブレーションエラー</Title>
+    <Title domain="11" number="178">追跡検証エラー</Title>
+    <Title domain="11" number="179">左ラップジョイントの定義が正しくありません。</Title>
+    <Title domain="11" number="180">センサキャリブレーションデータが更新されました</Title>
+</ExtractTitles>

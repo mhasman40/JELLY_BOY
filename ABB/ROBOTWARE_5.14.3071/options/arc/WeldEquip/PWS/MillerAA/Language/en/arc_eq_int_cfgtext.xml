@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-se" cfgTextVersion="1.0">
+<Text resourceID="jeah">PROC</Text>
+<Text resourceID="eqintO2">Arc Equipment Class Loaded</Text>
+<Text resourceID="eqintO3">Name</Text>
+<Text resourceID="eqintO4">Arc Equipment Class</Text>
+<Text resourceID="eqintO5">Path</Text>
+</Resources>

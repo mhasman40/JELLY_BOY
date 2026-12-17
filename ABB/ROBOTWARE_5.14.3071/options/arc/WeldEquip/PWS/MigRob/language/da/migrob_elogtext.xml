@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="da" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Ugyldig indstillingsparameter</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> er ikke en gyldig indstillingsparameter. <p /><p />MigRobTune tillader parameter 20 til 29 og 31 til 41.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Ugyldigt skemanummer</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> er ikke et gyldigt skemanummer. <p /><p />MigRobtune tillader kun skema 1 til 99.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>SID-filen understøttes ikke</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p />SID-filversionen understøttes ikke.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>Standard-I/O-enheden er ikke angivet</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p /><p />Standard-I/O-enheden er ikke angivet.<p />InstancePath: /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribut: use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Konfigurationsdata blev ikke fundet</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>Skemaet findes ikke!</Title>
+    <Description>Skemaet <arg format="%s" ordinal="2" /> findes ikke i strømkilden <arg format="%s" ordinal="3" />, i <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Svejsningerne bliver ikke som forventet.</Consequences>
+    <Actions>Kontrollér, at skemaet er oprettet, inden det bruges i en svejseinstruktion.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Programhukommelsesfejl (EPROM)</Title>
+    <Description>Programhukommelsen er ødelagt i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Genstart maskinen. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>Fejl i mikroprocessorens RAM</Title>
+    <Description>Mikroprocessoren kan ikke udskrive/læse til den interne hukommelse i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Genstart maskinen. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Ekstern RAM-fejl</Title>
+    <Description>Mikroprocessoren kan ikke udskrive/læse til den eksterne hukommelse i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Genstart maskinen. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>5 V-strømforsyningen er lav</Title>
+    <Description>Strømforsyningsspændingen er for lav i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Den aktuelle svejseproces er standset og kan ikke startes.</Consequences>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>DC mellemspænding uden for grænserne</Title>
+    <Description>Spændingen er for høj eller for lav i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Strømforsyningsenheden er standset og kan ikke startes.</Consequences>
+    <Causes>En for høj spænding kan skyldes kraftige transienter på netspændingsforsyningen, eller at strømforsyningen er for svag (høj induktans på forsyningen eller en manglende fase).</Causes>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Høj temperatur</Title>
+    <Description>Afbrydelse på grund af termisk overlast er udløst i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Den aktuelle svejseproces er standset og kan ikke startes igen, før afbryderen er nulstillet.</Consequences>
+    <Actions>Kontrollér, at køleluftens ind- og udgange ikke er blokeret eller tilstoppet med snavs. Kontrollér, at arbejdscyklussen anvendes for at sikre, at udstyret ikke overbelastes.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Høj primærstrøm</Title>
+    <Description>Strømforsyningsenheden <arg format="%s" ordinal="1" /> trækker for meget strøm fra den jævnstrømsspænding, der forsyner den.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Strømforsyningsenheden er standset og kan ikke startes.</Consequences>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Lav batterispænding eller strømforsyning</Title>
+    <Description>Enhed: <arg format="%s" ordinal="1" /><p />Se beskrivelsen for den interne enhed: <arg format="%s" ordinal="3" /><p /><p />WDU: Lav batterispænding +3 V<p />Batterispænding for lav i enheden <arg format="%s" ordinal="1" />. Hvis batteriet ikke udskiftes, går alle gemte data tabt.<p /><p />PS: +15 V-strømforsyning<p />Strømforsyningen er for høj eller for lav i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Tilkald en servicetekniker.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>-15 V strømforsyning</Title>
+    <Description>Strømforsyningen er for høj eller for lav i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Tilkald en servicetekniker.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>+24 V strømforsyning</Title>
+    <Description>Strømforsyningen er for høj eller for lav i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Tilkald en servicetekniker.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Forkert servostrømstyrke/servotrådhastighed</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Kommunikationsfejl (advarsel)</Title>
+    <Description>Belastningen på systemets CAN-bus er midlertidigt for høj i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Strømforsynings-/trådfremføringsenheden har mistet forbindelsen med svejsedataenheden.</Consequences>
+    <Actions>Kontrollér, at alt udstyr er korrekt tilsluttet. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  
+  <Message number="1869" eDefine="">
+    <Title>Kommunikationsfejl</Title>
+    <Description>Systemets CAN-bus er midlertidigt standset, fordi belastningen er for høj.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Den aktuelle svejseproces standser.</Consequences>
+    <Actions>Kontrollér, at alt udstyr er korrekt tilsluttet. Afbryd netspændingsforsyningen for at nulstille enheden. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Meddelelser er gået tabt</Title>
+    <Description>Mikroprocessoren kan ikke behandle indkommende meddelelser tilstrækkeligt hurtigt, og oplysninger er gået tabt i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  
+  <Message number="1872" eDefine="">
+    <Title>Forbindelsen til MEK er blevet afbrudt</Title>
+    <Description>Enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Forbindelsen er afbrudt</Title>
+    <Description>Svejsedataenheden (WDU) har mistet forbindelsen med strømforsyningsenheden (PS) i enhed <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Den aktuelle svejseproces standser.</Consequences>
+    <Actions>Kontrollér kablerne. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Hukommelsesfejl i den batteridrevne datahukommelses RAM</Title>
+    <Description>Spændingstab i batteriet i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden. Svejsedataenheden nulstilles.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>Ikke-tilladte indstillingsværdier gemt i RAM'en</Title>
+    <Description>Der er fundet ikke-tilladte værdier ved start af enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Slet alle data, der er indeholdt i svejsedataenheden.<p />Afbryd netspændingsforsyningen for at nulstille enheden. Svejseenheden nulstilles.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>Inkompatible indstillingsværdier gemt i RAM'en</Title>
+    <Description>Der er angivet ikke-tilladte svejsedatakombinationer i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Senderbufferoverløb</Title>
+    <Description>Svejsedataenheden kan ikke sende oplysninger til de andre enheder tilstrækkeligt hurtigt i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Modtagerbufferoverløb</Title>
+    <Description>Svejsedataenheden kan ikke modtage oplysninger fra de andre enheder tilstrækkeligt hurtigt.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden.</Actions>
+  </Message>
+  
+  <Message number="1880" eDefine="">
+    <Title>Inkompatibelt svejsedataformat</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Programfejl</Title>
+    <Description>Noget har forhindret processoren i at udføre sine normale driftsforløb i programmet i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Programmet genstartes automatisk. Den aktuelle svejseproces standses.</Consequences>
+    <Actions>Gennemgå håndteringen af svejseprogrammer under svejsning. Tilkald en servicetekniker, hvis fejlen opstår igen.</Actions>
+  </Message>
+  
+  <Message number="1883" eDefine="">
+    <Title>Programdata gået tabt</Title>
+    <Description>Programudførelsen fungerer ikke i enheden <arg format="%s" ordinal="1" />.<p /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Afbryd netspændingsforsyningen for at nulstille enheden. Tilkald en servicetekniker, hvis fejlen fortsætter.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>Ingen vandstrøm</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>Forbindelsen til TIG-kortet er blevet afbrudt</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

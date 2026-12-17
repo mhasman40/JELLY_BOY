@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="tr" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Gezgin Yapılandırma Hatası</Title>
+    <Description>Gezgin yapılandırma hatası IO <arg format="%s" ordinal="1" /> bulunamadı.</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Gezgin Yapılandırma Hatası</Title>
+    <Description>Gezgin yapılandırma hatası Gezgin, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> bulamadı.</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Gezgin Yapılandırma Hatası</Title>
+    <Description>Gezgin yapılandırma hatası Gezgin, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> geçersiz tipe erişmeye çalıştı.</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Gezgin Yapılandırma Hatası</Title>
+    <Description>Gezgin yapılandırma hatası Gezgin, PROC yapılandırmasında <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> ’e erişmeye çalışırken bilinmeyen hatayla karşılaştı.</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Gezgin hatası</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> adlı alan belirlenemedi.</Description>
+    <Causes>Nominal nokta yeterli doğrulukta değil.<p />Arama yarıçapı çok küçük.</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Gezgin Yapılandırma Uyarısı</Title>
+    <Description>Gezgin IO yapılandırdı.</Description>
+  </Message>
+</Domain>

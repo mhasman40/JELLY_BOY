@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Surveillance du processus - Phase PRE</Title>
+    <Title domain="11" number="2">Surveillance du processus - Phase PRE_START</Title>
+    <Title domain="11" number="3">Surveillance du processus - Phase START</Title>
+    <Title domain="11" number="4">Surveillance du processus - Phase MAIN</Title>
+    <Title domain="11" number="5">Surveillance du processus - Phase END_MAIN</Title>
+    <Title domain="11" number="6">Surveillance du processus - Phase POST1</Title>
+    <Title domain="11" number="7">Surveillance du processus - Phase END_POST1</Title>
+    <Title domain="11" number="8">Surveillance du processus - Phase POST2</Title>
+    <Title domain="11" number="9">Surveillance du processus - Phase END_POST2</Title>
+    <Title domain="11" number="12">Expiration délai début de mouvement</Title>
+    <Title domain="11" number="13">Processus d'application interrompu</Title>
+    <Title domain="11" number="14">Option 'Optical Tracking' ou 'Weldguide' manquante</Title>
+    <Title domain="11" number="15">Option Path Offset manquante </Title>
+    <Title domain="11" number="16">Fin de process 'à la volée' non sûre</Title>
+    <Title domain="11" number="17">Mémoire tampon des données de processus pleine</Title>
+    <Title domain="11" number="18">Trop de soudures en séquence sur points de passage</Title>
+    <Title domain="11" number="20">Limite de la surveillance</Title>
+    <Title domain="11" number="21">Liste de surveillance inconnue</Title>
+    <Title domain="11" number="25">Aucun processus CAP actif</Title>
+    <Title domain="11" number="26">Démarrage de processus non autorisé</Title>
+    <Title domain="11" number="27">Le mouvement du robot est bloqué</Title>
+    <Title domain="11" number="30">Événement ICap non valide
+</Title>
+    <Title domain="11" number="32">Aucune routine d'interruption pour CAP_STOP </Title>
+    <Title domain="11" number="34">Mouvement sans process terminé </Title>
+    <Title domain="11" number="40">Surveillance du processus - Phase END_PRE</Title>
+    <Title domain="11" number="41">Surveillance du processus - Phase START_POST1</Title>
+    <Title domain="11" number="42">Surveillance du processus - Phase START_POST2</Title>
+    <Title domain="11" number="100">Erreur de processus fatale</Title>
+    <Title domain="11" number="101">Forme d'oscillation non valide</Title>
+    <Title domain="11" number="102">Longueur d'oscillation non valide</Title>
+    <Title domain="11" number="103">Période de l'oscillation non valide</Title>
+    <Title domain="11" number="104">Largeur d'oscillation non valide</Title>
+    <Title domain="11" number="105">Hauteur d'oscillation non valide</Title>
+    <Title domain="11" number="106">Palier gauche de l'oscillation non valide</Title>
+    <Title domain="11" number="107">Palier central de l'oscillation non valide</Title>
+    <Title domain="11" number="108">Palier droit de l'oscillation non valide</Title>
+    <Title domain="11" number="109">Décalage latéral de l'oscillation non valide</Title>
+    <Title domain="11" number="110">Angle de direction de l'oscillation non valide</Title>
+    <Title domain="11" number="111">Angle d'inclinaison de l'oscillation non valide</Title>
+    <Title domain="11" number="112">Angle de rotation de l'oscillation non valide</Title>
+    <Title domain="11" number="113">Décalage de l'oscillation horizontale non valide </Title>
+    <Title domain="11" number="114">Décalage de l'oscillation verticale non valide </Title>
+    <Title domain="11" number="115">Synchronisation gauche de l'oscillation non valide</Title>
+    <Title domain="11" number="116">Synchronisation droite de l'oscillation non valide</Title>
+    <Title domain="11" number="117">Décalage latéral de l'oscillation non autorisé</Title>
+    <Title domain="11" number="118">Décalage latéral de l'oscillation trop important</Title>
+    <Title domain="11" number="119">Palier de l'oscillation trop important</Title>
+    <Title domain="11" number="120">Ecart du décalage latéral d'oscillation trop important</Title>
+    <Title domain="11" number="121">Erreur de réglage de la largeur d'oscillation</Title>
+    <Title domain="11" number="122">Erreur de réglage de la hauteur d'oscillation</Title>
+    <Title domain="11" number="130">Signal non défini
+</Title>
+    <Title domain="11" number="131">Aucun signal spécifié </Title>
+    <Title domain="11" number="132">Une erreur interne s'est produite
+</Title>
+    <Title domain="11" number="133">Niveau chemin incorrect</Title>
+    <Title domain="11" number="134">Passer la zone de fine à z0</Title>
+    <Title domain="11" number="160">Erreur de suivi</Title>
+    <Title domain="11" number="161">Erreur départ du suivi</Title>
+    <Title domain="11" number="162">Erreur correction maximale suivi de trajectoire</Title>
+    <Title domain="11" number="163">Erreur de communication du suivi</Title>
+    <Title domain="11" number="164">Perte de la correction du suivi</Title>
+    <Title domain="11" number="165">Aucune mesure du capteur
+</Title>
+    <Title domain="11" number="166">Capteur pas encore prêt
+</Title>
+    <Title domain="11" number="167">Erreur générale du capteur
+</Title>
+    <Title domain="11" number="168">Capteur occupé
+</Title>
+    <Title domain="11" number="169">Commande inconnue envoyée au capteur
+</Title>
+    <Title domain="11" number="170">Numéro de variable ou de bloc non autorisé dans le capteur </Title>
+    <Title domain="11" number="171">Alarme externe du capteur
+</Title>
+    <Title domain="11" number="172">Alarme de la caméra du capteur
+</Title>
+    <Title domain="11" number="173">Alarme de température du capteur
+</Title>
+    <Title domain="11" number="174">Valeur envoyée au capteur hors plage
+</Title>
+    <Title domain="11" number="175">Échec de la vérification de la caméra
+</Title>
+    <Title domain="11" number="176">Dépassement délai d'attente communication capteur </Title>
+    <Title domain="11" number="177">Erreur d’étalonnage du tracker</Title>
+    <Title domain="11" number="178">Erreur de vérification du tracker</Title>
+    <Title domain="11" number="179">Définition incorrecte joint de recouvrement gauche</Title>
+    <Title domain="11" number="180">Mise à jour des données d’étalonnage du capteur</Title>
+</ExtractTitles>

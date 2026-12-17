@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="zh" elogTextVersion="1.0" min="2400" max="2441">
+  <Message number="2400" eDefine="">
+    <Title>无效的调节参数</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p /> 上下文： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ÊÇÎÞÐ§µÄµ÷½Ú²ÎÊý¡£ <p /></Description>
+  </Message>
+  <Message number="2401" eDefine="">
+    <Title>计划编号超出范围</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p /> 上下文： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> 是无效的计划编号。<p /><p />有效计划编号的范围为： <arg format="%s" ordinal="4" /> 到 <arg format="%s" ordinal="5" />。<p /></Description>
+  </Message>
+  <Message number="2402" eDefine="">
+    <Title>SID 文件不兼容</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p /> 上下文： <arg format="%s" ordinal="2" /><p /><p /> SID 文件版本不兼容。<p /></Description>
+    <Consequences>SID 文件尚未加载至电源存储器。</Consequences>
+    <Causes>SID 文件保存自不同的电源类型，或 SID 文件已损坏。</Causes>
+    <Actions>如果已使用 FTP 程序传送文件。您确定对于此 SID 文件，FTP 程序使用的是二进制传送模式？<p /><p />如果可能，请尝试从来源重新创建 SID 文件。</Actions>
+  </Message>
+  <Message number="2403" eDefine="">
+    <Title>未定义默认 I/O 单元</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p /><p /> 配置中未定义默认的 I/O 单元。<p />InstancePath：/PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p /> 属性：use_default_io</Description>
+  </Message>
+  <Message number="2404" eDefine="">
+    <Title>未找到配置数据</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p /><p /> InstancePath: <arg format="%s" ordinal="2" /><p /> 属性： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2405" eDefine="">
+    <Title>SID 文件损坏</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p /> 上下文： <arg format="%s" ordinal="2" /><p /><p /> SID 文件格式不正确或者文件大小不正确。<p /></Description>
+    <Consequences>未从该文件恢复全部数据。</Consequences>
+    <Actions>检查电源的计划。可能无法恢复所有的数据。</Actions>
+  </Message>
+  <Message number="2406" eDefine="">
+    <Title>无效的调节参数</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p /> 上下文： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> 在实例 <arg format="%s" ordinal="4" /> 中是无效的调节参数。 <p /></Description>
+  </Message>
+  <Message number="2407" eDefine="">
+    <Title>计划不存在</Title>
+    <Description>在 <arg format="%.16s" ordinal="1" /> 中的电源 <arg format="%s" ordinal="3" /> 中不存在计划 <arg format="%s" ordinal="2" /> 。<p /></Description>
+    <Consequences>焊接结果将与预期不同。</Consequences>
+    <Actions>在焊接指令中使用计划前，请确定已经创建了计划。</Actions>
+  </Message>
+  
+  
+  <Message number="2410" eDefine="">
+    <Title>程序存储器错误 (EPROM)</Title>
+    <Description>程序存储器在单元 <arg format="%s" ordinal="1" /> 内受损。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>重新启动机器。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2411" eDefine="">
+    <Title>微处理器 RAM 错误</Title>
+    <Description>微处理器无法打印/读取单元 <arg format="%s" ordinal="1" /> 的内部存储器。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> ÄÚ²¿µ¥Ôª£º <arg format="%s" ordinal="3" /></Description>
+    <Actions>重新启动机器。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2412" eDefine="">
+    <Title>外部 RAM 错误</Title>
+    <Description>微处理器无法打印/读取单元 <arg format="%s" ordinal="1" /> 的外部存储器。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>重新启动机器。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2413" eDefine="">
+    <Title>5V 电源电压低</Title>
+    <Description>单元 <arg format="%s" ordinal="1" /> 内的电源电压过低。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>当前焊接过程停止，且无法开始。</Consequences>
+    <Actions>关闭主电源，重新设置单元。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2414" eDefine="">
+    <Title>中间 DC 电压超出限制</Title>
+    <Description>单元 <arg format="%s" ordinal="1" /> 内的电压过高或过低。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>电源单元停止运作，无法启动。</Consequences>
+    <Causes>电压过高可能是因主电源电流瞬变严重或电源不稳定（电源高电感或相位缺失）所致。</Causes>
+    <Actions>关闭主电源，重新设置单元。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2415" eDefine="">
+    <Title>高温</Title>
+    <Description>热过载开关在单元 <arg format="%s" ordinal="1" /> 内跳闸。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>重新设置断流器后才能继续当前焊接过程和重新启动。</Consequences>
+    <Actions>检查冷气入口或出口是否被污物堵塞。检查当前使用的负荷周期，以确保设备不会过载。</Actions>
+  </Message>
+  <Message number="2416" eDefine="">
+    <Title>主电流过高</Title>
+    <Description>电源单元 <arg format="%s" ordinal="1" /> 从支持的 DC 电压中占用了过多的电流。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>电源单元停止运作，无法启动。</Consequences>
+    <Actions>关闭主电源，重新设置单元。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2417" eDefine="">
+    <Title>电池电压或电源电压过低</Title>
+    <Description>单元： <arg format="%s" ordinal="1" /><p /> 请参阅与内部单元相关的描述： <arg format="%s" ordinal="3" /><p /><p /> WDU：电池电压仅为 +3 V <p />单元 <arg format="%s" ordinal="1" />的电池电压过低。如果不更换电池，所有存储数据将会丢失。<p /><p />PS：+15V 电源 <p />单元 <arg format="%s" ordinal="1" /> 的电压过高或过低。<p /><p />错误代码： <arg format="%s" ordinal="2" /></Description>
+    <Actions>请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2418" eDefine="">
+    <Title>-15V 电源</Title>
+    <Description>单元 <arg format="%s" ordinal="1" /> 内的电压过高或过低。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2419" eDefine="">
+    <Title>+24V 电源</Title>
+    <Description>单元 <arg format="%s" ordinal="1" /> 内的电压过高或过低。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2420" eDefine="">
+    <Title>电流-伺服/送丝速度-伺服错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p /> 错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2421" eDefine="">
+    <Title>通信错误（警告）</Title>
+    <Description>单元 <arg format="%s" ordinal="1" /> 内系统 CAN 总线上的瞬间负载过高。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>电源单元/送丝单元与焊接数据单元联络中断。</Consequences>
+    <Actions>检查所有设备是否均已正确连接。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  
+  <Message number="2423" eDefine="">
+    <Title>通信错误</Title>
+    <Description>系统 CAN 总线因负载过高暂时停止工作。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>当前焊接过程停止。</Consequences>
+    <Actions>检查所有设备是否均已正确连接。关闭主电源，重新设置单元。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2424" eDefine="">
+    <Title>信息丢失</Title>
+    <Description>微处理器处理输入信息的速度不足，信息在单元 <arg format="%s" ordinal="1" /> 内丢失。<p /><p />故障代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>关闭主电源，重新设置单元。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  
+  <Message number="2426" eDefine="">
+    <Title>与 MEK 联络中断</Title>
+    <Description>单元： <arg format="%s" ordinal="1" /><p /> 错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2427" eDefine="">
+    <Title>联络中断</Title>
+    <Description>焊接数据单元 (WDU) 与单元 <arg format="%s" ordinal="1" /> 中的电源单元 (PS) 联络中断。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>当前焊接过程停止。</Consequences>
+    <Actions>检查电缆。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2428" eDefine="">
+    <Title>电池供电的数据存储器 RAM 出现存储器错误</Title>
+    <Description>电池已在单元 <arg format="%s" ordinal="1" /> 内损失一定电压。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> ÄÚ²¿µ¥Ôª£º <arg format="%s" ordinal="3" /></Description>
+    <Actions>关闭主电源，重新设置单元。焊接数据单元已重新设置。</Actions>
+  </Message>
+  <Message number="2429" eDefine="">
+    <Title>RAM 内储存有不允许的设置值</Title>
+    <Description>启动时发现单元 <arg format="%s" ordinal="1" /> 内存在不允许的值。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>删除焊接数据单元包含的所有数据。<p />关闭主电源，重新设置单元。焊接单元已重新设置。</Actions>
+  </Message>
+  <Message number="2430" eDefine="">
+    <Title>RAM 内储存有不兼容的设置值</Title>
+    <Description>单元 <arg format="%s" ordinal="1" /> 内指定了不允许的焊接数据组合。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>关闭主电源，重新设置单元。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2431" eDefine="">
+    <Title>发射缓冲区溢出</Title>
+    <Description>焊接数据单元发送信息的速度不足，无法将信息发送到单元 <arg format="%s" ordinal="1" /> 的其他单元上。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>关闭主电源，重新设置单元。</Actions>
+  </Message>
+  <Message number="2432" eDefine="">
+    <Title>接收器缓冲区溢出</Title>
+    <Description>焊接数据单元处理其他单元的信息的速度不足。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>关闭主电源，重新设置单元。</Actions>
+  </Message>
+  
+  <Message number="2434" eDefine="">
+    <Title>不兼容的焊接数据格式</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p /> 错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2435" eDefine="">
+    <Title>程序错误</Title>
+    <Description>单元 <arg format="%s" ordinal="1" /> 的程序中存在阻止处理器正常执行任务的异常程序。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>程序自动重启。当前焊接过程将停止。</Consequences>
+    <Actions>在焊接过程中查看焊接程序的处理情况。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2436" eDefine="">
+    <Title>没有焊丝</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p /> 错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元：<arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2437" eDefine="">
+    <Title>程序数据丢失</Title>
+    <Description>单元 <arg format="%s" ordinal="1" /> 内的程序执行无效。<p /><p />错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /></Description>
+    <Actions>关闭主电源，重新设置单元。如果问题仍然存在，请联系技术服务人员。</Actions>
+  </Message>
+  <Message number="2438" eDefine="">
+    <Title>无水流</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p /> 错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2439" eDefine="">
+    <Title>与 TIG 卡联络中断</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p /> 错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2441" eDefine="">
+    <Title>无气流</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p /> 错误代码： <arg format="%s" ordinal="2" /><p /> 内部单元：<arg format="%s" ordinal="3" /></Description>
+  </Message>
+</Domain>

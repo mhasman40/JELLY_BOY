@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ro" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1700" max="1749">
+  <Message number="1701" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare MechClean în Torch Services. NU s-a găsit I/O <arg format="%s" ordinal="1" />.</Description>
+  </Message>
+  <Message number="1702" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare MechClean în Torch Services. Verificaţi domeniul de configurare PROC.</Description>
+  </Message>
+  <Message number="1703" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare MechClean în Torch Services. Torch Services nu a putut găsi: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1704" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare MechClean în Torch Services. Torch Services a încercat să acceseze un tip ilegal: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1705" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare MechClean în Torch Services. Torch Services a suferit o eroare necunoscută încercând să acceseze: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1706" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare Wirecut în Torch Services. Torch Services nu a putut găsi: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1707" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare Wirecut în Torch Services. Torch Services a încercat să acceseze un tip ilegal: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1708" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare Wirecut în Torch Services. Torch Services a suferit o eroare necunoscută încercând să acceseze: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1709" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare Wirecut în Torch Services. NU s-a găsit I/O <arg format="%s" ordinal="1" />.</Description>
+  </Message>
+  <Message number="1710" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare MechClean în Torch Services. Verificaţi domeniul de configurare PROC.</Description>
+  </Message>
+  <Message number="1711" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare Spray în Torch Services. Verificaţi domeniul de configurare PROC.</Description>
+  </Message>
+  <Message number="1712" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare Spray în Torch Services. Torch Services nu a putut găsi: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1713" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare Spray în Torch Services. Torch Services a încercat să acceseze un tip ilegal: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1714" eDefine="">
+    <Title>Eroare Torch Services</Title>
+    <Description>Eroare configurare Spray în Torch Services. Torch Services a suferit o eroare necunoscută încercând să acceseze: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1715" eDefine="">
+    <Title>Avertizare Torch Services</Title>
+    <Description>Torch Services Spray a anulat configuraţia I/O.</Description>
+  </Message>
+  <Message number="1716" eDefine="">
+    <Title>Avertizare Torch Services</Title>
+    <Description>Torch Services Wirecut a anulat configuraţia I/O.</Description>
+  </Message>
+  <Message number="1717" eDefine=""><Title>Avertizare Torch Services</Title><Description>Torch Services MechClean a anulat configuraţia I/O.</Description></Message>
+</Domain>

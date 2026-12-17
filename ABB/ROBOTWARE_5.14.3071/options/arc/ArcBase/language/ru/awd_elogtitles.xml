@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="401">Контроль газа</Title>
+    <Title domain="11" number="402">Контроль воды</Title>
+    <Title domain="11" number="403">Контроль дуги</Title>
+    <Title domain="11" number="404">Контроль напряжения</Title>
+    <Title domain="11" number="405">Контроль тока</Title>
+    <Title domain="11" number="406">Контроль подачи проволоки</Title>
+    <Title domain="11" number="407">Контроль залипания проволоки</Title>
+    <Title domain="11" number="408">Отказ дугового зажигания</Title>
+    <Title domain="11" number="409">Не определен строб схемы</Title>
+    <Title domain="11" number="410">Ошибка при передаче схемы</Title>
+    <Title domain="11" number="411">Процесс остановлен</Title>
+    <Title domain="11" number="412">Отказ дугового зажигания заварки</Title>
+    <Title domain="11" number="413">Контроль горелки</Title>
+    <Title domain="11" number="414">Контроль сварки</Title>
+    <Title domain="11" number="415">Время ожидания контроля Weld Off</Title>
+    <Title domain="11" number="416">Время ожидания контроля Weld Off</Title>
+    <Title domain="11" number="421">Контроль газа</Title>
+    <Title domain="11" number="422">Контроль воды</Title>
+    <Title domain="11" number="423">Контроль дуги</Title>
+    <Title domain="11" number="424">Контроль напряжения</Title>
+    <Title domain="11" number="425">Контроль тока</Title>
+    <Title domain="11" number="426">Контроль подачи проволоки</Title>
+    <Title domain="11" number="427">Процесс остановлен</Title>
+    <Title domain="11" number="428">Контроль горелки</Title>
+    <Title domain="11" number="429">Отказ дугового зажигания</Title>
+    <Title domain="11" number="430">Отказ дугового зажигания заварки</Title>
+    <Title domain="11" number="431">Контроль сварки</Title>
+    <Title domain="11" number="432">Отказ дугового зажигания</Title>
+    <Title domain="11" number="433">Отказ дугового зажигания заварки</Title>
+    <Title domain="11" number="435">Контроль специального сигнала</Title>
+    <Title domain="11" number="436">Контроль специального сигнала</Title>
+    <Title domain="11" number="437">Контроль специального сигнала</Title>
+    <Title domain="11" number="438">Контроль специального сигнала</Title>
+    <Title domain="11" number="439">Контроль специального сигнала</Title>
+    <Title domain="11" number="440">Контроль специального сигнала</Title>
+    <Title domain="11" number="441">Контроль специального сигнала</Title>
+    <Title domain="11" number="442">Контроль специального сигнала</Title>
+    <Title domain="11" number="443">Контроль специального сигнала</Title>
+    <Title domain="11" number="444">Контроль специального сигнала</Title>
+    <Title domain="11" number="445">Контроль газа</Title>
+    <Title domain="11" number="446">Контроль воды</Title>
+    <Title domain="11" number="447">Контроль дуги</Title>
+    <Title domain="11" number="448">Контроль напряжения</Title>
+    <Title domain="11" number="449">Контроль тока</Title>
+    <Title domain="11" number="450">Контроль подачи проволоки</Title>
+    <Title domain="11" number="451">Контроль горелки</Title>
+    <Title domain="11" number="460">Weld Error Recovery</Title>
+    <Title domain="11" number="461">Weld Error Recovery</Title>
+    <Title domain="11" number="462">Weld Error Recovery</Title>
+    <Title domain="11" number="463">Сбой Weld Error Recovery</Title>
+    <Title domain="11" number="464">Ошибка EquipmentClass</Title>
+    <Title domain="11" number="465">Ошибка EquipmentClass</Title>
+    <Title domain="11" number="466">Установка RW Arc </Title>
+    <Title domain="11" number="467">Установка RW Arc </Title>
+    <Title domain="11" number="468">Установка RW Arc </Title>
+    <Title domain="11" number="469">Установка RW Arc </Title>
+    <Title domain="11" number="470">Ошибка параметра конфигурации</Title>
+    <Title domain="11" number="471">Ошибка неопределенного сигнала</Title>
+    <Title domain="11" number="472">Ошибка параметра конфигурации</Title>
+    <Title domain="11" number="473">Ошибка сварочного оборудования</Title>
+    <Title domain="11" number="474">Ошибка сигнала RW Arc EIO</Title>
+    <Title domain="11" number="475">Отсутствие переменной калибровки</Title>
+    <Title domain="11" number="476">Ошибка переменной калибровки</Title>
+    <Title domain="11" number="477">Несовпадение имен устройства</Title>
+    <Title domain="11" number="478">Остановка процесса по ошибке WDM Stability</Title>
+    <Title domain="11" number="479">Остановка процесса по ошибке WDM Signature</Title>
+    <Title domain="11" number="480">Задача дуговой сварки занята</Title>
+    <Title domain="11" number="481">Превышение количества попыток в системе</Title>
+    <Title domain="11" number="482">Обновлены данные калибровки датчика</Title>
+    <Title domain="11" number="490">Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Title domain="11" number="491">Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Title domain="11" number="492">Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Title domain="11" number="493">Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Title domain="11" number="494">Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Title domain="11" number="495">Интерфейс ввода-вывода Weld Error Recovery</Title>
+    <Title domain="11" number="500">Ошибка отслеживания</Title>
+    <Title domain="11" number="501">Ошибка при старте отслеживания</Title>
+    <Title domain="11" number="502">Ошибка коррекции отслеживания </Title>
+    <Title domain="11" number="503">Указаны недопустимые данные arcflydata</Title>
+    <Title domain="11" number="504">Недопустимое сочетание данных flydata</Title>
+    <Title domain="11" number="505">Указана недопустимая огибаемая точка контурного перемещения.</Title>
+    <Title domain="11" number="506">Недопустимое сочетание данных arcflydata</Title>
+    <Title domain="11" number="507">Ошибка сигнала RW Arc EIO</Title>
+    <Title domain="11" number="508">Контроль залипания проволоки</Title>
+    <Title domain="11" number="1501">Текстовая ошибка BullsEye</Title>
+    <Title domain="11" number="1502">Устаревшее сообщение BullsEye</Title>
+    <Title domain="11" number="1503">Ошибка BullsEye</Title>
+    <Title domain="11" number="1504">Ошибка BullsEye</Title>
+    <Title domain="11" number="1505">Ошибка BullsEye</Title>
+    <Title domain="11" number="1506">Данные BullsEye загружены</Title>
+    <Title domain="11" number="1507">Ошибка BullsEye</Title>
+    <Title domain="11" number="1508">Ошибка BullsEye</Title>
+    <Title domain="11" number="1509">Ошибка BullsEye</Title>
+    <Title domain="11" number="1510">Ошибка BullsEye</Title>
+    <Title domain="11" number="1511">Данные BullsEye сохранены</Title>
+    <Title domain="11" number="1512">Ошибка BullsEye</Title>
+    <Title domain="11" number="1513">Инструмент BullsEye Tool инициализирован</Title>
+    <Title domain="11" number="1514">Инструмент BullsEye Tool добавлен</Title>
+    <Title domain="11" number="1515">Инструмент BullsEye Tool удален</Title>
+    <Title domain="11" number="1516">Ошибка ввода-вывода BullsEye</Title>
+    <Title domain="11" number="1517">Ошибка BullsEye</Title>
+    <Title domain="11" number="1518">Ошибка ввода-вывода BullsEye</Title>
+    <Title domain="11" number="1519">Сбой функции BullsEye RangeCheck</Title>
+    <Title domain="11" number="1520">Сбой функции BullsEye RangeCheck</Title>
+    <Title domain="11" number="1521">Сбой функции BullsEye RangeCheck</Title>
+    <Title domain="11" number="1522">Сбой функции BullsEye RangeCheck</Title>
+    <Title domain="11" number="1523">Ошибка чтения базовой детали BullsEye.</Title>
+    <Title domain="11" number="1524">Точка BullsEye TCP расширена</Title>
+    <Title domain="11" number="1525">Установка BullsEye завершена</Title>
+    <Title domain="11" number="1526">Не удалось установить BullsEye</Title>
+    <Title domain="11" number="1527">Ошибка BullsEye</Title>
+    <Title domain="11" number="1528">Луч BullsEye переместился</Title>
+    <Title domain="11" number="1529">BullsEye обновил точку TCP</Title>
+    <Title domain="11" number="1530">Ошибка BullsEye</Title>
+    <Title domain="11" number="1531">Ошибка BullsEye</Title>
+    <Title domain="11" number="1532">Ошибка BullsEye</Title>
+    <Title domain="11" number="1533">Ошибка BullsEye</Title>
+    <Title domain="11" number="1534">Точка TCP День1 BullsEye обновлена</Title>
+    <Title domain="11" number="1535">Точка TCP День1 BullsEye обновлена</Title>
+    <Title domain="11" number="1536">Создание новой точки TCP было отменено</Title>
+    <Title domain="11" number="1537">BullsEye обновил точку TCP</Title>
+    <Title domain="11" number="1538">Отладка BullsEye запущена</Title>
+    <Title domain="11" number="1539">Отладка BullsEye отключена</Title>
+    <Title domain="11" number="1540">Ошибка BullsEye</Title>
+    <Title domain="11" number="1541">Точка TCP BullsEye в норме</Title>
+    <Title domain="11" number="1551">Ошибка конфигурации SmarTac</Title>
+    <Title domain="11" number="1552">Ошибка конфигурации SmarTac</Title>
+    <Title domain="11" number="1553">Ошибка конфигурации SmarTac</Title>
+    <Title domain="11" number="1554">Ошибка конфигурации SmarTac</Title>
+    <Title domain="11" number="1555">Ошибка конфигурации SmarTac</Title>
+    <Title domain="11" number="1556">Результат SmarTac</Title>
+    <Title domain="11" number="1557">Переопределение поиска SmarTac</Title>
+    <Title domain="11" number="1558">Переопределение поиска SmarTac</Title>
+    <Title domain="11" number="1559">Результат SmarTac</Title>
+    <Title domain="11" number="1560">Переопределение поиска SmarTac</Title>
+    <Title domain="11" number="1561">Переопределение поиска SmarTac</Title>
+    <Title domain="11" number="1562">Результат SmarTac</Title>
+    <Title domain="11" number="1563">Переопределение поиска SmarTac</Title>
+    <Title domain="11" number="1564">Ошибка текста SmarTac</Title>
+    <Title domain="11" number="1601">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1602">Таблица БД создана</Title>
+    <Title domain="11" number="1603">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1604">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1605">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1606">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1607">База данных Production Monitor</Title>
+    <Title domain="11" number="1608">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1609">Таблица БД создана</Title>
+    <Title domain="11" number="1610">База данных Production Monitor</Title>
+    <Title domain="11" number="1611">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1612">Таблица БД создана</Title>
+    <Title domain="11" number="1613">База данных Production Monitor</Title>
+    <Title domain="11" number="1614">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1615">Таблица БД создана</Title>
+    <Title domain="11" number="1616">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1617">Таблица БД создана</Title>
+    <Title domain="11" number="1618">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1619">Таблица БД создана</Title>
+    <Title domain="11" number="1620">Несоответствие в Production Monitor</Title>
+    <Title domain="11" number="1621">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1622">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1623">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1624">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1625">Данные Production Monitor сохранены</Title>
+    <Title domain="11" number="1626">Ошибка Production Monitor</Title>
+    <Title domain="11" number="1627">Сброс таймера Production Monitor</Title>
+    <Title domain="11" number="1628">Сброс таймера Production Monitor</Title>
+    <Title domain="11" number="1629">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1630">Таблица БД создана</Title>
+    <Title domain="11" number="1631">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1632">Таблица БД создана</Title>
+    <Title domain="11" number="1633">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1634">Таблица БД создана</Title>
+    <Title domain="11" number="1635">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1636">Таблица БД создана</Title>
+    <Title domain="11" number="1637">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1638">Таблица БД создана</Title>
+    <Title domain="11" number="1639">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1640">Таблица БД создана</Title>
+    <Title domain="11" number="1641">Создание таблицы в БД невозможно</Title>
+    <Title domain="11" number="1751">Ошибка конфигурации навигатора</Title>
+    <Title domain="11" number="1752">Ошибка конфигурации навигатора</Title>
+    <Title domain="11" number="1753">Ошибка конфигурации навигатора</Title>
+    <Title domain="11" number="1754">Ошибка конфигурации навигатора</Title>
+    <Title domain="11" number="1755">Ошибка навигатора</Title>
+    <Title domain="11" number="1756">Предупреждение конфигурации навигатора</Title>
+    <Title domain="11" number="1701">Ошибка служб горелок</Title>
+    <Title domain="11" number="1702">Ошибка служб горелок</Title>
+    <Title domain="11" number="1703">Ошибка служб горелок</Title>
+    <Title domain="11" number="1704">Ошибка служб горелок</Title>
+    <Title domain="11" number="1705">Ошибка служб горелок</Title>
+    <Title domain="11" number="1706">Ошибка служб горелок</Title>
+    <Title domain="11" number="1707">Ошибка служб горелок</Title>
+    <Title domain="11" number="1708">Ошибка служб горелок</Title>
+    <Title domain="11" number="1709">Ошибка служб горелок</Title>
+    <Title domain="11" number="1710">Ошибка служб горелок</Title>
+    <Title domain="11" number="1711">Ошибка служб горелок</Title>
+    <Title domain="11" number="1712">Ошибка служб горелок</Title>
+    <Title domain="11" number="1713">Ошибка служб горелок</Title>
+    <Title domain="11" number="1714">Ошибка служб горелок</Title>
+    <Title domain="11" number="1715">Предупреждение служб горелок</Title>
+    <Title domain="11" number="1716">Предупреждение служб горелок</Title>
+    <Title domain="11" number="1717">Предупреждение служб горелок</Title>
+    <Title domain="11" number="1800">Недопустимый параметр точной настройки</Title>
+    <Title domain="11" number="1801">Недопустимый номер схемы</Title>
+    <Title domain="11" number="1802">Неподдерживаемая версия файла SID</Title>
+    <Title domain="11" number="1803">Не определен блок ввода-вывода по умолчанию</Title>
+    <Title domain="11" number="1804">Не найдены данные конфигурации</Title>
+    <Title domain="11" number="1805">Ошибка EPROM</Title>
+    <Title domain="11" number="1806">Ошибка ОЗУ</Title>
+    <Title domain="11" number="1807">Ошибка внешнего ОЗУ</Title>
+    <Title domain="11" number="1808">Ошибка источника питания напряжением 5 В</Title>
+    <Title domain="11" number="1809">Ошибка высокого напряжения постоянного тока</Title>
+    <Title domain="11" number="1810">Ошибка высокой температуры</Title>
+    <Title domain="11" number="1811">Ошибка высокого первичного тока</Title>
+    <Title domain="11" number="1812">Ошибка напряжения постоянного тока</Title>
+    <Title domain="11" number="1813">Ошибка напряжения постоянного тока</Title>
+    <Title domain="11" number="1814">Ошибка напряжения постоянного тока</Title>
+    <Title domain="11" number="1815">Ошибка тока (серво)/скорости подачи проволоки (серво)</Title>
+    <Title domain="11" number="1816">Ошибка передачи данных</Title>
+    <Title domain="11" number="1818">Ошибка передачи данных</Title>
+    <Title domain="11" number="1819">Сообщение потеряно</Title>
+    <Title domain="11" number="1821">Потеряна связь с MEK</Title>
+    <Title domain="11" number="1822">Потеряна связь с LUD</Title>
+    <Title domain="11" number="1823">Ошибка памяти с батарейным питанием</Title>
+    <Title domain="11" number="1824">Настройки не приняты</Title>
+    <Title domain="11" number="1825">Несовместимые настройки</Title>
+    <Title domain="11" number="1826">Переполнение в передающем буфере</Title>
+    <Title domain="11" number="1827">Переполнение в приемном буфере</Title>
+    <Title domain="11" number="1829">Несовместимый формат данных сварки</Title>
+    <Title domain="11" number="1830">Ошибка сторожевой схемы</Title>
+    <Title domain="11" number="1832">Переполнение стека</Title>
+    <Title domain="11" number="1833">Отсутствует подача воды</Title>
+    <Title domain="11" number="1834">Потеряна связь с платой TIG</Title>
+    <Title domain="11" number="1850">Недопустимый параметр точной настройки</Title>
+    <Title domain="11" number="1851">Недопустимый номер схемы</Title>
+    <Title domain="11" number="1852">Неподдерживаемый файл SID</Title>
+    <Title domain="11" number="1853">Не определен блок ввода-вывода по умолчанию</Title>
+    <Title domain="11" number="1854">Не найдены данные конфигурации</Title>
+    <Title domain="11" number="1855">Схема не существует</Title>
+    <Title domain="11" number="1856">Ошибка программной памяти (EPROM)</Title>
+    <Title domain="11" number="1857">Ошибка ОЗУ микропроцессора</Title>
+    <Title domain="11" number="1858">Ошибка внешнего ОЗУ</Title>
+    <Title domain="11" number="1859">Пониженное напряжение источника питания 5 В</Title>
+    <Title domain="11" number="1860">Промежуточное напряжение постоянного тока за пределами допустимого диапазона</Title>
+    <Title domain="11" number="1861">Высокая температура</Title>
+    <Title domain="11" number="1862">Высокий первичный ток</Title>
+    <Title domain="11" number="1863">Низкое напряжение батареи или источника питания</Title>
+    <Title domain="11" number="1864">Источник питания -15 В</Title>
+    <Title domain="11" number="1865">Источник питания +24 В</Title>
+    <Title domain="11" number="1866">Ошибка тока (серво)/скорости подачи проволоки (серво)</Title>
+    <Title domain="11" number="1867">Ошибка передачи данных (предупреждение)</Title>
+    <Title domain="11" number="1869">Ошибка передачи данных</Title>
+    <Title domain="11" number="1870">Сообщения потеряны</Title>
+    <Title domain="11" number="1872">Потеряна связь с MEK</Title>
+    <Title domain="11" number="1873">Потеряна связь</Title>
+    <Title domain="11" number="1874">Ошибка памяти в ОЗУ данных с батарейным питанием</Title>
+    <Title domain="11" number="1875">В ОЗУ сохранены неразрешенные наборы значений</Title>
+    <Title domain="11" number="1876">В ОЗУ сохранены несовместимые наборы значений</Title>
+    <Title domain="11" number="1877">Переполнение передающего буфера</Title>
+    <Title domain="11" number="1878">Переполнение приемного буфера</Title>
+    <Title domain="11" number="1880">Несовместимый формат данных сварки</Title>
+    <Title domain="11" number="1881">Ошибка программы</Title>
+    <Title domain="11" number="1883">Потеряны данные программы</Title>
+    <Title domain="11" number="1884">Отсутствует подача воды</Title>
+    <Title domain="11" number="1885">Потеряна связь с платой TIG</Title>
+    <Title domain="11" number="2400">Недопустимый параметр точной настройки</Title>
+    <Title domain="11" number="2401">Номер схемы вне допустимых пределов</Title>
+    <Title domain="11" number="2402">Несовместимый SID-файл</Title>
+    <Title domain="11" number="2403">Не определен блок ввода-вывода по умолчанию</Title>
+    <Title domain="11" number="2404">Не найдены данные конфигурации</Title>
+    <Title domain="11" number="2405">SID-файл поврежден</Title>
+    <Title domain="11" number="2406">Недопустимый параметр точной настройки</Title>
+    <Title domain="11" number="2407">Схема не существует</Title>
+    <Title domain="11" number="2410">Ошибка программной памяти (EPROM)</Title>
+    <Title domain="11" number="2411">Ошибка ОЗУ микропроцессора</Title>
+    <Title domain="11" number="2412">Ошибка внешнего ОЗУ</Title>
+    <Title domain="11" number="2413">Пониженное напряжение источника питания 5 В</Title>
+    <Title domain="11" number="2414">Промежут. напряжение пост. тока за пределами допустимого диапазона</Title>
+    <Title domain="11" number="2415">Высокая температура</Title>
+    <Title domain="11" number="2416">Высокий первичный ток</Title>
+    <Title domain="11" number="2417">Низкое напряжение батареи или источника питания</Title>
+    <Title domain="11" number="2418">Источник питания -15 В</Title>
+    <Title domain="11" number="2419">Источник питания +24 В</Title>
+    <Title domain="11" number="2420">Ошибка тока (серво)/скорости подачи проволоки (серво)</Title>
+    <Title domain="11" number="2421">Ошибка передачи данных (предупреждение)</Title>
+    <Title domain="11" number="2423">Ошибка связи</Title>
+    <Title domain="11" number="2424">Сообщения потеряны</Title>
+    <Title domain="11" number="2426">Потеряна связь с MEK</Title>
+    <Title domain="11" number="2427">Потеряна связь</Title>
+    <Title domain="11" number="2428">Ошибка в оперативной памяти данных с батарейным питанием</Title>
+    <Title domain="11" number="2429">В ОЗУ сохранены неразрешенные установочные значения</Title>
+    <Title domain="11" number="2430">В ОЗУ сохранены несовместимые установочные значения</Title>
+    <Title domain="11" number="2431">Переполнение передающего буфера</Title>
+    <Title domain="11" number="2432">Переполнение приемного буфера</Title>
+    <Title domain="11" number="2434">Несовместимый формат данных сварки</Title>
+    <Title domain="11" number="2435">Ошибка программы</Title>
+    <Title domain="11" number="2436">Отсутствует проволока</Title>
+    <Title domain="11" number="2437">Потеряны данные программы</Title>
+    <Title domain="11" number="2438">Отсутствует подача воды</Title>
+    <Title domain="11" number="2439">Потеряна связь с платой TIG</Title>
+    <Title domain="11" number="2441">Отсутствует подача газа</Title>
+    <Title domain="11" number="2500">Weld Data Monitor</Title>
+    <Title domain="11" number="2501">Ошибка конфигурации WDM</Title>
+    <Title domain="11" number="2502">Ошибка ввода-вывода альтернативного имени WDM</Title>
+    <Title domain="11" number="2503">WDM не удалось прочитать WDM_SETTINGS</Title>
+    <Title domain="11" number="2504">WDM не удалось прочитать WDM_SETTINGS</Title>
+    <Title domain="11" number="2505">WDM не удалось прочитать WDM_STABILITY</Title>
+    <Title domain="11" number="2506">WDM не удалось прочитать WDM_STABILITY</Title>
+    <Title domain="11" number="2507">WDM не удалось прочитать WDM_SIGNATURE</Title>
+    <Title domain="11" number="2508">WDM не удалось прочитать WDM_SIGNATURE</Title>
+    <Title domain="11" number="2509">WDM не удалось прочитать WDM_TOLERANCE</Title>
+    <Title domain="11" number="2510">Результаты обучения WDM сохранены</Title>
+    <Title domain="11" number="2511">Обучение WDM завершено</Title>
+    <Title domain="11" number="2512">Файл подписи WDM недоступен</Title>
+    <Title domain="11" number="2513">Файл подписи WDM недоступен</Title>
+    <Title domain="11" number="2514">Файл результатов WDM недоступен</Title>
+    <Title domain="11" number="2515">Превышение времени ожидания чтения данных WDM</Title>
+    <Title domain="11" number="2516">Ошибка контрольной суммы WDM</Title>
+    <Title domain="11" number="2517">Неизвестная ошибка WDM</Title>
+    <Title domain="11" number="2518">Неизвестная ошибка WDM</Title>
+    <Title domain="11" number="2519">Слишком короткий файл подписи WDM</Title>
+    <Title domain="11" number="2520">Ошибка доступа к файлу WDM</Title>
+    <Title domain="11" number="2521">Ошибка доступа к файлу WDM</Title>
+    <Title domain="11" number="2522">Ошибка доступа к файлу WDM</Title>
+    <Title domain="11" number="2523">Ошибка объема выборки WDM</Title>
+    <Title domain="11" number="2524">Ошибка конца сварки WDM</Title>
+    <Title domain="11" number="2525">Ошибка запуска сварки WDM</Title>
+    <Title domain="11" number="2526">Обучение WDM началось</Title>
+    <Title domain="11" number="2527">Ошибка текстового ресурса WDM</Title>
+    <Title domain="11" number="2528">Незначительное нарушение WDM</Title>
+    <Title domain="11" number="2529">Значительное нарушение WDM</Title>
+    <Title domain="11" number="2530">Ошибка WDM</Title>
+    <Title domain="11" number="2531">Триггер WDM готов</Title>
+    <Title domain="11" number="2532">Подписка триггера WDM завершилась неудачей</Title>
+    <Title domain="11" number="2533">Настройка ввода-вывода триггера WDM завершилась неудачей</Title>
+    <Title domain="11" number="2534">Ошибка частоты перемещения WDM</Title>
+    <Title domain="11" number="2535">Ошибка частоты перемещения WDM</Title>
+    <Title domain="11" number="2536">Ошибка смены перемещения WDM</Title>
+    <Title domain="11" number="2537"> Ошибка изменения скорости WDM</Title>
+    <Title domain="11" number="2538">Изменилась длина шва WDM</Title>
+    <Title domain="11" number="2539">Ошибка частоты выборки WDM</Title>
+    <Title domain="11" number="2540">Ошибка частоты выборки WDM</Title>
+    <Title domain="11" number="2541">Ошибка изменения данных сварки WDM</Title>
+    <Title domain="11" number="2542">Синхронизация выборок WDM</Title>
+    <Title domain="11" number="2543">Синхронизация выборок WDM</Title>
+    <Title domain="11" number="2544">Изменилась дистанция выборки WDM</Title>
+</ExtractTitles>

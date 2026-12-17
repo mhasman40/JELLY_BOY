@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="nl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Ongeldige tuning-parameter</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> is niet geldig als een tuning-parameter. <p /><p />MigRobTune laat parameters 20 tot 29 en 31 tot 41 toe.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Ongeldig schemanummer</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p />context: '<arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ' is geen geldig schemanummer. <p /><p />MigRobTune maakt alleen schema's 1 tot 99 mogelijk.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>Niet ondersteund SID-bestand</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p />De SID-bestandsversie wordt niet ondersteund.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>Standaard I/O-eenheid is niet opgegegeven</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><p />Standaard I/O-eenheid is niet opgegegeven.<p />InstancePath: /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribuut: use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Configuratiegegevens konden niet gevonden worden</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attribuut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>Schema bestaat niet</Title>
+    <Description>Het schema <arg format="%s" ordinal="2" /> bestaat niet in de vermogenbron <arg format="%s" ordinal="3" />, in <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>De lasresultaten zullen niet als verwacht zijn.</Consequences>
+    <Actions>Zorg dat het schema wordt gemaakt voordat het in een lasinstructie wordt gebruikt.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Fout bij programmageheugen (EPROM)</Title>
+    <Description>Het programmageheugen is in eenheid <arg format="%s" ordinal="1" /> beschadigd.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Start de machine opnieuw. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>Fout bij RAM van microprocessor</Title>
+    <Description>De microprocessor kan niet naar het interne geheugen in de eenheid afdrukken/lezen <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Start de machine opnieuw. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Externe RAM-fout</Title>
+    <Description>De microprocessor kan niet naar het externe geheugen afdrukken/lezen in de eenheid <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Start de machine opnieuw. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>Lage stroomtoevoer van 5V</Title>
+    <Description>De stroomspanning in de eenheid is te laag <arg format="%s" ordinal="1" />. <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>De huidige lasprocedure wordt gestopt en het starten wordt voorkomen.</Consequences>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>Middelste gelijkspanning buiten limieten</Title>
+    <Description>De spanning is te hoog of te laag in de eenheid <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>De voeding is gestopt en kan niet worden gestart.</Consequences>
+    <Causes>Te hoge spanning kan door ernstige transiënten op de hoofdvoeding ontstaan, of door een zwakke stroomtoevoer (hoge inductiviteit van de toevoer of een missende fase).</Causes>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Temperatuur te hoog</Title>
+    <Description>De reductie van de thermische overbelasting is omgezet in de eenheid <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>De huidige lasprocedure is gestopt en kan niet opnieuw worden gestart tot de zekering opnieuw is ingesteld.</Consequences>
+    <Actions>Controleer of de in- of uitgangen van de koelingslucht niet worden geblokkeerd of met vuil zijn verstopt. Controleer het gebruikte belastingscoëfficiënt en zorg dat de installatie niet wordt overbelast.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Hoge primaire spanning</Title>
+    <Description>De voedingseenheid <arg format="%s" ordinal="1" /> neemt van de gelijkstroom te veel spanning.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>De voeding is gestopt en kan niet worden gestart.</Consequences>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Lage batterijspanning of stroomtoevoer</Title>
+    <Description>Eenheid: <arg format="%s" ordinal="1" /><p /> Zie beschrijving over de interne eenheid: <arg format="%s" ordinal="3" /><p /><p /> Eenheid voor lasgegevens: Lage batterijspanning +3 V <p /> Batterijspanning in eenheid is te laag <arg format="%s" ordinal="1" />. Als de batterij niet wordt vervangen, gaan alle opgeslagen gegevens verloren. <p /><p /> Voeding: +15 V stroomtoevoer<p />De stroomtoevoer in de eenheid is te hoog of te laag <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Roep een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>-15 V stroomtoevoer</Title>
+    <Description>De stroomtoevoer is te hoog of te laag in de eenheid <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Roep een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>+24 V stroomtoevoer</Title>
+    <Description>De stroomtoevoer is te hoog of te laag in de eenheid <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Roep een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Huidige servo / foute voorloopsnelheid bij bedrading van servo</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Communicatiefout (waarschuwing)</Title>
+    <Description>De last op de CAN-bus van het systeem is tijdelijk te hoog in de eenheid <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>De voeding/draadvoedingseenheid heeft contact verloren met de eenheid van lasgegevens.</Consequences>
+    <Actions>Controleer of alle apparatuur juist is aangesloten. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  
+  <Message number="1869" eDefine="">
+    <Title>Communicatiefout</Title>
+    <Description>De CAN-bus van het systeem is tijdelijk gestopt met werken omdat de last te hoog is.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>De huidige lasprocedure stopt.</Consequences>
+    <Actions>Controleer of alle apparatuur juist is aangesloten. Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Berichten verloren</Title>
+    <Description>De microprocessor kan binnenkomende berichten niet voldoende snel verwerken en in de eenheid is informatie verloren gegaan <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  
+  <Message number="1872" eDefine="">
+    <Title>Het contact met MEK is verloren</Title>
+    <Description>Eenheid: <arg format="%s" ordinal="1" /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Contact verloren</Title>
+    <Description>De eenheid voor lasgegevens heeft contact verloren met de voeding in de eenheid <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>De huidige lasprocedure stopt.</Consequences>
+    <Actions>Controleer de kabels. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Geheugenfout in door batterij geleverd gegevensgeheugen RAM</Title>
+    <Description>De batterij heeft in de eenheid spanning verloren <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen. De eenheid voor lasgegevens wordt opnieuw ingesteld.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>Niet toegestane ingestelde waarden zijn in RAM opgeslagen</Title>
+    <Description>Niet toegestane waarden zijn bij het starten van de eenheid ontdekt <arg format="%s" ordinal="1" />.<p /><p />Storingscode <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Verwijder alle gegevens die zich in de eenheid voor lasgegevens bevinden. <p />Zet de hoofdvoeding uit om de eenheid opnieuw in te stellen. De eenheid voor lasgegevens is opnieuw ingesteld.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>Incompatibel ingestelde waarde in RAM opgeslagen</Title>
+    <Description>Niet toegestane combinaties van lasgegevens zijn in de eenheid opgegeven <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Overloop zendgeheugen</Title>
+    <Description>De eenheid voor lasgegevens kan in de eenheid niet snel genoeg informatie naar andere eenheden verzenden <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Overloop ontvangstgeheugen</Title>
+    <Description>De eenheid voor lasgegevens kan niet snel genoeg informatie van andere eenheden verwerken. <p /><p /> Storingscode:  <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen.</Actions>
+  </Message>
+  
+  <Message number="1880" eDefine="">
+    <Title>Incompatibel formaat voor lasgegevens</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Programmafout</Title>
+    <Description>Er is iets wat de processor ervan weerhoudt in de eenheid de normale taken in het programma uit te voeren <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Het programma start automatisch opnieuw. De huidige lasprocedure stopt.</Consequences>
+    <Actions>Controleer tijdens het lassen het gedrag van de lasprogramma’s. Als de storing wordt herhaald, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  
+  <Message number="1883" eDefine="">
+    <Title>Programmagegevens verloren</Title>
+    <Description>De uitvoering van het programma werkt niet in de eenheid <arg format="%s" ordinal="1" />.<p /><p />Storingscode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Om de hoofdvoeding uit te schakelen, moet u de eenheid opnieuw instellen. Als de storing aanhoudt, roep dan een onderhoudstechnicus.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>Geen watertoevoer</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>Contact met TIG-kaart verloren</Title>
+    <Description>I/O-eenheid: <arg format="%s" ordinal="1" /><p />Foutcode: <arg format="%s" ordinal="2" /><p />Interne eenheid: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

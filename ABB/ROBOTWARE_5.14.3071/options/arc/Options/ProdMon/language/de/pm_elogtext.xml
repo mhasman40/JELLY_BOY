@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="de" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblBullsEye </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblBullsEye konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Produktionsüberwachungsfehler</Title>
+    <Description>Konfigurationsfehler.<p />Produktionsüberwachung konnte:<p /><arg format="%s" ordinal="1" /><p />in der PROC-Konfiguration nicht finden.</Description>
+    <Actions>PROC-Konfiguration auf Fehler überprüfen.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Produktionsüberwachungsfehler</Title>
+    <Description>Konfigurationsfehler.<p />Produktionsüberwachung wollte auf unzulässigen Typ:<p /><arg format="%s" ordinal="1" /><p />in der PROC-Konfiguration zugreifen.</Description>
+    <Actions>PROC-Konfiguration auf Fehler überprüfen.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Produktionsüberwachungsfehler </Title>
+    <Description>Konfigurationsfehler.<p />Produktionsüberwachung erhielt unbekannten Fehler beim Zugreifen auf:<p /><arg format="%s" ordinal="1" /><p />in der PROC-Konfiguration. </Description>
+    <Actions>PROC-Konfiguration auf Fehler überprüfen </Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Produktionsüberwachungsfehler </Title>
+    <Description>Textressourcenfehler.<p />Produktionsüberwachung konnte nicht auf Text zugreifen.<p />Index: <arg format="%s" ordinal="1" /><p />Datei: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Bericht an ABB senden </Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Datenbank der Produktionsüberwachung </Title>
+    <Description>Erstellen der Tabelle tblCycRes in der WebWare-Datenbank ... </Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblCycRes </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblCycRes konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Datenbank der Produktionsüberwachung </Title>
+    <Description>Erstellen der Tabelle tblSeamRes in der WebWare-Datenbank ... </Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblSeamRes </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblSeamRes konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Datenbank der Produktionsüberwachung </Title>
+    <Description>Erstellen der Tabelle tblSeamEv in der WebWare-Datenbank ... </Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblSeamEv </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblSeamEv konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblCycleEv </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblCycleEv konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblGapEv </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblGapEv konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Diskrepanz in der Produktionsüberwachung</Title>
+    <Description>Die Bauteilinformation für <arg format="%s" ordinal="1" /> in Task <arg format="%s" ordinal="2" /> hat sich geändert. <p /></Description>
+    <Consequences>Die für dieses Bauteil gespeicherten Referenzdaten können nicht länger mit dem Bauteilprogramm verknüpft sein.</Consequences>
+    <Actions>Die Referenzdatei löschen, um neue Daten zu speichern.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Produktionsüberwachungsfehler</Title>
+    <Description>Das Referenzdatenmodul für Bauteil <arg format="%s" ordinal="1" /> wurde bereits geladen.<p />Es wird versucht, das Modul zu löschen und anschließend wieder zu laden.<p />Taskname: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Produktionsüberwachungsfehler</Title>
+    <Description>Das Referenzdatenmodul für Bauteil <arg format="%s" ordinal="1" /> wurde bereits geladen. Ein Versuch, das Modul zu löschen, ist fehlgeschlagen. <p />Taskname: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Dies ist ein nicht normaler Zustand, der bis zur Behebung des Problems verhindert, dass die Produktionsüberwachung korrekt funktioniert.</Consequences>
+    <Actions>Das Referenzmodul aus dieser Task löschen und die Programmausführung von der Routine main aus neu starten.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Produktionsüberwachungsfehler</Title>
+    <Description>Das Referenzdatenmodul für Bauteil <arg format="%s" ordinal="1" /> konnte nicht entladen werden.<p />Taskname: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Programmausführung von der Routine main aus neu starten.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Produktionsüberwachungsfehler</Title>
+    <Description>Die Referenzdaten für Modul <arg format="%s" ordinal="1" /> aus der gespeicherten Datendatei konnten nicht gelesen werden.<p />Taskname: <arg format="%s" ordinal="2" /></Description>
+    <Causes>Die Datendatei enthält unter Umständen Syntaxfehler.</Causes>
+    <Actions>Referenzdatendatei löschen, damit neue Daten gespeichert werden können.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Überwachen gespeicherter Daten</Title>
+    <Description>Nominaldaten für <arg format="%s" ordinal="1" /> wurden erfolgreich gespeichert. <p />Taskname: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Produktionsüberwachungsfehler</Title>
+    <Description>Beim Speichern der Referenzdatendatei für Bauteil <arg format="%s" ordinal="1" /> ist ein Fehler aufgetreten. <p />Taskname: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Die Produktionsüberwachung kann keine Überwachungsaktivitäten durchführen.</Consequences>
+    <Actions>Bericht an ABB senden.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Zeitnehmer der Produktionsüberwachung zurücksetzen</Title>
+    <Description>Der Zykluszeit-Timer wurde zurückgesetzt, um einen möglichen Überlauf zu vermeiden. <p />Taskname: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Zeitnehmer der Produktionsüberwachung zurücksetzen</Title>
+    <Description>Der Schweißzeit-Timer wurde zurückgesetzt, um einen möglichen Überlauf zu vermeiden.<p />Taskname: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblSmtc1D </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblSmtc1D konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblSmtcPart </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblSmtcPart konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblSmtcGroove </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblSmtcGroove konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblTchClean </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblTchClean konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblNavigSrchSp. </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblNavigSrchSp konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>Folgende WebWare-Tabelle konnte nicht erstellt werden: tblNavigMeas1D. </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>Den WebWare-Server prüfen.</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>DB-Tabelle erstellt </Title>
+    <Description>Die Tabelle tblNavigMeas1D konnte der WebWare-Datenbank erfolgreich hinzugefügt werden. </Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Erstellung von DB-Tabelle fehlgeschlagen </Title>
+    <Description>WebWare-Datenbanktabellen müssen im Automatikbetrieb erstellt werden. </Description>
+    <Consequences>Die Produktionsüberwachung kann die Daten nicht in der Datenbank protokollieren. </Consequences>
+    <Actions>In Automatikbetrieb wechseln und erneut versuchen.</Actions>
+  </Message>
+</Domain>

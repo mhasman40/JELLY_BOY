@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+<Text resourceID="tssp1">Process</Text>
+<Text resourceID="tssp2">Torch services spray properties</Text>
+<Text resourceID="tssp3">Name</Text>
+<Text resourceID="tssp4">Spray time</Text>
+<Text resourceID="tssp5">Spray on</Text>
+<Text resourceID="tssp6">Use ordered value for external axis one</Text>
+<Text resourceID="tssp7">Use ordered value for external axis two</Text>
+<Text resourceID="tssp8">Use ordered value for external axis three</Text>
+<Text resourceID="tssp9">Use ordered value for external axis four</Text>
+<Text resourceID="tssp10">Use ordered value for external axis five</Text>
+<Text resourceID="tssp11">Use ordered value for external axis six</Text>
+</Resources>

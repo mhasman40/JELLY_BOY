@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="prodmon_text" Language="tr">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Bu modül programla olusturuldu.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Olusturma Tarihi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Olusturma Saati</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Bu parçada bazi kaynaklar eksik veya</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>zayif kalitede olarak isaretlendi. Gözden geçirme için parçayi etiketleyin.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Parça</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Beklenen Dikis Sayisi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Kaynak Uzunlugu</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Hatali Dikis Listesi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Üretim Monitörü</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>kaynaklar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>disi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>toplam</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

@@ -1,0 +1,395 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="de" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Prozessüberwachung Phase PRE</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Prozessüberwachung Phase PRE_START</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase PRE_START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Prozessüberwachung Phase START</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Prozessüberwachung Phase MAIN</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Prozessüberwachung Phase END_MAIN</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase END_MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Prozessüberwachung Phase POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Prozessüberwachung Phase END_POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase END_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Prozessüberwachung Phase POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Prozessüberwachung Phase END_POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase END_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlgeschlagene Signale prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung:<p />Fehlernr. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Timeout Bewegungsstart</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Zeit (<arg format="%s" ordinal="2" /> Sekunde(n)) zwischen Prozessbeginn und Roboterbewegung zu lang.<p /></Description>
+    <Actions>Prozessausrüstung überprüfen.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Anwendungsprozess unterbrochen</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Der Anwendungsprozess wurde nicht korrekt beendet.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Eventuelle, nach der Bewegung auszuführende Phasen wurden nicht ausgeführt.</Consequences>
+    <Causes>1. Logische RAPID-Instruktionen in einer Sequenz von Bewegungsinstruktionen benötigen eine zu lange Abarbeitungszeit.<p />2. Die letzte Instruktion in einer Sequenz von Bewegungsinstruktionen zeigt das Sequenzende nicht an.<p />3. Ein Prozessfehler trat zu nahe am Endpunkt des Prozesses auf. Ein Prozessneustart wurde nicht durchgeführt.<p /></Causes>
+    <Actions>Die logischen Instruktionen entfernen, die die Verzögerung verursachen <p />oder<p />prüfen, ob die letzte Bewegungsinstruktion anzeigt, dass es sich um die letzte Instruktion handelt.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Option "Optical Tracking" oder "Weldguide" fehlt</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Das optionale Argument "\Track" darf nur mit der Option "Optical Tracking" oder "Weldguide" verwendet werden.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Optionales Argument "\Track" entfernen<p />oder <p />RobotWare-Key mit der Option "Optical Tracking" oder "Weldguide" (je nach Ausrüstung) bestellen.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Option Bahn-Offset fehlt </Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Der Schalter \Corr ist nicht ohne die Option "Path Offset" verwendbar.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Schalter \Corr entfernen<p />oder<p />RobotWare-Key mit der Option "Path Offset" bestellen.</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Unsicheres - fliegendes Ende -</Title>
+    <Description>Die Programmabarbeitung ist vor Abschluss des Anwendungsprozesses mit der nächsten RAPID-Instruktion fortgeschritten.</Description>
+    <Consequences>Bei Auftreten eines Prozessfehlers wird der Anwendungsprozess sofort angehalten, doch die Roboterbewegung wird nicht angehalten.</Consequences>
+    <Causes>Die Zonengröße und der fly_end-Abstand der Instruktion für - fliegendes Ende - stimmen nicht überein.</Causes>
+    <Actions>fly_end-Abstand erhöhen oder die Zonengröße der Instruktion mit - fliegendes Ende - verringern.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Prozessdatenpuffer voll</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Der Prozessdatenpuffer ist voll. Der letzte Prozessdatensatz und das robtarget wurde durch Datensatz und robtarget der aktiven Instruktion ersetzt.</Description>
+    <Consequences>Ein Satz Prozessdaten und ein robtarget werden übersprungen. Dies könnte in Bahnabkürzungen und ungeeigneten Prozessdaten resultieren.</Consequences>
+    <Causes>Das RAPID-Programm enthält zu viele kurze kontinuierliche Prozessinstruktionen in Folge.</Causes>
+    <Actions>Erhöhen Sie entweder die Länge der kontinuierlichen Prozessinstruktionen <p />oder reduzieren Sie die Prozessgeschwindigkeit.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Zu viele gleichzeitige fliegende Start/Ende beim Schweißen</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Es sind zu viele kurze Bewegungen mit Anwendungsprozess in Folge vorhanden, die einen fliegenden Start und ein fliegendes Ende haben und die mit hoher Prozessgeschwindigkeit programmiert wurden.</Description>
+    <Consequences>Da die Ressourcen der Robotersteuerung nicht ausreichen, ist die Steuerung in einen Fehlerstatus übergegangen.</Consequences>
+    <Causes>1. Zu hohe Prozessgeschwindigkeit.<p />2. Zu kurze Prozessbewegungen mit fliegendem Start und Ende.</Causes>
+    <Actions>Sie können:<p />1. Die Prozessgeschwindigkeit verringern.<p />2. Fliegenden Start und/oder Ende entfernen.<p />3. Die Länge der Prozessbewegungen erhöhen.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Überwachungsgrenze</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Die maximale Anzahl an zu überwachenden Signalen (max. 32) wurde in einer der Überwachungsphasen überschritten.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Entfernen Sie Signale aus der Überwachung für Phase <arg format="%s" ordinal="3" />, um die Grenze von 32 einzuhalten.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Unbekannte Überwachungsliste</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Der Überwachungslistentyp <arg format="%.3s" ordinal="3" /> ist unbekannt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Überwachung nicht festgelegt oder entfernt.</Consequences>
+    <Actions>Typ der Überwachungsliste ändern.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Kein CAP-Prozess aktiv</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Kein aktiver CAP-Prozess für diese Instruktion vorhanden.<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Prüfen, ob <arg format="%s" ordinal="3" /> gemäß der Dokumentation benutzt wird.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Prozessstart nicht zulässig</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Start des Prozesses in der aktuellen Instruktion nicht möglich.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Sie versuchen, den Prozess in einer CAP-Instruktion zu starten, in der der Wert für capdata.first_instr nicht auf TRUE gesetzt ist.</Causes>
+    <Actions>Setzen Sie entweder den Wert für capdata.first_instr auf TRUE<p /> oder<p />Bewegen Sie den PZ auf eine CAP-Instruktion mit capdata.first_instr = TRUE<p /> oder<p />Bewegen Sie den PZ auf eine Instruktion, die keine CAP-Instruktion ist.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Roboterbewegung blockiert</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Starten der Roboterbewegung ist nicht möglich.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Die RAPID-Instruktion 'StopMove' wurde vor dieser Bewegungsinstruktion abgearbeitet.</Causes>
+    <Actions>Sie müssen die RAPID-Instruktion 'StartMove' oder 'StartMoveRetry' abarbeiten, um die Bewegung des Roboters zu entsperren.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Ungültiges ICap-Ereignis </Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> ist ungültig als Ereignis für die Instruktion ICap.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Ein gültiges ICap-Ereignis verwenden, das im Referenzhandbuch für CAP beschrieben ist.</Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Keine Interrupt-Routine für CAP_STOP </Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />CAP verlangt eine definierte RAPID-Interrupt-Routine für das Ereignis CAP_STOP.<p />Dieser soll externe Ausrüstung stoppen, wenn die RAPID-Abarbeitung angehalten wird.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Interrupt-Routine für CAP_STOP Ihrem RAPID-Code hinzufügen.</Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Weiter, ohne Prozess zu beenden </Title>
+    <Description>Roboter hat das Ende der angeforderten Strecke ohne aktiven Anwendungsprozess erreicht. </Description>
+    <Actions>Fehlerbehebung:<p />Fehlernummer <arg format="%s" ordinal="1" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Prozessüberwachung Phase END_PRE</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase END_PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlerhafte(s) Signal(e) prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung: errno <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Prozessüberwachung Phase START_POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase START_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlerhafte(s) Signal(e) prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung: errno. <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Prozessüberwachung Phase START_POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Überwachung fehlgeschlagen für Prozessphase START_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fehlerhafte(s) Signal(e) prüfen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Fehlerbehebung: errno <arg format="%.16s" ordinal="5" /> in Ihrer Fehlerbehandlung korrigieren.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Schwerer Prozessfehler</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ein schwerer Prozessfehler wurde gemeldet. Informationen über die Fehlerursache siehe in den vorherigen Fehlermeldungen.</Description>
+    <Actions>Neustart des Systems oder Verschieben des Programmzeigers wird dringend empfohlen.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Ungültige Pendelfigur</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die verwendete Pendelfigur ist ungültig:<p />[Keine Figur = 0, Zickzack = 1, V-Form = 2, Dreieck = 3]<p /></Description>
+    <Actions>Komponente 'form' korrigieren.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Ungültige Pendellänge</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die verwendete Pendellänge ist ungültig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Komponente 'length' korrigieren.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Ungültige Pendelzyklusdauer</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die verwendete Pendelzyklusdauer ist ungültig:<p />(0 -100) [s]<p /></Description>
+    <Actions>Komponente 'cycle_time' korrigieren.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Ungültiger Pendelhub</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der verwendete Pendelhub ist ungültig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Komponente 'width' korrigieren.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Ungültige Pendelhöhe</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die verwendete Pendelhöhe ist ungültig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Komponente 'height' korrigieren.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Ungültige Pendelverzögerung links</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die verwendete Pendelverzögerung links ist ungültig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Komponente 'dwell_left' korrigieren.</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Ungültige Pendelverzögerung Mitte</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die verwendete Pendelverzögerung Mitte ist ungültig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Komponente 'dwell_center' korrigieren.</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Ungültige Pendelverzögerung rechts</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die verwendete Pendelverzögerung rechts ist ungültig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Komponente 'dwell_right' korrigieren.</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Ungültige Pendeltendenz</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die verwendete Pendeltendenz ist ungültig:<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Komponente 'bias' korrigieren.</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Ungültiger Pendel-Richtungswinkel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der verwendete Pendel-Richtungswinkel ist ungültig:<p />(2 2) [s]<p /></Description>
+    <Actions>Komponente 'dir' korrigieren.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Ungültiger Pendel-Neigungswinkel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der verwendete Pendel-Neigungswinkel ist ungültig:<p />(2 2) [s]<p /></Description>
+    <Actions>Komponente 'tilt' korrigieren.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Ungültiger Pendel-Drehwinkel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der verwendete Pendel-Drehwinkel ist ungültig:<p />(2 2) [s]<p /></Description>
+    <Actions>Komponente 'rot' korrigieren.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Ungültiger horizontaler Pendeloffset </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der horizontale Pendeloffset ist ungültig.</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Ungültiger vertikaler Pendeloffset </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der vertikale Pendeloffset ist ungültig.<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Ungültige Pendelsynchronisierung links</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Wert für Pendelsynchronisierung links ist ungültig:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Komponente 'ptrn_sync_left' in capweavedata korrigieren.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Ungültige Pendelsynchronisierung rechts</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Wert für Pendelsynchronisierung links ist ungültig:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Komponente 'ptrn_sync_right' in capweavedata korrigieren.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Pendeltendenz nicht zulässig.</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Tendenz darf nur für Zickzack-Figur (=1) benutzt werden.<p /></Description>
+    <Actions>Komponenten 'bias' und/oder 'shape' in capweavedata korrigieren.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Pendeltendenz zu groß.</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Tendenz darf maximal den halben Pendelhub betragen.<p /></Description>
+    <Actions>Komponenten 'bias' und/oder 'width' in capweavedata korrigieren.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Pendelverzögerung zu groß.</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Verzögerungsweg darf die Länge nicht überschreiten.<p />Die Rampenneigung (Amplitude/Länge) ist begrenzt.<p /></Description>
+    <Actions>Komponenten 'dwell_right/center/left' und/oder 'length' in capweavedata korrigieren.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Pendelverlagerung zu groß.</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />Die verwendete Pendelverlagerung ist größer als zulässig.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Inkrement für Pendelverlagerung einstellen und/oder prüfen, ob Pendelverlagerung kleiner als das Maximum ist.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Fehler beim Einstellen des Pendelhubs</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />Die Pendelhubänderung ist größer als zulässig.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Inkrement für Pendelhub einstellen und/oder prüfen, ob Pendelhubänderung kleiner als das Maximum ist.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Fehler beim Einstellen der Pendelhöhe</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />Die Pendelhöhenänderung ist größer als zulässig.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Inkrement für Pendelhöhe einstellen und/oder prüfen, ob die Höhenänderung kleiner als das Maximum ist.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Signal nicht definiert </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Das Signal <arg format="%16s" ordinal="3" /> ist nicht definiert.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Signal <arg format="%16s" ordinal="3" /> in eio.cfg definieren.</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Kein Signal angegeben </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Kein Signal angegeben.<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>DI-Signal angeben.</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Ein interner Fehler ist aufgetreten </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Das Log "Intern" prüfen.</Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Falsche Bahnebene</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Diese Instruktion ist auf dieser Bahnebene (<arg format="%d" ordinal="3" />) nicht zulässig.</Description>
+    <Actions>RestoPath verwenden, um zu Bahnebene 0 zu wechseln.</Actions>
+  </Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Von fine auf z0 ändern</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Ein 'Fein'-Punkt ist in der Mitte einer Prozesssequenz nicht zulässig.<p />Die Zonendaten wurden von 'fine' auf 'z0' geändert.</Description>
+    <Actions>Korrigieren Sie die Zonendaten Ihrer RAPID-Instruktion.</Actions>
+  </Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Track-Fehler</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Track-Fehler.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Gelenkdefinition prüfen.<p />Fehlerbehebung: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Track-Start-Fehler</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Track-Start-Fehler.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Gelenkdefinition in captrackdata prüfen.<p />Fehlerbehebung: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Track max. Bahnkorrektur-Fehler</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Track-max. Bahnkorrektur-Fehler.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Gelenkdefinition und 'max_corr' in captrackdata prüfen.<p />Fehlerbehebung: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Track-Kommunikationsfehler</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Keine Kommunikation zwischen Sensor und Steuerung.</Description>
+    <Actions>Hardware überprüfen.</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Track-Korrektur verloren</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Track wegen Stromausfall verloren.<p /><p /></Description>
+    <Actions>Programmzeiger in Hauptprogramm setzen oder restliches Programm <arg format="%.40s" ordinal="2" /> schrittweise durchlaufen. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Keine Sensormessung </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Keine Sensormessung verfügbar.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Sensor noch nicht bereit </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der Sensor ist nicht bereit.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Allgemeiner Fehler vom Sensor </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Allgemeiner Sensorfehler.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Sensor belegt </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der Sensor ist belegt.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Unbekannter Befehl an Sensor </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ein für den Sensor unbekannter Befehl wurde gesendet.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Unzulässige Variable oder Blocknummer in Sensor </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Sensor kennt die Variablen- oder Blocknummer nicht.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Externer Alarm vom Sensor </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ein externer Sensoralarm ist aufgetreten.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Kamera-Alarm vom Sensor </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die Sensorkamera hat einen Alarm gesendet.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Temperatur-Alarm vom Sensor </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Die Sensortemperatur liegt außerhalb des zulässigen Bereichs.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Wert an Sensor außerhalb des gültigen Bereichs </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Der an den Sensor gesendete Wert liegt außerhalb des gültigen Bereichs.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Kameraprüfung fehlgeschlagen </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Kamera konnte nicht geprüft werden.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Sensorkommunikations-Timeout </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />In der Kommunikation mit dem Sensor ist ein Timeout aufgetreten.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Kalibrierungsfehler Nahtverfolgungsensor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />Es konnte keine gültige Kalibrierung des Nahtverfolgungsensors durchgeführt werden.<p /></Description>
+    <Consequences>Der Sensor <arg format="%s" ordinal="4" /> ist nicht kalibriert und sollte daher nicht für die Verfolgung verwendet werden.</Consequences>
+    <Causes>Die durchschnittliche Kalibrierungsgenauigkeit in der x-, y-, z-Richtung des Sensors beträgt: <arg format="%s" ordinal="2" />. Die gewünschte Genauigkeit beträgt: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Sicherstellen, dass Position der Kalibrierplatte nicht geändert wurde. Sensoreinstellungen überprüfen. LTC starten, um die Kalibrierung manuell einzurichten und eine neue Kalibrierung durchzuführen.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Fehler bei Überprüfung des Nahtverfolgungsensors</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />Es konnte keine gültige Überprüfung der Kalibrierung des Nahtverfolgungsensors durchgeführt werden.<p /></Description>
+    <Consequences>Der Sensor <arg format="%s" ordinal="4" /> erfüllt nicht die Kalibrierungsgenauigkeit und arbeitet daher zu unzuverlässig für die Verfolgung.</Consequences>
+    <Causes>Die durchschnittliche Überprüfungsgenauigkeit in der x-, y-, z-Richtung des Sensors beträgt: <arg format="%s" ordinal="2" />. Die gewünschte Genauigkeit beträgt: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>LTC starten, um eine manuelle Überprüfung mit einer unterschiedlichen Anzahl von Messungen durchzuführen. Wenn das Problem weiter besteht, neue Kalibrierung über LTC ausführen.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Definition des linken Überlappstoßes nicht korrekt</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />Die Definierung des linken Stoßes (Nummer <arg format="%s" ordinal="3" />) ist nicht korrekt.<p /></Description>
+    <Consequences>Eine Sensorkalibrierung wird nicht möglich sein.</Consequences>
+    <Causes>Der Messwert in der y-Richtung des Sensors am linken Überlappstoß beträgt: <arg format="%s" ordinal="2" /> mm. Der Wert muss positiv sein.</Causes>
+    <Actions>Die Definition des linken Überlappstoßes (<arg format="%s" ordinal="3" />) in der PC-Schnittstelle (<arg format="%s" ordinal="4" />) des Sensors überprüfen. Möglicherweise Definitionen des linken und rechten Überlappstoßes vertauschen.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Sensorkalibrierdaten aktualisiert</Title>
+    <Description>Die Sensorkalibrierdaten für <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> und <arg format="%s" ordinal="4" />) wurden aktualisiert.<p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Wird CAP ohne RobotWare Arc verwendet, muss die RAPID-Instruktion <p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx; neu gestartet werden, damit CAP die aktualisierten Sensorkalibrierdaten verwendet.</Actions>
+  </Message>
+</Domain>

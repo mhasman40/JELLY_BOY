@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="tswc1" cfgRulesVersion="1.3">
+	<Type cfgName="TS_WIRECUT_PROP" resourceID="tswc2" addRemoveInstances="false" instanceVisibility="showAll">
+        <Parameter cfgName="name" resourceID="tswc3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+        <Parameter cfgName="ShearWidth" resourceID="tswc4" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="20"/>
+    	<Parameter cfgName="ShearDirection" resourceID="tswc5" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="2" minVal="0" initVal="0">
+        	<ListValue userEdit="false">
+            		<CfgValue resourceID="tswc6">0</CfgValue>
+            		<CfgValue resourceID="tswc7">1</CfgValue>
+            		<CfgValue resourceID="tswc8">2</CfgValue>
+        	</ListValue>
+    	</Parameter> 
+        <Parameter cfgName="WireFeedPulses" resourceID="tswc9" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10" minVal="0" initVal="1"/>    	        
+    	<Parameter cfgName="Cut" resourceID="tswc10" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+            <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+                <ParamValueFilterGroup condition="valAnd">
+                    <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+                    <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+                </ParamValueFilterGroup>
+            </LookupParameterValue>
+        </Parameter>
+    	<Parameter cfgName="CutterOpen" resourceID="tswc11" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+            <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+                <ParamValueFilterGroup condition="valAnd">
+                    <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+                    <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+                </ParamValueFilterGroup>
+            </LookupParameterValue>
+        </Parameter>
+        <Parameter cfgName="extax1_use_ordered" resourceID="tswc12" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="1"/>
+        <Parameter cfgName="extax2_use_ordered" resourceID="tswc13" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="1"/>
+        <Parameter cfgName="extax3_use_ordered" resourceID="tswc14" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="1"/>
+        <Parameter cfgName="extax4_use_ordered" resourceID="tswc15" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="1"/>
+        <Parameter cfgName="extax5_use_ordered" resourceID="tswc16" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="1"/>
+        <Parameter cfgName="extax6_use_ordered" resourceID="tswc17" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="1"/>
+	</Type>
+</Domain>
+
+	
+
+

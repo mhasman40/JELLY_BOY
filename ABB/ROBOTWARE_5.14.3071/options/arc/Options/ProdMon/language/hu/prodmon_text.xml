@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="prodmon_text" Language="en">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>A modult programozással hozták létre.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Létrehozás dátuma</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Létrehozás ideje</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Az alkatrész néhány varrata nem teljes, vagy</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>rossz minõségûként lett megjelölve. Címkézze fel az alkatrészt az áttekintéshez.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Alkatrész</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Várt varratszám</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Hegesztett hossz</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Hibás varratok listája</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Termelésfigyelõ</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>varrat</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>ennyibõl</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>összesen</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

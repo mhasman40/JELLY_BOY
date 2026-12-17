@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="fron_text" Language="nl">
+  <Text Name="0">
+    <Value>Voedingsbron OK
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Geen programma
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Te hoge temp. secundaire sensor 1
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Te hoge temp. secundaire sensor 2
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Te hoge temp. secundaire sensor 3
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="5">
+    <Value>Te hoge temp. primaire sensor 1
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Te hoge temp. primaire sensor 2
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Te hoge temp. primaire sensor 3
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Te hoge temp. primaire sensor 4
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Te hoge temp. primaire sensor 5
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Te hoge temp. primaire sensor 6
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Fout in secundaire temperatuursensor
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Fout in primaire temperatuursensor
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Fout in sensor 6
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Interne fout DSP-rapporten
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="18">
+    <Value>BPS-fout DSP-rapporten
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="19">
+    <Value>Te veel stroom primair
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Algemene fout DSP-rapporten
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="21">
+    <Value>DSP-fout
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Fout tijdens laden Flex
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Geheugenfout cfg UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="24">
+    <Value>Geheugenfout cfg BPS
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Geheugenfout cfg UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Geheugenfout cfg
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="27">
+    <Value>VCC buiten limieten
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="28">
+    <Value>Storing temp.sensor koeleenheid
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Fout Softcom DSP
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="30">
+    <Value>Fout draadvoering
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Geheugenfout EEProm 
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Configuratiefout BPS
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Te hoge temp. UST-kaart
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Storing temp.sensor UST-kaart
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Interne fout
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Interne fout
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="37">
+    <Value>U-secundaire polariteit omgekeerd
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="38">
+    <Value>QuickStop geactiveerd door robot
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Onvoldoende stroming koelmedium
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="40">
+    <Value>The licence key is faulty</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Onvoldoende stroming koelmedium
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Symmetriefout tussenliggende kring
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Onderspanning tussenliggende kring
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Overspanning tussenliggende kring
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Aardsluitingsdetector geactiveerd
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Fout draadhechting
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Timeout ontsteking
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="56">
+    <Value>Lasdraad op
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Fout gasdruk
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Fout boogonderbreking 
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Secondary overvoltage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="60">
+    <Value>SITRE1A has activated the safety cut-out</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="61">
+    <Value>DSP detected several unwanted arcs in quick succession</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="62">
+    <Value>Te hoge temp. TP08 
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Interfacefout
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Temp.fout koeleenheid sensor
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Te hoge temp. koeleenheid
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Te hoge temp. Jobmaster
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Storing Jobmaster-temp.senso
+r</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Secondary safety cut-out</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Ongeldige moduswijziging tijdens lassen
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="70">
+    <Value>Fout digitale gassensor
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="71">
+    <Value>Grensfout
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="72">
+    <Value>Config. gewijzigd van dubbel naar enkel
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="73">
+    <Value>Host computer not found</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="74">
+    <Value>Internal dummy for the Touchsensing display on the RCU</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="75">
+    <Value>MMArc error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="77">
+    <Value>Motor overcurrent</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="78">
+    <Value>Emergency stop</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="79">
+    <Value>VRD error Limitation of open-circuit voltage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="80">
+    <Value>Wirefeeder error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="100">
+    <Value>Onbekende opdracht
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>Instructie in ongeldige indeling
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>Instructie naar oneven adres
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="103">
+    <Value>Sprong naar oneven adres
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="104">
+    <Value>Poging tot toegang niet-gedefinieerde bus
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="105">
+    <Value>Interne fout
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="106">
+    <Value>Stack-overloop
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="107">
+    <Value>Stack-overloop
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="108">
+    <Value>Interne fout</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="109">
+    <Value>Interne fout</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="110">
+    <Value>HOST error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="150">
+    <Value>Geen vermogen bij lasmachine</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

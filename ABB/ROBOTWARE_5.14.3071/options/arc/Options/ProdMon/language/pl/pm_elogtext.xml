@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="pl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1600" max="1699">
+  <Message number="1601" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblBullsEye</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblBullsEye, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Błąd konfiguracji.<p />Monitor produkcji nie mógł znaleźć:<p /><arg format="%s" ordinal="1" /><p />w konfiguracji PROC.</Description>
+    <Actions>Sprawdź, czy w pliku konfiguracji PROC występują błędy.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Błąd konfiguracji.<p />Monitor produkcji dokonał próby dostępu do nieprawidłowego typu:<p /><arg format="%s" ordinal="1" /><p />w konfiguracji PROC.</Description>
+    <Actions>Sprawdź, czy w pliku konfiguracji PROC występują błędy.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Błąd konfiguracji.<p />Wystąpił nieznany błąd podczas próby uzyskania przez Monitor produkcji dostępu do:<p /><arg format="%s" ordinal="1" /><p />w konfiguracji PROC.</Description>
+    <Actions>Sprawdź, czy w pliku konfiguracji PROC występują błędy.</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Błąd zasobów tekstowych.<p />Monitor produkcji nie uzyskał dostępu do tekstu.<p />Indeks:  <arg format="%s" ordinal="1" /><p />Plik:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Zgłoś do ABB.</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Baza danych Monitora produkcji</Title>
+    <Description>Tworzenie tabeli tblCycRes w bazie danych WebWare...</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblCycRes</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblCycRes, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Baza danych Monitora produkcji</Title>
+    <Description>Tworzenie tabeli tblSeamRes w bazie danych WebWare...</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblSeamRes</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblSeamRes, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Baza danych Monitora produkcji</Title>
+    <Description>Tworzenie tabeli tblSeamEv w bazie danych WebWare...</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblSeamEv</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblSeamEv, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblCycleEv</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblCycleEv, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblGapEv</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblGapEv, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Niezgodność Monitora produkcji</Title>
+    <Description>Informacje o części dla <arg format="%s" ordinal="1" /> zostały zmienione w zadaniu <arg format="%s" ordinal="2" />.<p /></Description>
+    <Consequences>Dane odniesienia zapisane dla tej części nie mogą zostać powiązane z programem części.</Consequences>
+    <Actions>Usuń plik odniesienia, aby zapisać nowe dane.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Moduł danych odniesienia dla części <arg format="%s" ordinal="1" /> jest już wczytany.<p />Zostanie dokonana próba wyładowania modułu, a następnie jego ponownego załadowania.<p />Nazwa zadania: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Moduł danych odniesienia dla części <arg format="%s" ordinal="1" /> jest już wczytany.  Próba wyładowania modułu nie powiodła się.  <p />Nazwa zadania: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Jest to nieprawidłowy stan, który uniemożliwi Monitorowi produkcji prawidłowe działanie do momentu rozwiązania problemu.</Consequences>
+    <Actions>Usuń moduł odniesienia z tego zadania i uruchom ponownie wykonywanie programu z procedury głównej.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Moduł danych odniesienia dla części <arg format="%s" ordinal="1" /> nie mógł zostać wyładowany.<p />Nazwa zadania: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Uruchom ponownie wykonywanie programu z procedury głównej.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Dane odniesienia dla części <arg format="%s" ordinal="1" /> nie mogły zostać odczytane z zapisanego pliku danych.<p />Nazwa zadania:  <arg format="%s" ordinal="2" /></Description>
+    <Causes>Plik danych może zawierać błędy składni.</Causes>
+    <Actions>Usuń plik danych odniesienia, aby umożliwić zapisanie nowych danych.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+<Title>Zapisano Monitor danych</Title>
+<Description>Dane nominalne zostały pomyślnie zapisane dla <arg format="%s" ordinal="1" />.<p />Nazwa zadania: <arg format="%s" ordinal="2" /></Description>
+</Message>
+  <Message number="1626" eDefine="">
+    <Title>Błąd Monitora produkcji</Title>
+    <Description>Wystąpił błąd podczas zapisywania pliku danych odwołania dla części <arg format="%s" ordinal="1" />.<p />Nazwa zadania:  <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor produkcji nie będzie w stanie wykonać czynności monitorujących.</Consequences>
+    <Actions>Zgłoś do ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Wyzerowanie zegara Monitora produkcji</Title>
+    <Description>Zegar cyklów został wyzerowany, aby uniknąć możliwego przepełnienia.  <p />Nazwa zadania:  <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Wyzerowanie zegara Monitora produkcji</Title>
+    <Description>Zegar łuku został wyzerowany, aby uniknąć możliwego przepełnienia. <p />Nazwa zadania:  <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+    <Message number="1629" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblSmtc1D</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblSmtc1D, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblSmtcPart</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblSmtcPart, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblSmtcGroove</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblSmtcGroove, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+    <Message number="1635" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblTchClean</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblTchClean, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+    <Message number="1637" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblNavigSrchSp.</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblNavigSrchSp, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tworzenie tabeli WebWare nie powiodło się: tblNavigMeas1D.</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Sprawdź serwer WebWare.</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Utworzono tabelę bazy danych</Title>
+    <Description>Tabela, tblNavigMeas1D, została pomyślnie dodana do bazy danych WebWare.</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Description>Tabele bazy danych WebWare muszą być utworzone w trybie automatycznym.</Description>
+    <Consequences>Monitor produkcji nie będzie mógł zapisać danych w bazie danych.</Consequences>
+    <Actions>Przełącz w tryb automatyczny i spróbuj ponownie.</Actions>
+  </Message>
+</Domain>

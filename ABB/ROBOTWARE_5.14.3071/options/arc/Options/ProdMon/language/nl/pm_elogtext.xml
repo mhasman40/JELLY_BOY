@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="nl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblBullsEye is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblBullsEye is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Productiemonitorfout</Title>
+    <Description>Configuratiefout.<p />De productiemonitor kon:<p /><arg format="%s" ordinal="1" /><p />niet in de PROC-configuratie vinden.</Description>
+    <Actions>Controleer het PROC-configuratiebestand op fouten.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Productiemonitorfout</Title>
+    <Description>Configuratiefout.<p />De productiemonitor heeft getracht het ongeldig type:<p /><arg format="%s" ordinal="1" /><p />in de PROC-configuratie op te vragen.</Description>
+    <Actions>Controleer het PROC-configuratiebestand op fouten.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Productiemonitorfout
+</Title>
+    <Description>Configuratiefout.<p />De productiemonitor heeft een onbekende fout ervaren bij het proberen toegang te krijgen tot:<p /><arg format="%s" ordinal="1" /><p />in de PROC-configuratie.
+</Description>
+    <Actions>Controleer het PROC-configuratiebestand op fouten.
+</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Productiemonitorfout
+</Title>
+    <Description>Tekstbronnenfout.<p />De productiemonitor heeft geen toegang tot de tekst.<p />Index:  <arg format="%s" ordinal="1" /><p />Bestand:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Geef het probleem door aan ABB.
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Productiemonitor DB
+</Title>
+    <Description>Bezig met aanmaken van de tblCycRes-tabel in de WebWare-database...
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblCycRes is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblCycRes is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Productiemonitor DB
+</Title>
+    <Description>Bezig met aanmaken van de tblSeamRes-tabel in de WebWare-database...
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblSeamRes is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblSeamRes is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Productiemonitor DB
+</Title>
+    <Description>Bezig met aanmaken van de tblSeamEv-tabel in de WebWare-database...
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblSeamEv is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblSeamEv is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblCycleEv is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblCycleEv is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblGapEv is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblGapEv is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Productiemonitor "ongeordend"</Title>
+    <Description>De werkstukinformatie voor, <arg format="%s" ordinal="1" />, is in taak, <arg format="%s" ordinal="2" />gewijzigd. <p /></Description>
+    <Consequences>De opgeslagen referentiegegevens voor dit werkstuk kunnen niet meer aan het werktuigprogramma geassocieerd blijven.</Consequences>
+    <Actions>A.u.b. het referentiebestand wissen om nieuwe gegevens op te slaan.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Productiemonitorfout</Title>
+    <Description>De referentiegegevensmodule voor het werktuig, <arg format="%s" ordinal="1" />, is reeds geladen.<p />Er zal geprobeerd worden om de module te verwijderen en deze opnieuw te laden.<p />Taaknaam: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Productiemonitorfout</Title>
+    <Description>Het bestand met de referentiegegevens voor werkstuk, <arg format="%s" ordinal="1" />, is reeds geladen. Een poging om de module te verwijderen is mislukt. <p />Taaknaam: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Dit is een abnormale conditie die de productiemonitor zal verhinderen om correct te functioneren zolang het probleem niet opgelost is.</Consequences>
+    <Actions>Wis de referentiemodule uit deze taak en herbegin de uitvoering van het programma vanaf MAIN.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Productiemonitorfout</Title>
+    <Description>Het bestand met de referentiegegevens voor werkstuk, <arg format="%s" ordinal="1" />, kan niet verwijderd worden.<p />Taaknaam: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Start de uitvoering van het programma opnieuw vanaf MAIN.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Productiemonitorfout</Title>
+    <Description>De referentiegegevens voor werkstuk, <arg format="%s" ordinal="1" />, kunnen niet uit het opgeslagen bestand gelezen worden.<p />Taaknaam: <arg format="%s" ordinal="2" /></Description>
+    <Causes>Het gegevensbestand bevat wellicht syntaxfouten.</Causes>
+    <Actions>A.u.b. het referentiebestand wissen om het opslaan van nieuwe gegevens toe te staan.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Monitorgegevens opgeslagen</Title>
+    <Description>De nominale gegevens voor, <arg format="%s" ordinal="1" /> zijn met succes opgeslagen. <p />Taaknaam: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Productiemonitorfout</Title>
+    <Description>Er is een fout opgetreden tijdens het opslaan van het bestand met de referentiegegevens voor werkstuk, <arg format="%s" ordinal="1" />. <p />Taaknaam: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>De productiemonitor zal geen monitoractiviteiten kunnen uitvoeren.</Consequences>
+    <Actions>Geef het probleem door aan ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Timer voor productiemonitor resetten</Title>
+    <Description>De cyclustimer is gereset om een mogelijke overflow te voorkomen. <p />Taaknaam: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Timer voor productiemonitor resetten</Title>
+    <Description>De lasboogtimer is gereset om een mogelijke overflow te voorkomen.<p />Taaknaam: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblSmtc1D is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblSmtc1D is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblSmtcPart is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblSmtcPart is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblSmtcGroove is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblSmtcGroove is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblTchClean is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblTchClean is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblNavigSrchSp is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblNavigSrchSp is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>Het aanmaken van WebWare-tabel tblNavigMeas1D is mislukt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Controleer de WebWare-server.
+</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Databasetabel aangemaakt
+</Title>
+    <Description>De tabel tblNavigMeas1D is met succes aan de WebWare-database toegevoegd.
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Aanmaken databasetabel mislukt
+</Title>
+    <Description>WebWare-databasetabellen moeten in de automatische modus worden aangemaakt.
+</Description>
+    <Consequences>De productiemonitor kan geen gegevens aan de database toevoegen.
+</Consequences>
+    <Actions>Schakel over naar automatische modus en probeer het opnieuw.
+</Actions>
+  </Message>
+</Domain>

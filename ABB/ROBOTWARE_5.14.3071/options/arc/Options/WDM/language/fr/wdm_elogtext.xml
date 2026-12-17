@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="fr" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Contrôle process</Title>
+    <Description>La configuration est terminée pour <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>Erreur de configuration du Contrôle process</Title>
+    <Description>La configuration a échoué pour <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Corriger les paramètres PROC.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>Contrôle process : Erreur d’alias E/S</Title>
+    <Description>Les signaux définis dans le PROC ne sont pas corretcs.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Corriger les paramètres PROC.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>Contrôle process : pb lecture WDM_SETTINGS</Title>
+    <Description>Le paramètre Chart de la section WDM_SETTINGS<p />du PROC est illisible.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process ne pourra pas sauver les fichiers.</Consequences>
+    <Actions>Corriger les paramètres PROC.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>Contrôle process : erreur lecture WDM_SETTINGS</Title>
+    <Description>Le paramètre du signal d’E/S de la section WDM_SETTINGS<p />du PROC est illisible.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Corriger les paramètres PROC.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>Contrôle process : pb lecture WDM_STABILITY</Title>
+    <Description>La section WDM_STABILITY du PROC est introuvable.<p />Les valeurs par défaut ont été appliquées.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>Contrôle process : erreur lecture WDM_STABILITY</Title>
+    <Description>La section WDM_STABILITY du PROC est illisible.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Corriger les paramètres PROC.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>Contrôle process : pb lecture WDM_SIGNATURE</Title>
+    <Description>La section WDM_SIGNATURE ou WDM_SIGNATURE_DATA du PROC est introuvable.<p />Les valeurs par défaut ont été appliquées.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>Contrôle process : erreur lecture WDM_SIGNATURE</Title>
+    <Description>La section WDM_SIGNATURE ou WDM_SIGNATURE_DATA est illisible.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Corriger les paramètres PROC.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>Contrôle process : erreur lecture WDM_TOLERANCE</Title>
+    <Description>La section WDM_TOLERANCE du PROC est illisible.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Corriger les paramètres PROC.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>Résultats d’apprentissage Contrôle process enregistrés</Title>
+    <Description>Un cycle d’apprentissage s’est terminé pour <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> des <arg format="%s" ordinal="4" /> cycles d’apprentissage terminés.<p />Taille de l’échantillon : <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>Apprentissage Contrôle process terminé</Title>
+    <Description>L’apprentissage est terminé pou r <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> des <arg format="%s" ordinal="4" /> cycles d’apprentissage terminés.<p />Taille de l’échantillon : <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Le contrôle sera activé lors de la prochaine soudure du cordon.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>Fichier de signatures Contrôle process inaccessible</Title>
+    <Description>La signature enregistrée n’a pas pu être lue.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /><p />Le fichier est peut-être ouvert par une autre application.</Description>
+    <Consequences>Le Contrôle process ne peut pas contrôler ce cordon de soudure.</Consequences>
+    <Actions>Démarrer le contrôleur à chaud et relancer le programme depuis le Main pour résoudre le problème pour le cycle d’apprentissage suivant.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>Fichier de signatures Contrôle process inaccessible</Title>
+    <Description>Écriture impossible dans la signature enregistrée.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /><p />Le fichier est peut-être ouvert par une autre application.</Description>
+    <Consequences>Le Contrôle process ne peut pas contrôler ce cordon de soudure.</Consequences>
+    <Actions>Démarrer le contrôleur à chaud et relancer le programme depuis le Main pour résoudre le problème pour le cycle d’apprentissage suivant.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>Fichier des résultats Contrôle process inaccessible</Title>
+    <Description>Les résultats mesurés n’ont pas pu être lus.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /><p />Le fichier est peut-être ouvert par une autre application.</Description>
+    <Consequences>Le Contrôle process ne peut pas contrôler ce cordon de soudure.</Consequences>
+    <Actions>Démarrer le contrôleur à chaud et relancer le programme depuis le Main pour résoudre le problème pour le cycle d’apprentissage suivant.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Contrôle process : Timeout lecture des données</Title>
+    <Description>Les données n’ont pas pu être lues dans le fichier binaire dans un délai raisonnable.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /><p />Délai : <arg format="%s" ordinal="3" /> secondes</Description>
+    <Consequences>Le Contrôle process ne peut pas contrôler ce cordon de soudure.</Consequences>
+    <Actions>Supprimer les fichiers Contrôle process enregistrés pour procéder à un nouvel apprentissage.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Contrôle process : Erreur de somme de contrôle</Title>
+    <Description>Les données lues à partir du fichier binaire ne correspondent pas à la taille attendue.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Le Contrôle process ne peut pas contrôler ce cordon de soudure.</Consequences>
+    <Actions>Supprimer les fichiers Contrôle process enregistrés pour procéder à un nouvel apprentissage.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Contrôle process : Erreur inconnue</Title>
+    <Description>Une erreur inattendue s'est produite dans WriteSigData.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Le Contrôle process ne peut pas contrôler ce cordon de soudure.</Consequences>
+    <Actions>Veuillez le signaler à votre représentant ABB.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Contrôle process : Erreur inconnue</Title>
+    <Description>Une erreur inattendue s'est produite dans EvalSigData.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Le Contrôle process ne peut pas contrôler ce cordon de soudure.</Consequences>
+    <Actions>Veuillez le signaler à votre représentant ABB.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>Contrôle process : fichier de signature trop court</Title>
+    <Description>La fin du fichier de signature a été atteinte avant l'arrêt de la soudure.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /><p />Nombre d’échantillons actuel : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Le Contrôle process ne peut pas contrôler ce cordon de soudure.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Contrôle process : Erreur d'accès fichier</Title>
+    <Description>Ouverture impossible du fichier de données binaires :<p />Fichier : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /><p />Le fichier est peut-être utilisé par une autre application.</Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Démarrer le contrôleur à chaud et relancer le programme depuis le Main pour résoudre le problème pour le cycle d’apprentissage suivant. La suppression du fichier peut également résoudre le problème.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Contrôle process : Erreur d'accès fichier</Title>
+    <Description>Fermeture impossible d'un fichier de données binaires.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Démarrer le contrôleur à chaud et relancer le programme depuis le Main pour résoudre le problème pour le cycle d’apprentissage suivant. La suppression du fichier peut également résoudre le problème.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Contrôle process : Erreur d'accès fichier</Title>
+    <Description>Fermeture impossible du fichier de données binaires.<p />Fichier : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Démarrer le contrôleur à chaud et relancer le programme depuis le Main pour résoudre le problème pour le cycle d’apprentissage suivant. La suppression du fichier peut également résoudre le problème.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Erreur de taille de l’échantillon Contrôle process</Title>
+    <Description>Le nombre de points stockés dans le dernier cordon de soudure ne correspond pas au nombre stocké dans le fichier de signature existant.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /><p />Échantillons mesurés : <arg format="%s" ordinal="3" /><p />Échantillons de la signature : <arg format="%s" ordinal="4" />.</Description>
+    <Consequences>Le Contrôle process ne pourra pas contôler les données de ce cordon.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>Erreur de fin de soudure Contrôle process </Title>
+    <Description>Une erreur inconnue s’est produite en fin de cordon.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Contrôle process est inutilisable.</Consequences>
+    <Actions>Contacter votre représentant ABB.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>Erreur de début de soudure Contrôle process</Title>
+    <Description>Une erreur inconnue s’est produite au début de cordon.<p />Tâche : <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+    <Actions>Contacter votre représentant ABB.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>Apprentissage Contrôle process démarré</Title>
+    <Description>Aucune signature enregistrée n’existe pour <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />. L’apprentissage commence maintenant.<p />Nombre de cycles d’apprentissage : <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>Erreur de ressource texte Contrôle process</Title>
+    <Description>Erreur de ressource texte.<p />Le Contrôle process n'a pas pu accéder au texte.<p />Index : <arg format="%s" ordinal="1" /><p />Fichier : <arg format="%s" ordinal="2" /><p />Tâche : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Contacter votre représentant ABB.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Anomalie mineure Contrôle process</Title>
+    <Description>Une anomalie mineure <arg format="%s" ordinal="1" /> s’est produite sur le cordon <arg format="%s" ordinal="2" />. <p /><p />Valeur mesurée : <arg format="%s" ordinal="3" /><p />Limite maximale : <arg format="%s" ordinal="4" /><p />Limite minimale : <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Anomalie majeure Contrôle process</Title>
+    <Description>Une anomalie majeure <arg format="%s" ordinal="1" /> s’est produite sur le cordon <arg format="%s" ordinal="2" />. <p /><p />Valeur mesurée : <arg format="%s" ordinal="3" /><p />Limite maximale : <arg format="%s" ordinal="4" /><p />Limite minimale : <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>Erreur Contrôle process </Title>
+    <Description>Une erreur indéfinie s’est produite dans le Contrôle process pour la tâche <arg format="%s" ordinal="1" /></Description>
+    <Actions>Contacter votre représentant ABB.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>Contrôle process  déclenché</Title>
+    <Description>Le Contrôle process est prêt à échantillonner les données pour la tâche <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>Contrôle process : Echec des abonnements de déclenchement</Title>
+    <Description>L'abonnement aux signaux de déclenchement du Contrôle process a échoué pour la tâche <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>Contrôle process  : Err connexion aux E/S de déclendhement</Title>
+    <Description>La connexion aux E/S de déclenchement du Contrôle process a échoué pour la tâche <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Le Contrôle process est inutilisable.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>Erreur de fréquence d’oscillation Contrôle process </Title>
+    <Description>La fréquence d’oscillation est trop rapide pour <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Le Contrôle process va réduire le taux d’échantillonnage à une fraction de la fréquence d’oscillation.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Erreur de fréquence d’oscillation du Contrôle Process</Title>
+    <Description>La fréquence d’oscillation est trop rapide pour <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Aucun contrôle n’a lieu.</Consequences>
+    <Actions>Veuillez réduire la fréquence d’oscillation pour permettre le contrôle des données de soudure.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Erreur de changement d’oscillation Contrôle Process</Title>
+    <Description>Les paramètres d’oscillations ont été modifiés depuis l’apprentissage du cordon <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Aucun contrôle n’a lieu.</Consequences>
+    <Actions>Supprimer la signature enregistrée et effectuer un apprentissage avec les nouveaux paramètres. Ou rétablir les anciens paramètres.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>Erreur de modification de vitesse Contrôle process </Title>
+    <Description>La vitesse de déplacement de la soudure a été modifiée depuis l’apprentissage du cordon <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Aucun contrôle n’a lieu.</Consequences>
+    <Actions>Supprimer la signature enregistrée et effectuer un apprentissage avec les nouveaux paramètres. Ou rétablir les anciens paramètres.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>Modification de la longueur du cordon Contrôle process </Title>
+    <Description>La longueur du cordon de soudure a été modifiée depuis l’apprentissage du jcordon <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Aucun contrôle n’a lieu.</Consequences>
+    <Actions>Si les positions du cordon ont été modifiées intentionnellement, supprimer la signature enregistrée et procéder à un nouvel apprentissage avec ces nouvelles positions.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>Erreur fréquence d’échantillonnage du Contrôle process </Title>
+    <Description>La fréquence d’échantillonnage est trop rapide pour <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Le Contrôle process va réduire le taux d’échantillonnage à une fraction de la fréquence demandée.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>Erreur fréquence d’échantillonnage du Contrôle process </Title>
+    <Description>La fréquence d’échantillonnage est trop rapide pour <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Aucun contrôle n’a lieu.</Consequences>
+    <Actions>Réduire la fréquence d’échantillonnage pour permettre le contrôle des données de soudure.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Changement des données de soudage Contrôle process </Title>
+    <Description>Les paramètres de soudure ont été modifiés depuis l’apprentissage du cordon <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Aucun contrôle n’a lieu.</Consequences>
+    <Actions>Supprimer la signature enregistére et effectuer un apprentissage avec les nouveaux paramètres. Ou rétablir les anciens paramètres.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>Echantillons de synchronisation Contrôle process </Title>
+    <Description>Le nombre de segments des données enregistrées entraîne un retard pour l’échantillon. Il s’agit d’un comportement normal en cas d'arrêts d’exécution.<p />SeamName : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Certains échantillons peuvent avoir été ignorés pendant la transition entre les segments.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>Echantillons de synchronisation Contrôle process </Title>
+    <Description>Le nombre de segments de l’échantillon courant entraîne un retard dans les données stockées. Il s’agit d’un comportement normal en cas d'arrêts d’exécution.<p />Nom du cordon : <arg format="%s" ordinal="1" /><p />Tâche : <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Certains échantillons peuvent avoir été igonrés pendant la transition entre les segments.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>Modification de distance d’échantillonnage du Contrôle process</Title>
+    <Description>Les paramètres d’oscillations ou la distance d’échantillonnage sans oscillation ont été modifiés depuis la fin de l’apprentissage du cordon <arg format="%s" ordinal="1" /> dans la tâche <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Aucun contrôle n’a lieu.</Consequences>
+    <Actions>Supprimer la signature enregistrée et effectuer un apprentissage avec les nouveaux paramètres. Ou rétablir les anciens paramètres.</Actions>
+  </Message>
+</Domain>

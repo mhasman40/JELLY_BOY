@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="tr" elogTextVersion="1.0" min="1600" max="1699">
+	<Message number="1601" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblBullsEye</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1602" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblBullsEye tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1603" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description>Yapılandırma Hatası.<p />Üretim Monitörü, PROC yapılandırmasında<p /><arg format="%s" ordinal="1" /><p />bulamadı.</Description>
+		<Actions>PROC yapılandırma dosyasında hataları kontrol edin.</Actions>
+	</Message>
+	<Message number="1604" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description>Yapılandırma Hatası.<p />Üretim Monitörü, PROC yapılandırmasında geçersiz<p /><arg format="%s" ordinal="1" /><p />tipine ulaşmaya çalıştı.</Description>
+		<Actions>PROC yapılandırma dosyasında hataları kontrol edin.</Actions>
+	</Message>
+	<Message number="1605" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description>Yapılandırma Hatası.<p />Üretim Monitörü, PROC yapılandırmasında<p /><arg format="%s" ordinal="1" /><p />erişmeye çalışırken bilinmeyen bir hatayla karşılaştı.</Description>
+		<Actions>PROC yapılandırma dosyasında hataları kontrol edin.</Actions>
+	</Message>
+	<Message number="1606" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description>Metin Kaynağı Hatası.<p />Üretim Monitörü metne erişemedi.<p />İndeks:  <arg format="%s" ordinal="1" /><p />Dosya:  <arg format="%s" ordinal="2" /></Description>
+		<Actions>ABB’ye bildirin.</Actions>
+	</Message>
+	<Message number="1607" eDefine="">
+		<Title>Üretim Monitörü Veritabanı</Title>
+		<Description>WebWare veritabanında tblCycRes tablosu oluşturuluyor...</Description>
+	</Message>
+	<Message number="1608" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblCycRes</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1609" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblCycRes tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1610" eDefine="">
+		<Title>Üretim Monitörü Veritabanı</Title>
+		<Description>WebWare veritabanında tblSeamRes tablosu oluşturuluyor...</Description>
+	</Message>
+	<Message number="1611" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblSeamRes</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1612" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblSeamRes tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1613" eDefine="">
+		<Title>Üretim Monitörü Veritabanı</Title>
+		<Description>WebWare veritabanında tblSeamEv tablosu oluşturuluyor...</Description>
+	</Message>
+	<Message number="1614" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblSeamEv</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1615" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblSeamEv tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1616" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblCycleEv</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1617" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblCycleEv tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1618" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblGapEv</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1619" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblGapEv tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1620" eDefine="">
+		<Title>Üretim Monitörü Eşleşmiyor</Title>
+		<Description><arg format="%s" ordinal="1" /> için parça bilgisi <arg format="%s" ordinal="2" /> işleminde değiştirildi.<p /></Description>
+		<Consequences>Bu parça için saklanan referans verileri artık parça programına bağlı olamaz.</Consequences>
+		<Actions>Yeni verileri kaydetmek için lütfen referans dosyayı silin.</Actions>
+	</Message>
+	<Message number="1621" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description><arg format="%s" ordinal="1" /> parçası için referans veri modülü zaten yüklü.<p />Modülü boşaltma ve yeniden yükleme denemesi yapılacak.<p />İşlem Adı: <arg format="%s" ordinal="2" /></Description>
+	</Message>
+	<Message number="1622" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description><arg format="%s" ordinal="1" /> parçası için referans veri modülü zaten yüklü.  Modülü kaldırma denemesi başarısız.  <p />İşlem Adı: <arg format="%s" ordinal="2" /></Description>
+		<Consequences>Bu anormal durum sorun çözülene kadar Üretim Monitörünün doğru çalışmasını önleyecek.</Consequences>
+		<Actions>Bu işlemden referans modülü silin ve ana kısımdan program yürütmeyi yeniden başlaıtn.</Actions>
+	</Message>
+	<Message number="1623" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description><arg format="%s" ordinal="1" /> parçası için referans veri modülü yüklenemedi.<p />İşlem Adı: <arg format="%s" ordinal="2" /></Description>
+		<Actions>Program yürütmeyi ana kısımdan yeniden başlatın.</Actions>
+	</Message>
+	<Message number="1624" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description><arg format="%s" ordinal="1" /> parçası için referans veriler kayıtlı dosyadan okunamadı.<p />İşlem Adı:  <arg format="%s" ordinal="2" /></Description>
+		<Causes>Veri dosyası söz dizim hataları içeriyor olabilir.</Causes>
+		<Actions>Yeni verilerin kaydedilebilmesi için lütfen referans veri dosyasını silin.</Actions>
+	</Message>
+	<Message number="1625" eDefine="">
+		<Title>Monitör Verileri Kaydedildi</Title>
+		<Description><arg format="%s" ordinal="1" /> için nominal veriler başarılı şekilde kaydedildi.<p />İşlem Adı: <arg format="%s" ordinal="2" /></Description>
+	</Message>
+	<Message number="1626" eDefine="">
+		<Title>Üretim Monitörü Hatası</Title>
+		<Description><arg format="%s" ordinal="1" /> parçası için referans veri dosyası kaydedilirken bir hata oluştu.<p />İşlem Adı:  <arg format="%s" ordinal="2" /></Description>
+		<Consequences>Üretim Monitörü görüntüleme aktivitelerini yürütemeyecek.</Consequences>
+		<Actions>ABB’ye bildirin.</Actions>
+	</Message>
+	<Message number="1627" eDefine="">
+		<Title>Üretim Monitörü Zamanlayıcısı Sıfırlama</Title>
+		<Description>Olası bir taşmayı önlemek için çevrim zamanlayıcısı sıfırlandı.  <p />İşlem Adı:  <arg format="%s" ordinal="1" /></Description>
+	</Message>
+	<Message number="1628" eDefine="">
+		<Title>Üretim Monitörü Zamanlayıcısı Sıfırlama</Title>
+		<Description>Olası bir taşmayı önlemek için ark zamanlayıcısı sıfırlandı. <p />İşlem Adı:  <arg format="%s" ordinal="1" /><p /></Description>
+	</Message>
+	<Message number="1629" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblSmtc1D</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1630" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblSmtc1D tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1631" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblSmtcPart</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1632" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblSmtcPart tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1633" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblSmtcGroove</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1634" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblSmtcGroove tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1635" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblTchClean</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1636" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblTchClean tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1637" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblNavigSrchSp.</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1638" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblNavigSrchSp tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1639" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare tablosu oluşturulamadı: tblNavigMeas1D.</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>WebWare sunucusunu kontrol edin.</Actions>
+	</Message>
+	<Message number="1640" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturuldu</Title>
+		<Description>WebWare veritabanı tblNavigMeas1D tablosuna başarılı bir şekilde eklendi.</Description>
+	</Message>
+	<Message number="1641" eDefine="">
+		<Title>Veritabanı Tablosu Oluşturma Başarısız</Title>
+		<Description>WebWare veritabanı tabloları Otomatik Modda oluşturulmalıdır.</Description>
+		<Consequences>Üretim Monitörü verileri veri tabanına kaydedemeyecek.</Consequences>
+		<Actions>Otomatik Moda geçin ve yeniden deneyin.</Actions>
+	</Message>
+</Domain>

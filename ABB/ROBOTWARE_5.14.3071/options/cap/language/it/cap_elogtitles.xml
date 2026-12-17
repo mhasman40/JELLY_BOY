@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Processo di Supervisione fase PRE</Title>
+    <Title domain="11" number="2">Processo di Supervisione fase PRE_START</Title>
+    <Title domain="11" number="3">Processo di Supervisione fase START</Title>
+    <Title domain="11" number="4">Processo di Supervisione fase MAIN</Title>
+    <Title domain="11" number="5">Processo di Supervisione fase END_MAIN</Title>
+    <Title domain="11" number="6">Processo di Supervisione fase POST1</Title>
+    <Title domain="11" number="7">Processo di Supervisione fase END_POST1</Title>
+    <Title domain="11" number="8">Processo di Supervisione fase POST2</Title>
+    <Title domain="11" number="9">Processo di Supervisione fase END_POST2</Title>
+    <Title domain="11" number="12">Timeout di inizio movimento</Title>
+    <Title domain="11" number="13">Processo di applicazione interrotto</Title>
+    <Title domain="11" number="14">Manca l'opzione Optical Tracking o 'Weldguide'</Title>
+    <Title domain="11" number="15">Manca l'opzione Path Offset
+</Title>
+    <Title domain="11" number="16">Terminazione volante non sicura</Title>
+    <Title domain="11" number="17">Buffer dati di processo saturo.</Title>
+    <Title domain="11" number="18">Troppe saldature "al volo" concorrenti.</Title>
+    <Title domain="11" number="20">Limite di supervisione</Title>
+    <Title domain="11" number="21">Elenco di supervisione sconosciuto</Title>
+    <Title domain="11" number="25">Nessun processo CAP attivo</Title>
+    <Title domain="11" number="26">Avvio del processo non consentito.</Title>
+    <Title domain="11" number="27">Il movimento del robot è bloccato.</Title>
+    <Title domain="11" number="30">Evento ICap non valido
+</Title>
+    <Title domain="11" number="32">Nessuna TRAP routine per CAP_STOP
+</Title>
+    <Title domain="11" number="34">Terminato salto senza elaborazione
+</Title>
+    <Title domain="11" number="40">Supervisione fase di processo END_PRE</Title>
+    <Title domain="11" number="41">Supervisione fase di processo START_POST1</Title>
+    <Title domain="11" number="42">Supervisione fase di processo START_POST2</Title>
+    <Title domain="11" number="100">Errore di processo irreversibile</Title>
+    <Title domain="11" number="101">Forma di pendolamento non valida</Title>
+    <Title domain="11" number="102">Lunghezza di pendolamento non valida</Title>
+    <Title domain="11" number="103">Durata del ciclo di pendolamento non valida</Title>
+    <Title domain="11" number="104">Larghezza di pendolamento non valida</Title>
+    <Title domain="11" number="105">Altezza di pendolamento non valida</Title>
+    <Title domain="11" number="106">Oscillazione di pendolamento a sinistra non valida</Title>
+    <Title domain="11" number="107">Oscillazione di pendolamento al centro non valida</Title>
+    <Title domain="11" number="108">Oscillazione di pendolamento a destra non valida</Title>
+    <Title domain="11" number="109">Deviazione di pendolamento non valida</Title>
+    <Title domain="11" number="110">Angolo di orientamento pendolamento non valido</Title>
+    <Title domain="11" number="111">Angolo di inclinazione pendolamento non valido</Title>
+    <Title domain="11" number="112">Angolo di rotazione pendolamento non valido</Title>
+    <Title domain="11" number="113">Offset pendolamento orizzontale non valido
+</Title>
+    <Title domain="11" number="114">Offset pendolamento verticale non valido
+</Title>
+    <Title domain="11" number="115">Sincronismo di pendolamento a sinistra non valido</Title>
+    <Title domain="11" number="116">Sincronismo di pendolamento a destra non valido</Title>
+    <Title domain="11" number="117">Deviazione di pendolamento non consentita</Title>
+    <Title domain="11" number="118">Deviazione di pendolamento troppo alta</Title>
+    <Title domain="11" number="119">Oscillazione di pendolamento troppo alta</Title>
+    <Title domain="11" number="120">Cambiamento deviazione di pendolamento troppo grande</Title>
+    <Title domain="11" number="121">Errore di regolazione larghezza di pendolamento</Title>
+    <Title domain="11" number="122">Errore di regolazione altezza di pendolamento</Title>
+    <Title domain="11" number="130">Segnale non definito
+</Title>
+    <Title domain="11" number="131">Nessun segnale specificato
+</Title>
+    <Title domain="11" number="132">Si è verificato un errore interno.
+</Title>
+    <Title domain="11" number="133">Livello di percorso erroneo</Title>
+    <Title domain="11" number="134">Cambiare da fine a z0.</Title>
+    <Title domain="11" number="160">Errore di compensazione</Title>
+    <Title domain="11" number="161">Errore di avvio della compensazione</Title>
+    <Title domain="11" number="162">Errore di correzione compensazione percorso max</Title>
+    <Title domain="11" number="163">Errore di comunicazione compensazione</Title>
+    <Title domain="11" number="164">Correzione compensazione perduta</Title>
+    <Title domain="11" number="165">Nessuna misurazione del sensore
+</Title>
+    <Title domain="11" number="166">Sensore non ancora pronto
+</Title>
+    <Title domain="11" number="167">Errore generale dal sensore
+</Title>
+    <Title domain="11" number="168">Sensore occupato
+</Title>
+    <Title domain="11" number="169">Comando sconosciuto al sensore
+</Title>
+    <Title domain="11" number="170">Variabile o numero di blocco non valido nel sensore
+</Title>
+    <Title domain="11" number="171">Allarme esterno dal sensore
+</Title>
+    <Title domain="11" number="172">Allarme videocamera dal sensore
+</Title>
+    <Title domain="11" number="173">Allarme temperatura dal sensore
+</Title>
+    <Title domain="11" number="174">Valore del sensore fuori dall'intervallo
+</Title>
+    <Title domain="11" number="175">Controllo videocamera non riuscito
+</Title>
+    <Title domain="11" number="176">Timeout comunicazione sensore
+</Title>
+    <Title domain="11" number="177">Errore di calibratura dell’allineatore</Title>
+    <Title domain="11" number="178">Errore di verifica dell’allineatore</Title>
+    <Title domain="11" number="179">Definizione lap-joint sinistro non corretta</Title>
+    <Title domain="11" number="180">Dati della calibratura del sensore aggiornati</Title>
+</ExtractTitles>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="steu10" cfgRulesVersion="1.3">
+  <Type cfgName="SMARTAC_SIGNALS" resourceID="steu80" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="steu90" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+    <Parameter cfgName="detect_input_a" resourceID="steu100" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="detect_input_b" resourceID="steu103" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="sensor_valid" resourceID="steu106" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="reference_set_output" resourceID="steu110" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="sensor_select_a" resourceID="steu120" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+    <Parameter cfgName="sensor_select_b" resourceID="steu130" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+      <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+          <ParamValueFilterGroup condition="valAnd">
+              <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+              <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ParamValueFilterGroup>
+      </LookupParameterValue>
+    </Parameter>
+  </Type>
+</Domain>
+
+
+
+  
+
+

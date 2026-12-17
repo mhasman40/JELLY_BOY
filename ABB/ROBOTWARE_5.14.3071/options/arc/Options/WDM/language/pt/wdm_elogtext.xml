@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="pt" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Monitor de dados da soldagem</Title>
+    <Description>A confiuração está completa para <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>Erro de configuração de WDM</Title>
+    <Description>A configuração falhou para <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem ficará inoperacional.</Consequences>
+    <Actions>Efetue a revisão das definições de PROC para corrigir.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>Erro de ES de Alias WDM</Title>
+    <Description>Os sinais definidos no PROC são inválidos.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem ficará inoperacional.</Consequences>
+    <Actions>Por favor reveja as configurações do PROC para corrigir.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>Falha de WDM ao ler WDM_SETTINGS</Title>
+    <Description>A definição 'chart' na seção WDM_SETTINGS<p />de PROC não pôde ser lida.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor de dados da soldagem não salva arquivos de gráficos.</Consequences>
+    <Actions>Por favor revise as definições do PROC para corrigir.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>Falha de WDM ao ler WDM_SETTINGS</Title>
+    <Description>A definição do sinal de ES na seção WDM_SETTINGS<p />de PROC não pôde ser lida.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem ficará inoperacional.</Consequences>
+    <Actions>Por favor revise as definições do PROC para corrigir.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>Falha de WDM ao ler WDM_STABILITY</Title>
+    <Description>A seção WDM_STABILITY do PROC não foi encontrada.<p />Os valores padrão foram aplicados.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>Falha de WDM ao ler WDM_STABILITY</Title>
+    <Description>A seção WDM_STABILITY do PROC não pôde ser lida.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem pode ficar inoperacional.</Consequences>
+    <Actions>Efetue a revisão das definições de PROC para corrigir.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>Falha de WDM ao ler WDM_SIGNATURE</Title>
+    <Description>A seção WDM_SIGNATURE ou WDM_SIGNATURE_DATA de PROC não foi encontrada.<p />Os valores padrão foram aplicados.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>Falha de WDM ao ler WDM_SIGNATURE</Title>
+    <Description>A seção WDM_SIGNATURE ou WDM_SIGNATURE_DATA de PROC não pôde ser lida.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem pode ficar inoperacional.</Consequences>
+    <Actions>Efetue a revisão das definições de PROC para corrigir.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>Falha de WDM ao ler WDM_TOLERANCE</Title>
+    <Description>A seção WDM_TOLERANCE de PROC não pôde ser lida.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem pode ficar inoperacional.</Consequences>
+    <Actions>Efetue a revisão das definições de PROC para corrigir.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>Resultados de aprendizado de WDM armazenados</Title>
+    <Description>Um ciclo de aprendizado terminou para <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> de <arg format="%s" ordinal="4" /> ciclos de aprendizado completados.<p />Dimensão de exemplo: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>Aprendizado de WDM completado</Title>
+    <Description>Aprendizado completado para <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> de <arg format="%s" ordinal="4" /> ciclos de aprendizado completados.<p />Dimensão de exemplo: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>A monitoração ficará ativa na próxima vez que esta junção for soldada.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>Arquivo de assinatura de WDM inacessível</Title>
+    <Description>A assinatura armazenada não pôde ser lida.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /><p />O arquivo foi deixado aberto por outro aplicativo.</Description>
+    <Consequences>O Monitor de dados de soldagem é incapaz de avaliar esta junção da soldagem.</Consequences>
+    <Actions>Reinicializar o controlador e iniciar a partir da Main pode resolver o problema para o ciclo de aprendizado seguinte.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>Arquivo de assinatura de WDM inacessível</Title>
+    <Description>A assinatura armazenada não pôde ser gravada.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /><p />O arquivo foi deixado aberto por outro aplicativo.</Description>
+    <Consequences>O Monitor de dados de soldagem é incapaz de avaliar esta junção da soldagem.</Consequences>
+    <Actions>Reinicializar o controlador e iniciar a partir da Main pode resolver o problema para o ciclo de aprendizado seguinte.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>Arquivo de resultados de WDM inacessível</Title>
+    <Description>Os resultados medidos não podem ser lidos.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /><p />O arquivo foi deixado aberto por outro aplicativo.</Description>
+    <Consequences>O Monitor de dados de soldagem é incapaz de avaliar esta junção da soldagem.</Consequences>
+    <Actions>Reinicializar o controlador e inciar a partir da Main pode resolver o problema para o ciclo de aprendizado seguinte.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Tempo de expiração de leitura dos dados de WDM</Title>
+    <Description>Os dados não foram lidos a partir do arquivo binário em um tempo razoável.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /><p />Tempo de expiração: <arg format="%s" ordinal="3" /> segundos</Description>
+    <Consequences>O Monitor de dados de soldagem é incapaz de avaliar esta junção da soldagem.</Consequences>
+    <Actions>Exclua os arquivos WDM armazenados e reaprenda.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Erro da soma de verificação dos dados WDM</Title>
+    <Description>A leitura dos dados a partir do arquivo binário não corresponde com o tamanho esperado.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>O Monitor de dados de soldagem é incapaz de avaliar esta junção da soldagem.</Consequences>
+    <Actions>Exclua os arquivos WDM armazenados e reaprenda.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Erro desconhecido de WDM</Title>
+    <Description>Ocorreu um erro insperado em WriteSigData.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>O Monitor de dados de soldagem é incapaz de avaliar esta junção da soldagem.</Consequences>
+    <Actions>Contate seu representante da ABB.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Erro desconhecido de WDM</Title>
+    <Description>Ocorreu um erro insperado em EvalSigData.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>O Monitor de dados de soldagem é incapaz de avaliar esta junção da soldagem.</Consequences>
+    <Actions>Contate seu representante da ABB.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>Arquivo de assinatura WDM demasiado pequeno</Title>
+    <Description>O fim do arquivo de assinatura foi atingido antes da soldagem parar.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /><p />Número atual de exemplos: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>O Monitor de dados de soldagem é incapaz de avaliar esta junção da soldagem.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Erro de Acesso do Arquivo WDM</Title>
+    <Description>Impossível abrir arquivo de dados binário descrito abaixo.<p />Arquivo: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /><p />O arquivo pode ter sido deixado aberto por outro aplicativo.</Description>
+    <Consequences>O Monitor de dados da soldagem ficará inoperacional.</Consequences>
+    <Actions>Reinicialize o controlador e inicie a partir da Main pode resolver o problema para o ciclo de aprendizado seguinte. A exclusão do arquivo também pode resolver o problema.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Erro de Acesso do Arquivo WDM</Title>
+    <Description>Impossível fechar um arquivo de dados binário.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem pode ficar inoperacional.</Consequences>
+    <Actions>Reinicialize o controlador e inicie a partir da Main pode resolver o problema para o ciclo de aprendizado seguinte. A exclusão do arquivo também pode resolver o problema.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Erro de Acesso do Arquivo WDM</Title>
+    <Description>Impossível vedar o arquivo de dados binário descrito abaixo.<p />Arquivo: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>O Monitor de dados da soldagem ficará inoperacional.</Consequences>
+    <Actions>Reinicialize o controlador e inicie a partir da Main pode resolver o problema para o ciclo de aprendizado seguinte. A exclusão do arquivo também pode resolver o problema.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Erro no tamanho exemplo de WDM</Title>
+    <Description>O número de pontos armazenados na última junção soldada não corresponde com o número armazenado no arquivo de assinatura existente.<p />Nome da junção: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /><p />Exemplos medidos: <arg format="%s" ordinal="3" /><p />Exemplos de assinatura: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>O Monitor de dados da soldagem não conseguiu avaliar os dados a partir desta junção.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>Erro de fim de soldagem WDM</Title>
+    <Description>Ocorreu um erro não especificado no final da junção.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem pode ficar inoperacional.</Consequences>
+    <Actions>Contate seu representante ABB.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>Erro de início de soldagem WDM</Title>
+    <Description>Ocorreu um erro não especificado no início da junção.<p />Tarefa: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem pode ficar inoperacional.</Consequences>
+    <Actions>Contate seu representante ABB.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>Aprendizado de WDM iniciado</Title>
+    <Description>Não existe nenhuma assinatura anterior armazenada para <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />. O aprendizado começará agora.<p />Ciclos de aprendizado requeridos: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>Erro de recurso de texto de WDM</Title>
+    <Description>Erro de recurso de texto.<p />O Monitor de dados de soldagem não conseguiu acessar texto.<p />Índice: <arg format="%s" ordinal="1" /><p />Arquivo: <arg format="%s" ordinal="2" /><p />Tarefa: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Contate seu representante ABB.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Infração menor de WDM</Title>
+    <Description>Ocorreu uma infração menor <arg format="%s" ordinal="1" /> na junção <arg format="%s" ordinal="2" />. <p /><p />Valor medido: <arg format="%s" ordinal="3" /><p />Limite máximo: <arg format="%s" ordinal="4" /><p />Limite mínimo: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Infração maior de WDM</Title>
+    <Description>Ocorreu uma infração maior <arg format="%s" ordinal="1" /> na junção <arg format="%s" ordinal="2" />. <p /><p />Valor medido: <arg format="%s" ordinal="3" /><p />Limite máximo: <arg format="%s" ordinal="4" /><p />Limite mínimo: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>Erro de WDM</Title>
+    <Description>Ocorreu um erro não especificado no Monitor de Dados de Soldagem para tarefa <arg format="%s" ordinal="1" /></Description>
+    <Actions>Contate seu representante ABB.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>Disparo de WDM preparado</Title>
+    <Description>O Monitor de Dados da Soldagem está preparado para dados de exemplo da tarefa <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>Subscrições de Disparo de WDM falhou</Title>
+    <Description>As subscrições de Disparo do Monitor de Dados de Soldagem da tarefa <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de Dados da Soldagem ficará inoperacional.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>Configuração de E/S do Disparo de WDM falhou</Title>
+    <Description>As ligações de E/S de disparo do Monitor de Dados de Soldagem da tarefa <arg format="%s" ordinal="1" /></Description>
+    <Consequences>O Monitor de dados da soldagem ficará inoperacional.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>Erro de freqüência de Weave de WDM</Title>
+    <Description>A Freqüência de Weave é muito rápida para <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>A WDM reduzirá a taxa de exemplos para uma fração da freqüência de weave.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Erro de Freqüência de Weave de WDM</Title>
+    <Description>A Freqüência de Weave é muito rápida para <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Não ocorrerá nenhuma monitoração.</Consequences>
+    <Actions>Reduza a freqüência de weave para ativar a Monitoração dos Dados da Soldagem.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Erro de alteração de elaboração de WDM</Title>
+    <Description>Os parâmetros da elaboração foram alterados desde o aprendizado da junção <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Não ocorrerá nenhuma monitoração.</Consequences>
+    <Actions>Remova a assinatura armazenada e reaprenda com os novos parâmetros.  Ou, reinstale os parâmetros antigos.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>Erro de alteração da velocidade de WDM</Title>
+    <Description>A velocidade de deslocamento da solda foi alterada desde o aprendizado da junção <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Não ocorrerá nenhuma monitoração.</Consequences>
+    <Actions>Remova a assinatura armazenada e reaprenda com os novos parâmetros.  Ou, reinstale os parâmetros antigos.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>Comprimento da junção de WDM alterado</Title>
+    <Description>O comprimento da junção da solda foi alterado desde o aprendizado da junção <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Não ocorrerá nenhuma monitoração.</Consequences>
+    <Actions>Se os destinos que definem a junção foram modificados intencionalmente, remova a assinatura armazenada e reaprenda com os novos destinos.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>Erro de freqüência de amostragem de WDM</Title>
+    <Description>A freqüência de amostragem é demasiado rápida para <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>A WDM reduzirá a taxa de exemplos para uma fração da freqüência solicitada.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>Erro de freqüência de amostragem de WDM</Title>
+    <Description>A freqüência de amostragem é demasiado rápida para <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Não ocorrerá nenhuma monitoração.</Consequences>
+    <Actions>Reduza a freqüência de amostragem para ativar a Monitoração dos dados da soldagem.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Erro de alteração de dados da soldagem de WDM</Title>
+    <Description>Os parâmetros da soldagem foram alterados desde o aprendizado da junção <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Não ocorrerá nenhuma monitoração.</Consequences>
+    <Actions>Remova a assinatura armazenada e reaprenda com os novos parâmetros.  Ou, reinstale os parâmetros antigos.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>Amostragens de sincronização de WDM</Title>
+    <Description>O número do segmento dos dados armazenados está atrasando a amostragem atual.  Isso é o comportamento normal associado com as paradas de execução.<p />Nome da sutura: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Algumas amostragens podem ter sido ignoradas durante a transição entre segmentos.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>Amostragens de sincronização de WDM</Title>
+    <Description>O número do segmento da amostragem atual está atrasando os dados armazenados.  Isso é o comportamento normal associado com as paradas de execução.<p />Nome da sutura: <arg format="%s" ordinal="1" /><p />Tarefa: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Algumas amostragens podem ter sido ignoradas durante a transição entre segmentos.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>Distância da amostragem de WDM alterada</Title>
+    <Description>Os parâmetros de weave, ou a distância de amostragem de sem-weave, se alteraram desde que o aprendizado acabou para a sutura <arg format="%s" ordinal="1" /> na tarefa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Não ocorrerá nenhuma monitoração.</Consequences>
+    <Actions>Remova a assinatura armazenada e reaprenda com os novos parâmetros. Ou, reinstale os parâmetros antigos.</Actions>
+  </Message>
+</Domain>

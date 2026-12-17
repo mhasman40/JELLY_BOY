@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="pl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="2400" max="2441">
+  <Message number="2400" eDefine="">
+    <Title>Nieprawidłowy parametr strojenia</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nie jest prawidłowym parametrem strojenia. <p /></Description>
+  </Message>
+  <Message number="2401" eDefine="">
+    <Title>Numer scheduli poza dozwolonym zakresem</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nie jest prawidłowym numerem scheduli. <p /><p />Prawidłowe numery scheduli zawierają się w zakresie: <arg format="%s" ordinal="4" /> do <arg format="%s" ordinal="5" />.<p /></Description>
+  </Message>
+  <Message number="2402" eDefine="">
+    <Title>Plik SID nie jest kompatybilny</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p />Wersja pliku SID nie jest kompatybilna.<p /></Description>
+    <Consequences>Plik SID nie został wczytany do pamięci źródła zasilania.</Consequences>
+    <Causes>Plik SID został zapisany ze źródła zasilania innego typu lub plik SID został uszkodzony.</Causes>
+    <Actions>Jeżeli plik był przesyłany za pomocą programu FTP, upewnić się czy na pewno program FTP użył trybu transferu binarnego dla tego pliku SID?<p /><p />Jeżeli jest to możliwe, spróbuj odtworzyć plik SID z oryginału.</Actions>
+  </Message>
+  <Message number="2403" eDefine="">
+    <Title>Nie określono domyślnego modułu WE/WY</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><p />Domyślny moduł WE/WY nie jest zdefiniowany w konfiguracji.<p />Ścieżka InstancePath: /PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p />Atrybut: use_default_io</Description>
+  </Message>
+  <Message number="2404" eDefine="">
+    <Title>Nie znaleziono danych konfiguracyjnych</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p /><p />Ścieżka InstancePath: <arg format="%s" ordinal="2" /><p />Atrybut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2405" eDefine="">
+    <Title>Plik SID jest uszkodzony</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p />Format pliku SID jest niepoprawny lub błędny jest rozmiar pliku.<p /></Description>
+    <Consequences>Nie odzyskano wszystkich danych z pliku.</Consequences>
+    <Actions>Zweryfikuj schedule w źródle zasilania. Nie można odzyskać wszystkich danych.</Actions>
+  </Message>
+  <Message number="2406" eDefine="">
+    <Title>Nieprawidłowy parametr strojenia</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nie jest prawidłowym parametrem strojenia w przypadku <arg format="%s" ordinal="4" />. <p /></Description>
+  </Message>
+  <Message number="2407" eDefine="">
+    <Title>Schedula nie istnieje</Title>
+    <Description>W źródle zasilania <arg format="%s" ordinal="3" />, w <arg format="%.16s" ordinal="1" /> nie istnieje schedula <arg format="%s" ordinal="2" /> .<p /></Description>
+    <Consequences>Wyniki spawania nie będą zgodne z oczekiwaniami.</Consequences>
+    <Actions>Upewnij się, że schedula została utworzona przed jej użyciem w instrukcji spawania.</Actions>
+  </Message>
+  <Message number="2410" eDefine="">
+    <Title>Błąd pamięci programu (EPROM)</Title>
+    <Description>Pamięć programu jest uszkodzona w urządzeniu <arg format="%s" ordinal="1" />.  Kod usterki: <arg format="%s" ordinal="2" /> Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Uruchom ponownie maszynę. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2411" eDefine="">
+    <Title>Błąd pamięci RAM mikroprocesora</Title>
+    <Description>Mikroprocesor nie może zapisać/odczytać danych z pamięci wewnętrznej w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Uruchom ponownie maszynę. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2412" eDefine="">
+    <Title>Błąd zewnętrznej pamięci RAM</Title>
+    <Description>Mikroprocesor nie może zapisać/odczytać danych z pamięci zewnętrznej w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Uruchom ponownie maszynę. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2413" eDefine="">
+    <Title>Zbyt niski poziom zasilania 5 V</Title>
+    <Description>Napięcie zasilania jest zbyt niskie w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Bieżący proces spawania został zatrzymany i jego rozpoczęcie zostało uniemożliwione.</Consequences>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2414" eDefine="">
+    <Title>Napięcie pośrednie prądu stałego poza dopuszczalnym zakresem</Title>
+    <Description>Napięcie jest zbyt wysokie lub zbyt niskie w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Zasilacz został zatrzymany i nie można go uruchomić.</Consequences>
+    <Causes>Zbyt wysokie napięcie może być spowodowane dużymi przepięciami lub słabym źródłem zasilania (wysoka indukcyjność źródła lub brak fazy).</Causes>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2415" eDefine="">
+    <Title>Wysoka temperatura</Title>
+    <Description>Samoczynne zadziałanie wyłącznika zabezpieczającego przed przeciążeniem termicznym w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Bieżący proces spawania został zatrzymany i nie może być uruchomiony ponownie do czasu zresetowania wyłącznika.</Consequences>
+    <Actions>Sprawdź, czy wloty i wyloty powietrza nie są zablokowane lub zanieczyszczone. <p />Sprawdź realizowany cykl roboczy, aby upewnić się, że urządzenie nie jest przeciążone.</Actions>
+  </Message>
+  <Message number="2416" eDefine="">
+    <Title>Wysoki prąd pierwotny</Title>
+    <Description>Zasilacz <arg format="%s" ordinal="1" /> pobiera zbyt dużo prądu z zasilającego go układu napięcia prądu stałego.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Zasilacz został zatrzymany i nie może być uruchomiony.</Consequences>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2417" eDefine="">
+    <Title>Niskie napięcie baterii lub zasilacza</Title>
+    <Description>Moduł: <arg format="%s" ordinal="1" /><p />Zobacz odpowiedni opis, odnoszący się do urządzenia wewnętrznego: <arg format="%s" ordinal="3" /><p /><p />WDU: Niskie napięcie +3 V<p />Zbyt niskie napięcie baterii w module <arg format="%s" ordinal="1" />. Jeżeli bateria nie zostanie wymieniona, wszystkie zapamiętane dane zostaną utracone.<p /><p />PS: Zasilanie +15 V<p />Zasilanie jest zbyt wysokie lub zbyt niskie w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2418" eDefine="">
+    <Title>Zasilanie -15 V</Title>
+    <Description>Zasilanie jest zbyt wysokie lub zbyt niskie w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2419" eDefine="">
+    <Title>Zasilanie +24 V</Title>
+    <Description>Zasilanie jest zbyt wysokie lub zbyt niskie w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2420" eDefine="">
+    <Title>Błąd serwo natężenie prądu/prędkość podawania drutu</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2421" eDefine="">
+    <Title>Błąd komunikacji (ostrzeżenie)</Title>
+    <Description>Obciążenie magistrali CAN systemu jest chwilowo zbyt duże w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Zasilacz / podajnik drutu stracił łączność z urządzeniem przechowującym dane spawania.</Consequences>
+    <Actions>Sprawdź, czy wszystkie urządzenia są prawidłowo połączone. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem. <p /></Actions>
+  </Message>
+  <Message number="2423" eDefine="">
+    <Title>Błąd komunikacji</Title>
+    <Description>Magistrala CAN systemu chwilowo nie działa z powodu zbyt dużego obciążenia.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Zatrzymanie bieżącego procesu spawania.</Consequences>
+    <Actions>Sprawdź, czy wszystkie urządzenia są prawidłowo połączone. Zresetuj urządzenie wyłączając zasilanie sieciowe. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.</Actions>
+  </Message>
+  <Message number="2424" eDefine="">
+    <Title>Utrata komunikatów</Title>
+    <Description>Mikroprocesor nie może wystarczająco szybko przetworzyć komunikatów przychodzących i w urządzeniu <arg format="%s" ordinal="1" /> nastąpiła utrata informacji.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.<p /></Actions>
+  </Message>
+  <Message number="2426" eDefine="">
+    <Title>Utracono łączność z MEK</Title>
+    <Description>Urządzenie: <arg format="%s" ordinal="1" /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2427" eDefine="">
+    <Title>Utracono łączność</Title>
+    <Description>Urządzenie przechowujące dane spawania (WDU) straciło łączność z zasilaczem (PS) w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Bieżący proces spawania został zatrzymany.</Consequences>
+    <Actions>Sprawdź kable. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.<p /></Actions>
+  </Message>
+  <Message number="2428" eDefine="">
+    <Title>Błąd pamięci w pamięci danych RAM zasilanej bateryjnie</Title>
+    <Description>Utrata napięcia w baterii urządzenia <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe. Zostaje zresetowane urządzenie przechowujące dane spawania .</Actions>
+  </Message>
+  <Message number="2429" eDefine="">
+    <Title>Niedopuszczalne wartości ustawień zapisane w pamięci RAM</Title>
+    <Description>Podczas uruchamiania wykryto niedopuszczalne wartości w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Usuń wszystkie dane znajdujące się w urządzeniu przechowującym dane spawania.<p />Zresetować urządzenie wyłączając zasilanie sieciowe. Urządzenie spawające zostało zresetowane.</Actions>
+  </Message>
+  <Message number="2430" eDefine="">
+    <Title>Niekompatybilne wartości ustawień zapisane w pamięci RAM</Title>
+    <Description>W urządzeniu <arg format="%s" ordinal="1" /> zostały określone niedopuszczalne zestawienia danych spawania.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.<p /></Actions>
+  </Message>
+  <Message number="2431" eDefine="">
+    <Title>Przepełnienie bufora transmisyjnego</Title>
+    <Description>Urządzenie przechowujące dane spawania nie jest w stanie wystarczająco szybko przesyłać informacji do innych zespołów urządzenia <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe.</Actions>
+  </Message>
+  <Message number="2432" eDefine="">
+    <Title>Przepełnienie bufora odbiornika</Title>
+    <Description>Urządzenie przechowujące dane spawania nie jest w stanie wystarczająco szybko przetwarzać informacji otrzymywanych z innych urządzeń.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe.<p /></Actions>
+  </Message>
+  <Message number="2434" eDefine="">
+    <Title>Niekompatybilny format danych spawania</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2435" eDefine="">
+    <Title>Błąd programu</Title>
+    <Description>Coś uniemożliwiło procesorowi wykonywanie normalnych zadań zgodnie z programem w urządzeniu <arg format="%s" ordinal="1" />.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Program automatycznie uruchamia się ponownie. Bieżący proces spawania zostanie zatrzymany.</Consequences>
+    <Actions>Zweryfikuj obsługę programów spawania podczas tego procesu. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.<p /></Actions>
+  </Message>
+  <Message number="2436" eDefine="">
+    <Title>Brak drutu</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2437" eDefine="">
+    <Title>Utracone dane programu</Title>
+    <Description>W urządzeniu <arg format="%s" ordinal="1" /> program nie jest wykonywany.<p /><p />Kod usterki: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Zresetować urządzenie wyłączając zasilanie sieciowe. Jeżeli usterka nadal istnieje, skontaktuj się z serwisantem.<p /></Actions>
+  </Message>
+  <Message number="2438" eDefine="">
+    <Title>Brak przepływu wody</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2439" eDefine="">
+    <Title>Utracono łączność z kartą TIG</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2441" eDefine="">
+    <Title>Brak przepływu gazu</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+</Domain>

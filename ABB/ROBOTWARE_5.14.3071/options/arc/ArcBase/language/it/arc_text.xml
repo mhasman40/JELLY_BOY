@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="arc_text" Language="it">
+  <Text Name="1">
+    <Value>Menu Ripristino</Value>
+    <Comment>PRO RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Effettuare una selezione:</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>- Interrompere il processo e arrestare.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>- Saltare avanti di una breve distanza e riprendere.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>- Saltare al cordolo di saldatura successivo e riprendere.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>- Saltare alla parte successiva e riprendere.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>- Riprendere la saldatura dalla posizione di errore.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Interrompi</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Salta avanti</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Salta cordolo</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Salta parte</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Riprendi</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Il seguente errore di saldatura è</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>verificato:</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Effettuare una selezione...</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Errore sconosciuto</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Sposta fuori</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>Esci</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>Errore di RobotWare Arc</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Distanza salto avanti</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>È stato scelto di fare un salto in avanti</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>di una breve distanza prima di riavviare la saldatura.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Selezionare una distanza di salto</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>appropriata:</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Ripristino da errore di saldatura</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Il robot è stato spostato dalla</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>posizione di errore. Il robot tenterà di</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>ritornare nella posizione di errore.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>punto di interruzione. Il robot tenterà di</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>ritornare nel punto di interruzione.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Segnale di supervisione gas non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Verificare il sistema di gas.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Segnale di supervisione acqua non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Verificare il sistema di raffreddamento.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Segnale di supervisione arco non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Segnale di supervisione tensione non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Segnale di supervisione corrente non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Segnale di supervisione avanzamento filo non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>Segnale di supervisione stickout (sporgenza filo) impostato </Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>Innesco arco non riuscito.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>Innesco arco non riuscito al riempimento del cratere.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Segnale di supervisione cannello non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Verificare il cannello di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Segnale di supervisione saldatura non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Segnale di supervisione disattivazione saldatura non impostato.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Verificare l'attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Processo interrotto durante la saldatura</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="56">
+    <Value>dal 'processo di arresto' dell'input digitale.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Errore di compensazione.f</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Errore attrezzatura di saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Routine di servizio non </Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="60">
+    <Value>trovata</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="61">
+    <Value>Controllare</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="62">
+    <Value>istruzione</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Arco</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Torcia</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Gas</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Acqua</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Tensione</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Corrente</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Sconosciuto</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="70">
+    <Value> all'inizio della saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="71">
+    <Value> alla fine della saldatura.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="72">
+    <Value>Routine utente non potrebbe essere</Value>
+    <Comment>WER</Comment>
+  </Text>
+</Resource>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="prodmon_text" Language="sv">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Modulen skapades med program</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Skapat, datum</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Skapat, klockan</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Vissa svetsar på den här delen är ofullständiga, eller har</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>markerats som dålig kvalitet. Märk delen för granskning.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Del</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Förväntat fogantal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Svetslängd</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Lista med felaktiga fogar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Produktionsövervakning</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>svetsar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>av</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>totalt</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

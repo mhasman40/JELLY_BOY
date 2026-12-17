@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="migro000" cfgRulesVersion="1.3">
+  <Type cfgName="MIGROB_USER_PROP" resourceID="migro001" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="migro002" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+    <Parameter cfgName="use_default_io" resourceID="migro003" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  </Type>
+</Domain>
+
+
+
+    
+
+

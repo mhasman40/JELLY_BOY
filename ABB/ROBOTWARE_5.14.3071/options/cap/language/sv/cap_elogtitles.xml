@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Processövervakning fas PRE</Title>
+    <Title domain="11" number="2">Processövervakning fas PRE_START</Title>
+    <Title domain="11" number="3">Processövervakning fas START</Title>
+    <Title domain="11" number="4">Processövervakning fas MAIN</Title>
+    <Title domain="11" number="5">Processövervakning fas END_MAIN</Title>
+    <Title domain="11" number="6">Processövervakning fas POST1</Title>
+    <Title domain="11" number="7">Processövervakning fas END_POST1</Title>
+    <Title domain="11" number="8">Processövervakning fas POST2</Title>
+    <Title domain="11" number="9">Processövervakning fas END_POST2</Title>
+    <Title domain="11" number="12">Tiden gick ut för rörelsestart</Title>
+    <Title domain="11" number="13">Tillämpningsprocess avbruten</Title>
+    <Title domain="11" number="14">Alternativet 'Optical Tracking' eller 'Weldguide' saknas</Title>
+    <Title domain="11" number="15">Alternativet Path Offset saknas
+</Title>
+    <Title domain="11" number="16">Osäkert avbrott under rörelse</Title>
+    <Title domain="11" number="17">Processdatabufferten är full</Title>
+    <Title domain="11" number="18">För många samtidiga flygande svetsningar</Title>
+    <Title domain="11" number="20">Övervakningsgräns</Title>
+    <Title domain="11" number="21">Okänd övervakningslista</Title>
+    <Title domain="11" number="25">Ingen aktiv CAP-process</Title>
+    <Title domain="11" number="26">Processtart är inte tillåten</Title>
+    <Title domain="11" number="27">Robotrörelsen är blockerad</Title>
+    <Title domain="11" number="30">Ogiltig ICap-händelse
+</Title>
+    <Title domain="11" number="32">Ingen avbrottsrutin för CAP_STOP
+</Title>
+    <Title domain="11" number="34">Hoppa över utan att processen är klar
+</Title>
+    <Title domain="11" number="40">Processövervakning fas END_PRE</Title>
+    <Title domain="11" number="41">Processövervakning fas START_POST1</Title>
+    <Title domain="11" number="42">Processövervakning fas START_POST2</Title>
+    <Title domain="11" number="100">Allvarligt processfel</Title>
+    <Title domain="11" number="101">Ogiltig pendlingsform</Title>
+    <Title domain="11" number="102">Ogiltig pendlingslängd</Title>
+    <Title domain="11" number="103">Ogiltig cykeltid för pendling</Title>
+    <Title domain="11" number="104">Ogiltig bredd för pendling</Title>
+    <Title domain="11" number="105">Ogiltig höjd för pendling</Title>
+    <Title domain="11" number="106">Ogiltig pendlingsfördröjning vänster</Title>
+    <Title domain="11" number="107">Ogiltig pendlingsfördröjning center</Title>
+    <Title domain="11" number="108">Ogiltig pendlingsfördröjning höger</Title>
+    <Title domain="11" number="109">Ogiltig pendlingsbias</Title>
+    <Title domain="11" number="110">Ogiltig vinkel för pendlingsriktning</Title>
+    <Title domain="11" number="111">Ogiltig vinkel för pendlingslutning</Title>
+    <Title domain="11" number="112">Ogiltig vinkel för pendlingsrotation</Title>
+    <Title domain="11" number="113">Ogiltig horisontell pendlingsoffset
+</Title>
+    <Title domain="11" number="114">Ogiltig vertikal pendlingsoffset
+</Title>
+    <Title domain="11" number="115">Ogiltigt synkvillkor för vänster pendling</Title>
+    <Title domain="11" number="116">Ogiltigt synkvillkor för höger pendling</Title>
+    <Title domain="11" number="117">Weave bias är inte tillåtet</Title>
+    <Title domain="11" number="118">Weave bias är för stor</Title>
+    <Title domain="11" number="119">Pendlingsfördröjningen är för stor</Title>
+    <Title domain="11" number="120">Ändringen av weave bias är för stor</Title>
+    <Title domain="11" number="121">Trimningsfel för pendlingsbredd</Title>
+    <Title domain="11" number="122">Trimningsfel för pendlingshöjd</Title>
+    <Title domain="11" number="130">Signal ej definierad
+</Title>
+    <Title domain="11" number="131">Ingen signal angiven
+</Title>
+    <Title domain="11" number="132">Ett internt fel uppstod
+</Title>
+    <Title domain="11" number="133">Fel bannivå</Title>
+    <Title domain="11" number="134">Ändra från fine till z0</Title>
+    <Title domain="11" number="160">Spårningsfel</Title>
+    <Title domain="11" number="161">Fel vid start av spårning</Title>
+    <Title domain="11" number="162">Det maximala värdet för bankorrektur är överstiget</Title>
+    <Title domain="11" number="163">Spåra kommunikationsfel</Title>
+    <Title domain="11" number="164">Spårningskorrigering förlorades</Title>
+    <Title domain="11" number="165">Inget givarmätvärde
+</Title>
+    <Title domain="11" number="166">Givare inte redo än
+</Title>
+    <Title domain="11" number="167">Allmänt fel från givare
+</Title>
+    <Title domain="11" number="168">Givaren upptagen
+</Title>
+    <Title domain="11" number="169">Okänt kommando till givare
+</Title>
+    <Title domain="11" number="170">Ogiltig variabel eller ogiltigt blocknummer i givare
+</Title>
+    <Title domain="11" number="171">Externt larm från givare
+</Title>
+    <Title domain="11" number="172">Kameralarm från givare
+</Title>
+    <Title domain="11" number="173">Temperaturlarm från givare
+</Title>
+    <Title domain="11" number="174">Värdet till givaren ligger utanför intervallet
+</Title>
+    <Title domain="11" number="175">Kamerakontroll misslyckades
+</Title>
+    <Title domain="11" number="176">Time-out för givarkommunikation
+</Title>
+    <Title domain="11" number="177">Tracker-kalibreringsfel</Title>
+    <Title domain="11" number="178">Tracker-verifieringsfel</Title>
+    <Title domain="11" number="179">Vänster leddefinition är inte korrekt</Title>
+    <Title domain="11" number="180">Givarkalibreringsdata uppdaterade</Title>
+</ExtractTitles>

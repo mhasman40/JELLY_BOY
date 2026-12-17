@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Procesovervågningsfasen PRE</Title>
+    <Title domain="11" number="2">Procesovervågningsfasen PRE_START</Title>
+    <Title domain="11" number="3">Procesovervågningsfasen START</Title>
+    <Title domain="11" number="4">Procesovervågningsfasen MAIN</Title>
+    <Title domain="11" number="5">Procesovervågningsfasen END_MAIN</Title>
+    <Title domain="11" number="6">Procesovervågningsfasen POST1</Title>
+    <Title domain="11" number="7">Procesovervågningsfasen END_POST1</Title>
+    <Title domain="11" number="8">Procesovervågningsfasen POST2</Title>
+    <Title domain="11" number="9">Procesovervågningsfasen END_POST2</Title>
+    <Title domain="11" number="12">Timeout for start af bevægelse</Title>
+    <Title domain="11" number="13">Programprocessen blev afbrudt</Title>
+    <Title domain="11" number="14">Funktionen "Optical Tracking" eller "Weldguide" mangler</Title>
+    <Title domain="11" number="15">Funktionen Path Offset mangler
+</Title>
+    <Title domain="11" number="16">Usikkert flyvende stop</Title>
+    <Title domain="11" number="17">Procesdatabuffer fuld</Title>
+    <Title domain="11" number="18">For mange sideløbende flyvende svejsninger</Title>
+    <Title domain="11" number="20">Overvågningsgrænse</Title>
+    <Title domain="11" number="21">Ukendt overvågningsliste</Title>
+    <Title domain="11" number="25">Ingen aktiv CAP proces</Title>
+    <Title domain="11" number="26">Processtart ikke tilladt</Title>
+    <Title domain="11" number="27">Robotbevægelse er blokeret</Title>
+    <Title domain="11" number="30">Ugyldig ICap-hændelse
+</Title>
+    <Title domain="11" number="32">Ingen TRAP-rutine til CAP_STOP
+</Title>
+    <Title domain="11" number="34">Gå videre uden proces er afsluttet
+</Title>
+    <Title domain="11" number="40">Procesovervågningsfasen END_PRE</Title>
+    <Title domain="11" number="41">Procesovervågningsfasen START_POST1</Title>
+    <Title domain="11" number="42">Procesovervågningsfasen START_POST2</Title>
+    <Title domain="11" number="100">Alvorlig procesfejl</Title>
+    <Title domain="11" number="101">Ugyldig sidebevægelsesform</Title>
+    <Title domain="11" number="102">Ugyldig sidebevægelseslængde</Title>
+    <Title domain="11" number="103">Ugyldig sidebevægelsescyklustid</Title>
+    <Title domain="11" number="104">Ugyldig sidebevægelsesbredde</Title>
+    <Title domain="11" number="105">Ugyldig sidebevægelseshøjde</Title>
+    <Title domain="11" number="106">Ugyldig forsinkelse af sidebevægelse til venstre</Title>
+    <Title domain="11" number="107">Ugyldig forsinkelse af sidebevægelse i midten</Title>
+    <Title domain="11" number="108">Ugyldig forsinkelse af sidebevægelse til højre</Title>
+    <Title domain="11" number="109">Ugyldig skævbelastning af sidebevægelse</Title>
+    <Title domain="11" number="110">Ugyldig retningsvinkel for sidebevægelse</Title>
+    <Title domain="11" number="111">Ugyldig hældningsvinkel for sidebevægelse</Title>
+    <Title domain="11" number="112">Ugyldig rotationsvinkel for sidebevægelse</Title>
+    <Title domain="11" number="113">Ugyldig vandret sidebevægelsesforskydning
+</Title>
+    <Title domain="11" number="114">Ugyldig lodret sidebevægelsesforskydning
+</Title>
+    <Title domain="11" number="115">Ugyldig synkronisering af sidebevægelse til venstre</Title>
+    <Title domain="11" number="116">Ugyldig synkronisering af sidebevægelse til højre</Title>
+    <Title domain="11" number="117">Skævbelastning af sidebevægelse ikke tilladt</Title>
+    <Title domain="11" number="118">Skævbelastning af sidebevægelse for stor</Title>
+    <Title domain="11" number="119">For stor forsinkelse af sidebevægelse</Title>
+    <Title domain="11" number="120">For stor ændring af sidebevægelsens skævbelastning</Title>
+    <Title domain="11" number="121">Fejl ved indstilling af sidebevægelsens bredde</Title>
+    <Title domain="11" number="122">Fejl ved indstilling af sidebevægelsens højde</Title>
+    <Title domain="11" number="130">Signal ikke defineret
+</Title>
+    <Title domain="11" number="131">Der er ikke angivet noget signal
+</Title>
+    <Title domain="11" number="132">Der opstod en intern fejl
+</Title>
+    <Title domain="11" number="133">Forkert baneniveau</Title>
+    <Title domain="11" number="134">Skift fra fine til z0</Title>
+    <Title domain="11" number="160">Sporingsfejl</Title>
+    <Title domain="11" number="161">Fejl ved start af sporing</Title>
+    <Title domain="11" number="162">Track max path corr-fejl</Title>
+    <Title domain="11" number="163">Fejl ved sporingskommunikation</Title>
+    <Title domain="11" number="164">Sporingskorrektion mistet</Title>
+    <Title domain="11" number="165">Ingen sensormåling
+</Title>
+    <Title domain="11" number="166">Sensor endnu ikke parat
+</Title>
+    <Title domain="11" number="167">Generel fejl fra sensor
+</Title>
+    <Title domain="11" number="168">Sensor optaget
+</Title>
+    <Title domain="11" number="169">Ukendt kommando til sensor
+</Title>
+    <Title domain="11" number="170">Ulovlig variabel eller ulovligt bloknummer i sensor
+</Title>
+    <Title domain="11" number="171">Ekstern alarm fra sensor
+</Title>
+    <Title domain="11" number="172">Kameraalarm fra sensor
+</Title>
+    <Title domain="11" number="173">Temperaturalarm fra sensor
+</Title>
+    <Title domain="11" number="174">Værdi til sensor er uden for område
+</Title>
+    <Title domain="11" number="175">Kamerakontrollen mislykkedes
+</Title>
+    <Title domain="11" number="176">Timeout for sensorkommunikation
+</Title>
+    <Title domain="11" number="177">Fejl i Tracker-kalibrering</Title>
+    <Title domain="11" number="178">Fejl ved Tracker-kontrol</Title>
+    <Title domain="11" number="179">Definition af venstre overlapsamling ikke korrekt</Title>
+    <Title domain="11" number="180">Sensorens kalibreringsdata er opdateret</Title>
+</ExtractTitles>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="prodmon_text" Language="pt">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Este módulo foi criado programaticamente.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Data de criação</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Hora da criação</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Algumas soldas nesta peça estão incompletas, ou foram</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>marcadas como tendo má qualidade. Marque a peça para revisão.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Peça</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Contagem de sutura esperada</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Comprimento soldado</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Lista das suturas com falhas</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Monitor da Produção</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>soldas</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>fora do</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>total</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

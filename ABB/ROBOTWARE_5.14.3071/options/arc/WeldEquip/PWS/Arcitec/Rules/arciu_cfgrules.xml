@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="arciu000" cfgRulesVersion="1.3">
+  <Type cfgName="ARCI_USER_PROP" resourceID="arciu001" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="arciu002" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+    <Parameter cfgName="use_default_io" resourceID="arciu003" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  </Type>
+</Domain>
+
+
+
+    
+
+

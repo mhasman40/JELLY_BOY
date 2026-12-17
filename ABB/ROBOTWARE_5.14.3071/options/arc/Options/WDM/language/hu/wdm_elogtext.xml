@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="2500" max="2599">
+  <Message number="2500" eDefine="">
+    <Title>Hegesztési adatfigyelő</Title>
+    <Description>a konfiguráció teljes a(z) <arg format="%s" ordinal="1" /> esetében</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM konfigurációs hiba</Title>
+    <Description>A konfiguráció sikertelen a(z) <arg format="%s" ordinal="1" /> esetében</Description>
+    <Consequences>A hegesztési adatmonitor működésképtelen lesz.</Consequences>
+    <Actions>A javításhoz nézze meg a PROC beállításokat.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDM alias I/O hiba</Title>
+    <Description>A PROC-ban definiált jelek érvénytelenek.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatmonitor működésképtelen lesz.</Consequences>
+    <Actions>A javításhoz nézze meg a PROC beállításokat.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>A WDM nem tudta beolvasni a WDM_SETTINGS-et</Title>
+    <Description>A PROC WDM_SETTINGS szakaszában lévő „chart”<p />beállítást nem lehetett olvasni.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatfigyelő nem menti a diagramfájlokat.</Consequences>
+    <Actions>A javításhoz nézze meg a PROC beállításokat.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>A WDM nem tudta beolvasni a WDM_SETTINGS-et</Title>
+    <Description>A PROC WDM_SETTINGS szakaszában lévő I/O jel<p />beállítást nem lehetett olvasni.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatmonitor működésképtelen lesz.</Consequences>
+    <Actions>A javításhoz nézze meg a PROC beállításokat.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>A WDM nem tudta beolvasni a WDM_STABILITY-t</Title>
+    <Description>A PROC WDM_STABILITY része nem volt megtalálható.<p />Az alapértelmezett értékek lettek alkalmazva.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>A WDM nem tudta beolvasni a WDM_STABILITY-t</Title>
+    <Description>A PROC WDM_STABILITY része nem volt olvasható.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatfigyelő működésképtelen lehet.</Consequences>
+    <Actions>A javításhoz nézze meg a PROC beállításokat.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>A WDM nem tudta beolvasni a WDM_SIGNATURE-t</Title>
+    <Description>A PROC WDM_SIGNATURE vagy WDM_SIGNATURE_DATA része nem volt megtalálható.<p />Az alapértelmezett értékek lettek alkalmazva.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>A WDM nem tudta beolvasni a WDM_SIGNATURE-t</Title>
+    <Description>A PROC WDM_SIGNATURE vagy WDM_SIGNATURE_DATA része nem volt olvasható.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatfigyelő működésképtelen lehet.</Consequences>
+    <Actions>A javításhoz nézze meg a PROC beállításokat.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>A WDM nem tudta beolvasni a WDM_TOLERANCE-t</Title>
+    <Description>A PROC WDM_TOLERANCE része nem volt olvasható.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatfigyelő működésképtelen lehet.</Consequences>
+    <Actions>A javításhoz nézze meg a PROC beállításokat.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM betanítási eredmények tárolva</Title>
+    <Description>Befejeződött egy betanítási ciklus a(z) <arg format="%s" ordinal="1" /> esetében ebben a feladatban: <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> / <arg format="%s" ordinal="4" /> betanítási ciklus befejezve.<p />Minta mérete: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM betanítás befejezve</Title>
+    <Description>A betanítás befejeződött a(z) <arg format="%s" ordinal="1" /> esetében ebben a feladatban: <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> / <arg format="%s" ordinal="4" /> betanítási ciklus befejezve.<p />Minta mérete: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>A figyelemmel kísérés a varrat legközelebbi hegesztésekor lesz aktív.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>A WDM aláírási fájl nem elérhető</Title>
+    <Description>A tárolt aláírást nem lehetett beolvasni.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /><p />Lehet, hogy a fájlt másik alkalmazás nyitva hagyta.</Description>
+    <Consequences>A hegesztési adatfigyelő nem tudja kiértékelni ezt a hegesztési varratot.</Consequences>
+    <Actions>A vezérlő meleg indítása és a fő rutinból történő indítás lehet, hogy megoldja a problémát a következő tanulási ciklusra.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>A WDM aláírási fájl nem elérhető</Title>
+    <Description>A tárolt aláírásra nem lehetett írni.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /><p />Lehet, hogy a fájlt másik alkalmazás nyitva hagyta.</Description>
+    <Consequences>A hegesztési adatfigyelő nem tudja kiértékelni ezt a hegesztési varratot.</Consequences>
+    <Actions>A vezérlő meleg indítása és a fő rutinból történő indítás lehet, hogy megoldja a problémát a következő tanulási ciklusra.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>A WDM eredményfájl nem elérhető</Title>
+    <Description>A mért eredményeket nem lehetett beolvasni.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /><p />Lehet, hogy a fájlt másik alkalmazás nyitva hagyta.</Description>
+    <Consequences>A hegesztési adatfigyelő nem tudja kiértékelni ezt a hegesztési varratot.</Consequences>
+    <Actions>A vezérlő meleg indítása és a fő rutinból történő indítás lehet, hogy megoldja a problémát a következő tanulási ciklusra.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>WDM adatolvasási időtúllépés</Title>
+    <Description>Az adatokat nem lehetett beolvasni a bináris fájlból egy ésszerű időn belül.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /><p />Időtúllépés: <arg format="%s" ordinal="3" /> másodperc</Description>
+    <Consequences>A hegesztési adatfigyelő nem tudja kiértékelni ezt a hegesztési varratot.</Consequences>
+    <Actions>Törölje a tárolt WDM fájlokat és ismételje meg a betanítást.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Hegesztési adat ellenőrző összeg hiba</Title>
+    <Description>A bináris fájlból beolvasott adatok nem feleltek meg a várt méretnek.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>A hegesztési adatfigyelő nem tudja kiértékelni ezt a hegesztési varratot.</Consequences>
+    <Actions>Törölje a tárolt WDM fájlokat és ismételje meg a betanítást.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Ismeretlen WDM hiba</Title>
+    <Description>Váratlan hiba történt a WriteSigData-ban.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>A hegesztési adatfigyelő nem tudja kiértékelni ezt a hegesztési varratot.</Consequences>
+    <Actions>Jelentse az ABB helyi képviselőjének.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Ismeretlen WDM hiba</Title>
+    <Description>Váratlan hiba történt az EvalSigData-ban.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>A hegesztési adatfigyelő nem tudja kiértékelni ezt a hegesztési varratot.</Consequences>
+    <Actions>Jelentse az ABB helyi képviselőjének.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM aláírás fájl túl rövid</Title>
+    <Description>A rendszer elérte az aláírás fájl végét a hegesztés befejezése előtt.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /><p />Minták aktuális száma: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>A hegesztési adatfigyelő nem tudja kiértékelni ezt a hegesztési varratot.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDM fájlelérési hiba</Title>
+    <Description>Nem lehetett megnyitni az alább leírt bináris adatfájlt.<p />Fájl: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /><p />Lehet, hogy a fájlt másik alkalmazás nyitva hagyta.</Description>
+    <Consequences>A hegesztési adatmonitor működésképtelen lesz.</Consequences>
+    <Actions>A vezérlő meleg indítása és a fő rutinból történő indítás lehet, hogy megoldja a problémát a következő tanulási ciklusra.  A fájl törlése a problémát is megoldhatja.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDM fájlelérési hiba</Title>
+    <Description>Nem lehetett bezárni a bináris adatfájlt.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatfigyelő működésképtelen lehet.</Consequences>
+    <Actions>A vezérlő meleg indítása és a fő rutinból történő indítás lehet, hogy megoldja a problémát a következő tanulási ciklusra.  A fájl törlése a problémát is megoldhatja.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDM fájlelérési hiba</Title>
+    <Description>Nem lehetett lezárni az alább leírt bináris adatfájlt.<p />Fájl: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>A hegesztési adatmonitor működésképtelen lesz.</Consequences>
+    <Actions>A vezérlő meleg indítása és a fő rutinból történő indítás lehet, hogy megoldja a problémát a következő tanulási ciklusra.  A fájl törlése a problémát is megoldhatja.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM mintavételi méret hiba</Title>
+    <Description>Az utolsó hegesztési varratban tárolt pontok száma nem felel meg a meglévő aláírás fájlban tárolt számnak.<p />Varrat neve: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /><p />Mért minták: <arg format="%s" ordinal="3" /><p />Aláírási minták: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>A hegesztési adatfigyelő nem tudta értékelni az ebből a varratból származó adatokat.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM hegesztés vége hiba</Title>
+    <Description>Meghatározatlan hiba történt a varrat végénél.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatfigyelő működésképtelen lehet.</Consequences>
+    <Actions>Forduljon az ABB helyi képviselőjéhez.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM hegesztés kezdete hiba</Title>
+    <Description>Meghatározatlan hiba történt a varrat elejénél.<p />Feladat: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>A hegesztési adatfigyelő működésképtelen lehet.</Consequences>
+    <Actions>Forduljon az ABB helyi képviselőjéhez.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM betanítás elindítva</Title>
+    <Description>nem létezik korábban tárolt aláírás a(z) <arg format="%s" ordinal="2" /> feladatban lévő <arg format="%s" ordinal="1" /> esetében.  A betanítás most kezdődik.<p />szükséges betanítási ciklusok: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM szöveg erőforrás hiba</Title>
+    <Description>Szövegforrás hiba.<p />A hegesztési adatfigyelő nem tudott hozzáférni szöveghez.<p />Index:  <arg format="%s" ordinal="1" /><p />Fájl:  <arg format="%s" ordinal="2" /><p />Feladat:  <arg format="%s" ordinal="3" /></Description>
+    <Actions>Forduljon az ABB helyi képviselőjéhez.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDM kisebb áthágás</Title>
+    <Description>Egy kisebb <arg format="%s" ordinal="1" /> áthágás történt a(z) <arg format="%s" ordinal="2" /> varratban.<p /><p />Mért érték: <arg format="%s" ordinal="3" /><p />Felső határérték: <arg format="%s" ordinal="4" /><p />Alsó határérték: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WDM nagyobb áthágás</Title>
+    <Description>Egy nagyobb <arg format="%s" ordinal="1" /> áthágás történt a(z) <arg format="%s" ordinal="2" /> varratban.<p /><p />Mért érték: <arg format="%s" ordinal="3" /><p />Felső határérték: <arg format="%s" ordinal="4" /><p />Alsó határérték: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM hiba</Title>
+    <Description>Meghatározatlan hiba történt a hegesztési adatfigyelőben a(z) <arg format="%s" ordinal="1" /> feladat esetében</Description>
+    <Actions>Forduljon az ABB helyi képviselőjéhez.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM kapcsoló kész</Title>
+    <Description>A hegesztési adatfigyelő készen áll az adatok mintavételére a(z) <arg format="%s" ordinal="1" /> feladat esetében.</Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM aktiváló megrendelései sikertelenek</Title>
+    <Description>A hegesztési adatfigyelő aktiválójának megrendelései sikertelenek a(z) <arg format="%s" ordinal="1" /> feladat esetében</Description>
+    <Consequences>A hegesztési adatmonitor működésképtelen lesz.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM aktiváló I/O beállítás sikertelen</Title>
+    <Description>A hegesztési adatfigyelő aktiválójának I/O csatlakozásai sikertelenek a(z) <arg format="%s" ordinal="1" /> feladat esetében</Description>
+    <Consequences>A hegesztési adatmonitor működésképtelen lesz.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM lengetési frekvencia hiba</Title>
+    <Description>A lengetési frekvencia túl nagy a(z) <arg format="%s" ordinal="1" /> esetében a(z) <arg format="%s" ordinal="2" /> feladatban.</Description>
+    <Consequences>A WDM a lengetési frekvencia töredékére csökkenti a mintavételi sebességet.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM lengetési frekvencia hiba</Title>
+    <Description>A lengetési frekvencia túl nagy a(z) <arg format="%s" ordinal="1" /> esetében a(z) <arg format="%s" ordinal="2" /> feladatban.</Description>
+    <Consequences>Nem történik monitorozás.</Consequences>
+    <Actions>Csökkentse a lengetési frekvenciát, hogy engedélyezhető legyen a hegesztési adatfigyelő.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM lengetés-módosítási hiba</Title>
+    <Description>A lengetési paraméterek módosultak a(z) <arg format="%s" ordinal="1" /> varrat betanítása óta a(z) <arg format="%s" ordinal="2" /> feladatban.</Description>
+    <Consequences>Nem történik monitorozás.</Consequences>
+    <Actions>Távolítsa el a tárolt aláírásokat és ismételje meg a betanítást új paraméterekkel.  Vagy állítsa vissza a régi paramétereket.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM sebességmódosítás hiba</Title>
+    <Description>A hegesztési sebesség módosult a(z) <arg format="%s" ordinal="1" /> varrat betanítása óta a(z) <arg format="%s" ordinal="2" /> feladatban.</Description>
+    <Consequences>Nem történik monitorozás.</Consequences>
+    <Actions>Távolítsa el a tárolt aláírásokat és ismételje meg a betanítást új paraméterekkel.  Vagy állítsa vissza a régi paramétereket.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM varrathossz módosítva</Title>
+    <Description>A hegesztési varrathossz módosult a(z) <arg format="%s" ordinal="1" /> varrat betanítása óta a(z) <arg format="%s" ordinal="2" /> feladatban.</Description>
+    <Consequences>Nem történik monitorozás.</Consequences>
+    <Actions>Ha a varratot definiáló célpontokat szándékosan módosították, távolítsa el a tárolt aláírást és végezzen új betanítást az új célokkal.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM mintavételi gyakoriság hiba</Title>
+    <Description>A mintavételi gyakoriság túl nagy a(z) <arg format="%s" ordinal="1" /> számára a(z) <arg format="%s" ordinal="2" /> feladatban.</Description>
+    <Consequences>A WDM a kért frekvencia töredékére csökkenti a mintavételi sebességet.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM mintavételi gyakoriság hiba</Title>
+    <Description>A mintavételi gyakoriság túl nagy a(z) <arg format="%s" ordinal="1" /> számára a(z) <arg format="%s" ordinal="2" /> feladatban.</Description>
+    <Consequences>Nem történik monitorozás.</Consequences>
+    <Actions>Csökkentse a mintavételi frekvenciát, hogy engedélyezhető legyen a hegesztési adatfigyelő.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM hegesztési adatmódosítás hiba</Title>
+    <Description>A hegesztési paraméterek módosultak a(z) <arg format="%s" ordinal="1" /> varrat betanítása óta a(z) <arg format="%s" ordinal="2" /> feladatban.</Description>
+    <Consequences>Nem történik monitorozás.</Consequences>
+    <Actions>Távolítsa el a tárolt aláírásokat és ismételje meg a betanítást új paraméterekkel.  Vagy állítsa vissza a régi paramétereket.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM minták szinkronizálása</Title>
+    <Description>Az aktuális minta nem éri el a tárolt adatokban lévő szegmensszámot.  Ez a végrehajtás leállításához kapcsolódó normál viselkedés.<p />Varratnév: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Lehet, hogy egyes mintákat figyelmen kívül hagytak a szegmensek közötti átmenet során.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM minták szinkronizálása</Title>
+    <Description>A tárolt adatok nem érik el az aktuális mintában lévő szegmensszámot.  Ez a végrehajtás leállításához kapcsolódó normál viselkedés.<p />Varratnév: <arg format="%s" ordinal="1" /><p />Feladat: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Lehet, hogy egyes mintákat figyelmen kívül hagytak a szegmensek közötti átmenet során.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM mintavételi távolság megváltozott</Title>
+    <Description>A lengetési paraméterek vagy lengetés nélküli mintavételi távolság módosult a betanítás befejezése óta a(z) <arg format="%s" ordinal="2" /> feladatban lévő <arg format="%s" ordinal="1" /> varrat esetében.</Description>
+    <Consequences>Nem történik monitorozás.</Consequences>
+    <Actions>Távolítsa el a tárolt aláírásokat és ismételje meg a betanítást új paraméterekkel.  Vagy állítsa vissza a régi paramétereket.</Actions>
+  </Message>
+</Domain>

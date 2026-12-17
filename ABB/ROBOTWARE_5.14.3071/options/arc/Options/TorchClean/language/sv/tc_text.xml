@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="tc_text" Language="sv">
+  <Text Name="100">
+    <Value>Svetsservicefel</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>Upprymningen har utökats</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>IO har inte ställts in</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="114">
+    <Value>Okej att flytta, skärbrännaren är INTE fastspänd.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="115">
+    <Value>Rätta till felet genom att växla TC.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="116">
+    <Value>'Stop' körning.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="117">
+    <Value>Svetsservice MechClean-fel</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="119">
+    <Value> - Utför upprymning</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="120">
+    <Value> - Utför upprymning och fortsätt sedan</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="121">
+    <Value> - Fortsätt utan upprymning</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="122">
+    <Value>Cycle Clamp</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="123">
+    <Value>Upprym</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="124">
+    <Value>Upprym och fortsätt</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="125">
+    <Value>Fortsätt</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="126">
+    <Value>Roboten är i rengöringsläge</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="127">
+    <Value>Enhet</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="129">
+    <Value>Roboten är i skärläge</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="130">
+    <Value> - Spreja</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="131">
+    <Value> - Spreja och fortsätt sedan</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="132">
+    <Value> - Fortsätt utan sprejning</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="133">
+    <Value>Spreja</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="134">
+    <Value>Spreja och fortsätt</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="135">
+    <Value>Roboten är i sprejläge</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="136">
+    <Value>Svetsservice WireCut-fel</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="137">
+    <Value>Okej att flytta, skäraren är inte öppen.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="138">
+    <Value>Rätta till felet genom att växla skäraren.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="139">
+    <Value>Okej att flytta, skäraren är inte stängd.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="140">
+    <Value> - Skär</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="141">
+    <Value> - Skär och fortsätt sedan</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="142">
+    <Value>Skär</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="143">
+    <Value>Skär och fortsätt</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="144">
+    <Value>Klämma ej öppen</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="145">
+    <Value>Ingen rengöring utförd</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac-konfigurationsfel</Title>
+    <Description>Signalnamn som tillförts i PROC kan inte hittas i EIO.</Description>
+    <Actions>Kontrollera konfigurationen av PROC och EIO.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac-konfigurationsfel</Title>
+    <Description>Ett fel inträffade vid försök att upprätta anslutning till I/O.</Description>
+    <Actions>Kontrollera konfigurationen av PROC och EIO.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac-konfigurationsfel</Title>
+    <Description>SmarTac kunde inte hitta:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Causes>En PROC-konfigurationsfil lästes in med fel.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac-konfigurationsfel</Title>
+    <Description>SmarTac försökte komma åt en ogiltig typ:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Causes>En PROC-konfigurationsfil lästes in med fel.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac-konfigurationsfel</Title>
+    <Description>SmarTac erhöll ett okänt fel vid försök att komma åt:<p /><arg format="%s" ordinal="1" /><p />i PROC-kconfigurationen.</Description>
+    <Causes>En PROC-konfigurationsfil lästes in med fel.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac-resultat</Title>
+    <Description>Sökresultat: <arg format="%s" ordinal="1" /><p /><p />Söktyp: Seach 1D<p />Söknamn: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>Åsidosättning av SmarTac-sökning</Title>
+    <Description>Tillvalsgräns överskriden i Search_1D!<p /><p />Söknamn: <arg format="%s" ordinal="1" /><p />Storleken för offset = <arg format="%s" ordinal="2" /><p />Förinställd gräns = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>Åsidosättning av SmarTac-sökning</Title>
+    <Description>Standardsökresultat valt efter misslyckad sökning.<p />Manuell åsidosättning vald.<p /><p />Söktyp: Seach 1D<p />Söknamn: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac-resultat</Title>
+    <Description>Del upptäckt.<p /><p />Söktyp: Delsökning</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>Åsidosättning av SmarTac-sökning</Title>
+    <Description>Standardsökresultat valt.<p />Ingen del funnen under delsökning.<p /><p />Manuell åsidosättning av 'TRUE' vadl.<p /><p />Söktyp: Delsökning</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>Åsidosättning av SmarTac-sökning</Title>
+    <Description>Standardsökresultat valt.<p />Ingen del funnen under delsökning.<p /><p />Manuell åsidosättning av 'TRUE' vald.<p /><p />Söktyp: Delsökning</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac-resultat</Title>
+    <Description>Platsresultat: <arg format="%s" ordinal="1" /><p />Breddresultat: <arg format="%s" ordinal="2" /><p /><p />Söktyp: Groove<p />Search Name: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>Åsidosättning av SmarTac-sökning</Title>
+    <Description>Standardsökresultat valdes efter misslyckad spårsökning.<p />Manuell åsidosättning vald.<p /><p />Söktyp: Spår<p />Söknamn: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac-textfel</Title>
+    <Description>SmarTac kunde inte komma åt text.<p />Index: <arg format="%s" ordinal="1" /><p />Texttabell: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac kommer inte att kunna visa meddelanden korrekt.</Consequences>
+    <Actions>Rapportera till ABB.</Actions>
+  </Message>
+</Domain>

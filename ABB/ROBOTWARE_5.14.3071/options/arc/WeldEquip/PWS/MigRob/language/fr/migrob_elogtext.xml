@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fr" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Paramètre de réglage non valide</Title>
+    <Description>Tâche :<arg format="%.16s" ordinal="1" /><p />Contexte : <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> n'est pas un paramètre de réglage valide. <p /><p />MigRobTune n’autorise que les paramètres 20 à 29 et 31 à 41.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Numéro de séquence invalide</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Contexte : <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> n'est pas un numéro de séquence valide. <p /><p />MigRobtune n’autorise que les séquences 1 à 99.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>Fichier SID non pris en charge</Title>
+    <Description>Tâche :<arg format="%.16s" ordinal="1" /><p />Contexte : <arg format="%s" ordinal="2" /><p /><p />La version du fichier SID n’est pas prise en charge.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>L’unité d’E/S par défaut n’est pas définie</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p /><p />L’unité d’E/S par défaut n’est pas définie<p />InstancePath : /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribut : use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Données de configuration introuvables</Title>
+    <Description>Tâche :<arg format="%.16s" ordinal="1" /><p /><p />InstancePath : <arg format="%s" ordinal="2" /><p />Attribut : <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>Cette séquence n'existe pas.</Title>
+    <Description>La séquence <arg format="%s" ordinal="2" /> ne figure pas dans le générateur <arg format="%s" ordinal="3" />, dans <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Les résultats du soudage ne correspondront pas aux résultats attendus.</Consequences>
+    <Actions>S'assurer que la séquence a été créée avant de l’utiliser dans une instruction de soudage.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Erreur au niveau de la mémoire du programme (EPROM)</Title>
+    <Description>La mémoire du programme de l'unité <arg format="%s" ordinal="1" /> est endommagée.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Redémarrer la machine. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>Erreur RAM du microprocesseur</Title>
+    <Description>Le microprocesseur est incapable d'imprimer/lire le contenu de la mémoire interne de l'unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Redémarrer la machine. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Erreur RAM externe</Title>
+    <Description>Le microprocesseur est incapable d'imprimer/lire le contenu de la mémoire externe de l'unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Redémarrer la machine. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>Alimentation 5 V faible</Title>
+    <Description>La tension de l’alimentation de l’unité <arg format="%s" ordinal="1" /> est trop faible.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Le processus de soudage est interrompu et le démarrage est impossible.</Consequences>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>Tension CC intermédiaire au-delà des limites</Title>
+    <Description>La tension de l’alimentation est trop élevée ou trop faible dans l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>L’unité de puissance est arrêtée et ne peut être démarrée.</Consequences>
+    <Causes>La tension trop importante peut être due à des surtensions provisoires sur le secteur ou à une alimentation trop faible (inductance élevée ou phase manquante).</Causes>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Température élevée</Title>
+    <Description>Le disjoncteur thermique de l’unité <arg format="%s" ordinal="1" /> s’est déclenché.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Le processus de soudage en cours est arrêté et ne peut être redémarré tant que le disjoncteur n’a pas été ré-enclenché.</Consequences>
+    <Actions>Vérifier que les entrées et sorties d’air de refroidissement ne sont pas bouchées par de la poussière. Vérifier le cycle de fonctionnement utilisé afin de vous assurer que le matériel n’est pas surchargé.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Courant primaire élevé</Title>
+    <Description>L'alimentation <arg format="%s" ordinal="1" /> utilise trop de courant de son alimentation continue.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p />Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>L’unité d’alimentation est interrompue et ne peut être démarrée.</Consequences>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Tension de la batterie ou de l’alimentation faible</Title>
+    <Description>Unité : <arg format="%s" ordinal="1" /><p />Consulter la description correspondant à l’unité interne : <arg format="%s" ordinal="3" /><p /><p />WDU : Tension de batterie faible + 3 V<p />La tension de la batterie est trop faible pour l’unité <arg format="%s" ordinal="1" />. Si la batterie n’est pas remplacée, toutes les données enregistrées seront perdues.<p /><p />PS : Alimentation +15 V<p />L’alimentation est trop élevée ou trop faible dans l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /></Description>
+    <Actions>Contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>Alimentation -15V</Title>
+    <Description>L’alimentation est trop élevée ou trop faible dans l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>Alimentation de +24V</Title>
+    <Description>L’alimentation est trop élevée ou trop faible dans l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Erreur asservissement de courant  / avance fil</Title>
+    <Description>Unité d’E/S : <arg format="%s" ordinal="1" /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Erreur de communication (Avertissement)</Title>
+    <Description>La charge du bus CAN du système est temporairement trop élevée dans l’unité <arg format="%s" ordinal="1" />.<p /><p /> Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>L’unité de puissance/d'avance en fil a perdu contact avec l'unité des données de soudure.</Consequences>
+    <Actions>Vérifier que tout l’équipement est correctement connecté. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  
+  <Message number="1869" eDefine="">
+    <Title>Erreur de communication.</Title>
+    <Description>Le bus CAN du système a temporairement cessé de fonctionner en raison d’une charge trop importante.<p /><p />Code de défaillance : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Le processus de soudage en cours est interrompu.</Consequences>
+    <Actions>Vérifier que tout l’équipement est correctement connecté. Couper le sectionneur pour réinitialiser l’unité. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Messages perdus</Title>
+    <Description>Le microprocesseur est incapable de traiter les messages entrants suffisamment rapidement. Des informations ont été perdues dans l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  
+  <Message number="1872" eDefine="">
+    <Title>Contact perdu avec le MEK</Title>
+    <Description>Unité : <arg format="%s" ordinal="1" /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Contact perdu</Title>
+    <Description>L’unité de données de soudure (WDU) a perdu contact avec l’alimentation de l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Le processus de soudage en cours est interrompu.</Consequences>
+    <Actions>Contrôler le câblage. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Erreur mémoire RAM sauvegardée</Title>
+    <Description>Perte de tension de la batterie de l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité. L’unité des données soudure sera réinitialisée.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>Valeurs non autorisées définies dans la mémoire RAM</Title>
+    <Description>Des valeurs non autorisées ont été détectées au démarrage de l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Supprimer toutes les données contenues dans l’unité de données de soudure.<p />Couper le sectionneur pour redémarrer l’unité. L’unité de soudure est réinitialisée.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>Valeurs incompatibles définies dans la mémoire RAM</Title>
+    <Description>Des combinaisons de données non autorisées ont été définies dans l'unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Dépassement de la mémoire tampon d’émission</Title>
+    <Description>L’unité de données de soudure ne parvient pas à transmettre les informations aux autres unités suffisamment rapidement pour l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Dépassement de la mémoire tampon de réception</Title>
+    <Description>L’unité de données de soudure ne parvient pas à traiter les informations des autres unités suffisamment rapidement.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité.</Actions>
+  </Message>
+  
+  <Message number="1880" eDefine="">
+    <Title>Format de données de soudure incompatible</Title>
+    <Description>Unité d’E/S : <arg format="%s" ordinal="1" /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Erreur programme</Title>
+    <Description>Un élément empêche le processeur d'effectuer ses tâches normalement pour le programme de l'unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Le programme redémarre automatiquement. Le processus de soudure en cours sera arrêté.</Consequences>
+    <Actions>Vérifier la gestion des programmes de soudure au cours de la soudure. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  
+  <Message number="1883" eDefine="">
+    <Title>Perte des données du programme</Title>
+    <Description>Le programme ne s’exécute pas pour l’unité <arg format="%s" ordinal="1" />.<p /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /></Description>
+    <Actions>Couper le sectionneur pour réinitialiser l’unité. Si l’erreur persiste, contacter un technicien de maintenance.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>Absence de débit d'eau</Title>
+    <Description>Unité d’E/S : <arg format="%s" ordinal="1" /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>Contact perdu avec la carte TIG</Title>
+    <Description>Unité d’E/S : <arg format="%s" ordinal="1" /><p />Code d’erreur : <arg format="%s" ordinal="2" /><p /> Unité interne : <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

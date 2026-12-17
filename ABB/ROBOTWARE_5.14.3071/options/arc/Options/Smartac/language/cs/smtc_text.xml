@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="cs">
+  <Text Name="10">
+    <Value>Není k dispozici</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Simulovaná detekce cásti.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Simulovaná detekce bez cásti.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Cást detekována</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Nebyla detekována zádná cást</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> Aktivace modulu SmarTac selhala.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>OPAKOVAT: Pokus o aktivaci a nové</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> vyhledání.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>NÁVRAT: Program bude pokracovat</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> s výchozími výsledky hledání.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>PRERUSIT: Zasle chybu volající rutine</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Vyberte akci:</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Detekováno pomocí nádobky a elektrody.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Cást nebyla nalezena.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>OPAKOVAT: Nový pokus o hledání s 50%</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> posunem koncového bodu</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Cást detekována pri spustení hledání.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> koncový bod posunut o 50 %</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Drázka nebyla nalezena.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Hledání drázky selhalo.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>OPAKOVAT: Nový pokus o hledání.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Výsledek hledání je mimo specifikaci.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Posunutí =</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Velikost posunutí =</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Prednastavený limit =</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK: Pokracuje v provádení programu.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>DETEKOVAT: Program bude pokracovat</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> s výsledkem detekce TRUE.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>ODMÍTNOUT: Program bude pokracovat</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> s výsledkem detekce FALSE.</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>OPAKOVAT</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>DETEKOVAT</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>ODMÍTNOUT</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>PRERUSIT</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>NÁVRAT</Value>
+    <Comment>zádný</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>zádný</Comment>
+  </Text>
+</Resource>

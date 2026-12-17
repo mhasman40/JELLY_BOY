@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="it" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>Errore di configurazione SmarTac</Title>
+    <Description>Impossibile trovare in EIO i nomi dei segnali forniti in PROC.</Description>
+    <Actions>Verificare la configurazione di PROC e EIO.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>Errore di configurazione SmarTac</Title>
+    <Description>Errore nel tentativo di stabilire collegamenti all'I/O.</Description>
+    <Actions>Verificare la configurazione di PROC e EIO.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>Errore di configurazione SmarTac</Title>
+    <Description>SmarTac non è stato in grado di trovare:<p /><arg format="%s" ordinal="1" /><p />nella configurazione PROC.</Description>
+    <Causes>È stato caricato un file di configurazione PROC con errori.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>Errore di configurazione SmarTac</Title>
+    <Description>SmarTac ha tentato di accedere a un tipo non valido:<p /><arg format="%s" ordinal="1" /><p />nella configurazione PROC.</Description>
+    <Causes>È stato caricato un file di configurazione PROC con errori.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>Errore di configurazione SmarTac</Title>
+    <Description>SmarTac ha rilevato un errore sconosciuto nel tentativo di accedere a:<p /><arg format="%s" ordinal="1" /><p />nella configurazione PROC.</Description>
+    <Causes>È stato caricato un file di configurazione PROC con errori.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>Risultato SmarTac</Title>
+    <Description>Risultato di ricerca: <arg format="%s" ordinal="1" /><p /><p />Tipo di ricerca: Ricerca 1D<p />Nome ricerca: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>Ridefinizione ricerca SmarTac</Title>
+    <Description>Superato limite facoltativo in Search_1D!<p /><p />Nome ricerca: <arg format="%s" ordinal="1" /><p />La grandezza dell'offset = <arg format="%s" ordinal="2" /><p />Il limite prestabilito = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>Ridefinizione ricerca SmarTac</Title>
+    <Description>Selezionato risultato di ricerca predefinito dopo ricerca non riuscita.<p />Selezionata ridefinizione manuale.<p /><p />Tipo di ricerca: Ricerca 1D<p />Nome ricerca: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>Risultato SmarTac</Title>
+    <Description>Parte rilevata.<p /><p />Tipo di ricerca: Ricerca parte</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>Ridefinizione ricerca SmarTac</Title>
+    <Description>Selezionato risultato di ricerca predefinito.<p />Parte non trovata durante la ricerca di parti.<p /><p />Selezionata ridefinizione manuale 'TRUE'.<p /><p />Tipo di ricerca: Ricerca parte</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>Ridefinizione ricerca SmarTac</Title>
+    <Description>Selezionato risultato di ricerca predefinito.<p />Parte non trovata durante la ricerca di parti.<p /><p />Selezionata ridefinizione manuale 'FALSE'.<p /><p />Tipo di ricerca: Ricerca parte</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>Risultato SmarTac</Title>
+    <Description>Risultato posizione: <arg format="%s" ordinal="1" /><p />Risultato larghezza: <arg format="%s" ordinal="2" /><p /><p />Tipo di ricerca: Scanalatura<p />Nome ricerca: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>Ridefinizione ricerca SmarTac</Title>
+    <Description>Selezionato risultato di ricerca predefinito dopo una ricerca di scanalatura non riuscita.<p />Selezionata ridefinizione manuale.<p /><p />Tipo di ricerca: Scanalatura<p />Nome ricerca: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>Errore di testo SmarTac</Title>
+    <Description>SmarTac non ha potuto accedere al testo.<p />Indice fornito: <arg format="%s" ordinal="1" /><p />Tabella testo: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac non sarà in grado di visualizzare correttamente i messaggi.</Consequences>
+    <Actions>Segnalare ad ABB.</Actions>
+  </Message>
+</Domain>

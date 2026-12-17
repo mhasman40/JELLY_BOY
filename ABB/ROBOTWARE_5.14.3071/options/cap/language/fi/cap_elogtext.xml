@@ -1,0 +1,390 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="fi" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Prosessinvalvontavaihe PRE</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen PRE valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Prosessinvalvontavaihe PRE_START</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen PRE_START valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Prosessinvalvontavaihe START</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen START valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Prosessinvalvontavaihe MAIN</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen MAIN valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Prosessinvalvontavaihe END_MAIN</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen END_MAIN valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Prosessinvalvontavaihe POST1</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen POST1 valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Prosessinvalvontavaihe END_POST1</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen END_POST1 valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Prosessinvalvontavaihe POST2</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen POST2 valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Prosessinvalvontavaihe END_POST2</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen END_POST2 valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Liikkeen aloituksen aikakatkaisu</Title>
+    <Description>Taski: <arg format="%.16s" ordinal="1" /><p />Prosessin käynnistymisen ja robotin liikkeen välinen aika (<arg format="%s" ordinal="2" /> sekuntia) on liian pitkä.<p /></Description>
+    <Actions> Tarkista prosessilaitteisto.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Sovellusprosessi keskeytyi</Title>
+    <Description>Taski:: <arg format="%.16s" ordinal="1" /><p />Sovellusprosessia ei keskeytetty oikein.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Mahdollisia liikkeitä seuraavia vaiheita ei suoritettu.</Consequences>
+    <Causes>1) Loogiset RAPID-käskyt sovelluksen liikekäskyjaksossa veivät liian kauan aikaa.<p />2) Sovelluksen liikekäskyjakson viimeinen käsky ei ilmaise jakson päättymistä.<p />3) Prosessivirhe tapahtui liian lähellä prosessin päätepistettä: prosessin uudelleenkäynnistystä ei suoritettu.<p /></Causes>
+    <Actions>Poista viivettä aiheuttavat loogiset käskyt<p />tai <p />varmista, että sovelluksen viimeinen liikekäsky ilmaisee käskyn olevan jakson viimeinen.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Optical Tracking- tai Weldguide-optio puuttuu</Title>
+    <Description>Taski: <arg format="%.16s" ordinal="1" /><p />Valinnaista argumenttia \Track ei voi käyttää ilman Optical Tracking- tai Weldguide-optiota.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Poista valinnainen argumentti \Track<p />tai <p />tilaa RobotWare-avain, joka sisältää Optical Tracking- tai Weldguide-option.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Path Offset -optio puuttuu</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Kytkintä \Corr ei voi käyttää ilman Path Offset -optiota.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Poista kytkin \Corr<p />tai<p />tilaa RobotWare-avain, joka sisältää Path Offset -option.</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Pysäytys vauhdissa ei ole turvallinen</Title>
+    <Description>Ohjelman suorittaminen on siirtynyt seuraavaan RAPID-käskyyn ennen sovellusprosessin päättymistä.</Description>
+    <Consequences>Prosessivirheen sattuessa sovellusprosessi lopetetaan vauhdissa, mutta robotin liike ei pysähdy.</Consequences>
+    <Causes>Vauhdissa lopetettavan käskyn nolla-alueen koko ja fly_end-etäisyys eivät ole yhteensopivia.</Causes>
+    <Actions>Suurenna fly_end-etäisyyttä tai pienennä vauhdissa lopetettavan käskyn nolla-alueen kokoa.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Prosessin datapuskuri on täynnä</Title>
+    <Description>Taski: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Prosessin datapuskuri on täynnä. Viimeisimmät data asetukset ja robtarget on korvattu aktiivisen käskyn tiedoilla ja robtargetilla.</Description>
+    <Consequences>Joitakin prosessin tietoja ja robtarget ohitetaan. Tämä saattaa johtaa liikeradalla oikaisemisiin ja riittämättömiin prosessitietoihin.</Consequences>
+    <Causes>RAPID-ohjelmassa on liian monen lyhyen, jatkuvan prosessikäskyn sarja.</Causes>
+    <Actions>Kasvata toistuvien prosessikäskyjen pituutta<p />tai<p />hidasta prosessinopeutta.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Liian monta samanaikaista vauhdissa tapahtuvaa liikettä</Title>
+    <Description>Taski: <arg format="%s" ordinal="1" /><p />Sovellusprosessissa on liian monta lyhyttä liikettä sarjassa, joissa on vauhdissa alkava ja loppuva liike, ja jotka on ohjelmoitu suurella nopeudella.</Description>
+    <Consequences>Robotin ohjaimen resurssit eivät riitä, joten ohjain on siirtynyt virhetilaan.</Consequences>
+    <Causes>1. Prosessin nopeus on liian suuri.<p />2. Vauhdissa alkavat ja loppuvat prosessiliikkeet ovat liian lyhyitä.</Causes>
+    <Actions>Voit:<p />1. Hidastaa prosessin nopeutta.<p />2. Poistaa vauhdissa tapahtuvan aloituksen tai lopetuksen.<p />3. Pidentää prosessiliikkeitä.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Valvontaraja</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Valvottavien signaalien enimmäismäärä (32 signaalia) on ylitetty yhdestä valvontavaiheissa.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Poista valvottavia signaaleja vaiheesta <arg format="%s" ordinal="3" />, jotta 32 signaalin rajoitus ei ylity.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Tuntematon valvontaluettelo</Title>
+    <Description>Tehtävä: : <arg format="%.16s" ordinal="1" /><p />Valvontaluettelon tyyppi <arg format="%.3s" ordinal="3" /> on tuntematon.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Valvontaa ei ole määritetty tai poistettu.</Consequences>
+    <Actions>Muuta valvontaluettelon tyyppi.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Ei aktiivista CAP-prosessia</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käskylle ei ole aktiivista CAP-prosessia.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>Varmista, että käskyä <arg format="%s" ordinal="3" /> käytetään oppaissa olevien ohjeiden mukaan.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Prosessin aloitus ei sallita</Title>
+    <Description>Taski: <arg format="%s" ordinal="1" /><p />Prosessia ei voi aloittaa nykyisellä käskyllä<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Yrität aloittaa prosessia CAP-käskyllä, jonka capdata.first_instr-arvo ei ole TRUE.</Causes>
+    <Actions>Aseta capdata.first_instr-arvoksi TRUE<p /> tai<p />siirrä suoritusosoitin CAP-käskyyn, jonka capdata.first_instr = TRUE<p /> tai<p />siirrä suoritusosoitin johonkin muuhun kuin CAP-käskyyn.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Robotin liike on estetty</Title>
+    <Description>Taski: <arg format="%s" ordinal="1" /><p />Robotin liikettä ei voi aloittaa.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>RAPID-käsky StopMove on suoritettu ennen tätä liikekäskyä.</Causes>
+    <Actions>Robotin liikkeiden vapauttamiseksi täytyy suorittaa RAPID-käsky StartMove tai StartMoveRetry.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>ICap-tapahtuma ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> ei kelpaa ICap-käskyn tapahtumaksi.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Käytä jotakin CAP-pikaoppaassa mainituista ICap-tapahtumista.</Actions>
+  </Message>
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Ei TRAP-rutiinia kohteelle CAP_STOP</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />CAP vaatii RAPID TRAP -rutiinin määrittämistä tapahtumalle CAP_STOP.<p />Tätä tarvitaan ulkoisten laitteiden pysäyttämiseen, kun RAPID-suorittaminen pysähtyy.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Lisää kohteen CAP_STOP TRAP-rutiini RAPID-koodiin.</Actions>
+  </Message>
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Ohitus lopettamatta prosessia</Title>
+    <Description>Robotti on saavuttanut pyydetyn etäisyyden ilman aktiivista sovellusprosessia.</Description>
+    <Actions>Toipuminen:<p />Virhe nro <arg format="%s" ordinal="1" /> kannattaa käsitellä virhekäsittelyssä</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Prosessinvalvontavaihe END_PRE</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen END_PRE valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Prosessinvalvontavaihe START_POST1</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen START_POST1 valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Prosessinvalvontavaihe START_POST2</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Prosessivaiheen START_POST2 valvonta epäonnistui.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista virheelliset signaalit:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Toipuminen:<p />Virhe nro <arg format="%.16s" ordinal="5" /> kannattaa käsitellä virhekäsittelyssä.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Vakava prosessivirhe</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Järjestelmässä tapahtui vakava prosessivirhe. Voit selvittää virheen syyn tutkimalla aiempia virhesanomia.</Description>
+    <Actions>Järjestelmän käynnistäminen uudelleen tai ohjelman osoittimen siirtäminen on suositeltavaa.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Sivuttaisliikekuvio ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikekuvio ei kelpaa:<p />(Ei kuviota = 0, sahakuvio = 1, V-kuvio= 2, kolmiokuvio = 3)<p /></Description>
+    <Actions>Korjaa kuviokomponentti.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Sivuttaisliikkeen pituus ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen pituus ei kelpaa:<p />(0 - 1, m)<p /></Description>
+    <Actions>Korjaa komponentin pituus.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Sivuttaisliikkeen kiertoaika ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen kiertoaika ei kelpaa:<p />(0 - 100, s)<p /></Description>
+    <Actions>Korjaa komponentin kiertoaika.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Sivuttaisliikkeen leveys ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen leveys ei kelpaa:<p />(0 - 1, m)<p /></Description>
+    <Actions>Korjaa komponentin leveys.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Sivuttaisliikkeen korkeus ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen korkeus ei kelpaa:<p />(0 - 1, m)<p /></Description>
+    <Actions>Korjaa komponentin korkeus.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Sivuttaisliikkeen vasemman reunan pysäytysarvo ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen dwell_left-arvo ei kelpaa:<p />(0 - 1, m)<p /></Description>
+    <Actions>Korjaa komponentti dwell_left.</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Sivuttaisliikkeen keskipisteen pysäytysarvo ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen dwell_center-arvo ei kelpaa:<p />(0 - 1, m)<p /></Description>
+    <Actions>Korjaa komponentti dwell_center.</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Sivuttaisliikkeen oikean reunan pysäytysarvo ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen dwell_right-arvo ei kelpaa:<p />(0 - 1, m)<p /></Description>
+    <Actions>Korjaa komponentti dwell_right.</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Sivuttaisliikkeen poikkeama ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen poikkeama ei kelpaa:<p />(-1 - 1, m)<p /></Description>
+    <Actions>Korjaa komponentin poikkeama.</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Sivuttaisliikkeen suuntakulma ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen suuntakulma ei kelpaa:<p />(-pii/2 - pii/2, radiaani)<p /></Description>
+    <Actions>Korjaa komponentin orientaatio.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Sivuttaisliikkeen kallistuskulma ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen kallistuskulma ei kelpaa:<p />(-pii/2 - pii/2, radiaani)<p /></Description>
+    <Actions>Korjaa komponentin kallistus.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Sivuttaisliikkeen kiertokulma ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Käytössä oleva sivuttaisliikkeen kiertokulma ei kelpaa:<p />(-pii/2 - pii/2, radiaani)<p /></Description>
+    <Actions>Korjaa komponentin kierto.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Virheellinen vaakasuuntainen sivuttaisliikkeen poikkeama</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Vaakasuuntaisen sivuttaisliikkeen poikkeama on virheellinen:</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Virheellinen pystysuuntainen sivuttaisliikkeen poikkeama</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Pystysuuntaisen sivuttaisliikkeen poikkeama on virheellinen:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Sivuttaisliikkeen vasen synkronointiarvo ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Sivuttaisliikkeen vasen synkronointiarvo ei kelpaa:<p />(0 - 100, %)<p /></Description>
+    <Actions>Korjaa kohteen capweavedata komponentti ptrn_sync_left.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Sivuttaisliikkeen oikea synkronointiarvo ei kelpaa</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Sivuttaisliikkeen oikea synkronointiarvo ei kelpaa:<p />(0 - 100, %)<p /></Description>
+    <Actions>Korjaa kohteen capweavedata komponentti ptrn_sync_right.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Sivuttaisliikkeen poikkeama ei sallittu</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Poikkeaman käyttö on sallittua vain sahakuviossa (=1).<p /></Description>
+    <Actions>Korjaa kohteen capweavedata poikkeaman ja/tai kuvion komponentti.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Sivuttaisliikkeen poikkeama on liian suuri</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Yli puolet leveyttä suuremman poikkeaman käyttäminen ei ole sallittu.<p /></Description>
+    <Actions>Korjaa kohteen capweavedata poikkeaman ja/tai leveyden komponentti.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Sivuttaisliikkeen pysäytysarvo on liian suuri</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Pituutta suurempaa pysäytysarvoa ei voi käyttää.<p />Ylösajokertoimen (amplitudi/pituus) arvo on rajattu.<p /></Description>
+    <Actions>Korjaa kohteen capweavedata komponentit dwell_right/dwell_left/dwell_center ja/tai length.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Sivuttaisliikkeen poikkeaman muutos on liian suuri</Title>
+    <Description>Tehtävä: <arg format="%f" ordinal="1" /><p />Sivuttaisliikkeen poikkeaman muutos on sallittua suurempi.<p />Enimmäisarvo: <arg format="%s" ordinal="2" /> (m)<p /></Description>
+    <Actions>Muokkaa sivuttaisliikkeen poikkeaman hienosäädön lisäystä ja/tai varmista, että poikkeaman muutos ei ylitä enimmäismuutosta.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Sivuttaisliikkeen leveyden hienosäätövirhe</Title>
+    <Description>Tehtävä: <arg format="%f" ordinal="1" /><p />Sivuttaisliikkeen leveyden muutos on sallittua suurempi.<p />Enimmäisarvo: <arg format="%s" ordinal="2" /> (m)<p /></Description>
+    <Actions>Muokkaa sivuttaisliikkeen leveyden hienosäädön lisäystä ja/tai varmista, että leveyden muutos ei ylitä enimmäismuutosta.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Sivuttaisliikkeen korkeuden hienosäätövirhe</Title>
+    <Description>Tehtävä: <arg format="%f" ordinal="1" /><p />Sivuttaisliikkeen korkeuden muutos on sallittua suurempi.<p />Enimmäisarvo: <arg format="%s" ordinal="2" /> (m)<p /></Description>
+    <Actions>Muokkaa sivuttaisliikkeen korkeuden hienosäädön lisäystä ja/tai varmista, että korkeuden muutos ei ylitä enimmäismuutosta.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Signaalia ei määritetty</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Signaalia <arg format="%16s" ordinal="3" /> ei ole määritetty.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Määritä signaali <arg format="%16s" ordinal="3" /> kohteessa eio.cfg</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Signaalia ei ole määritetty</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Signaalia ei ole määritetty.<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Määritä DI-signaali</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Sisäinen virhe</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Tarkasta Internal-loki.</Actions>
+  </Message>
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Väärä liikeradan taso</Title>
+    <Description>Taski: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Tätä käskyä ei sallita tällä liikeradan tasolla (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Vaihda RestoPath-käskyllä liikeradan tasoksi 0.</Actions>
+  </Message>
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Vaihda fine-piste z0-pisteeksi</Title>
+    <Description>Taski: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Fine-pistettä ei sallita prosessijakson keskellä.<p />Aluedata vaihdettiin fine-pisteestä z0-pisteeksi.</Description>
+    <Actions>Korjaa RAPID-käskyn aluedata.</Actions>
+  </Message>
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Seurantavirhe</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Seurantavirhe.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista liitoksen määritys.<p />Toipuminen: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Seurannan aloitusvirhe</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Seurannan aloitusvirhe.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista kohteen captrackdata liitoksen määritys.<p />Toipuminen: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Radan enimmäiskorjausten seurantavirhe</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Radan enimmäiskorjausten seurantavirhe.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tarkista kohteiden max_corr ja captrackdata liitoksen määritys.<p />Toipuminen: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Tietoliikenteen seurantavirhe</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Anturin ja ohjaimen välillä ei tapahdu tiedonsiirtoa.</Description>
+    <Actions>Tarkista laitteisto.</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Seuranta menetetty</Title>
+    <Description>Tehtävä: <arg format="%.16s" ordinal="1" /><p />Seuranta on menetetty jännitekatkon vuoksi.<p /><p /></Description>
+    <Actions>Siirrä PP päärutiiniin tai suorita ohjelma <arg format="%.40s" ordinal="2" /> loppuun. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Ei mittaa anturista</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturista ei ole saatavilla mittaa.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Anturi ei vielä ole valmis</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturi ei ole valmis.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Yleinen anturin virhe</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Yleinen anturin virhe.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Anturi varattu</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturi on varattu.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Tuntematon komento anturiin</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturiin on lähetetty anturille tuntematon komento.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Virheellinen muuttuja tai lohkonumero anturissa</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturille tuntematon muuttujan numero tai lohkonumero.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Ulkoinen hälytys anturista</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Ulkoinen anturin hälytys.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Kamerahälytys anturista</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturin kamera lähetti hälytyksen.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Lämpötilahälytys anturista</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturin lämpötila on sallittujen rajojen ulkopuolella.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Anturiin tuleva arvo ei sallitulla alueella</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturiin lähetetty arvo on sallittujen rajojen ulkopuolella.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Kameran tarkistus epäonnistui</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturin kameran tarkistusta ei voitu suorittaa.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Anturin tietoliikenteen aikakatkaisu</Title>
+    <Description>Tehtävä: <arg format="%s" ordinal="1" /><p />Anturin tietoliikenneyhteys on aikakatkaistu.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Seurannan kalibrointivirhe</Title>
+    <Description>Taski:: <arg format="%s" ordinal="1" /><p />Anturi: <arg format="%s" ordinal="4" /><p />Kelvollista seurantakalibrointia ei voitu suorittaa.<p /></Description>
+    <Consequences>Anturia <arg format="%s" ordinal="4" /> ei ole kalibroitu, joten sitä ei tulisi käyttää seurantaan.</Consequences>
+    <Causes>Anturityökalun x-, y- ja z-suuntien keskimääräiset kalibrointitarkkuudet ovat <arg format="%s" ordinal="2" />. Tavoiteltavat tarkkuudet ovat <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Tarkista, että kalibrointilevy ei ole liikkunut. Tarkista anturiasetukset. Käynnistä LTC, jotta voit määrittää kalibrointiasetukset manuaalisesti ja suorittaa uuden kalibroinnin.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Seurannan varmistusvirhe</Title>
+    <Description>Taski:: <arg format="%s" ordinal="1" /><p />Anturi: <arg format="%s" ordinal="4" /><p />Kelvollista seurantakalibroinnin varmistusta ei voitu suorittaa.<p /></Description>
+    <Consequences>Anturi <arg format="%s" ordinal="4" /> ei täytä kalibrointitarkkuuden vaatimusta ja on tästä syystä liian epäluotettava seurantaan.</Consequences>
+    <Causes>Anturityökalun x-, y- ja z-suuntien keskimääräiset varmistustarkkuudet ovat <arg format="%s" ordinal="2" />. Tavoiteltavat tarkkuudet ovat <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Käynnistä LTC, jotta voit suorittaa manuaalisen varmistuksen vaihtelevilla mittausten määrillä. Jos vika ei poistu, suorita LTC:stä uusi manuaalinen kalibrointi.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Vasemman levyliitoksen määritys on virheellinen</Title>
+    <Description>Taski:: <arg format="%s" ordinal="1" /><p />Anturi: <arg format="%s" ordinal="4" /><p />Vasemman liitoksen (numero <arg format="%s" ordinal="3" />) määritys on virheellinen.<p /></Description>
+    <Consequences>Anturin kalibrointia ei voi suorittaa.</Consequences>
+    <Causes>Anturityökalun mittaama vasemman levyliitoksen y-suunnan mitta on <arg format="%s" ordinal="2" /> mm. Arvon on oltava positiivinen.</Causes>
+    <Actions>Tarkista vasemman levyliitoksen määritys (<arg format="%s" ordinal="3" />) anturin (<arg format="%s" ordinal="4" />) tietokoneliittymässä. Vaihda tarvittaessa oikean ja vasemman levyliitoksen määritykset keskenään.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Anturin kalibrointidata on päivitetty</Title>
+    <Description>Anturien <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> ja <arg format="%s" ordinal="4" />) kalibrointidata on päivitetty.<p />Taski:: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Jos käytät CAP:ia ilman RW Arc -optiota, RAPID-käsky<p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />on suoritettava uudelleen, jotta CAP saadaan käyttämään anturin päivitettyä kalibrointidataa.</Actions>
+  </Message>
+</Domain>

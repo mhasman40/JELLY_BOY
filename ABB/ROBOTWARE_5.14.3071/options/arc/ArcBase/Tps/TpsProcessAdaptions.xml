@@ -1,0 +1,17 @@
+<TpsProcessAdaptions>
+   <seamdata LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <seamdata1 LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <seamdata2 LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <welddata LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <welddata1 LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <welddata2 LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <weavedata LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <weavedata1 LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <weavedata2 LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <trackdata LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <trackdata1 LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <trackdata2 LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <arcdata LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <arctrackdata LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+   <opttrackdata LoadAssembly="TpsViewArc.dll" Class="ABB.Robotics.Processes.Arc.ArcMasking"/>
+</TpsProcessAdaptions>

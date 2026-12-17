@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="gappm10" cfgRulesVersion="1.3">
+  <Type cfgName="GAP_PROD_MONITOR" resourceID="gappm20" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="gappm30" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="default"/>
+	  <Parameter cfgName="gap_event_log" resourceID="gappm50" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="1" minVal="0" initVal="0">
+	    <ListValue userEdit="false">
+	      <CfgValue resourceID="gappm60">0</CfgValue>
+	      <CfgValue resourceID="gappm70">1</CfgValue>
+	    </ListValue>
+	  </Parameter>
+	  <Parameter cfgName="cycle_event_log" resourceID="gappm90" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="1" minVal="0" initVal="0">
+	    <ListValue userEdit="false">
+	      <CfgValue resourceID="gappm100">0</CfgValue>
+	      <CfgValue resourceID="gappm110">1</CfgValue>
+	    </ListValue>
+	  </Parameter>
+  </Type>
+</Domain>
+
+
+
+  
+
+

@@ -1,0 +1,580 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="ARL" domainNo="4" lang="en" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1690" max="1797">
+  <Message number="1690" eDefine="SYS_ERR_ARL_RLMQ_IMPROPER_TYPE">
+    <Title>Parameter Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The argument <arg format="%s" ordinal="2" /> is of the type <arg format="%s" ordinal="3" /> and is not valid to use.<p />Program Ref. <arg format="%s" ordinal="4" /></Description>
+    <Consequences>The program execution is immediately stopped.<p /></Consequences>
+    <Actions>Check the data type. Non-value, semi-value types or motsetdata data type can not be used.</Actions>
+  </Message>
+  <Message number="1691" eDefine="SYS_ERR_ARL_RLMQ_INV_SLOT_NAME">
+    <Title>RMQ Error - Client name not valid</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The name <arg format="%s" ordinal="2" /> can not be found. It is not a valid RMQ client name.<p />Program Ref. <arg format="%s" ordinal="3" /><p /></Description>
+    <Causes>A non valid name is used.</Causes>
+    <Actions>Change name to search for.<p />Recovery: <arg format="%s" ordinal="4" /><p /></Actions>
+  </Message>
+  <Message number="1692" eDefine="SYS_ERR_ARL_RLMQ_INV_SLOT">
+    <Title>RMQ Error - Not valid Slot</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The <arg format="%s" ordinal="2" /> used is not valid.<p />Program Ref. <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>Communication with client with current <arg format="%s" ordinal="2" /> is no longer possible.</Consequences>
+    <Causes>1) The <arg format="%s" ordinal="2" /> has not been initialized. <p />2) The destination slot is not valid anymore. This can happen if a remote client has disconnected from the controller.<p />3) Instruction RMQSendWait was restarted after a power fail. When the instruction is restarted, the <arg format="%s" ordinal="2" /> is set to 0. </Causes>
+    <Actions>Recovery: <arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1693" eDefine="SYS_ERR_ARL_RLMQ_IPC_MSGSIZE">
+    <Title>RMQ Error - Max size for message exceeded</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The size of the data in <arg format="%s" ordinal="2" /> exceeds maximum size. <p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The message will not be sent.</Consequences>
+    <Causes>Trying to send larger messages then <arg format="%s" ordinal="4" />. Due to limitations in RMQ, such big messages can not be sent.<p /></Causes>
+    <Actions>Send smaller messages.<p />Recovery: <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1694" eDefine="SYS_ERR_ARL_RLMQ_INV_TYPE">
+    <Title>RMQ Error - Not equal datatypes</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The datatype in the rmqmessage is of the type <arg format="%s" ordinal="2" /> and the datatype in argument Data is of the type <arg format="%s" ordinal="3" />.<p />Program Ref. <arg format="%s" ordinal="4" />.</Description>
+    <Consequences>No data can be fetched.</Consequences>
+    <Causes>1) The data type in the rmqmessage is of type <arg format="%s" ordinal="2" /> and the data type used in argument Data is of type <arg format="%s" ordinal="3" />. <p />2) If the data types has equal names, the structure of the data can be different.</Causes>
+    <Actions>1) Use datatype <arg format="%s" ordinal="2" /> in argument Data. <p />2) Check that the data types are equal defined in both sender and receiver code.<p />Recovery: <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1695" eDefine="SYS_ERR_ARL_RLMQ_INV_DIM">
+    <Title>RMQ Error - Not equal dimensions on data</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The data types are equal, but the dimensions differs between the data in the message and the parameter used in argument <arg format="%s" ordinal="2" /><p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The data could not be copied.</Consequences>
+    <Actions>Use a parameter in argument <arg format="%s" ordinal="2" /> with equal dimensions as the data in the message.<p />Recovery: <arg format="%s" ordinal="4" /><p /></Actions>
+  </Message>
+  <Message number="1696" eDefine="SYS_ERR_ARL_RLMQ_ERR_EXEC_LEV">
+    <Title>RMQ Error - Not valid use of instruction</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The instruction <arg format="%s" ordinal="2" /> is only supported on TRAP level.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>Instruction <arg format="%s" ordinal="2" /> is used either on user execution level or normal execution level.</Causes>
+    <Actions>Remove instruction, or move it to a TRAP routine.</Actions>
+  </Message>
+  <Message number="1697" eDefine="SYS_ERR_ARL_RLMQ_NO_RMQ">
+    <Title>RMQ Error - No RMQ configured</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />No RMQ is configured for task <arg format="%s" ordinal="1" />.<p />Program Ref. <arg format="%s" ordinal="2" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>No configuration has been added for the RAPID Message Queue.</Causes>
+    <Actions>Add configuration for the RAPID Message Queue.</Actions>
+  </Message>
+  <Message number="1698" eDefine="SYS_ERR_ARL_RLMQ_SENDWAIT_ERR">
+    <Title>RMQ Error - Faulty use of instruction</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Instruction <arg format="%s" ordinal="2" /> can only be used on normal level, not in a TRAP routine or service routine.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>Instruction <arg format="%s" ordinal="2" /> used on wrong level.</Causes>
+    <Actions>Use instruction on normal level.</Actions>
+  </Message>
+  <Message number="1699" eDefine="SYS_ERR_ARL_RLMQ_MSGSIZE">
+    <Title>RMQ Error - Max size for message exceeded</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The size of the data in <arg format="%s" ordinal="2" /> exceeds maximum size. <p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The message will not be sent.</Consequences>
+    <Causes>Trying to send larger messages then allowed. The receiving client is not configured to receive the size of the message sent.</Causes>
+    <Actions>Change the size of the RMQ for the receiver, or send smaller messages.<p />Recovery:<arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1700" eDefine="SYS_ERR_ARL_RLMQ_INOINUSE">
+    <Title>RMQ Error - Interrupt setup failed</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Two different interrupt identities can not be used for the same data type in instruction <arg format="%s" ordinal="2" />. Each data type need a unic interrupt identity and unic TRAP routine.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The program execution is immediately stopped.<p /></Consequences>
+    <Causes>Same data type is used in two <arg format="%s" ordinal="2" /> instructions with two different interrupt identities.<p /></Causes>
+    <Actions>An unic interrupt identity is needed for each data type when order and enable interrupts for a specific data type.<p /><p /></Actions>
+  </Message>
+  <Message number="1701" eDefine="SYS_ERR_ARL_RLMQ_NOMSG">
+    <Title>RMQ Error - No message to collect</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Instruction <arg format="%s" ordinal="2" /> failed. There was no message to collect.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>No message was collected.</Consequences>
+    <Causes>1) This can happen if ta power fail occur between the trap was ordered and the instruction <arg format="%s" ordinal="2" /> was executed.<p />2) If multiple use of <arg format="%s" ordinal="2" /> in a TRAP routine.<p />3) If using <arg format="%s" ordinal="2" /> in a TRAP routine that execute without any new message in the RMQ.<p /><p /></Causes>
+    <Actions>Recovery: <arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1702" eDefine="SYS_ERR_ARL_RLMQ_MSG_NOT_VALID">
+    <Title>RMQ Error - <arg format="%s" ordinal="2" /> not valid</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Use of non-valid data in argument <arg format="%s" ordinal="2" />.<p />Program Ref.<arg format="%s" ordinal="3" /></Description>
+    <Consequences>The program execution is immediately stopped<p /></Consequences>
+    <Causes>Use of a variable <arg format="%s" ordinal="2" /> that not contain any valid data. The variable has only been initialized, no valid data has been copied to the variable.</Causes>
+    <Actions>Check the RAPID program. </Actions>
+  </Message>
+  <Message number="1703" eDefine="SYS_ERR_ARL_RLMQ_DATA_NOT_FIT">
+    <Title>RMQ Error - Data could not be copied</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The data type <arg format="%s" ordinal="2" /> exceeds the maximum size supported for the RMQ configured for task <arg format="%s" ordinal="3" />.<p />Program Ref. <arg format="%s" ordinal="4" /></Description>
+    <Consequences>No message has been received.<p /></Consequences>
+    <Causes>The RMQ of the receiving task is not configured for the size of the data sent. The sending client have sent data that is bigger then the size the RMQ for task <arg format="%s" ordinal="3" /> can receive. </Causes>
+    <Actions>Increase the size of the RMQ for task <arg format="%s" ordinal="3" />.<p />Or, send less data.<p />Recovery: <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1704" eDefine="SYS_ERR_ARL_RLMQ_FULL_QUEUE">
+    <Title>RMQ Error - Full Queue</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The client named <arg format="%s" ordinal="2" /> can not receive more messages.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The sent message will be thrown.<p /></Consequences>
+    <Causes>The client does not receive in the same pace as the sender is sending messages. If using instruction <arg format="%s" ordinal="4" />, you might need a wait time between each <arg format="%s" ordinal="4" /> instruction. </Causes>
+    <Actions>The client should receive messages to make room for new messages.<p />Or the sender should limit the number of messages sent. <p />Recovery: <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1705" eDefine="SYS_ERR_ARL_RLMQ_TOUT">
+    <Title>RMQ Error - Max Time Expired</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The programmed waiting time has expired.<p />Program Ref. <arg format="%s" ordinal="2" /></Description>
+    <Consequences>There is no guarantee that the message has arrived to the client.<p /></Consequences>
+    <Causes>1) The client that should receive the message is not interested of receiving data of the specified data type. The message has been discarded.<p />2) The client has received the message, and in the answer sent a data type not matching with the specified data type used in <arg format="%s" ordinal="3" /> of instruction <arg format="%s" ordinal="4" />.<p />3) The client has received the message. The answer is delayed so the time out time for instruction <arg format="%s" ordinal="4" /> expired.</Causes>
+    <Actions>1) Check the client program.<p />2) Increase the waiting time for instruction <arg format="%s" ordinal="4" />.<p />Recovery: <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1706" eDefine="SYS_ERR_ARL_RLMQ_TOUT2">
+    <Title>RMQ Error - Max Time Expired</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The programmed waiting time has expired.<p />Program Ref. <arg format="%s" ordinal="2" /></Description>
+    <Consequences>No message has been received.</Consequences>
+    <Causes>The time out time for instruction <arg format="%s" ordinal="3" /> expired.</Causes>
+    <Actions>Increase the waiting time for instruction <arg format="%s" ordinal="3" />.<p />Recovery: <arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1707" eDefine="SYS_ERR_ARL_RLMQ_ILLMODE">
+    <Title>RMQ Error - Instruction invalid in current mode</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /> is only allowed when RMQ is configured in <arg format="%s" ordinal="3" /> mode.<p />Program Ref: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>The program execution is immediately stopped</Consequences>
+    <Causes>The RMQ is configured in <arg format="%s" ordinal="5" /> mode</Causes>
+    <Actions>Change the configuration of the RAPID Message Queue in <arg format="%s" ordinal="1" /> to <arg format="%s" ordinal="3" /> mode, or use an instruction that is allowed in the current mode.</Actions>
+  </Message>
+  <Message number="1708" eDefine="SYS_ERR_ARL_RLMQ_INV_MSG">
+    <Title>RMQ Error - Invalid message</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The received RMQ message was invalid.<p />Program Ref: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>The received RMQ message was discarded.</Consequences>
+    <Causes>A received RMQ message had a corrupt header or data part.</Causes>
+    <Actions>Recovery: <arg format="%s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="1711" eDefine="SYS_ERR_ARL_NOT_PERCENTAGE">
+    <Title>Value is not percent</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The value of argument <arg format="%s" ordinal="2" /> is not a valid percent.<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Check that the value is in the range of 0 to 100.</Actions>
+  </Message>
+  <Message number="1712" eDefine="SYS_ERR_ARL_UNEXIST_TOOL">
+    <Title>Argument Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Tooldata <arg format="%s" ordinal="2" /> has been defined, but is no longer available in the system.<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+    <Causes>Tooldata might have been defined in a module that is no longer available in the system.</Causes>
+  </Message>
+  <Message number="1713" eDefine="SYS_ERR_ARL_UNEXIST_WOBJ">
+    <Title>Argument Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Wobjdata <arg format="%s" ordinal="2" /> has been defined, but is no longer available in the system.<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Wobjdata might have been defined in a module that is no longer available in the system.</Consequences>
+  </Message>
+  <Message number="1714" eDefine="SYS_ERR_ARL_ERREVFULL">
+    <Title>Too many error events</Title>
+    <Description>
+      Execution of task <arg format="%s" ordinal="1" /> has stopped. There are too many unhandled error events in queue. The system can only handle one error event at a time.
+    </Description>
+    <Consequences>The system goes to blocked state and can not be restarted before moving the program pointer to an arbitrary position.</Consequences>
+    <Causes>A power fail restart (warm start) occurred while handling a process error.</Causes>
+    <Actions>Never warm start the system while handling a process error. If warm start is needed, first move PP to Main in all tasks to reset the process error.</Actions>
+  </Message>
+  <Message number="1715" eDefine="SYS_ERR_ARL_CSS_SOFTDIR">
+    <Title>Invalid Direction</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The argument <arg format="%s" ordinal="2" /> must be either CSS_X, CSS_Y, CSS_Z, CSS_XY, CSS_XZ, CSS_YZ, CSS_XYZ, CSS_XYRZ<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Check the value of <arg format="%s" ordinal="2" /></Actions>
+  </Message>
+  <Message number="1716" eDefine="SYS_ERR_ARL_CSS_OFFSETDIR">
+    <Title>Invalid Offset Direction</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The argument <arg format="%s" ordinal="2" /> must be either<p />CSS_POSX, CSS_NEGX, CSS_POSY, CSS_NEGY, CSS_POSZ, CSS_NEGZ<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Check the value of <arg format="%s" ordinal="2" /></Actions>
+  </Message>
+  <Message number="1717" eDefine="SYS_ERR_ARL_LOW_VALUE">
+    <Title>Too Low Value</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The value of argument <arg format="%s" ordinal="2" /> is too low.<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Increase the value of <arg format="%s" ordinal="2" /></Actions>
+  </Message>
+  <Message number="1718" eDefine="SYS_ERR_ARL_INVDIM">
+    <Title>Invalid Dimensions</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Dimension <arg format="%s" ordinal="2" /> on searched symbol is incompatible with dimension <arg format="%s" ordinal="3" /> in argument.<p />Program Ref: <arg format="%s" ordinal="4" />.<p /><p />A dimension of '{0}' means given symbol is of non array type.</Description>
+    <Actions>Recovery: <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1719" eDefine="SYS_ERR_ARL_DIMPAR">
+    <Title>Illegal Parameter</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The symbol in argument <arg format="%s" ordinal="2" /> is an array from a parameter. Arrays from paramters are illegal to use in SetDataVal/GetDataVal.<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1720" eDefine="SYS_ERR_ARL_WSIP_REC">
+    <Title>Path Not In Stop Point</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The path did not finish for the following task(s): <arg format="%s" ordinal="2" /> make sure the task is running.<p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+    <Causes>The task is not running or the movement has been stopped.</Causes>
+    <Actions>Recovery: <arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1721" eDefine="SYS_ERR_ARL_INVTYPE">
+    <Title>Invalid Argument</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The type <arg format="%s" ordinal="2" /> in argument <arg format="%s" ordinal="3" /> is invalid.<p />Program Ref: <arg format="%s" ordinal="4" /></Description>
+    <Actions>Change the type to a valid one (<arg format="%s" ordinal="5" />).<p /></Actions>
+  </Message>
+  <Message number="1722" eDefine="SYS_ERR_ARL_HIGH_VALUE">
+    <Title>Too High Value</Title>
+    <Description>
+            Task: <arg format="%s" ordinal="1" /><p />The value of argument <arg format="%s" ordinal="2" /> is too high. The value must be between <arg format="%s" ordinal="4" /> and <arg format="%s" ordinal="5" />.<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1723" eDefine="SYS_ERR_ARL_BUS_STATE_ERR">
+    <Title>Bus is in error state</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The I/O unit <arg format="%s" ordinal="2" /> can not be activated. The bus <arg format="%s" ordinal="3" /> is in error state.<p />Program Ref. <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>Unit <arg format="%s" ordinal="2" /> could not be activated.</Consequences>
+    <Causes>Bus is in error state.</Causes>
+    <Actions>Recovery:<arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1724" eDefine="SYS_ERR_ARL_MOVING_WOBJ">
+    <Title>Current Work Object is Invalid</Title>
+    <Description>Task:  <arg format="%s" ordinal="1" /><p />Cartesian Soft Servo Activation is not allowed with a moving work object. Only a programmed user frame is allowed.<p />Program Ref: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1725" eDefine="SYS_ERR_ARL_INVCFG">
+    <Title>Invalid Configuration Settings</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The configuration parameters for Cartesian Soft Servo are invalid.<p />The current combination can lead to unstable behaviour.<p />Program Ref <arg format="%s" ordinal="2" /></Description>
+    <Actions>Change the configuration for Cartesian Soft Servo</Actions>
+  </Message>
+  <Message number="1726" eDefine="SYS_ERR_ARL_NO_RESET">
+    <Title>Ignored StopMoveReset actions for task</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The StopMoveReset instruction had no impact on the system<p />Program Ref: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>The StopMove was not reset.</Consequences>
+    <Causes>1. The Motion task has not been stopped.<p />2. The Motion task was stopped by another non Motion task: <arg format="%s" ordinal="3" />.<p />This time the cause was <arg format="%s" ordinal="4" />.</Causes>
+    <Actions>Use the switch \AllMotionTasks in StopMoveReset if this instruction should reset a StopMove from another non Motion task. <p /></Actions>
+  </Message>
+  <Message number="1727" eDefine="SYS_ERR_ARL_FSIZE">
+    <Title>The size can not be represented in a num </Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />When using instruction <arg format="%s" ordinal="2" /> to read the size of the file system, it was detected that the value is to big to be set in a num.<p />Program Ref:<arg format="%s" ordinal="3" /></Description>
+    <Consequences>The size can not be read.</Consequences>
+    <Causes>The value can not be represented in a num.</Causes>
+    <Actions>Use a switch to specify another unit to show the size in. <p />Recovery: <arg format="%s" ordinal="4" /><p /></Actions>
+  </Message>
+  <Message number="1730" eDefine="SYS_ERR_ARL_TRIGGIOS_SIG_BITS">
+    <Title>Signal exceeds max number of allowed bits</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The signal <arg format="%s" ordinal="2" /> is too big. If using signals over 23 bits, use the datatype triggiosdnum that accept signals up to 32 bits. <p /><p />Program ref. <arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>Group signals can have 23 bits or less if using datatype triggios in <arg format="%s" ordinal="4" /> instruction.</Actions>
+  </Message>
+  <Message number="1731" eDefine="SYS_ERR_ARL_TRIGGIOS_SIGNAME_ERR">
+    <Title>Signal name undefined</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The signal <arg format="%s" ordinal="2" /> is unknown in the system. <p />Program Ref. <arg format="%s" ordinal="3" /><p /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>The signal must be defined in the system parameters.</Causes>
+    <Actions>Define the signal in the system parameters.</Actions>
+  </Message>
+  <Message number="1732" eDefine="SYS_ERR_ARL_TRIGGIOS_MAX">
+    <Title>Too many trigs used</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Too many trigs has been set up for instruction <arg format="%s" ordinal="2" />. The limit is <arg format="%s" ordinal="3" />.<p />Program Ref. <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Actions>Remove some trig actions in <arg format="%s" ordinal="2" /> instruction.</Actions>
+  </Message>
+  <Message number="1737" eDefine="SYS_ERR_ARL_INDCNV_ORDER">
+    <Title>Instruction order Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The instruction <arg format="%s" ordinal="2" /> needs to be executed before instruction <arg format="%s" ordinal="3" />.<p />Program Ref. <arg format="%s" ordinal="4" />.</Description>
+    <Causes>Instruction <arg format="%s" ordinal="2" /> was executed before instruction <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Execute instructions in right order.<p />Recovery: <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1738" eDefine="SYS_ERR_ARL_WRISTIP_REQUIRED">
+    <Title>Wrist Interpolation option needed</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Instruction <arg format="%s" ordinal="2" /> is used with a switch that requires option Wrist Interpolation.<p />Program Ref.<arg format="%s" ordinal="3" /></Description>
+    <Consequences>The program execution is immediately stopped</Consequences>
+    <Causes>Missing a Robotware option.</Causes>
+    <Actions>Do not use any of the following switches: <arg format="%s" ordinal="4" />.</Actions>
+  </Message>
+  <Message number="1739" eDefine="SYS_ERR_ARL_STOREPATH_REQUIRED">
+    <Title>StorePath required</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Instruction <arg format="%s" ordinal="2" /> is executing in an error handler or a trap routine. Use <arg format="%s" ordinal="3" /> before using a movement instruction on other level then base. <p />Program Ref. <arg format="%s" ordinal="4" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>A movement instruction executed without having the path stored.</Causes>
+    <Actions>Execute <arg format="%s" ordinal="3" /> before using movement instruction <arg format="%s" ordinal="2" />.<p />Read Programming type examples in the RAPID manual to see how to use movement instructions in TRAP routines and error handlers.</Actions>
+  </Message>
+  <Message number="1740" eDefine="SYS_ERR_ARL_MASS_IDENTIFY_ERR">
+    <Title>Load Identification failed</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />WARNING!<p />Not possible to identify the mass for the <arg format="%s" ordinal="2" /> because of too small weight for automatic load identification. <p />Program Ref. <arg format="%s" ordinal="3" /><p /><p /></Description>
+    <Actions>Do a manually estimation of the actual load and manually edit  the RAPID program.<p /></Actions>
+  </Message>
+  <Message number="1741" eDefine="SYS_ERR_ARL_CALC_OVERFLOW">
+    <Title>Calculation overflow</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The calculation result is not within the range 0 - 4294967295.<p />Program Ref. <arg format="%s" ordinal="2" /></Description>
+    <Consequences>The calculation will return error.</Consequences>
+    <Causes>The values in the operation is probably to big.</Causes>
+    <Actions>Recovery: <arg format="%s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="1742" eDefine="SYS_ERR_ARL_CALC_NEG">
+    <Title>Negative subtraction</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The subtraction result is negative.<p />Program Ref.<arg format="%s" ordinal="2" /></Description>
+    <Consequences>The calculation will return error.</Consequences>
+    <Causes>The first value in the subtraction is smaller than the second value.</Causes>
+    <Actions>Make sure the first value is larger than the second upon subtraction.<p />Recovery: <arg format="%s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="1743" eDefine="SYS_ERR_ARL_CALC_DIVZERO">
+    <Title>Division with zero</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Division with zero<p />Program Ref. <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Calculation will return error.</Consequences>
+    <Causes>Division with zero.</Causes>
+    <Actions>Recovery: <arg format="%s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="1744" eDefine="SYS_ERR_ARL_IN_ERROR_HANDLER">
+    <Title>Instruction Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The program is executing in an ERROR handler. It is not allowed to execute the instruction <arg format="%s" ordinal="2" /> in an ERROR handler.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Actions>Remove the instruction</Actions>
+  </Message>
+  <Message number="1745" eDefine="SYS_ERR_ARL_IN_BWD_HANDLER">
+    <Title>Instruction Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The program is executing in an BACKWARD handler. It is not allowed to execute the instruction <arg format="%s" ordinal="2" /> in an BACKWARD handler.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Actions>Remove the instruction</Actions>
+  </Message>
+  <Message number="1746" eDefine="SYS_ERR_ARL_AT_USER_LEVEL">
+    <Title>Instruction Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The program is executing at USER level, i.e. in an event routine or a service routine. It is not allowed to execute the instruction <arg format="%s" ordinal="2" /> at USER level.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Actions>Remove the instruction</Actions>
+  </Message>
+  <Message number="1747" eDefine="SYS_ERR_ARL_PROCSIGNAL_OFF">
+    <Title>Process signal off</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The process signal <arg format="%s" ordinal="2" /> is set to off (0). <p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>A recoverable error ERR_PROCSIGNAL_OFF is thrown.</Consequences>
+    <Causes>The optional argument \ProcSignal has been used for the instruction ProcerrRecovery. The signal makes it possible for the user to turn on/off the instruction ProcerrRecovery.</Causes>
+    <Actions>Add an error handler for ERR_PROCSIGNAL_OFF error or remove the optional argument \ProcSignal from the instruction call.</Actions>
+  </Message>
+  <Message number="1748" eDefine="SYS_ERR_ARL_ILLEGVAL_REC">
+    <Title>Value Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Illegal value in argument <arg format="%s" ordinal="2" />.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Actions>Check the RAPID program.<p />Recovery: <arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1749" eDefine="SYS_ERR_ARL_MAXULONG_REC">
+    <Title>Value Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The value for parameter <arg format="%s" ordinal="2" /> is out of limit.<p />Program Ref: <arg format="%s" ordinal="3" /></Description>
+    <Causes>The value is to large.</Causes>
+    <Actions>Use a smaller value for <arg format="%s" ordinal="2" />.<p />Recovery: <arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1750" eDefine="SYS_ERR_ARL_NOT_ALLOW_SIGNAL_VAL">
+    <Title>Not allowed value</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Illegal value in argument <arg format="%s" ordinal="2" />.<p />Program ref. <arg format="%s" ordinal="3" /></Description>
+    <Causes>1) The system has interpreted the expression as a num data type, and the value is above the maximum integer value for num (value 8388608).<p />2) The system has interpreted the expression as a dnum data type, and the value is above the maximum integer value for a dnum (value 4503599627370496).</Causes>
+    <Actions>Check and change the value.<p />The parameter name <arg format="%s" ordinal="2" /> can give you information about how the system interpreted the indata.</Actions>
+  </Message>
+  <Message number="1751" eDefine="SYS_ERR_ARL_ARRAY_TO_SMALL">
+    <Title>Array size error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The array <arg format="%s" ordinal="2" /> is not big enough to fit <arg format="%s" ordinal="3" /> number of elements.<p />Program Ref. <arg format="%s" ordinal="4" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Actions>Change the size of the array to fit all elements.</Actions>
+  </Message>
+  <Message number="1752" eDefine="SYS_ERR_ARL_NUM_LIMIT">
+    <Title>Num Limit Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The value for parameter <arg format="%s" ordinal="2" /> is out of limit.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Actions>Recovery: <arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1753" eDefine="SYS_ERR_ARL_FRIC_INV_PATH_LEV">
+    <Title>Invalid path level</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Program Ref. <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> requires the robot to run at the first path level.</Description>
+    <Consequences>The program execution is immediately stopped.<p /></Consequences>
+    <Causes>Executing <arg format="%s" ordinal="3" /> on wrong path level.<p /></Causes>
+    <Actions>Check the RAPID program.</Actions>
+  </Message>
+  <Message number="1754" eDefine="SYS_ERR_ARL_FRIC_PATH_REC_CLEAR">
+    <Title>Path Recorder cleared</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />WARNING!<p />Path Recorder is cleared. The stored path is cleared before doing friction identification.<p />Program Ref. <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1755" eDefine="SYS_ERR_ARL_FRIC_PATH_TIME">
+    <Title>Path time too long</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Execution time is too long for friction tuning. <arg format="%s" ordinal="2" /> &gt; <arg format="%s" ordinal="3" />, which is the maximum time in seconds.<p />Program Ref. <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.<p /></Consequences>
+    <Actions>Increase speed or shorten the length of the path.</Actions>
+  </Message>
+  <Message number="1756" eDefine="SYS_ERR_ARL_FRIC_NO_INIT">
+    <Title>Missing FricIdInit</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /> must be executed before <arg format="%s" ordinal="3" />.<p />Program Ref. <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+  </Message>
+  <Message number="1757" eDefine="SYS_ERR_ARL_FRIC_MECHUNIT">
+    <Title>Mechanical unit not found</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Mechanical unit <arg format="%s" ordinal="2" /> not found.<p />Program Ref. <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Actions>Specify another mechanical unit.</Actions>
+  </Message>
+  <Message number="1758" eDefine="SYS_ERR_ARL_FRIC_FRICLEV_ARR">
+    <Title>Array too small</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The array used is too small. <p />The size of the array <arg format="%s" ordinal="2" /> must be equal to <arg format="%s" ordinal="3" />, the number of robot axes.<p />Program Ref. <arg format="%s" ordinal="4" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Actions>Increase the size of the array <arg format="%s" ordinal="2" />.</Actions>
+  </Message>
+  <Message number="1759" eDefine="SYS_ERR_ALLOWED_BITS">
+    <Title>Signal exceeds max number of allowed bits</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The signal <arg format="%s" ordinal="2" /> is too big.<p />Program ref. <arg format="%s" ordinal="3" /></Description>
+    <Actions>Group signals consisting of 23 bits or less can be used in IF statements and assigned to the num datatype. <p />Group signals consisting of 24 - 32 bits can not be used in IF statements. Instead use the functions <arg format="%s" ordinal="4" /> or <arg format="%s" ordinal="5" />.</Actions>
+  </Message>
+  <Message number="1760" eDefine="SYS_ERR_ARL_FRIC_IN_SYNC">
+    <Title>
+      <arg format="%s" ordinal="1" /> when in synchronized mode</Title>
+    <Description>Task: <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="1" /> cannot be used together with synchronized movement.<p />Program ref.: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Actions>Remove any SyncMoveOn between <arg format="%s" ordinal="4" /> and <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1761" eDefine="SYS_ERR_ARL_PACK_UNPACK_LIM">
+    <Title>Value out of range</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The integer value <arg format="%s" ordinal="2" /> can not be copied to a <arg format="%s" ordinal="3" /> datatype. The value is out of limit for the data type <arg format="%s" ordinal="3" />.<p />Program ref.: <arg format="%s" ordinal="4" /><p /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Actions>Use a variable of the type <arg format="%s" ordinal="5" /> instead of a variable of type <arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="1762" eDefine="SYS_ERR_ARL_INVALID_VALUE">
+    <Title>The argument string value is invalid</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The argument string <arg format="%s" ordinal="2" /> is invalid and can not be converted.<p />Program ref.: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>1) The only valid letter characters is a-f and A-F and only for HexToDec.<p />2) The ., - and + characters is not valid for HexToDec.<p />3) The - character is not valid for DecToHex.<p />4) The value is not an valid integer.</Causes>
+    <Actions>Edit the argument value string so it gets valid and can be converted.</Actions>
+  </Message>
+  <Message number="1763" eDefine="SYS_ERR_ARL_VALUE_TOO_HIGH">
+    <Title>The argument string value is too high</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The argument string <arg format="%s" ordinal="2" /> value exceeds the highest supported value in the system.<p />Program ref.: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>The argument value string is converted but it is set to the highest supported value (9223372036854775807).</Consequences>
+    <Causes>The argument string value exceeds the highest supported value.</Causes>
+    <Actions>Edit the argument value string so it do not exceed the highest supported value.</Actions>
+  </Message>
+  <Message number="1764" eDefine="SYS_ERR_ARL_ADD_ILLEGCOMB">
+    <Title>Wrong combination in <arg format="%s" ordinal="2" /></Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />When using instruction <arg format="%s" ordinal="2" />, you can not add a dnum variable/persistent to a num variable/persistent.<p />Program ref.: <arg format="%s" ordinal="3" /></Description>
+    <Causes>The value to be added is of the type dnum, and the variable/persistent that should be changed is a num.</Causes>
+    <Actions>Read about <arg format="%s" ordinal="2" /> in RAPID reference manual</Actions>
+  </Message>
+  <Message number="1765" eDefine="SYS_ERR_ARL_VAL_TOO_HIGH">
+    <Title>The argument value is too high</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Too high value in argument <arg format="%s" ordinal="2" />.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Causes>The argument value exceeds the highest supported value. (<arg format="%s" ordinal="4" />)</Causes>
+    <Actions>Decrease the value for argument <arg format="%s" ordinal="2" />.<p />Recovery: <arg format="%s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="1766" eDefine="SYS_ERR_ARL_ILLEGCOMB">
+    <Title>The precision will be lost</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Optional argument <arg format="%s" ordinal="2" /> is used, and the group signal has <arg format="%s" ordinal="3" /> bits. This can cause loss of precision in the variable used in optional argument <arg format="%s" ordinal="2" />.<p />Program Ref. <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.<p /></Consequences>
+    <Causes>Argument <arg format="%s" ordinal="2" /> is used, and it is a risk that the precision of the value is lost.<p />Group signals consisting of 23 bits or less can be represented by the num data type, and group signals of 32 bits or less can be represented by the dnum data type, if they are used in a RAPID program<p /><p /></Causes>
+    <Actions>To avoid loss of precision in the used variable in <arg format="%s" ordinal="2" />, use optional argument <arg format="%s" ordinal="5" /> instead.<p /></Actions>
+  </Message>
+  <Message number="1767" eDefine="SYS_ERR_ARL_TCPROB_NOTDEF2">
+    <Title>Instruction Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The instruction <arg format="%s" ordinal="2" /> is used from a non Motion task, and the Motion task that task <arg format="%s" ordinal="1" /> is connected to does not contol a TCP-robot.<p />Program Ref. <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.<p /><p /></Consequences>
+    <Causes>
+      <arg format="%s" ordinal="2" /> is used in a non Motion task that is connected to a Motion task that does not control a TCP-robot.</Causes>
+    <Actions>- Check the configuration.<p />- The instruction must be removed. The non Motion task <arg format="%s" ordinal="1" /> is connected to a Motion task that does not control a TCP-robot. </Actions>
+  </Message>
+  <Message number="1768" eDefine="SYS_ERR_ARL_SWITCH_MISSING">
+    <Title>Switch is missing</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The switch <arg format="%s" ordinal="2" /> is required when executing instruction/function.<p /><p />Program Ref. <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Actions>Add switch when using instruction/function.</Actions>
+  </Message>
+  <Message number="1769" eDefine="SYS_ERR_ARL_NODE_NOT_FOUND">
+    <Title>Service data not found</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The service data for the mechanical unit <arg format="%s" ordinal="2" /> could not be found.<p />Program Ref. <arg format="%s" ordinal="3" /></Description>
+    <Consequences>No service data is read.</Consequences>
+    <Causes>There is no such service data present for this mechanical unit.</Causes>
+    <Actions>Check that the specified service data is defined for the mechanical unit.</Actions>
+  </Message>
+  <Message number="1770" eDefine="SYS_ERR_ARL_CAM_NOT_CONNECTED">
+    <Title>Camera access error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The cameradev must be connected to a configured camera before it can be used.<p />Program Ref. <arg format="%s" ordinal="2" /></Description>
+    <Causes>The cameradev has not been connected to any camera name.</Causes>
+    <Actions>Insert a <arg format="%s" ordinal="3" /> at a suitable place in the program before the cameradev is used.<p />Recovery: <arg format="%s" ordinal="4" /><p /><p /></Actions>
+  </Message>
+  <Message number="1771" eDefine="SYS_ERR_ARL_CAM_ALRDY_CONNECTED">
+    <Title>Already connected</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The cameradev is already connected to camera <arg format="%s" ordinal="2" /> and can not be used to connect to a new camera.<p />Program Ref. <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>Could not connect to the camera named <arg format="%s" ordinal="4" />.</Consequences>
+    <Causes>CameraConnect has already been done for the specified cameradev.<p /></Causes>
+    <Actions>Disconnect the camera if current cameradev shall be used, or use another cameradev.<p />Recovery: <arg format="%s" ordinal="5" /><p /></Actions>
+  </Message>
+  <Message number="1772" eDefine="SYS_ERR_ARL_CAM_OPT_ARGUMENT">
+    <Title>Parameter Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />None of the optional arguments listed below are specified in instruction.<p />Program Ref: <arg format="%s" ordinal="2" /><p />Missing one of these optional arguments:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p /><arg format="%s" ordinal="5" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Actions>Specify at least one of the arguments.</Actions>
+  </Message>
+  <Message number="1773" eDefine="SYS_ERR_ARL_CAM_NAME_NOT_VALID">
+    <Title>Camera named <arg format="%s" ordinal="2" /> is not valid</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The camera <arg format="%s" ordinal="2" /> is unknown for the system. <p />Check that the name of a configured camera is used.<p />Program Ref: <arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>The used camera <arg format="%s" ordinal="2" /> is not a valid camera name.</Causes>
+    <Actions>Check the camera name.</Actions>
+  </Message>
+  <Message number="1774" eDefine="SYS_ERR_ARL_CAM_TYPE_MISMATCH">
+    <Title>Type error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />It is not possible to set value <arg format="%s" ordinal="2" /> into a variable of current type (<arg format="%s" ordinal="3" />). Check the used optional argument, and use an argument with proper type.<p />Program Ref: <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>Wrong argument type used in <arg format="%s" ordinal="5" />.</Causes>
+    <Actions>Check the RAPID program, and use other type of variable to store the data in.<p /></Actions>
+  </Message>
+  <Message number="1775" eDefine="SYS_ERR_ARL_VISION_MANAGER_ERR_BUSY">
+    <Title>Ongoing request towards camera</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />It is not allowed to have several parallel requests towards a camera.<p />Program Ref: <arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>The request was not performed.</Consequences>
+    <Causes>There are more than one request towards the camera named <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Wait for a while, and then try again.<p />Recovery: <arg format="%s" ordinal="4" /></Actions>
+  </Message>
+  <Message number="1776" eDefine="SYS_ERR_ARL_VIS_MAN_NO_MORE_DATA">
+    <Title>No more data available</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />No more data available for camera <arg format="%s" ordinal="2" />.<p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1777" eDefine="SYS_ERR_ARL_VIS_MAN_CAM_NOT_ON_NETWORK">
+    <Title>The camera is not connected</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The camera <arg format="%s" ordinal="2" /> is not connected.<p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1778" eDefine="SYS_ERR_ARL_VIS_MAN_ERR_FAILED_TO_LOAD">
+    <Title>Failed to load job</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Failed to load the job named <arg format="%s" ordinal="2" /> for camera <arg format="%s" ordinal="3" />.<p />Program Ref: <arg format="%s" ordinal="4" /><p /></Description>
+  </Message>
+  <Message number="1779" eDefine="SYS_ERR_ARL_VIS_MAN_CAM_OUT_OF_MEM">
+    <Title>Camera out of memory</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The operation failed because the camera <arg format="%s" ordinal="2" /> ran out of memory.<p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+  </Message>
+  <Message number="1780" eDefine="SYS_ERR_ARL_VIS_MAN_CAM_NOT_RUNNING">
+    <Title>Camera is not in running mode</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The operation failed because the camera <arg format="%s" ordinal="2" /> is not in Running mode.<p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+  </Message>
+  <Message number="1781" eDefine="SYS_ERR_ARL_VIS_MAN_CAM_RUNNING">
+    <Title>Camera is in running mode</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The operation failed because the camera <arg format="%s" ordinal="2" /> is in Running mode.<p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+  </Message>
+  <Message number="1782" eDefine="SYS_ERR_ARL_VIS_MAN_NO_ACTIVE_JOB_SAVED">
+    <Title>No active job or active job not saved</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The camera <arg format="%s" ordinal="2" /> has no active job, or the active job has not been saved.<p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+  </Message>
+  <Message number="1783" eDefine="SYS_ERR_ARL_VIS_MAN_COM_TIMEOUT">
+    <Title>Communication timeout</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The communication towards the camera <arg format="%s" ordinal="2" /> timed out. <p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>The camera is not responding or to short communication timeout.</Causes>
+  </Message>
+  <Message number="1784" eDefine="SYS_ERR_ARL_VIS_MAN_COM_ERR">
+    <Title>Communication error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Communication error with camera <arg format="%s" ordinal="2" />. The camera is probably disconnected.<p />Program Ref: <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+  </Message>
+  <Message number="1785" eDefine="SYS_ERR_ARL_VIS_MAN_INVALID_PARAM_NAME">
+    <Title>Unknown parameter</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The parameter is not recognized.<p />Program Ref: <arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+  </Message>
+  <Message number="1791" eDefine="SYS_ERR_ARL_CSS_ZERO_MASS_NOT_ALLOWED">
+    <Title>SoftMove is not allowed with zero mass.</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The current load data that is used when CSSAct is called has a mass of <arg format="%f" ordinal="2" /> Kg. SoftMove need to have a accurate load definition. This is normally set by the load definition that is part of the tool definition. <p />Program ref.: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>When SoftMove detects a mass less or equal to 0.001 Kg it will not allow activation.<p />Hence CSSAct instruction will not be possible to run with tool0.<p /></Consequences>
+    <Causes>Current tool when the instruction CSSAct was run is tool0 or another tool with too small mass. The current tool is set by a move instruction or by jogging prior to the CSSAct instruction.<p /></Causes>
+    <Actions>Use as accurate tool definition as possible. Use the load identification.<p />If simple tests of SoftMove is done with only the mounting flange as tool then a tool definition similar to tool0 needs to be created but with a mass greater then 0.002 Kg.<p /></Actions>
+  </Message>
+  <Message number="1792" eDefine="SYS_ERR_ARL_NOT_ALLOWED_ON_THIS_LEVEL">
+    <Title>Instruction not allowed.</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The instruction <arg format="%s" ordinal="2" /> can only be executed on normal level in a Motion task. </Description>
+    <Consequences>Program execution will stop.</Consequences>
+    <Causes>Instruction <arg format="%s" ordinal="2" /> is used from a TRAP or a background task.</Causes>
+  </Message>
+  <Message number="1793" eDefine="SYS_ERR_ARL_RESTART_PROC_ARR_FULL">
+    <Title>TriggInt stop error</Title>
+    <Description>No more trig restart actions can be stored.<p />Instructions that can cause this problem is:<p /><arg format="%s" ordinal="1" /></Description>
+    <Consequences>The program execution is immediately stopped.</Consequences>
+    <Causes>When using movement instructions that use interrupts at a specified position on the robot’s movement path, and the events received after a stop is more than the system can handle, this error stops the execution.<p /></Causes>
+    <Actions>Try to increase the length of the movements, or reduce the speed on the movement can be a solution to this problem. <p />Report this problem to ABB Robotics if this happens.</Actions>
+  </Message>
+  <Message number="1794" eDefine="SYS_ERR_ARL_CLEARPATH_SEARCH">
+    <Title>Search error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The search instruction <arg format="%s" ordinal="2" /> has detected that the path and the search object has been removed.<p />Program ref.: <arg format="%s" ordinal="3" /><p /></Description>
+    <Consequences>The position can not be read by the instruction <arg format="%s" ordinal="2" />. The program execution is immediately stopped.<p /></Consequences>
+    <Causes>1) A TRAP executes a <arg format="%s" ordinal="4" /> instruction just before the signal change.<p />2) A TRAP executes a <arg format="%s" ordinal="4" /> instruction, and when the instruction <arg format="%s" ordinal="2" /> is ready (no signal detection occurred), <arg format="%s" ordinal="2" /> detects that the search object has been removed.</Causes>
+    <Actions>Use error handling with long jump in the TRAP to brake off the <arg format="%s" ordinal="2" /> instruction, or rewrite the RAPID program. See documentation of instruction <arg format="%s" ordinal="4" /> how to implement error handling with long jump.</Actions>
+  </Message>
+  <Message number="1795" eDefine="SYS_ERR_ARL_PAYLOAD_MODE">
+    <Title>Wrong payload mode</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Wrong payload mode.<p />Program ref.:<arg format="%s" ordinal="2" /></Description>
+    <Consequences>The program execution is immediately stopped.<p /><p /></Consequences>
+    <Causes>1) If using \TLoad optional argument in a movement instruction, the configuration parameter ModalPayloadMode should be set to 0.<p />2) If using GripLoad instruction, the configuration parameter ModalPayloadMode should be set to 1.<p />3) If using LoadId instruction and the configuration parameter ModalPayloadMode is set to 0, PayLoad identification is not possible.<p /></Causes>
+    <Actions>Check the value of the configuration parameter ModalPayLoadMode for domain SYS, type SYS_MISC.</Actions>
+  </Message>
+  <Message number="1796" eDefine="SYS_ERR_ARL_LOAD_MASS_NEG">
+    <Title>Argument Error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The mass is negative in used loaddata.<p />Program Ref. <arg format="%s" ordinal="2" /><p /></Description>
+    <Actions> Define the correct load of the load before use of it for jogging or program movement. Load identification of the load can be done with the service<p />routine LoadIdentify. </Actions>
+  </Message>
+  <Message number="1797" eDefine="SYS_ERR_ARL_SIGNAL_NOT_VALID">
+    <Title>Signal not accessable</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The signal <arg format="%s" ordinal="2" /> is not accessable.<p />Program Ref. <arg format="%s" ordinal="3" /><p /></Description>
+    <Causes>The reason for this error is one of the following:<p />* The unit is not running<p />* Error in the configuration of the signal<p /></Causes>
+    <Actions> Recovery:<arg format="%s" ordinal="4" /></Actions>
+  </Message>
+</Domain>

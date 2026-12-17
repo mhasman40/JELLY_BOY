@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="arc_text" Language="tr">
+  <Text Name="1">
+    <Value>Kurtarma Menüsü</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Seçim yapin:</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>- Islemi iptal et ve durdur.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>- Kisa mesafe ileri atla ve devam et.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>- Sonraki kaynak dikisine atla ve devam et.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>- Sonraki parçaya atla ve devam et.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>- Hata konumunda kaynaga devam et.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Iptal</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Ileri Atla</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Dikis Atla</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Parça Atla</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Sürdür</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Asagidaki kaynak hatasi</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>görüldü: </Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Seçim yapin…</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Bilinmeyen Hata</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Disari Tasi</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>Çikis</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>RobotWare Ark Hatasi</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Ileri Atlama Mesafesi</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>Kaynaga yeniden baslamadan önce kisa</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>bir mesafe atlamayi seçtiniz.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Lütfen uygun bir atlama mesafesi </Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>seçin.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Kaynak Hatasi Kurtarma</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Robot hata konumundan</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>uzaklastirildi.  Robot, hata konumuna</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>dönmeye çalisacaktir.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>kopma noktasi.  Robot, kopma noktasin</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>dönmeye çalisacaktir.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Gaz denetim sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Gaz sistemini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Su denetim sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Sogutma suyu sistemini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Ark denetim sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Voltaj sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Akim denetim sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Tel besleme denetim sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>Tel çubuk denetim sinyali </Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>Ark atesleme basarisiz.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>Çukur doldurmada ark atesleme basarisiz.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Hamlaç denetim sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Kaynak hamlacini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Kaynak denetim sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Kaynak denetim sinyali ayarlanmadi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Kaynak ekipmanini kontrol edin.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Kaynak sirasinda islem, dijital giris</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="56">
+    <Value>'islemi durdur' ile durduruldu.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Izleme hatasi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Kaynak ekipmani hatasi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Servi altprogrami</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="60">
+    <Value>bulunamadi</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="61">
+    <Value>Kontrol edin</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="62">
+    <Value>komut</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Ark</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Hamlaç</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Gaz</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Su</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Voltaj</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Akim</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Bilinmiyor</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="70">
+    <Value> kaynak baþlangýcýna ayarlý.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="71">
+    <Value> kaynak sonuna ayarlý.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="72">
+    <Value>Kullanýcý altprogramý</Value>
+    <Comment>WER</Comment>
+  </Text>
+</Resource>

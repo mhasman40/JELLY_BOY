@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-se" cfgTextVersion="1.0">
+<Text resourceID="sens90">Optical Sensor</Text>
+<Text resourceID="sens91">Use Optical Sensor Properties</Text>
+<Text resourceID="sens92">Use Optical Sensor Class</Text>
+<Text resourceID="sens100">Optical Sensor Properties</Text>
+<Text resourceID="sens101">Sensor Manufacturer</Text>
+<Text resourceID="sens102">Connected to Robot</Text>
+<Text resourceID="sens110">TrackSystem</Text>
+<Text resourceID="sens120">Device</Text>
+<Text resourceID="sens130">Ptrn Sync Threshold</Text>
+<Text resourceID="sens140">Max Blind</Text>
+<Text resourceID="sens150">Max Corr</Text>
+<Text resourceID="sens160">Adapt Start Delay</Text>
+<Text resourceID="sens170">Max Incremental Correction</Text>
+<Text resourceID="sens171">LogFile</Text>
+<Text resourceID="sens172">Sensor Frequency</Text>
+<Text resourceID="sens173">Ipol Servo Delay</Text>
+<Text resourceID="sens174">Ipol Correction Gain</Text>
+<Text resourceID="sens175">Servo Sensor Factor</Text>
+<Text resourceID="sens176">Correction Filter</Text>
+<Text resourceID="sens177">Ipol Correction Filter</Text>
+<Text resourceID="sens178">Servo Correction Filter</Text>
+<Text resourceID="sens179">Error Ramp In</Text>
+<Text resourceID="sens180">WgTrack</Text>
+<Text resourceID="sens190">WgLeftSync</Text>
+<Text resourceID="sens200">WgRightSync</Text>
+<Text resourceID="sens210">Error Ramp Out</Text>
+<Text resourceID="sens211">CB Angle</Text>
+<Text resourceID="sens212">Calib Variable Name (pose)</Text>
+<Text resourceID="sens213">Calib Variable Name (pos)</Text>
+<Text resourceID="sens214">Max Correction Warning</Text>
+</Resources>

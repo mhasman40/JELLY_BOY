@@ -1,0 +1,262 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ko" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Weld Data Monitor</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />의 구성이 완료되었습니다.</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM 구성 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />의 구성이 실패했습니다.</Description>
+    <Consequences>Weld Data Monitor가 작동하지 않습니다.</Consequences>
+    <Actions>PROC 설정을 검토하여 수정하십시오.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDM 별명 IO 오류</Title>
+    <Description>PROC에 정의된 신호가 잘못되었습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않습니다.</Consequences>
+    <Actions>PROC 설정을 검토하여 수정하십시오.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM에서 WDM_SETTINGS를 읽지 못했습니다.</Title>
+    <Description>PROC의 WDM_SETTINGS 섹션에서 '차트' 설정을<p />읽을 수 없습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor에서 차트 파일이 저장되지 않습니다.</Consequences>
+    <Actions>PROC 설정을 검토하여 수정하십시오.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM에서 WDM_SETTINGS를 읽지 못했습니다.</Title>
+    <Description>PROC의 WDM_SETTINGS 섹션에서 IO 신호 설정을<p />읽을 수 없습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않습니다.</Consequences>
+    <Actions>PROC 설정을 검토하여 수정하십시오.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM에서 WDM_STABILITY를 읽지 못했습니다.</Title>
+    <Description>PROC에서 WDM_STABILITY 섹션을 찾을 수 없습니다.<p />기본값이 적용되었습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM에서 WDM_STABILITY를 읽지 못했습니다.</Title>
+    <Description>PROC의 WDM_STABILITY 섹션을 읽을 수 없습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않을 수 있습니다.</Consequences>
+    <Actions>PROC 설정을 검토하여 수정하십시오.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM에서 WDM_SIGNATURE를 읽지 못했습니다.</Title>
+    <Description>PROC에서 WDM_SIGNATURE 또는 WDM_SIGNATURE_DATA 섹션을 찾을 수 없습니다.<p />기본값이 적용되었습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM에서 WDM_SIGNATURE를 읽지 못했습니다.</Title>
+    <Description>PROC의 WDM_SIGNATURE 또는 WDM_SIGNATURE_DATA 섹션을 읽을 수 없습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않을 수 있습니다.</Consequences>
+    <Actions>PROC 설정을 검토하여 수정하십시오.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM에서 WDM_TOLERANCE를 읽지 못했습니다.</Title>
+    <Description>PROC의 WDM_TOLERANCE 섹션을 읽을 수 없습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않을 수 있습니다.</Consequences>
+    <Actions>PROC 설정을 검토하여 수정하십시오.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM 학습 결과 저장</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 에 대한 학습 사이클이 완료되었습니다.<p /><arg format="%s" ordinal="3" /> / <arg format="%s" ordinal="4" /> 학습 사이클이 완료되었습니다.<p />샘플 크기: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM 학습 완료</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 에 대한 학습이 완료되었습니다.<p /><arg format="%s" ordinal="3" /> / <arg format="%s" ordinal="4" /> 학습 사이클이 완료되었습니다.<p />샘플 크기: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>다음 번에 이 심을 용접할 때 감시가 활성화됩니다.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>WDM 서명 파일에 접근할 수 없습니다.</Title>
+    <Description>저장된 서명을 읽을 수 없습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /><p />다른 응용 프로그램이 파일을 연 상태인 것 같습니다.</Description>
+    <Consequences>Weld Data Monitor에서 이 용접 심을 평가할 수 없습니다.</Consequences>
+    <Actions>컨트롤러의 Warm Start를 수행하고 메인에서 시작하여 다음 학습 사이클의 문제를 해결할 수 있습니다.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>WDM 서명 파일에 접근할 수 없습니다.</Title>
+    <Description>저장된 서명을 쓸 수 없습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /><p />다른 응용 프로그램이 파일을 연 상태인 것 같습니다.</Description>
+    <Consequences>Weld Data Monitor에서 이 용접 심을 평가할 수 없습니다.</Consequences>
+    <Actions>컨트롤러의 Warm Start를 수행하고 메인에서 시작하여 다음 학습 사이클의 문제를 해결할 수 있습니다.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>WDM 결과 파일에 접근할 수 없습니다.</Title>
+    <Description>측정 결과를 읽을 수 없습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /><p />다른 응용 프로그램이 파일을 연 상태인 것 같습니다.</Description>
+    <Consequences>Weld Data Monitor에서 이 용접 심을 평가할 수 없습니다.</Consequences>
+    <Actions>컨트롤러의 Warm Start를 수행하고 메인에서 시작하여 다음 학습 사이클의 문제를 해결할 수 있습니다.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>WDM 데이터 읽기 시간 초과</Title>
+    <Description>바이너리 파일의 데이터를 정해진 시간 내에 읽을 수 없습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /><p />시간 초과: <arg format="%s" ordinal="3" /> 초</Description>
+    <Consequences>Weld Data Monitor에서 이 용접 심을 평가할 수 없습니다.</Consequences>
+    <Actions>저장된 WDM 파일을 삭제하고 학습을 다시 실행합니다.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>WDM 데이터 체크섬 오류</Title>
+    <Description>바이너리 파일에서 읽은 데이터가 예상된 크기와 일치하지 않습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor에서 이 용접 심을 평가할 수 없습니다.</Consequences>
+    <Actions>저장된 WDM 파일을 삭제하고 학습을 다시 실행합니다.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>WDM 알 수 없는 오류</Title>
+    <Description>WriteSigData에서 알 수 없는 오류가 발생했습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor에서 이 용접 심을 평가할 수 없습니다.</Consequences>
+    <Actions>ABB 대리점에 문제를 보고하십시오.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>WDM 알 수 없는 오류</Title>
+    <Description>EvalSigData에서 알 수 없는 오류가 발생했습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor에서 이 용접 심을 평가할 수 없습니다.</Consequences>
+    <Actions>ABB 대리점에 문제를 보고하십시오.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM 서명 파일이 너무 짧습니다.</Title>
+    <Description>용접이 정지되기 전에 서명 파일 끝에 도달했습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /><p />현재 샘플 수: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Weld Data Monitor에서 이 용접 심을 평가할 수 없습니다.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDM 파일 접근 오류</Title>
+    <Description>아래에 설명된 바이너리 데이터 파일을 열 수 없습니다.<p />파일: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /><p />다른 응용 프로그램에서 파일을 연 상태인 것 같습니다.</Description>
+    <Consequences>Weld Data Monitor가 작동하지 않습니다.</Consequences>
+    <Actions>컨트롤러의 Warm Start를 수행하고 메인에서 시작하여 다음 학습 사이클의 문제를 해결할 수 있습니다. 파일을 삭제하면 문제가 해결될 수도 있습니다.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDM 파일 접근 오류</Title>
+    <Description>바이너리 데이터 파일을 닫을 수 없습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않을 수 있습니다.</Consequences>
+    <Actions>컨트롤러의 Warm Start를 수행하고 메인에서 시작하여 다음 학습 사이클의 문제를 해결할 수 있습니다. 파일을 삭제하면 문제가 해결될 수도 있습니다.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDM 파일 접근 오류</Title>
+    <Description>아래에 설명되어 있는 바이너리 데이터 파일을 닫을 수 없습니다.<p />파일: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않습니다.</Consequences>
+    <Actions>컨트롤러의 Warm Start를 수행하고 메인에서 시작하여 다음 학습 사이클의 문제를 해결할 수 있습니다. 파일을 삭제하면 문제가 해결될 수도 있습니다.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM 샘플 크기 오류</Title>
+    <Description>마지막 용접 심에 저장되어 있는 포인트 수가 기존 서명 파일에 저장되어 있는 포인트 수와 일치하지 않습니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /><p />측정된 샘플: <arg format="%s" ordinal="3" /><p />서명 샘플: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Weld Data Monitor에서 이 심의 데이터를 평가할 수 없습니다.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM 용접 끝 오류</Title>
+    <Description>심 끝에서 지정되지 않은 오류가 발생했습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않을 수 있습니다.</Consequences>
+    <Actions>ABB 대리점에 문의하십시오.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM 용접 시작 오류</Title>
+    <Description>심 시작에서 지정되지 않은 오류가 발생했습니다.<p />태스크: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor가 작동하지 않을 수 있습니다.</Consequences>
+    <Actions>ABB 대리점에 문의하십시오.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM 학습 시작</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 에 대한 이전에 저장된 서명이 없습니다. 지금 학습이 시작됩니다.<p />필요한 학습 사이클: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM 텍스트 리소스 오류</Title>
+    <Description>텍스트 리소스 오류입니다.<p />Weld Data Monitor에서 텍스트에 접근할 수 없습니다.<p />인덱스: <arg format="%s" ordinal="1" /><p />파일: <arg format="%s" ordinal="2" /><p />태스크: <arg format="%s" ordinal="3" /></Description>
+    <Actions>ABB 대리점에 문의하십시오.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDM 사소한 위반</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 심에서 사소한 <arg format="%s" ordinal="1" /> 위반이 발생했습니다. <p /><p />측정된 값: <arg format="%s" ordinal="3" /><p />최대 한계: <arg format="%s" ordinal="4" /><p />최소 한계: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WDM 중대한 침해</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 심에서 중대한 <arg format="%s" ordinal="1" /> 침해가 발생했습니다. <p /><p />측정된 값: <arg format="%s" ordinal="3" /><p />최대 한계: <arg format="%s" ordinal="4" /><p />최소 한계: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM 오류</Title>
+    <Description>Weld Data Monitor에서 <arg format="%s" ordinal="1" /> 태스크에 대한 지정되지 않은 오류가 발생했습니다.</Description>
+    <Actions>ABB 대리점에 문의하십시오.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM 트리거 준비 완료</Title>
+    <Description>Weld Data Monitor에서 <arg format="%s" ordinal="1" /> 태스크에 대한 데이터 샘플링을 수행할 준비가 되었습니다.</Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM 트리거 가입 실패</Title>
+    <Description>Weld Data Monitor에서 <arg format="%s" ordinal="1" /> 태스크에 대한 트리거 가입에 실패했습니다.</Description>
+    <Consequences>Weld Data Monitor가 작동하지 않습니다.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM 트리거 IO 설정 실패</Title>
+    <Description>Weld Data Monitor에서 <arg format="%s" ordinal="1" /> 태스크에 대한 트리거 IO 연결에 실패했습니다.</Description>
+    <Consequences>Weld Data Monitor가 작동하지 않습니다.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM 위브 주파수 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 에 대한 위브 주파수가 너무 높습니다. </Description>
+    <Consequences>WDM에서 위브 주파수 분할 샘플링 비율을 줄입니다.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM 위브 주파수 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 에 대한 위브 주파수가 너무 높습니다. </Description>
+    <Consequences>감시가 발생하지 않습니다.</Consequences>
+    <Actions>Weld Data Monitor를 활성화하려면 위브 주파수를 줄이십시오.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM 위브 변경 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 심 학습 후에 위브 파라미터가 변경되었습니다.</Description>
+    <Consequences>모니터링이 발생하지 않습니다.</Consequences>
+    <Actions>저장한 서명을 제거하고 새 파라미터로 다시 학습을 수행하십시오. <p />또는 이전 파라미터를 복원시키십시오.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM 속도 변경 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 심 학습 후에 용접 이송 속도가 변경되었습니다.</Description>
+    <Consequences>모니터링이 발생하지 않습니다.</Consequences>
+    <Actions>저장한 서명을 제거하고 새 파라미터로 다시 학습을 수행하십시오. <p />또는 이전 파라미터를 복원시키십시오.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM 심 길이 변경</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 심 학습 후에 용접 심 길이가 변경되었습니다. </Description>
+    <Consequences>감시가 발생하지 않습니다.</Consequences>
+    <Actions>심을 정의하는 대상이 실수로 수정된 경우 저장된 서명을 제거하고 새 대상으로 학습을 다시 수행하십시오.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM 샘플 빈도 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 에 대한 샘플링 빈도가 너무 높습니다.</Description>
+    <Consequences>WDM에서 샘플링 비율을 요청된 빈도의 몇 분의 일로 줄입니다.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM 샘플 빈도 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 에 대한 샘플링 빈도가 너무 높습니다.</Description>
+    <Consequences>모니터링이 발생하지 않습니다.</Consequences>
+    <Actions>WDM을 사용가능으로 설정하려면, 샘플링 빈도를 줄이십시오.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM welddata 변경 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 심 학습 후에 용접 파라미터가 변경되었습니다.</Description>
+    <Consequences>모니터링이 발생하지 않습니다.</Consequences>
+    <Actions>저장한 서명을 제거하고 새 파라미터로 다시 학습을 수행하십시오. <p />또는 이전 파라미터를 복원시키십시오.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM이 샘플을 동기화 중임</Title>
+    <Description>저장한 데이터의 세그먼트 번호가 실제 샘플보다 뒤지고 있습니다. 일반적으로 실행이 정지하면 이렇게 작동합니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>세그먼트 간에 전환하는 동안 일부 샘플이 무시되었을 수 있습니다.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM이 샘플을 동기화 중임</Title>
+    <Description>실제 샘플의 세그먼트 번호가 저장한 데이터보다 뒤지고 있습니다. 일반적으로 실행이 정지하면 이렇게 작동합니다.<p />심 이름: <arg format="%s" ordinal="1" /><p />태스크: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>세그먼트 간에 전환하는 동안 일부 샘플이 무시되었을 수 있습니다.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM 샘플 거리 변경</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> 태스크에서 <arg format="%s" ordinal="1" /> 심 학습 종료 후에 위브 파라미터나 no-weave 샘플 거리가 변경되었습니다.</Description>
+    <Consequences>모니터링이 발생하지 않습니다.</Consequences>
+    <Actions>저장한 서명을 제거하고 새 파라미터로 다시 학습을 수행하십시오. <p />또는 이전 파라미터를 복원시키십시오.</Actions>
+  </Message>
+</Domain>

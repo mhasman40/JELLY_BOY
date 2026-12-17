@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="401">保护气监测</Title>
+    <Title domain="11" number="402">冷却水监测</Title>
+    <Title domain="11" number="403">电弧监测</Title>
+    <Title domain="11" number="404">电压监测</Title>
+    <Title domain="11" number="405">电流监测</Title>
+    <Title domain="11" number="406">送丝监测</Title>
+    <Title domain="11" number="407">绞丝监控</Title>
+    <Title domain="11" number="408">引弧失败</Title>
+    <Title domain="11" number="409">程序表通道未定义</Title>
+    <Title domain="11" number="410">程序表传输错误</Title>
+    <Title domain="11" number="411">焊接工艺停止</Title>
+    <Title domain="11" number="412">填弧坑引弧失败</Title>
+    <Title domain="11" number="413">焊枪监测</Title>
+    <Title domain="11" number="414">焊接监控
+</Title>
+    <Title domain="11" number="415">Weld Off 监控超时</Title>
+    <Title domain="11" number="416">Weld Off 监控超时</Title>
+    <Title domain="11" number="421">保护气监测</Title>
+    <Title domain="11" number="422">冷却水监测</Title>
+    <Title domain="11" number="423">电弧监测</Title>
+    <Title domain="11" number="424">电压监测</Title>
+    <Title domain="11" number="425">电流监测</Title>
+    <Title domain="11" number="426">送丝监测</Title>
+    <Title domain="11" number="427">焊接工艺停止</Title>
+    <Title domain="11" number="428">焊枪监测</Title>
+    <Title domain="11" number="429">引弧失败</Title>
+    <Title domain="11" number="430">填弧坑引弧失败</Title>
+    <Title domain="11" number="431">焊接监控
+</Title>
+    <Title domain="11" number="432">电弧点火失败
+</Title>
+    <Title domain="11" number="433">电弧点焊点火失败
+</Title>
+    <Title domain="11" number="435">用户定义信号监测</Title>
+    <Title domain="11" number="436">用户定义信号监测</Title>
+    <Title domain="11" number="437">用户定义信号监测</Title>
+    <Title domain="11" number="438">用户定义信号监测</Title>
+    <Title domain="11" number="439">用户定义信号监测</Title>
+    <Title domain="11" number="440">用户定义信号监测</Title>
+    <Title domain="11" number="441">用户定义信号监控</Title>
+    <Title domain="11" number="442">用户定义信号监控</Title>
+    <Title domain="11" number="443">用户定义信号监测</Title>
+    <Title domain="11" number="444">用户定义信号监测</Title>
+    <Title domain="11" number="445">保护气监测</Title>
+    <Title domain="11" number="446">冷却水监测</Title>
+    <Title domain="11" number="447">电弧监测</Title>
+    <Title domain="11" number="448">电压监测</Title>
+    <Title domain="11" number="449">电流监测</Title>
+    <Title domain="11" number="450">送丝监测</Title>
+    <Title domain="11" number="451">焊枪监测</Title>
+    <Title domain="11" number="460">焊接错误恢复</Title>
+    <Title domain="11" number="461">焊接错误恢复</Title>
+    <Title domain="11" number="462">焊接错误恢复</Title>
+    <Title domain="11" number="463">焊接错误恢复失败</Title>
+    <Title domain="11" number="464">EquipmentClass 错误</Title>
+    <Title domain="11" number="465">EquipmentClass 错误</Title>
+    <Title domain="11" number="466">RW Arc 安装</Title>
+    <Title domain="11" number="467">RW Arc 安装</Title>
+    <Title domain="11" number="468">RW Arc 安装</Title>
+    <Title domain="11" number="469">RW Arc 安装</Title>
+    <Title domain="11" number="470">配置参数错误</Title>
+    <Title domain="11" number="471">未定义信号错误</Title>
+    <Title domain="11" number="472">配置参数错误
+</Title>
+    <Title domain="11" number="473">焊接设备错误</Title>
+    <Title domain="11" number="474">RW Arc EIO 信号错误
+</Title>
+    <Title domain="11" number="475">校准变量缺失</Title>
+    <Title domain="11" number="476">校准变量错误</Title>
+    <Title domain="11" number="477">设备名称不匹配</Title>
+    <Title domain="11" number="478">因 WDM 稳定性错误，进程停止</Title>
+    <Title domain="11" number="479">因 WDM 信号错误，进程停止</Title>
+    <Title domain="11" number="480">弧焊任务繁忙</Title>
+    <Title domain="11" number="481">系统重试限制</Title>
+    <Title domain="11" number="482">传感器校准数据已更新</Title>
+    <Title domain="11" number="490">焊接错误恢复 IO 错误</Title>
+    <Title domain="11" number="491">焊接错误恢复 IO 错误</Title>
+    <Title domain="11" number="492">焊接错误恢复 IO 错误</Title>
+    <Title domain="11" number="493">焊接错误恢复 IO 错误</Title>
+    <Title domain="11" number="494">焊接错误恢复 IO 错误</Title>
+    <Title domain="11" number="495">焊接错误恢复 IO 接口</Title>
+    <Title domain="11" number="500">跟踪错误</Title>
+    <Title domain="11" number="501">跟踪启动错误</Title>
+    <Title domain="11" number="502">跟踪纠正错误</Title>
+    <Title domain="11" number="503">指定的弧线飞行参数非法</Title>
+    <Title domain="11" number="504">非法的飞行参数组合</Title>
+    <Title domain="11" number="505">指定的区点非法</Title>
+    <Title domain="11" number="506">非法的弧线飞行参数组合</Title>
+    <Title domain="11" number="507">RW Arc EIO 信号错误</Title>
+    <Title domain="11" number="508">绞丝监控</Title>
+    <Title domain="11" number="1501">BullsEye 文本错误</Title>
+    <Title domain="11" number="1502">BullsEye 过时消息</Title>
+    <Title domain="11" number="1503">BullsEye 错误</Title>
+    <Title domain="11" number="1504">BullsEye 错误</Title>
+    <Title domain="11" number="1505">BullsEye 错误</Title>
+    <Title domain="11" number="1506">BullsEye 数据已加载</Title>
+    <Title domain="11" number="1507">BullsEye 错误</Title>
+    <Title domain="11" number="1508">BullsEye 错误</Title>
+    <Title domain="11" number="1509">BullsEye 错误</Title>
+    <Title domain="11" number="1510">BullsEye 错误</Title>
+    <Title domain="11" number="1511">已保存 BullsEye 数据</Title>
+    <Title domain="11" number="1512">BullsEye 错误</Title>
+    <Title domain="11" number="1513">BullsEye 工具已初始化</Title>
+    <Title domain="11" number="1514">BullsEye 工具已添加</Title>
+    <Title domain="11" number="1515">BullsEye 工具已删除</Title>
+    <Title domain="11" number="1516">BullsEye IO 错误</Title>
+    <Title domain="11" number="1517">BullsEye 错误</Title>
+    <Title domain="11" number="1518">BullsEye IO 错误</Title>
+    <Title domain="11" number="1519">BullsEye RangeCheck 失败</Title>
+    <Title domain="11" number="1520">BullsEye RangeCheck 失败</Title>
+    <Title domain="11" number="1521">BullsEye RangeCheck 失败</Title>
+    <Title domain="11" number="1522">BullsEye RangeCheck 失败</Title>
+    <Title domain="11" number="1523">BullsEye 基座读取错误</Title>
+    <Title domain="11" number="1524">BullsEye TCP 已延长</Title>
+    <Title domain="11" number="1525">BullsEye 设置完成</Title>
+    <Title domain="11" number="1526">BullsEye 设置失败</Title>
+    <Title domain="11" number="1527">BullsEye 错误</Title>
+    <Title domain="11" number="1528">BullsEye 光束已移动</Title>
+    <Title domain="11" number="1529">BullsEye TCP 已更新</Title>
+    <Title domain="11" number="1530">BullsEye 错误</Title>
+    <Title domain="11" number="1531">BullsEye 错误</Title>
+    <Title domain="11" number="1532">BullsEye 错误</Title>
+    <Title domain="11" number="1533">BullsEye 错误</Title>
+    <Title domain="11" number="1534">BullsEye Day1 TCP 已更新</Title>
+    <Title domain="11" number="1535">BullsEye Day1 TCP 已更新</Title>
+    <Title domain="11" number="1536">已拒绝 BullsEye 新的 TCP</Title>
+    <Title domain="11" number="1537">BullsEye TCP 已更新</Title>
+    <Title domain="11" number="1538">BullsEye 调试开启</Title>
+    <Title domain="11" number="1539">BullsEye 调试关闭</Title>
+    <Title domain="11" number="1540">BullsEye 错误</Title>
+    <Title domain="11" number="1541">BullsEye TCP 确定</Title>
+    <Title domain="11" number="1551">SmarTac 配置错误</Title>
+    <Title domain="11" number="1552">SmarTac 配置错误</Title>
+    <Title domain="11" number="1553">SmarTac 配置错误</Title>
+    <Title domain="11" number="1554">SmarTac 配置错误</Title>
+    <Title domain="11" number="1555">SmarTac 配置错误</Title>
+    <Title domain="11" number="1556">SmarTac 结果</Title>
+    <Title domain="11" number="1557">SmarTac 搜索超出</Title>
+    <Title domain="11" number="1558">SmarTac 搜索超出</Title>
+    <Title domain="11" number="1559">SmarTac 结果</Title>
+    <Title domain="11" number="1560">SmarTac 搜索超出</Title>
+    <Title domain="11" number="1561">SmarTac 搜索超出</Title>
+    <Title domain="11" number="1562">SmarTac 结果</Title>
+    <Title domain="11" number="1563">SmarTac 搜索超出</Title>
+    <Title domain="11" number="1564">SmarTac 文本错误</Title>
+    <Title domain="11" number="1601">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1602">创建 DB 表
+</Title>
+    <Title domain="11" number="1603">Production Monitor 错误</Title>
+    <Title domain="11" number="1604">Production Monitor 错误</Title>
+    <Title domain="11" number="1605">Production Monitor 错误 </Title>
+    <Title domain="11" number="1606">Production Monitor 错误
+</Title>
+    <Title domain="11" number="1607">Production Monitor DB
+</Title>
+    <Title domain="11" number="1608">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1609">创建 DB 表
+</Title>
+    <Title domain="11" number="1610">Production Monitor DB
+</Title>
+    <Title domain="11" number="1611">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1612">创建 DB 表
+</Title>
+    <Title domain="11" number="1613">Production Monitor DB
+</Title>
+    <Title domain="11" number="1614">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1615">创建 DB 表
+</Title>
+    <Title domain="11" number="1616">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1617">创建 DB 表
+</Title>
+    <Title domain="11" number="1618">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1619">创建 DB 表
+</Title>
+    <Title domain="11" number="1620">Production Monitor 不匹配</Title>
+    <Title domain="11" number="1621">Production Monitor 错误</Title>
+    <Title domain="11" number="1622">Production Monitor 错误</Title>
+    <Title domain="11" number="1623">Production Monitor 错误</Title>
+    <Title domain="11" number="1624">Production Monitor 错误</Title>
+    <Title domain="11" number="1625">已保存 Production Monitor 数据</Title>
+    <Title domain="11" number="1626">Production Monitor 错误</Title>
+    <Title domain="11" number="1627">Production Monitor 计时器重置</Title>
+    <Title domain="11" number="1628">Production Monitor 计时器重置</Title>
+    <Title domain="11" number="1629">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1630">创建 DB 表
+</Title>
+    <Title domain="11" number="1631">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1632">创建 DB 表
+</Title>
+    <Title domain="11" number="1633">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1634">创建 DB 表
+</Title>
+    <Title domain="11" number="1635">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1636">创建 DB 表
+</Title>
+    <Title domain="11" number="1637">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1638">创建 DB 表
+</Title>
+    <Title domain="11" number="1639">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1640">创建 DB 表
+</Title>
+    <Title domain="11" number="1641">创建 DB 表失败
+</Title>
+    <Title domain="11" number="1751">浏览器配置错误
+</Title>
+    <Title domain="11" number="1752">浏览器配置错误
+</Title>
+    <Title domain="11" number="1753">浏览器配置错误
+</Title>
+    <Title domain="11" number="1754">浏览器配置错误
+</Title>
+    <Title domain="11" number="1755">浏览器错误
+</Title>
+    <Title domain="11" number="1756">浏览器配置警告
+</Title>
+    <Title domain="11" number="1701">焊枪服务错误</Title>
+    <Title domain="11" number="1702">焊枪服务错误</Title>
+    <Title domain="11" number="1703">焊枪服务错误</Title>
+    <Title domain="11" number="1704">焊枪服务错误</Title>
+    <Title domain="11" number="1705">焊枪服务错误</Title>
+    <Title domain="11" number="1706">焊枪服务错误</Title>
+    <Title domain="11" number="1707">焊枪服务错误</Title>
+    <Title domain="11" number="1708">焊枪服务错误</Title>
+    <Title domain="11" number="1709">焊枪服务错误</Title>
+    <Title domain="11" number="1710">焊枪服务错误</Title>
+    <Title domain="11" number="1711">焊枪服务错误</Title>
+    <Title domain="11" number="1712">焊枪服务错误</Title>
+    <Title domain="11" number="1713">焊枪服务错误</Title>
+    <Title domain="11" number="1714">焊枪服务错误</Title>
+    <Title domain="11" number="1715">焊枪服务警告 </Title>
+    <Title domain="11" number="1716">焊枪服务警告 </Title>
+    <Title domain="11" number="1717">焊枪服务警告 </Title>
+    <Title domain="11" number="1800">非法调节参数</Title>
+    <Title domain="11" number="1801">非法计划编号</Title>
+    <Title domain="11" number="1802">不受支持的 SID-file 版本</Title>
+    <Title domain="11" number="1803">未指定默认 I/O 单元</Title>
+    <Title domain="11" number="1804">未找到配置数据</Title>
+    <Title domain="11" number="1805">EPROM 错误</Title>
+    <Title domain="11" number="1806">RAM 错误</Title>
+    <Title domain="11" number="1807">外部 RAM 错误</Title>
+    <Title domain="11" number="1808">5V 电源电压错误</Title>
+    <Title domain="11" number="1809">DC 高压错误</Title>
+    <Title domain="11" number="1810">高温错误</Title>
+    <Title domain="11" number="1811">主电流过高错误</Title>
+    <Title domain="11" number="1812">DC 电压错误</Title>
+    <Title domain="11" number="1813">DC 电压错误</Title>
+    <Title domain="11" number="1814">DC 电压错误</Title>
+    <Title domain="11" number="1815">电流-伺服 / 送丝速度-伺服错误</Title>
+    <Title domain="11" number="1816">通信错误</Title>
+    <Title domain="11" number="1818">通信错误</Title>
+    <Title domain="11" number="1819">信息丢失</Title>
+    <Title domain="11" number="1821">与 MEK 联络中断</Title>
+    <Title domain="11" number="1822">与 LUD 联络中断</Title>
+    <Title domain="11" number="1823">电池驱动存储器错误</Title>
+    <Title domain="11" number="1824">拒接受的设置</Title>
+    <Title domain="11" number="1825">不兼容的设置</Title>
+    <Title domain="11" number="1826">发射缓冲区溢出</Title>
+    <Title domain="11" number="1827">接收缓冲区溢出</Title>
+    <Title domain="11" number="1829">不兼容的焊接数据格式</Title>
+    <Title domain="11" number="1830">监控器错误</Title>
+    <Title domain="11" number="1832">堆栈溢出</Title>
+    <Title domain="11" number="1833">无水流</Title>
+    <Title domain="11" number="1834">与 TIG 卡联络中断</Title>
+    <Title domain="11" number="1850">无效调节参数</Title>
+    <Title domain="11" number="1851">无效的计划编号</Title>
+    <Title domain="11" number="1852">不受支持的 SID 文件</Title>
+    <Title domain="11" number="1853">未指定默认 I/O 单元</Title>
+    <Title domain="11" number="1854">未找到配置数据</Title>
+    <Title domain="11" number="1855">计划不存在。</Title>
+    <Title domain="11" number="1856">程序存储器错误 (EPROM)</Title>
+    <Title domain="11" number="1857">微处理器 RAM 错误</Title>
+    <Title domain="11" number="1858">外部 RAM 错误</Title>
+    <Title domain="11" number="1859">5V 电源电压低</Title>
+    <Title domain="11" number="1860">中间 DC 电压超出限制</Title>
+    <Title domain="11" number="1861">高温</Title>
+    <Title domain="11" number="1862">主电流过高</Title>
+    <Title domain="11" number="1863">电池电压或电源电压过低</Title>
+    <Title domain="11" number="1864">-15V 电源</Title>
+    <Title domain="11" number="1865">+24V 电源</Title>
+    <Title domain="11" number="1866">电流-伺服/送丝速度-伺服错误</Title>
+    <Title domain="11" number="1867">通信错误（警告）</Title>
+    <Title domain="11" number="1869">通信错误</Title>
+    <Title domain="11" number="1870">信息丢失</Title>
+    <Title domain="11" number="1872">与 MEK 联络中断</Title>
+    <Title domain="11" number="1873">联络中断</Title>
+    <Title domain="11" number="1874">电池供电的数据存储器 RAM 出现存储器错误</Title>
+    <Title domain="11" number="1875">RAM 内储存有不允许的设置值</Title>
+    <Title domain="11" number="1876">RAM 内储存有不兼容的设置值</Title>
+    <Title domain="11" number="1877">发射缓冲区溢出</Title>
+    <Title domain="11" number="1878">接收器缓冲区溢出</Title>
+    <Title domain="11" number="1880">不兼容的焊接数据格式</Title>
+    <Title domain="11" number="1881">程序错误</Title>
+    <Title domain="11" number="1883">程序数据丢失</Title>
+    <Title domain="11" number="1884">无水流</Title>
+    <Title domain="11" number="1885">与 TIG 卡联络中断</Title>
+    <Title domain="11" number="2400">无效的调节参数</Title>
+    <Title domain="11" number="2401">计划编号超出范围</Title>
+    <Title domain="11" number="2402">SID 文件不兼容</Title>
+    <Title domain="11" number="2403">未定义默认 I/O 单元</Title>
+    <Title domain="11" number="2404">未找到配置数据</Title>
+    <Title domain="11" number="2405">SID 文件损坏</Title>
+    <Title domain="11" number="2406">无效的调节参数</Title>
+    <Title domain="11" number="2407">计划不存在</Title>
+    <Title domain="11" number="2410">程序存储器错误 (EPROM)</Title>
+    <Title domain="11" number="2411">微处理器 RAM 错误</Title>
+    <Title domain="11" number="2412">外部 RAM 错误</Title>
+    <Title domain="11" number="2413">5V 电源电压低</Title>
+    <Title domain="11" number="2414">中间 DC 电压超出限制</Title>
+    <Title domain="11" number="2415">高温</Title>
+    <Title domain="11" number="2416">主电流过高</Title>
+    <Title domain="11" number="2417">电池电压或电源电压过低</Title>
+    <Title domain="11" number="2418">-15V 电源</Title>
+    <Title domain="11" number="2419">+24V 电源</Title>
+    <Title domain="11" number="2420">电流-伺服/送丝速度-伺服错误</Title>
+    <Title domain="11" number="2421">通信错误（警告）</Title>
+    <Title domain="11" number="2423">通信错误</Title>
+    <Title domain="11" number="2424">信息丢失</Title>
+    <Title domain="11" number="2426">与 MEK 联络中断</Title>
+    <Title domain="11" number="2427">联络中断</Title>
+    <Title domain="11" number="2428">电池供电的数据存储器 RAM 出现存储器错误</Title>
+    <Title domain="11" number="2429">RAM 内储存有不允许的设置值</Title>
+    <Title domain="11" number="2430">RAM 内储存有不兼容的设置值</Title>
+    <Title domain="11" number="2431">发射缓冲区溢出</Title>
+    <Title domain="11" number="2432">接收器缓冲区溢出</Title>
+    <Title domain="11" number="2434">不兼容的焊接数据格式</Title>
+    <Title domain="11" number="2435">程序错误</Title>
+    <Title domain="11" number="2436">没有焊丝</Title>
+    <Title domain="11" number="2437">程序数据丢失</Title>
+    <Title domain="11" number="2438">无水流</Title>
+    <Title domain="11" number="2439">与 TIG 卡联络中断</Title>
+    <Title domain="11" number="2441">无气流</Title>
+    <Title domain="11" number="2500">焊接数据监视器</Title>
+    <Title domain="11" number="2501">WDM 配置错误</Title>
+    <Title domain="11" number="2502">WDM 假信号 IO 错误</Title>
+    <Title domain="11" number="2503">WDM 读取 WDM_SETTINGS 失败</Title>
+    <Title domain="11" number="2504">WDM 读取 WDM_SETTINGS 失败</Title>
+    <Title domain="11" number="2505">WDM 读取 WDM_STABILITY 失败</Title>
+    <Title domain="11" number="2506">WDM 读取 WDM_STABILITY 失败</Title>
+    <Title domain="11" number="2507">WDM 读取 WDM_SIGNATURE 失败</Title>
+    <Title domain="11" number="2508">WDM 读取 WDM_SIGNATURE 失败</Title>
+    <Title domain="11" number="2509">WDM 读取 WDM_TOLERANCE 失败</Title>
+    <Title domain="11" number="2510">已储存 WDM 学习结果</Title>
+    <Title domain="11" number="2511">WDM 学习完成</Title>
+    <Title domain="11" number="2512">无法获取 WDM 签名文件</Title>
+    <Title domain="11" number="2513">无法获取 WDM 签名文件</Title>
+    <Title domain="11" number="2514">无法获取 WDM 结果文件</Title>
+    <Title domain="11" number="2515">WDM 数据读取时间超时</Title>
+    <Title domain="11" number="2516">WDM 数据校验和错误</Title>
+    <Title domain="11" number="2517">WDM 未知错误</Title>
+    <Title domain="11" number="2518">WDM 未知错误</Title>
+    <Title domain="11" number="2519">WDM 签名文件太短</Title>
+    <Title domain="11" number="2520">WDM 文件访问错误</Title>
+    <Title domain="11" number="2521">WDM 文件访问错误</Title>
+    <Title domain="11" number="2522">WDM 文件访问错误</Title>
+    <Title domain="11" number="2523">WDM 样本大小错误</Title>
+    <Title domain="11" number="2524">WDM 焊接结束错误</Title>
+    <Title domain="11" number="2525">WDM 焊接启动错误</Title>
+    <Title domain="11" number="2526">WDM 学习开始</Title>
+    <Title domain="11" number="2527">WDM 文本资源错误</Title>
+    <Title domain="11" number="2528">WDM 小错误</Title>
+    <Title domain="11" number="2529">WDM 大错误</Title>
+    <Title domain="11" number="2530">WDM 错误</Title>
+    <Title domain="11" number="2531">WDM 触发器就绪</Title>
+    <Title domain="11" number="2532">WDM 触发器订购失败</Title>
+    <Title domain="11" number="2533">WDM 触发器 IO 设置失败</Title>
+    <Title domain="11" number="2534">WDM 摆动频率错误</Title>
+    <Title domain="11" number="2535">WDM 摆动频率错误</Title>
+    <Title domain="11" number="2536">WDM 摆动变化错误</Title>
+    <Title domain="11" number="2537">WDM 速度变化错误</Title>
+    <Title domain="11" number="2538">WDM 焊缝长度更改</Title>
+    <Title domain="11" number="2539">WDM 样本频率错误</Title>
+    <Title domain="11" number="2540">WDM 样本频率错误</Title>
+    <Title domain="11" number="2541">WDM 焊接数据变化错误</Title>
+    <Title domain="11" number="2542">WDM 同步样本</Title>
+    <Title domain="11" number="2543">WDM 同步样本</Title>
+    <Title domain="11" number="2544">WDM 样本距离更改</Title>
+</ExtractTitles>

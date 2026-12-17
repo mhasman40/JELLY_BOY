@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+<Text resourceID="navig1">Process</Text>
+<Text resourceID="navig2">Navigator properties</Text>
+<Text resourceID="navig3">Name</Text>
+<Text resourceID="navig4">Probe radius</Text>
+<Text resourceID="navig5">Course search speed</Text>
+<Text resourceID="navig6">Fine search speed</Text>
+<Text resourceID="navig7">Sensor detection input</Text>
+<Text resourceID="navig8">Sensor activation procedure</Text>
+<Text resourceID="navig9">Sensor deactivation procedure</Text>
+<Text resourceID="navig10">Max error coarse search</Text>
+<Text resourceID="navig11">Max error fine search</Text>
+</Resources>

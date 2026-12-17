@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="fi" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Hitsaus Data Monitori</Title>
+    <Description>Konfiguraatio on valmis kohteessa <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM Konfiguraatiovirhe</Title>
+    <Description>Konfiguraatio epäonnistui kohteessa <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Hitsaus Data Monitori (WDM) ei toimi.</Consequences>
+    <Actions>Tarkista, että PROC-asetukset ovat oikein.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDM Alias IO-virhe</Title>
+    <Description>PROC-asetuksissa määritetyt signaalit ovat virheellisiä.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>HitsausData Monitori ei toimi.</Consequences>
+    <Actions>Tarkista, että PROC-asetukset ovat oikein.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM ei voinut lukea WDM_SETTINGS-tietoja</Title>
+    <Description>PROC-asetusten WDM_SETTINGS-osan<p />'chart'-asetusta ei voi lukea.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>HitasusData Monitori ei voi tallentaa kartoitustiedostoja.</Consequences>
+    <Actions>Tarkista, että PROC-asetukset ovat oikein.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM ei voinut lukea WDM_SETTINGS-tietoja</Title>
+    <Description>PROC-asetusten WDM_SETTINGS-osan<p />IO-signaaliasetusta ei voi lukea.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Hitsaus Data Monitor ei toimi.</Consequences>
+    <Actions>Tarkista, että PROC-asetukset ovat oikein.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM ei voinut lukea WDM_STABILITY-tietoja</Title>
+    <Description>PROC-asetusten WDM_STABILITY-osaa ei löydy.<p />Järjestelmä on käyttänyt oletusarvoja.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM ei voinut lukea WDM_STABILITY-tietoja</Title>
+    <Description>PROC-asetusten WDM_STABILITY-osaa ei voi lukea.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor ei ehkä toimi.</Consequences>
+    <Actions>Tarkista, että PROC-asetukset ovat oikein.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM ei voinut lukea WDM_SIGNATURE-tietoja</Title>
+    <Description>PROC-asetusten WDM_SIGNATURE- tai WDM_SIGNATURE_DATA-osaa ei löydy.<p />Järjestelmä on käyttänyt oletusarvoja.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM ei voinut lukea WDM_SIGNATURE-tietoja</Title>
+    <Description>PROC-asetusten WDM_SIGNATURE- tai WDM_SIGNATURE_DATA-osaa ei voi lukea.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor ei ehkä toimi.</Consequences>
+    <Actions>Tarkista, että PROC-asetukset ovat oikein.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM ei voinut lukea WDM_TOLERANCE-tietoja</Title>
+    <Description>PROC-asetusten WDM_TOLERANCE-osaa ei voi lukea.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor ei ehkä toimi.</Consequences>
+    <Actions>Tarkista, että PROC-asetukset ovat oikein.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM-oppimistulokset tallennettu</Title>
+    <Description>Oppimiskierto on päättynyt kohteelle <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> / <arg format="%s" ordinal="4" /> oppimiskiertoa suoritettu.<p />Näytteen koko: <arg format="%s" ordinal="5" />.</Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM-oppiminen suoritettu</Title>
+    <Description>Oppiminen on suoritettu kohteelle <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> / <arg format="%s" ordinal="4" /> oppimiskiertoa suoritettu.<p />Näytteen koko: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Valvonta on aktiivinen, kun tätä saumaa hitsataan seuraavan kerran.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>WDM-allekirjoitustiedostoa ei voi käyttää</Title>
+    <Description>Tallennettua allekirjoitusta ei voi lukea.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /><p />Toinen sovellus on ehkä jättänyt tiedoston auki.</Description>
+    <Consequences>Hitsaus Data Monitori ei voi arvioida tätä hitsaussaumaa.</Consequences>
+    <Actions>Ohjaimen lämmin startti ja käynnistäminen päärutiinista voi ratkaista ongelman seuraavaa oppimiskiertoa varten.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>WDM-allekirjoitustiedostoa ei voi käyttää</Title>
+    <Description>Tallennettua allekirjoitusta ei voi kirjoittaa.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /><p />Toinen sovellus on ehkä jättänyt tiedoston auki.</Description>
+    <Consequences>Hitsaus Data Monitori ei voi arvioida tätä hitsaussaumaa.</Consequences>
+    <Actions>Ohjaimen lämmin startti ja käynnistäminen päärutiinista voi ratkaista ongelman seuraavaa oppimiskiertoa varten.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>WDM-tulostiedostoa ei voi käyttää</Title>
+    <Description>Mitattuja tuloksia ei voi lukea.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /><p />Toinen sovellus on ehkä jättänyt tiedoston auki.</Description>
+    <Consequences>Hitsaus Data Monitori ei voi arvioida tätä hitsaussaumaa.</Consequences>
+    <Actions>Ohjaimen lämmin startti ja käynnistäminen päärutiinista voi ratkaista ongelman seuraavaa oppimiskiertoa varten.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>WDM-datan lukemisen aikakatkaisu</Title>
+    <Description>Tietoja ei voi lukea binääritiedostosta kohtuullisessa ajassa.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /><p />Aikakatkaisu: <arg format="%s" ordinal="3" /> sekuntia</Description>
+    <Consequences>Hitsaus Data Monitori ei voi arvioida tätä hitsaussaumaa.</Consequences>
+    <Actions>Poista tallennetut WDM-tiedostot ja käynnistä oppiminen uudelleen.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>WDM-data tarkistussummavirhe</Title>
+    <Description>Binääritiedostosta luetut tiedot eivät vastaa odotettua kokoa.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor ei voi arvioida tätä hitsaussaumaa.</Consequences>
+    <Actions>Poista tallennetut WDM-tiedostot ja käynnistä oppiminen uudelleen.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Tuntematon WDM-virhe</Title>
+    <Description>Odottamaton virhe WriteSigData-tiedoissa.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Hitsaus Data Monitori ei voi arvioida tätä hitsaussaumaa.</Consequences>
+    <Actions>Ilmoita asiasta ABB-edustajalle.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Tuntematon WDM-virhe</Title>
+    <Description>Odottamaton virhe EvalSigData:ssa.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor ei voi arvioida tätä hitsaussaumaa.</Consequences>
+    <Actions>Ilmoita asiasta ABB-edustajalle.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM-allekirjoitustiedosto on liian lyhyt</Title>
+    <Description>Allekirjoitustiedoston loppu saavutettiin ennen hitsauksen pysäytystä.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /><p />Näytteiden nykyinen määrä: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Hitsaus Data Monitori ei voi arvioida tätä hitsaussaumaa.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDM-tiedoston pääsyvirhe</Title>
+    <Description>Alla kuvattua binääritiedostoa ei voi avata.<p />Tiedosto: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /><p />Toinen sovellus voi olla jättänyt tiedoston auki.</Description>
+    <Consequences>Hitsaus Data Monitori ei toimi.</Consequences>
+    <Actions>Ohjaimen lämmin startti ja käynnistäminen päärutiinista voi ratkaista ongelman seuraavaa oppimiskiertoa varten. Myös tiedoston poistaminen voi ratkaista ongelman.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDM-tiedoston pääsyvirhe</Title>
+    <Description>Binääridatatiedostoa ei voi sulkea.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Hitsaus Data Monitori ei ehkä toimi.</Consequences>
+    <Actions>Ohjaimen lämmin startti ja käynnistäminen päärutiinista voi ratkaista ongelman seuraavaa oppimiskiertoa varten. Myös tiedoston poistaminen voi ratkaista ongelman.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDM-tiedoston pääsyvirhe</Title>
+    <Description>Alla kuvattua binääritiedostoa ei voi sulkea.<p />Tiedosto: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Hitsaus Data Monitori ei toimi.</Consequences>
+    <Actions>Ohjaimen lämmin startti ja käynnistäminen päärutiinista voi ratkaista ongelman seuraavaa oppimiskiertoa varten. Myös tiedoston poistaminen voi ratkaista ongelman.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM-näytteen kokovirhe</Title>
+    <Description>Viime hitsaussauman tallennettujen pisteiden määrä ei vastaa nykyiseen allekirjoitustiedostoon tallennettua määrää.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski <arg format="%s" ordinal="2" /><p />Mitatut näytteet: <arg format="%s" ordinal="3" /><p />Allekirjoitusnäytteet: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Hitsaus Data Monitori ei voi arvioida tämän sauman tietoja.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM Hitsauksen lopetusvirhe</Title>
+    <Description>Määrittämätön virhe ilmeni sauman lopussa.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Hitsaus Data Monitori ei ehkä toimi.</Consequences>
+    <Actions>Ota yhteyttä ABB-edustajaan.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM Hitsauksen käynnistysvirhe</Title>
+    <Description>Määrittämätön virhe ilmeni sauman alussa.<p />Taski: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Hitsaus Data Monitori ei ehkä toimi.</Consequences>
+    <Actions>Ota yhteyttä ABB-edustajaan.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM Oppiminen aloitettu</Title>
+    <Description>Ei aiemmin tallennettua allekirjoitusta kohteelle <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />. Oppiminen alkaa nyt.<p />Oppimiskiertoja tarvitaan: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM Tekstiresurssin virhe</Title>
+    <Description>Tekstiresurssin virhe.<p />Hitsaus Data Monitori ei pysty käyttämään tekstiä.<p />Indeksi: <arg format="%s" ordinal="1" /><p />Tiedosto: <arg format="%s" ordinal="2" /><p /> Taski: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Ota yhteyttä ABB-edustajaan.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDM Vähäinen poikkeama</Title>
+    <Description>Vähäinen <arg format="%s" ordinal="1" /> poikkema on ilmennyt saumassa <arg format="%s" ordinal="2" />. <p /><p />Mitattu arvo: <arg format="%s" ordinal="3" /><p />Enimmäisraja: <arg format="%s" ordinal="4" /><p />Vähimmäisraja: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WMD Merkittävä poikkeama</Title>
+    <Description>Merkittävä <arg format="%s" ordinal="1" /> poikkema on ilmennyt saumassa <arg format="%s" ordinal="2" />. <p /><p />Mitattu arvo: <arg format="%s" ordinal="3" /><p />Enimmäisraja: <arg format="%s" ordinal="4" /><p />Vähimmäisraja: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM-virhe</Title>
+    <Description>Määrittämätön virhe Hitsaus Data Monitorissa taskille <arg format="%s" ordinal="1" /></Description>
+    <Actions>Ota yhteyttä ABB-edustajaan.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM Triggaus valmiina</Title>
+    <Description>Hitsaus Data Monitori on valmis keräämään dataa taskille <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM Triggaus kuvaukset epäonnistuivat</Title>
+    <Description>Hitsaus Data Monitori trigger kuvaukset epäonnistuivat taskille <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Hitsaus Data Monitori ei toimi.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM Triggerin IO-määritykset epäonnistuivat</Title>
+    <Description>Hitsaus Data Monitorin triggaus IO-liitännät epäonnistuivat taskille <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Hitsaus Data Monitori ei toimi.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM Vaaputus taajuusvirhe</Title>
+    <Description>Vaaputustaajuus on liian suuri kohteessa <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>WDM pienentää näytteenottonopeutta vaaputustaajuuden murto-osaan.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM Vaaputus taajuusvirhe</Title>
+    <Description>Vaaputustaajuus on liian suuri kohteessa <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Valvontaa ei suoriteta.</Consequences>
+    <Actions>Pienennä vaaputustaajuutta, jotta WDM voidaan ottaa käyttöön.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM Vaaputus Muutosvirhe</Title>
+    <Description>Vaaputusliikkeen parametrit ovat muuttuneet sen jälkeen, kun oppiminen on suoritettu saumalle <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Valvontaa ei suoriteta.</Consequences>
+    <Actions>Poista tallennettu allekirjoitus ja suorita oppiminen uudelleen uusilla parametreilla. Voit myös palauttaa vanhat parametrit.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM Nopeus Muutosvirhe</Title>
+    <Description>Hitsauksen etenemisnopeus on muuttunut sen jälkeen, kun oppiminen on suoritettu saumalle <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Valvontaa ei suoriteta.</Consequences>
+    <Actions>Poista tallennettu allekirjoitus ja suorita oppiminen uudelleen uusilla parametreilla. Voit myös palauttaa vanhat parametrit.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM Sauman pituus muuttunut</Title>
+    <Description>Hitsaussauman pituus on muuttunut sen jälkeen kun oppiminen on suoritettu saumalle <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Valvontaa ei suoriteta.</Consequences>
+    <Actions>Jos saumaa määrittäviä paikoituksia on muutettu tarkoituksella, poista tallennettu allekirjoitus ja suorita oppiminen uudelleen uusilla paikoituksilla.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM Näyte Taajuusvirhe</Title>
+    <Description>Näytteenottotaajuus on liian suuri kohteessa <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM pienentää näytteenottonopeuden murto-osaan pyydetystä taajuudesta.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM Näyte Taajuusvirhe</Title>
+    <Description>Näytteenottotaajuus on liian suuri kohteessa <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Valvontaa ei suoriteta.</Consequences>
+    <Actions>Pienennä näytteenottotaajuutta ottaaksesi Weld Data Monitorin käyttöön.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM Hitsausdata Muutosvirhe</Title>
+    <Description>Hitsausparametrit ovat muuttuneet sen jälkeen, kun oppiminen on suoritettu saumalle <arg format="%s" ordinal="1" /> taskissa <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Valvontaa ei suoriteta.</Consequences>
+    <Actions>Poista tallennettu allekirjoitus ja suorita oppiminen uudelleen uusilla parametreilla. Voit myös palauttaa vanhat parametrit.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM Synkronointi Näytteet</Title>
+    <Description>Tallennetun datan segmenttinumerosta puuttuu varsinainen näyte. Tämä on tavallista käyttäytymistä, kun suoritusta pysäytellään.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Jotkin näytteet on ehkä ohitettu segmenttien välillä siirtymisen aikana.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM Synkronointi Näytteet</Title>
+    <Description>Varsinaisen näytteen segmenttinumerosta puuttuu tallennettu data. Tämä on tavallista käyttäytymistä, kun suoritusta pysäytellään.<p />Sauman nimi: <arg format="%s" ordinal="1" /><p />Taski: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Jotkin näytteet on ehkä ohitettu segmenttien välillä siirtymisen aikana.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM Näyte Etäisyys muuttunut</Title>
+    <Description>Vaaputusparametrit ovat muuttuneet, tai vaaputukseton näyte etäisyys on muuttunut sen jälkeen, kun oppiminen on suoritettu saumalle <arg format="%s" ordinal="1" /> taskissa  <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Valvontaa ei suoriteta.</Consequences>
+    <Actions>Poista tallennettu allekirjoitus ja suorita oppiminen uudelleen uusilla parametreilla. Voit myös palauttaa vanhat parametrit.</Actions>
+  </Message>
+</Domain>

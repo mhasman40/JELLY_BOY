@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ko" elogTextVersion="1.0" min="2400" max="2441">
+  <Message number="2400" eDefine="">
+    <Title>잘못된 조정 파라미터</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />컨텍스트: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> 이(가) 유효한 조정 파라미터가 아닙니다. <p /></Description>
+  </Message>
+  <Message number="2401" eDefine="">
+    <Title>일정 번호가 범위를 벗어남</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />컨텍스트: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> 이(가) 유효한 일정 번호가 아닙니다. <p /><p />유효한 일정 번호 범위는 <arg format="%s" ordinal="4" /> ~ <arg format="%s" ordinal="5" />입니다.<p /></Description>
+  </Message>
+  <Message number="2402" eDefine="">
+    <Title>SID 파일이 호환되지 않음</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />컨텍스트: <arg format="%s" ordinal="2" /><p /><p />SID 파일 버전이 호환되지 않습니다.<p /></Description>
+    <Consequences>SID 파일이 전원 소스 메모리에 로드되지 않음</Consequences>
+    <Causes>SID 파일이 다른 전원 소스 유형에서 저장되었거나 SID 파일이 손상되었습니다.</Causes>
+    <Actions>FTP 프로그램을 통해 파일이 전송된 경우 FTP 프로그램이 이 SID 파일에 대한 이진 전송 모드를 사용하고 있는지 확인하십시오.<p /><p />가능하면 원본에서 SID 파일을 다시 만드십십시오.</Actions>
+  </Message>
+  <Message number="2403" eDefine="">
+    <Title>기본 I/O 장치가 지정되지 않음</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><p />기본 I/O 장치가 정의되지 않았습니다.<p />InstancePath: /PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p />속성: use_default_io</Description>
+  </Message>
+  <Message number="2404" eDefine="">
+    <Title>구성 데이터를 찾지 못함</Title>
+    <Description>태스크:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />속성: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2405" eDefine="">
+    <Title>SID 파일 손상</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />컨텍스트: <arg format="%s" ordinal="2" /><p /><p />SID 파일이 올바른 형식이 아니거나 파일 크기가 잘못되었습니다.<p /></Description>
+    <Consequences>파일에서 모든 데이터가 복구되지 않습니다.</Consequences>
+    <Actions>전원에서 스케줄을 확인합니다. 일부 데이터가 복구되지 않을 수 있습니다.</Actions>
+  </Message>
+  <Message number="2406" eDefine="">
+    <Title>잘못된 조정 파라미터</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />컨텍스트: <arg format="%s" ordinal="2" /><p /><p />인스턴스 <arg format="%s" ordinal="4" />에서 <arg format="%s" ordinal="3" /> 이(가) 유효한 조정 파라미터가 아닙니다. <p /></Description>
+  </Message>
+  <Message number="2407" eDefine="">
+    <Title>일정이 없습니다.</Title>
+    <Description>in <arg format="%.16s" ordinal="1" />의 전원 소스 <arg format="%s" ordinal="3" />에 일정 <arg format="%s" ordinal="2" /> 이 없습니다.<p /></Description>
+    <Consequences>용접 결과가 예상과 다르게 나타납니다.</Consequences>
+    <Actions>용접 명령어에서 사용하기 전에 일정이 생성되었는지 확인합니다.</Actions>
+  </Message>
+  
+  
+  <Message number="2410" eDefine="">
+    <Title>프로그램 메모리 오류 (EPROM)</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 프로그램 메모리가 손상되었습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>컴퓨터를 다시 시작하십시오. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2411" eDefine="">
+    <Title>마이크로프로세서 RAM 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 마이크로프로세서가 내부 메모리를 인쇄하거나 읽을 수 없습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>컴퓨터를 다시 시작하십시오. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2412" eDefine="">
+    <Title>외부 RAM 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 마이크로프로세서가 외부 메모리를 인쇄하거나 읽을 수 없습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>컴퓨터를 다시 시작하십시오. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2413" eDefine="">
+    <Title>5V 파워 서플라이 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 파워 서플라이 전압이 너무 낮습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>현재 용접 프로세스가 정지되고 다시 시작할 수 없습니다.</Consequences>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2414" eDefine="">
+    <Title>중간 DC 전압이 한계를 벗어남.</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 전압이 너무 높거나 낮습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>전원 장치가 정지하고 시작할 수 없습니다.</Consequences>
+    <Causes>메인 파워 서플라이의 심각한 전압 변화나 용량이 작은 파워 서플라이 때문에 전압이 지나치게 높아질 수 있습니다(서플라이의 높은 인덕턴스나 상 손실).</Causes>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2415" eDefine="">
+    <Title>높은 온도</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 열 오버로드 컷이 트립되었습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>현재 용접 프로세스가 정지되고 컷아웃을 재설정할 때까지 다시 시작할 수 없습니다.</Consequences>
+    <Actions>냉각 공기 입구나 출구가 먼지로 막히지 않았는지 확인합니다. 사용 중인 작업량 사이클을 확인하여 장치가 오버로드되지 않았는지 확인합니다.</Actions>
+  </Message>
+  <Message number="2416" eDefine="">
+    <Title>높은 주 전류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 파워 장치에서 DC 전압의 전류가 너무 높습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>파워 장치가 정지되고 시작할 수 없습니다.</Consequences>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2417" eDefine="">
+    <Title>낮은 배터리 전압 또는 파워 서플라이</Title>
+    <Description>장치: <arg format="%s" ordinal="1" /><p />내부 장치에 해당하는 설명 참조: <arg format="%s" ordinal="3" /><p /><p />WDU: 낮은 배터리 전압 +3 V <p /><arg format="%s" ordinal="1" /> 장치에서 배터리 전압이 너무 낮습니다. 배터리를 교체하지 않으면 저장된 모든 데이터가 손실됩니다.<p /><p />PS: +15V 파워 서플라이<p /><arg format="%s" ordinal="1" /> 장치에서 파워 서플라이의 전압이 너무 높거나 낮습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /></Description>
+    <Actions>서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2418" eDefine="">
+    <Title>-15V 파워 서플라이</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 파워 서플라이 전압이 너무 높거나 낮습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2419" eDefine="">
+    <Title>+24 V 파워 서플라이</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 파워 서플라이 전압이 너무 높거나 낮습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2420" eDefine="">
+    <Title>전류 서보/와이어 속도 서보 오류</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2421" eDefine="">
+    <Title>통신 오류(경고)</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 일시적으로 시스템 CAN 버스의 로드가 너무 높습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>파워 장치/와이어 공급 장치와 용접 데이터 장치 간의 연결이 끊어졌습니다.</Consequences>
+    <Actions>모든 장치가 올바르게 연결되었는지 확인합니다. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  
+  <Message number="2423" eDefine="">
+    <Title>통신 오류</Title>
+    <Description>로드가 너무 높아져서 시스템의 CAN 버스 작동이 일시적으로 정지되었습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>현재 용접 프로세스가 정지됩니다.</Consequences>
+    <Actions>모든 장치가 올바르게 연결되었는지 확인합니다. 메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2424" eDefine="">
+    <Title>메시지 손실</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 마이크로프로세서가 수신 메시지를 충분히 빠르게 처리하지 못해 정보가 손실되었습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  
+  <Message number="2426" eDefine="">
+    <Title>MEK 연결 손실</Title>
+    <Description>장치: <arg format="%s" ordinal="1" /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2427" eDefine="">
+    <Title>연결 손실</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 용접 데이터 장치(WDU)와 파워 장치(PS) 간의 연결이 끊겼습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>현재 용접 프로세스가 정지됩니다.</Consequences>
+    <Actions>케이블을 확인하십시오. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2428" eDefine="">
+    <Title>데이터 메모리 RAM의 메모리 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 배터리 전압이 손실되었습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 용접 데이터 장치가 다시 설정됩니다.</Actions>
+  </Message>
+  <Message number="2429" eDefine="">
+    <Title>RAM에 허용하지 않는 설정 값이 저장됨</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치를 시작할 때 허용하지 않는 값을 발견했습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>용접 데이터 장치에 들어 있는 모든 데이터를 삭제합니다.<p />메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 용접 장치가 다시 설정됩니다.</Actions>
+  </Message>
+  <Message number="2430" eDefine="">
+    <Title>RAM에 호환되지 않는 설정 값이 저장됨</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에 허용되지 않는 용접 데이터 조합이 지정되었습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2431" eDefine="">
+    <Title>전송 버퍼 오버플로</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 용접 데이터 장치가 충분히 빠른 시간 내에 다른 장치로 정보를 전송하지 못합니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다.</Actions>
+  </Message>
+  <Message number="2432" eDefine="">
+    <Title>수신기 버퍼 오버플로</Title>
+    <Description>용접 데이터 장치가 충분히 빠른 시간 내에 다른 장치의 정보를 처리하지 못합니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다.</Actions>
+  </Message>
+  
+  <Message number="2434" eDefine="">
+    <Title>호환되지 않는 용접 데이터 형식</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2435" eDefine="">
+    <Title>프로그램 오류</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에 프로세서가 프로그램을 정상적으로 가동하지 못하게 하는 문제가 있습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>프로그램이 자동으로 다시 시작됩니다. 현재 용접 프로세스가 정지됩니다.</Consequences>
+    <Actions>용접 중에 용접 프로그램의 처리를 검토하십시오. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2436" eDefine="">
+    <Title>와이어 없음</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2437" eDefine="">
+    <Title>프로그램 데이터 손실</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 장치에서 프로그램이 실행되지 않습니다.<p /><p />결함 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /></Description>
+    <Actions>메인 파워 서플라이를 끄고 장치를 다시 설정합니다. 오류가 해결되지 않으면 서비스를 받으십시오.</Actions>
+  </Message>
+  <Message number="2438" eDefine="">
+    <Title>용수 흐름 없음</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2439" eDefine="">
+    <Title>TIG 카드 연결 손실</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2441" eDefine="">
+    <Title>가스 유량 없음</Title>
+    <Description>I/O 장치: <arg format="%s" ordinal="1" /><p />오류 코드: <arg format="%s" ordinal="2" /><p />내부 장치:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+</Domain>

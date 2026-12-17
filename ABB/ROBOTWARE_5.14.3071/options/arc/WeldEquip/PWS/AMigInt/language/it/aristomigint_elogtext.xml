@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="it" elogTextVersion="1.0" min="2400" max="2441">
+  <Message number="2400" eDefine="">
+    <Title>Parametro di regolazione non valido</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Contesto: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> non è un valido parametro di regolazione. <p /></Description>
+  </Message>
+  <Message number="2401" eDefine="">
+    <Title>Il numero di pianificazione non è compreso nell'intervallo consentito.</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Contesto: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> non è un numero valido di pianificazione. <p /><p />I numeri di pianificazione validi rientrano nell’intervallo: da <arg format="%s" ordinal="4" /> a <arg format="%s" ordinal="5" />.<p /></Description>
+  </Message>
+  <Message number="2402" eDefine="">
+    <Title>File SID non compatibile</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Contesto: <arg format="%s" ordinal="2" /><p /><p /> La versione del file SID non è compatibile.<p /></Description>
+    <Consequences>Il file SID non è stato caricato nella memoria dell’alimentazione.</Consequences>
+    <Causes>Il file SID è stato salvato da un tipo di alimentazione diversa oppure il file SID è danneggiato.</Causes>
+    <Actions>Se il file è stato trasferimento con un programma FTP. Si è certi che il programma FTP utilizzi la modalità di trasferimento binario per questo file SID?<p /><p /> Ove possibile, cercare di ricreare il file SID dall’origine.</Actions>
+  </Message>
+  <Message number="2403" eDefine="">
+    <Title>Unità di I/O predefinita non definita</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p />L’unità di I/O predefinita non è definita nella configurazione.<p />InstancePath: /PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p />Attributo: use_default_io</Description>
+  </Message>
+  <Message number="2404" eDefine="">
+    <Title>Dati di configurazione non trovati</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attributo: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2405" eDefine="">
+    <Title>File SID danneggiato</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Contesto: <arg format="%s" ordinal="2" /><p /><p />Il file SID non è nel formato corretto oppure le dimensioni del file non sono corrette.<p /></Description>
+    <Consequences>Non sono stati recuperati tutti i dati dal file.</Consequences>
+    <Actions>Verificare le pianificazioni nell’alimentazione. Potrebbe essere impossibile recuperare tutti i dati.</Actions>
+  </Message>
+  <Message number="2406" eDefine="">
+    <Title>Parametro di regolazione non valido</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Contesto: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> non è un valido parametro di regolazione nell’istanza <arg format="%s" ordinal="4" />. <p /></Description>
+  </Message>
+  <Message number="2407" eDefine="">
+    <Title>Pianificazione inesistente</Title>
+    <Description>La pianificazione <arg format="%s" ordinal="2" /> non esiste nell’alimentazione <arg format="%s" ordinal="3" />, in <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>I risultati di saldatura non saranno quelli attesi.</Consequences>
+    <Actions>Accertarsi che la pianificazione sia stata creata prima di utilizzarla in un’istruzione di saldatura.</Actions>
+  </Message>
+  
+  
+  <Message number="2410" eDefine="">
+    <Title>Errore memoria di programma (EPROM)</Title>
+    <Description>La memoria di programma è danneggiata nell'unità <arg format="%s" ordinal="1" />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Riavviare la macchina. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2411" eDefine="">
+    <Title>Errore RAM del microprocessore</Title>
+    <Description>Il microprocessore non è in grado di stampare/leggere la memoria interna nell'unità <arg format="%s" ordinal="1" />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Riavviare la macchina. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2412" eDefine="">
+    <Title>Errore RAM esterno</Title>
+    <Description>Il microprocessore non è in grado di stampare/leggere la memoria esterna nell'unità <arg format="%s" ordinal="1" />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Riavviare la macchina. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2413" eDefine="">
+    <Title>Alimentazione 5 V bassa</Title>
+    <Description>Tensione di alimentazione troppo bassa nell'unità <arg format="%s" ordinal="1" />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Il processo di saldatura corrente è stato arrestato e l'avvio è impedito.</Consequences>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2414" eDefine="">
+    <Title>Tensione CC intermedia oltre i limiti</Title>
+    <Description>La tensione è troppo alta o troppo bassa nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>L'alimentazione è stata interrotta e non può essere avviata.</Consequences>
+    <Causes>Una tensione eccessiva può essere dovuta a gravi transitori nell'alimentazione di rete o a un'alimentazione scarsa (induttanza elevata dell'alimentazione o una fase mancante).</Causes>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2415" eDefine="">
+    <Title>Alta temperatura</Title>
+    <Description>È scattato l'interruttore di sovraccarico termico nell'unità <arg format="%s" ordinal="1" />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Il processo di saldatura corrente è stato interrotto e non può esser riavviato finché non è stato eseguito il reset dell'interruttore.</Consequences>
+    <Actions>Verificare che le prese e le uscite dell'aria di raffreddamento non siano bloccate o intasate di sporcizia. Verificare l'indice di utilizzazione per verificare che l'attrezzatura non sia sovraccaricata.</Actions>
+  </Message>
+  <Message number="2416" eDefine="">
+    <Title>Corrente primaria alta</Title>
+    <Description>L’unità d’alimentazione <arg format="%s" ordinal="1" /> assorbe troppa corrente dalla tensione CC che la fornisce.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>L'alimentazione è stata interrotta e non può essere avviata.</Consequences>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2417" eDefine="">
+    <Title>Tensione batteria o alimentazione bassa</Title>
+    <Description>Unità: <arg format="%s" ordinal="1" /><p />Vedere la descrizione corrispondente all’unità interna: <arg format="%s" ordinal="3" /><p /><p />WDU: Tensione batteria bassa +3 V <p />Tensione batteria troppo bassa nell'unità <arg format="%s" ordinal="1" />. Se la batteria non viene sostituita, tutti  dati memorizzati verranno perduti.<p /><p />PS: alimentazione +15 V<p />L'alimentazione è troppo alta o troppo bassa nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2418" eDefine="">
+    <Title>Alimentazione -15 V</Title>
+    <Description>L’alimentazione è troppo alta o troppo bassa nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2419" eDefine="">
+    <Title>Alimentazione +24 V</Title>
+    <Description>L’alimentazione è troppo alta o troppo bassa nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2420" eDefine="">
+    <Title>Servo corrente / Errore servo velocità filo</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice d’errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2421" eDefine="">
+    <Title>Errore di comunicazione (avvertenza)</Title>
+    <Description>Il carico nel CAN-Bus è temporaneamente troppo alto nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>L'unità di alimentazione/unità di alimentazione del filo ha perduto il contatto con l'unità dati di saldatura.</Consequences>
+    <Actions>Verificare che tutta l'attrezzatura sia collegata correttamente. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  
+  <Message number="2423" eDefine="">
+    <Title>Errore di comunicazione</Title>
+    <Description>Il CAN-bus del sistema ha interrotto temporaneamente il suo funzionamento, a causa del carico troppo elevato.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Il processo di saldatura corrente viene arrestato.</Consequences>
+    <Actions>Verificare che tutta l'attrezzatura sia collegata correttamente. Spegnere l'alimentazione di rete per eseguire il reset dell'unità. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2424" eDefine="">
+    <Title>Messaggi perduti</Title>
+    <Description>Il microprocessore non è in grado di elaborare i messaggi in arrivo con sufficiente rapidità e sono state perdute informazioni nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  
+  <Message number="2426" eDefine="">
+    <Title>Contatto perduto con MEK</Title>
+    <Description>Unità: <arg format="%s" ordinal="1" /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2427" eDefine="">
+    <Title>Contatto perduto</Title>
+    <Description>L'unità dati di saldatura (WDU) ha perduto il contatto con l'unità di alimentazione (PS) nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Il processo di saldatura corrente viene arrestato.</Consequences>
+    <Actions>Verificare i cavi. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2428" eDefine="">
+    <Title>Errore di memoria nella RAM della memoria dati alimentata dalla batteria</Title>
+    <Description>La batteria ha perduto la tensione nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità. È stato eseguito il reset dell'unità dati di saldatura.</Actions>
+  </Message>
+  <Message number="2429" eDefine="">
+    <Title>Valori di impostazione non permessi memorizzati nella RAM</Title>
+    <Description>Valori non permessi sono stati rilevati all'avvio nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Eliminare tutti i dati contenuti nell'unità dati di saldatura.<p />Spegnere l'alimentazione di rete per eseguire il reset dell'unità. È stato eseguito il reset dell'unità di saldatura.</Actions>
+  </Message>
+  <Message number="2430" eDefine="">
+    <Title>Valori di impostazione incompatibili memorizzati nella RAM</Title>
+    <Description>Sono state specificate combinazioni di dati di saldatura non permesse nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2431" eDefine="">
+    <Title>Overflow buffer di trasmissione</Title>
+    <Description>L'unità dati di saldatura non gestisce la trasmissione delle informazioni alle altre unità con sufficiente rapidità nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità.</Actions>
+  </Message>
+  <Message number="2432" eDefine="">
+    <Title>Overflow buffer di ricezione</Title>
+    <Description>L'unità dati di saldatura non gestisce l’elaborazione delle informazioni dalle altre unità con sufficiente rapidità.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità.</Actions>
+  </Message>
+  
+  <Message number="2434" eDefine="">
+    <Title>Formato incompatibile dei dati di saldatura</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice d’errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2435" eDefine="">
+    <Title>Errore di programma</Title>
+    <Description>Qualcosa ha impedito al processore di svolgere normalmente le operazioni nel programma nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Il programma viene riavviato automaticamente. Il processo di saldatura corrente verrà arrestato.</Consequences>
+    <Actions>Rivedere la gestione dei programmi di saldatura durante la saldatura. Se il guasto si ripete, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2436" eDefine="">
+    <Title>Nessun filo</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice d’errore: <arg format="%s" ordinal="2" /><p />Unità interna:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2437" eDefine="">
+    <Title>Dati di programma perduti</Title>
+    <Description>L'esecuzione del programma non funziona nell'unità <arg format="%s" ordinal="1" />.<p /><p />Codice dell’anomalia: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Spegnere l'alimentazione di rete per eseguire il reset dell'unità. Se il guasto persiste, inviare un tecnico dell'assistenza.</Actions>
+  </Message>
+  <Message number="2438" eDefine="">
+    <Title>Nessun flusso d'acqua</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice d’errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2439" eDefine="">
+    <Title>Contatto perduto con scheda TIG</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice d’errore: <arg format="%s" ordinal="2" /><p />Unità interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2441" eDefine="">
+    <Title>Nessun flusso di gas</Title>
+    <Description>Unità di I/O: <arg format="%s" ordinal="1" /><p />Codice d’errore: <arg format="%s" ordinal="2" /><p />Unità interna:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+</Domain>

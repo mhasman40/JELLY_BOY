@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>Ogiltig trimningsparameter</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Sammanhang: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> är inte en giltig trimningsparameter.<p /><p />Arcitune tillåter endast parametrarna 20 - 29 och 31 - 41.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Ogiltigt schemanummer</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Sammanhang: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> är inte ett gilgtigt schemanummer.<p /><p />Arcitune tillåter endast schemana 1 - 99.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>SID-filversionen stöds inte</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Sammanhang: <arg format="%s" ordinal="2" /><p /><p /> SID-filversionen stöds inte.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Standardenhet för I/O är inte angiven</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><p />Ingen förvald IO-enhet har angivits <p />InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribut: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Det gick inte att hitta konfigurationsdata</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROM-fel</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAM-fel</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Externt RAM-fel</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Fel på matningsspänning 5 V</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Fel på hög likspänning</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Fel p.g.a. hög temperatur</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Fel p.g.a. hög primärström</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>Likspänningsfel</Title>
+    <Description>WDU: 3 V (batteri)<p />PS: +15 VC<p /><p />I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>Likspänningsfel</Title>
+    <Description>PS: -15 VC<p /><p />I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>Likspänningsfel</Title>
+    <Description>PS: +15 VB<p /><p />I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Fel på strömservo/trådhastighetsservo</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Kommunikationsfel</Title>
+    <Description>Internbussvarning.<p /><p />I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Kommunikationsfel</Title>
+    <Description>Internbussen är av.<p /><p />I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Meddelande förlorat</Title>
+    <Description>Ett meddelande har förlorats på internbussen.<p /><p />I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Förlorad kontakt med MEK</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Förlorad kontakt med LUD</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Fel på batteridrivet minne</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Oaccepterade inställningar</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Inkompatibla inställningar</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Sändbuffert översvämmad</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Mottagarbuffert översvämmad</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Inkompatibelt svetsdataformat</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Övervakningsfel</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Stack översvämmad</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Inget vattenflöde</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Förlorad kontakt med TIG-kort</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

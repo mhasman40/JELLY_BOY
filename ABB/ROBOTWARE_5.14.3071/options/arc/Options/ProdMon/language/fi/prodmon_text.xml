@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="prodmon_text" Language="fi">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Tämä moduuli on luotu ohjelmallisesti.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Luomispäivämäärä</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Luomisaika</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Jotkin tämän osan hitsaukset ovat keskeneräisiä, tai ne</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>on merkitty huonolaatuisiksi. Merkitse osa tarkastamista varten.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Osa</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Odotettu saumamäärä</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Hitsattu pituus</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Virheellisten saumojen luettelo</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Tuotantoseuranta</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>hitsausta</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>/</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>yhteensä</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="fron_text" Language="en">
+  <Text Name="0">
+    <Value>Áramforrás OK</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Nincs program</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="2">
+    <Value>1. szekunder túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="3">
+    <Value>2. szekunder túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="4">
+    <Value>3. szekunder túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="5">
+    <Value>1. primer túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="6">
+    <Value>2. primer túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="7">
+    <Value>3. primer túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="8">
+    <Value>4. primer túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="9">
+    <Value>5. primer túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="10">
+    <Value>6. primer túlmelegedés-érzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Hiba a szekunder hõérzékelõben</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Hiba a primer hõérzékelõben</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Hiba a 6. érzékelõben</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="17">
+    <Value>A DSP belsõ hibát jelent</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="18">
+    <Value>A DSP BPS  hibát jelent</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="19">
+    <Value>Primer túláram</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="20">
+    <Value>A DSP általános hibát jelent</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="21">
+    <Value>DSP hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Hiba a Flex betöltése közben</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="23">
+    <Value>UST Cfg Mem hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="24">
+    <Value>BPS Cfg Mem hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="25">
+    <Value>UST Cfg Mem hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Cfg Mem hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="27">
+    <Value>A VCC határértéken kívül van</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="28">
+    <Value>A hûtõegység hõérzékelõje elromlott</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="29">
+    <Value>DSP Softcom hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="30">
+    <Value>Huzaladagolási hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="31">
+    <Value>EEProm memória hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="32">
+    <Value>BSP konfig. hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Túlmelegedés az UST-kártyán</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Hibás hõérzékelõ az UST-kártyán</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Belsõ hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Belsõ hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="37">
+    <Value>U-szekunder polaritás megfordítva</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="38">
+    <Value>A robot aktiválta a gyorsleállítást</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Elégtelen hûtõfolyadék-áramlás</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="40">
+    <Value>The licence key is faulty</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Elégtelen hûtõfolyadék-áramlás</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Közbensõ áramkör szimmetria hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Közbensõ áramkör feszültsége túl kicsi</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Közbensõ áramkör feszültsége túl nagy</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Földelési hiba érzékelõ aktiválva</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Huzalberagadási hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Gyújtási idõtúllépés</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="56">
+    <Value>Elfogyott a hegesztõhuzal</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Gáznyomás hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Ívszakadási hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Secondary overvoltage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="60">
+    <Value>SITRE1A has activated the safety cut-out</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="61">
+    <Value>DSP detected several unwanted arcs in quick succession</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="62">
+    <Value>TP08 túlmelegedés</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Interfész hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="64">
+    <Value>A hûtõegység hõérzékelõjének hibája</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="65">
+    <Value>A hûtõegység túlmelegedett</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="66">
+    <Value>A Jobmaster túlmelegedett</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Hibás Jobmaster hõérzékelõ</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Secondary safety cut-out</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Illegális üzemmódváltás hegesztés közben</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="70">
+    <Value>Digitális gázérzékelõ hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="71">
+    <Value>Határérték-hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="72">
+    <Value>A konfig. ikerrõl egyszeresre változott</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="73">
+    <Value>Host computer not found</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="74">
+    <Value>Internal dummy for the Touchsensing display on the RCU</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="75">
+    <Value>MMArc error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="77">
+    <Value>Motor overcurrent</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="78">
+    <Value>Emergency stop</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="79">
+    <Value>VRD error Limitation of open-circuit voltage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="80">
+    <Value>Wirefeeder error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="100">
+    <Value>Ismeretlen parancs</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>Az utasítás formátuma illegális</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>Utasítás páratlan címre</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="103">
+    <Value>Ugrás páratlan címre</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="104">
+    <Value>Definiálatlan sín elérésének kísérlete</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="105">
+    <Value>Belsõ hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="106">
+    <Value>Veremtúlcsordulás</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="107">
+    <Value>Veremtúlcsordulás</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="108">
+    <Value>Belsõ hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="109">
+    <Value>Belsõ hiba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="110">
+    <Value>HOST error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="150">
+    <Value>Nincs teljesítmény a hegesztõnél</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

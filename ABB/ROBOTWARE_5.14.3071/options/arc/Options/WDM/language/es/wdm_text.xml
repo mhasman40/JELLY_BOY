@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="wdm_text" Language="es">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>WDM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Weld Data Monitor</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Tensión</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>V </Value>
+    <Comment>voltage unit</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>tensión</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Intensidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>A </Value>
+    <Comment>current unit</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>intensidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Auxiliar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>auxiliar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Aux_1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Aux_2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>leve</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Leve</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>grave</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Grave</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Firma</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>firma</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>estabilidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Estabilidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>calidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Calidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>uniformidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>Uniformidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Aprendizaje</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ciclos aprendidos</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Ciclos aprendidos</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>tolerancia</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Tolerancia</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>Configuración de WDM iniciada</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Configuración de WDM completada</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>primera señal auxiliar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>segunda señal auxiliar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Weld Data Monitor ha detectado tensión</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Weld Data Monitor ha detectado intensidad</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Weld Data Monitor ha detectado la señal auxiliar 1 </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Weld Data Monitor ha detectado la señal auxiliar 2 </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>infracción en</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>en la tarea</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Valor medido</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Límite mínimo</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Límite máximo</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

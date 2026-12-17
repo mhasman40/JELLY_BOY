@@ -1,0 +1,73 @@
+#
+# Generated backup file, do not edit.
+#
+# Originally at: /hd0a/BACKUP/16-63085_Backup_20170522d
+# 00-01-01  04:53:42
+#
+>>SYSTEM_ID:
+16-63085
+
+>>PRODUCTS_ID:
+RobotWare Version: 5.14.3071.03
+3HEA-016-63085 Version: 1.00.0000.00
+AW-MILLER-AA-007 Version: 5.14.3017.07
+
+  RW Control module key
+  RobotWare OS and English
+  709-x DeviceNet
+  709-2/709-5 Master/Slave Dual
+  608-1 World Zones
+  611-1 Path Recovery
+  613-1 Collision Detection
+  616-1 PC Interface
+  617-1 FlexPendant Interface
+  633-1 Arc
+  650-x Power source type
+  External option loaded Welder
+  652-1 BullsEye
+  653-x Torch Service
+  653-2 Binzel - TC97
+  657-x SmarTac
+  657-1 SmarTac - IO version
+  RW Drive module 1 key
+  ABB standard manipulator
+  IRB 1600
+  IRB 1600-8
+  1600-8/1.45
+  Drive System 09 1600/1520
+  Additional drive
+  ADU-790A in position X3
+  ADU-790A in position Y3
+  No drive in position Z3
+  3HEA-016-63085.00
+
+>>ROBOT_TYPE:
+1600-8/1.45
+
+>>HOME:
+All public files and directories
+
+>>SYSPAR:
+SYS.cfg
+PROC.cfg
+EIO.cfg
+SIO.cfg
+MOC.cfg
+MMC.cfg
+
+
+>>TASK1: (T_ROB1,NewProgramName,)
+PROGMOD/mAbsJ.mod @ mabsj.mod
+SYSMOD/user.sys @ user.sys
+PROGMOD/mInterno.mod @ minterno.mod
+PROGMOD/mBase.mod @ mbase.mod
+PROGMOD/mLateral.mod @ mlateral.mod
+PROGMOD/mMainModule.mod @ mmainmodule.mod
+PROGMOD/mTuboSuperior.mod @ mtubosuperior.mod
+PROGMOD/CalibData.mod @ calibdata.mod
+
+>>TASK2: (tAwSys_1,,)
+SYSMOD/user.sys @ user.sys
+
+
+>>EOF:

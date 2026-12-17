@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ko" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac 구성 오류</Title>
+    <Description>PROC에서 제공하는 신호 이름을 EIO에서 찾을 수 없습니다.</Description>
+    <Actions>PROC 구성 및 EIO 구성을 확인하십시오.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac 구성 오류</Title>
+    <Description>I/O 연결을 설정하는 동안 오류가 발생했습니다.</Description>
+    <Actions>PROC 구성 및 EIO 구성을 확인하십시오.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac 구성 오류</Title>
+    <Description>PROC 구성에서 SmarTac를 찾을 수 없습니다.<p /><arg format="%s" ordinal="1" /><p /></Description>
+    <Causes>오류가 있는 PROC 구성 파일을 로드했습니다.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac 구성 오류</Title>
+    <Description>SmarTac에서 PROC 구성의 잘못된 형식을 접근하려 했습니다.<p /><arg format="%s" ordinal="1" /><p />.</Description>
+    <Causes>오류가 있는 PROC 구성 파일을 로드했습니다.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac 구성 오류</Title>
+    <Description>SmarTac에서 PROC 구성을 접근하는 동안 알 수 없는 오류가 발생했습니다.<p /><arg format="%s" ordinal="1" /><p /></Description>
+    <Causes>오류가 있는 PROC 구성 파일을 로드했습니다.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac 결과</Title>
+    <Description>검색 결과: <arg format="%s" ordinal="1" /><p /><p />검색 유형: 1차원 검색<p />검색 이름: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac 검색 재정의</Title>
+    <Description>Search_1D에서 옵션 허용범위를 초과했습니다.<p /><p />검색 이름: <arg format="%s" ordinal="1" /><p />옵셋 크기 = <arg format="%s" ordinal="2" /><p />미리 설정된 허용범위 = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac 검색 재정의</Title>
+    <Description>검색에 실패한 후 기본 검색 결과가 선택되었습니다.<p />수동 재정의가 선택되었습니다.<p /><p />검색 유형: 1차원 검색<p />검색 이름: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac 결과</Title>
+    <Description>부품이 감지되었습니다.<p /><p />검색 유형: 부품 검색</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac 검색 재정의</Title>
+    <Description>기본 검색 결과가 선택되었습니다.<p />부품 검색 중에 부품을 찾을 수 없습니다.<p /><p />수동 재정의 'TRUE'가 선택되었습니다.<p /><p />검색 유형: 부품 검색</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac 검색 재정의</Title>
+    <Description>기본 검색 결과가 선택되었습니다.<p />부품 검색 중에 부품을 찾을 수 없습니다.<p /><p />수동 재정의 'FALSE'가 선택되었습니다.<p /><p />검색 유형: 부품 검색</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac 결과</Title>
+    <Description>위치 결과: <arg format="%s" ordinal="1" /><p />너비 결과: <arg format="%s" ordinal="2" /><p /><p />검색 유형: 홈<p />검색 이름: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac 검색 재정의</Title>
+    <Description>Groove 검색에 실패한 후 기본 검색 결과가 선택되었습니다.<p />수동 재정의가 선택되었습니다.<p /><p />검색 유형: 홈<p />검색 이름: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac 텍스트 오류</Title>
+    <Description>SmarTac에서 텍스트를 접근할 수 없습니다.<p />지정된 인덱스: <arg format="%s" ordinal="1" /><p />텍스트 테이블: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac에서 메시지를 올바르게 표시할 수 없습니다.</Consequences>
+    <Actions>ABB에 보고합니다.</Actions>
+  </Message>
+</Domain>

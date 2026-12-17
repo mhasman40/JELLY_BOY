@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="fi" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Navigaattorin kokoonpanovirhe</Title>
+    <Description>Navigaattorin kokoonpanovirhe. IO:ta <arg format="%s" ordinal="1" /> EI löydy.</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Navigaattorin kokoonpanovirhe</Title>
+    <Description>Navigaattorin kokoonpanovirhe. Navigaattori ei löydä kohdetta: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Navigaattorin kokoonpanovirhe</Title>
+    <Description>Navigaattorin kokoonpanovirhe. Navigaattori yritti käyttää virheellistä tyyppiä: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Navigaattorin kokoonpanovirhe</Title>
+    <Description>Navigaattorin kokoonpanovirhe. Tuntematon virhe yritettäessä käyttää kohdetta: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Navigaattorin virhe</Title>
+    <Description>Sphere-parametria nimellä <arg format="%s" ordinal="1" /> ei voitu paikallistaa.</Description>
+    <Causes>Nimellispisteen tarkkuus ei riitä.<p />Hakusäde on liian pieni.</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Navigaattorin kokoonpanovaroitus</Title>
+    <Description>Navigaattorilla on määrittämätön IO.</Description>
+  </Message>
+</Domain>

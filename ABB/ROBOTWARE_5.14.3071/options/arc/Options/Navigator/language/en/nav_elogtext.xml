@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="en" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Navigator Configuration Error</Title>
+    <Description>Navigator configuration error. IO <arg format="%s" ordinal="1" /> NOT found.</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Navigator Configuration Error</Title>
+    <Description>Navigator configuration error. Navigator was unable to find: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> in PROC configuration.</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Navigator Configuration Error</Title>
+    <Description>Navigator configuration error. Navigator tried to access an illegal type: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> in PROC configuration.</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Navigator Configuration Error</Title>
+    <Description>Navigator configuration error. Navigator experienced an unknown error trying to access: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> in PROC configuration.</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Navigator error</Title>
+    <Description>Sphere with name <arg format="%s" ordinal="1" /> could not be localized.</Description>
+    <Causes>Nominal point doesn't have sufficient accuracy.<p />Search radius is too small.</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Navigator Configuration Warning</Title>
+    <Description>Navigator has unconfigured IO.</Description>
+  </Message>
+</Domain>

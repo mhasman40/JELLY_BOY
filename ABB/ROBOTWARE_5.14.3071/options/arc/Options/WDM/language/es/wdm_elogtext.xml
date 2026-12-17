@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="es" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Monitor de datos de soldadura</Title>
+    <Description>La configuración está completa para <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>Error de configuración de WDM</Title>
+    <Description>La configuración ha fallado para <arg format="%s" ordinal="1" /></Description>
+    <Consequences>El monitor de datos de soldadura no funcionará.</Consequences>
+    <Actions>Revise la configuración de PROC para corregirla.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>Error de E/S de alias de WDM</Title>
+    <Description>Las señales definidas en el PROC no son válidas.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>El monitor de datos de soldadura no funcionará.</Consequences>
+    <Actions>Revise la configuración del PROC para corregirla.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM no pudo leer WDM_SETTINGS</Title>
+    <Description>No se pudo leer el valor 'chart' de la sección<p />WDM_SETTINGS del PROC.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>El monitor de datos de soldadura no guardó los archivos de diagramas.</Consequences>
+    <Actions>Revise la configuración del PROC para corregirla.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM no pudo leer WDM_SETTINGS</Title>
+    <Description>No se pudo leer el valor de la señal de E/S de la sección<p />WDM_SETTINGS del PROC.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>El monitor de datos de soldadura no funcionará.</Consequences>
+    <Actions>Revise la configuración del PROC para corregirla.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM no pudo leer WDM_STABILITY</Title>
+    <Description>No se encuentra la sección WDM_STABILITY del PROC.<p />Se han aplicado los valores predeterminados.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM no pudo leer WDM_STABILITY</Title>
+    <Description>No se pudo leer la sección WDM_STABILITY del PROC.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Es posible que el monitor de datos de soldadura no funcione.</Consequences>
+    <Actions>Revise la configuración del PROC para corregirla.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM no pudo leer WDM_SIGNATURE</Title>
+    <Description>No se encuentra la sección WDM_SIGNATURE o WDM_SIGNATURE_DATA del PROC.<p />Se han aplicado los valores predeterminados.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM no pudo leer WDM_SIGNATURE</Title>
+    <Description>No se pudo leer la sección WDM_SIGNATURE o WDM_SIGNATURE_DATA del PROC.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Es posible que el monitor de datos de soldadura no funcione.</Consequences>
+    <Actions>Revise la configuración del PROC para corregirla.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM no pudo leer WDM_TOLERANCE</Title>
+    <Description>No se pudo leer la sección WDM_TOLERANCE del PROC.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Es posible que el monitor de datos de soldadura no funcione.</Consequences>
+    <Actions>Revise la configuración del PROC para corregirla.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>Resultado de aprendizaje de WDM almacenado</Title>
+    <Description>Ha finalizado un ciclo de aprendizaje para <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> de <arg format="%s" ordinal="4" /> ciclos de aprendizaje completados.<p />Tamaño de muestra: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>Aprendizaje de WDM completado</Title>
+    <Description>El aprendizaje se ha completado para <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> de <arg format="%s" ordinal="4" /> ciclos de aprendizaje completados.<p />Tamaño de muestra: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>La monitorización estará activada la próxima vez que se suelde este cordón.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>Archivo de firma de WDM no accesible</Title>
+    <Description>No se pudo leer la firma almacenada.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /><p />Es posible que el archivo haya sido dejado abierto por otra aplicación.</Description>
+    <Consequences>El monitor de datos de soldadura no puede evaluar este cordón de soldadura.</Consequences>
+    <Actions>Es posible que el problema se resuelva para el próximo ciclo de aprendizaje al iniciar el controlador y empezar desde Main.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>Archivo de firma de WDM no accesible</Title>
+    <Description>No se pudo escribir en la firma almacenada.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /><p />Es posible que el archivo haya sido dejado abierto por otra aplicación.</Description>
+    <Consequences>El monitor de datos de soldadura no puede evaluar este cordón de soldadura.</Consequences>
+    <Actions>Es posible que el problema se resuelva para el próximo ciclo de aprendizaje al iniciar el controlador y empezar desde Main.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>Archivo de resultados de WDM no accesible</Title>
+    <Description>No se pudieron leer los resultados medidos.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /><p />Es posible que el archivo haya sido dejado abierto por otra aplicación.</Description>
+    <Consequences>El monitor de datos de soldadura no puede evaluar este cordón de soldadura.</Consequences>
+    <Actions>Es posible que el problema se resuelva para el próximo ciclo de aprendizaje al iniciar el controlador y empezar desde Main.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Tiempo límite agotado en la lectura de datos de WDM</Title>
+    <Description>No se pudieron leer los datos del archivo binario dentro de un intervalo razonable.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /><p />Tiempo límite: <arg format="%s" ordinal="3" /> segundos</Description>
+    <Consequences>El monitor de datos de soldadura no puede evaluar este cordón de soldadura.</Consequences>
+    <Actions>Elimine los archivos de WDM almacenados y repita el aprendizaje.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Error de suma de comprobación de datos de WDM</Title>
+    <Description>Los datos leídos del archivo binario no coinciden con el tamaño esperado.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>El monitor de datos de soldadura no puede evaluar este cordón de soldadura.</Consequences>
+    <Actions>Elimine los archivos de WDM almacenados y repita el aprendizaje.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Error desconocido de WDM</Title>
+    <Description>Se ha producido un error inesperado en WriteSigData.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>El monitor de datos de soldadura no puede evaluar este cordón de soldadura.</Consequences>
+    <Actions>Informe a su representante de ABB.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Error desconocido de WDM</Title>
+    <Description>Se ha producido un error inesperado en EvalSigData.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>El monitor de datos de soldadura no puede evaluar este cordón de soldadura.</Consequences>
+    <Actions>Informe a su representante de ABB.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>Archivo de firma de WDM demasiado corto</Title>
+    <Description>Se alcanzó el final del archivo de firma antes de la finalización de la soldadura.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /><p />Número actual de muestras: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>El monitor de datos de soldadura no puede evaluar este cordón de soldadura.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Error de acceso a archivo de WDM</Title>
+    <Description>Imposible abrir el archivo de datos binarios descrito a continuación.<p />Archivo: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /><p />Es posible que el archivo haya sido dejado abierto por otra aplicación.</Description>
+    <Consequences>El monitor de datos de soldadura no funcionará.</Consequences>
+    <Actions>Es posible que el problema se resuelva para el próximo ciclo de aprendizaje al iniciar el controlador y empezar desde Main. Es posible que la eliminación del archivo también resuelva el problema.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Error de acceso a archivo de WDM</Title>
+    <Description>Imposible cerrar un archivo de datos binarios.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Es posible que el monitor de datos de soldadura no funcione.</Consequences>
+    <Actions>Es posible que el problema se resuelva para el próximo ciclo de aprendizaje al iniciar el controlador y empezar desde Main. Es posible que la eliminación del archivo también resuelva el problema.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Error de acceso a archivo de WDM</Title>
+    <Description>Imposible cerrar el archivo de datos binarios descrito a continuación.<p />Archivo: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>El monitor de datos de soldadura no funcionará.</Consequences>
+    <Actions>Es posible que el problema se resuelva para el próximo ciclo de aprendizaje al iniciar el controlador y empezar desde Main. Es posible que la eliminación del archivo también resuelva el problema.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Error de tamaño de muestra de WDM</Title>
+    <Description>El número de puntos almacenados en el último cordón de soldadura no coincide con el número almacenado en el archivo de firma existente.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /><p />Muestras medidas: <arg format="%s" ordinal="3" /><p />Muestras de firma: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>El monitor de datos de soldadura no podrá evaluar los datos de este cordón.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>Error de fin de soldadura de WDM</Title>
+    <Description>Se ha producido un error no especificado al final del cordón.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Es posible que el monitor de datos de soldadura no funcione.</Consequences>
+    <Actions>Póngase en contacto con su representante de ABB.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>Error de inicio de soldadura de WDM</Title>
+    <Description>Se ha producido un error no especificado al inicio del cordón.<p />Tarea: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Es posible que el monitor de datos de soldadura no funcione.</Consequences>
+    <Actions>Póngase en contacto con su representante de ABB.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>Aprendizaje de WDM iniciado</Title>
+    <Description>No hay ninguna signatura almacenada anteriormente para <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />. El aprendizaje comenzará ahora.<p />Ciclos de aprendizaje necesarios: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>Error de recurso de texto de WDM</Title>
+    <Description>Error de recurso de texto.<p />El monitor de datos de soldadura no pudo acceder al texto.<p />Índice: <arg format="%s" ordinal="1" /><p />Archivo: <arg format="%s" ordinal="2" /><p />Tarea: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Póngase en contacto con su representante de ABB.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Infracción leve de WDM</Title>
+    <Description>Se ha producido una infracción leve de <arg format="%s" ordinal="1" /> en el cordón <arg format="%s" ordinal="2" />. <p /><p />Valor medido: <arg format="%s" ordinal="3" /><p />Límite máximo: <arg format="%s" ordinal="4" /><p />Límite mínimo: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Infracción grave de WDM</Title>
+    <Description>Se ha producido una infracción grave de <arg format="%s" ordinal="1" /> en el cordón <arg format="%s" ordinal="2" />. <p /><p />Valor medido: <arg format="%s" ordinal="3" /><p />Límite máximo: <arg format="%s" ordinal="4" /><p />Límite mínimo: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>Error de WDM</Title>
+    <Description>Se ha producido un error no especificado en el monitor de datos de soldadura para la tarea <arg format="%s" ordinal="1" /></Description>
+    <Actions>Póngase en contacto con su representante de ABB.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>Disparador de WDM preparado</Title>
+    <Description>El monitor de datos de soldadura está preparado para el muestro de los datos de la tarea <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>Fallo de suscripciones de disparador de WDM</Title>
+    <Description>Fallo de suscripciones de disparo del monitor de datos de soldadura para la tarea <arg format="%s" ordinal="1" /></Description>
+    <Consequences>El monitor de datos de soldadura no funcionará.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>Fallo de configuración de E/S de disparador de WDM</Title>
+    <Description>Fallo de conexiones de E/S de disparo del monitor de datos de soldadura para la tarea <arg format="%s" ordinal="1" /></Description>
+    <Consequences>El monitor de datos de soldadura no funcionará.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>Error de frecuencia de oscilación de WDM</Title>
+    <Description>La frecuencia de oscilación es demasiado rápida para <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>WDM reducirá la frecuencia de muestreo a una fracción de la frecuencia de oscilación.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Error de frecuencia de oscilación de WDM</Title>
+    <Description>La frecuencia de oscilación es demasiado rápida para <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>No se producirá ninguna monitorización.</Consequences>
+    <Actions>Reduzca la frecuencia de oscilación para activar la monitorización de datos de soldadura.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Error de cambio de oscilación de WDM</Title>
+    <Description>Los parámetros de oscilación han cambiado desde el aprendizaje del cordón <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No se producirá ninguna monitorización.</Consequences>
+    <Actions>Elimine la firma almacenada y repita el aprendizaje con nuevos parámetros.  También puede restaurar los parámetros anteriores.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>Error de cambio de velocidad de WDM</Title>
+    <Description>La velocidad de desplazamiento de soldadura ha cambiado desde el aprendizaje del cordón <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No se producirá ninguna monitorización.</Consequences>
+    <Actions>Elimine la firma almacenada y repita el aprendizaje con nuevos parámetros.  También puede restaurar los parámetros anteriores.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>Longitud de cordón de WDM cambiada</Title>
+    <Description>La longitud de cordón de soldadura ha cambiado desde el aprendizaje del cordón <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>No se producirá ninguna monitorización.</Consequences>
+    <Actions>Si los objetivos que definen el cordón han sido modificados intencionadamente, elimine la firma almacenada y repita el aprendizaje con los nuevos objetivos.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>Error de frecuencia de muestreo de WDM</Title>
+    <Description>La frecuencia de muestreo es demasiado rápida para <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM reducirá la frecuencia de muestreo a una fracción de la frecuencia solicitada.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>Error de frecuencia de muestreo de WDM</Title>
+    <Description>La frecuencia de muestreo es demasiado rápida para <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No se producirá ninguna monitorización.</Consequences>
+    <Actions>Reduzca la frecuencia de muestreo para activar la monitorización de datos de soldadura.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Error de cambio de datos de soldadura de WDM</Title>
+    <Description>Los parámetros de soldadura han cambiado desde el aprendizaje del cordón <arg format="%s" ordinal="1" /> en la tarea <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No se producirá ninguna monitorización.</Consequences>
+    <Actions>Elimine la firma almacenada y repita el aprendizaje con nuevos parámetros.  También puede restaurar los parámetros anteriores.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>Muestras de sincronización de WDM</Title>
+    <Description>El número de segmento de los datos almacenados va por detrás de la muestra real.  Éste es un comportamiento normal asociado a los paros de ejecución.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Es posible que algunas muestras hayan sido omitidas durante la transición entre segmentos.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>Muestras de sincronización de WDM</Title>
+    <Description>El número de segmento de la muestra real va por detrás de los datos almacenados.  Éste es un comportamiento normal asociado a los paros de ejecución.<p />Nombre de cordón: <arg format="%s" ordinal="1" /><p />Tarea: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Es posible que algunas muestras hayan sido omitidas durante la transición entre segmentos.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>Distancia de muestreo de WDM cambiada</Title>
+    <Description>Los parámetros de oscilación o la distancia de muestreo sin oscilación han cambiado porque finalizó el aprendizaje para el cordón <arg format="%s" ordinal="1" /> de la tarea <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>No se producirá ninguna monitorización.</Consequences>
+    <Actions>Elimine la firma almacenada y repita el aprendizaje con nuevos parámetros.  También puede restaurar los parámetros anteriores.</Actions>
+  </Message>
+</Domain>

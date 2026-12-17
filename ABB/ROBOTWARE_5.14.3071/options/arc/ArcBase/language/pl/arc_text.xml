@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="arc_text" Language="pl">
+  <Text Name="1">
+    <Value>Menu przywracania </Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Wybierz odpowiednie opcje:</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>– Przerwij proces i zatrzymaj.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>– Przejdz krótki odcinek do przodu i wznów.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>– Przejdz do nastepnego miejsca spawania i wznów.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>– Przejdz do nastepnej czesci i wznów.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>– Wznów spawanie w miejscu bledu.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Przerwij</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Przejdz do przodu</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Pomin polaczenie</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Pomin czesc</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Wznów</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Nastepujacy blad spawania</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>wystapil: </Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Wybierz odpowiednie opcje...</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Nieznany blad</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Przesun na zewnatrz</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>Ewakuacja</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>Blad RobotWare Arc</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Odleglosc przejscia do przodu</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>Wybrano przejscie do przodu o krótki</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>odcinek przed ponownym uruchomieniem programu.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Wybierz odpowiedni odcinek </Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>przejscia.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Przywracanie po bledzie spawania</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Robot przesunal sie z</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>blednej pozycji.  Robot spróbuje</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>powrócic do blednej pozycji.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>punkt przeciecia.  Robot spróbuje</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>powrócic do punktu przeciecia.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Nie ustawiono sygnalu kontroli gazu.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Sprawdz system gazowy.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Nie ustawiono sygnalu kontroli wody.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Sprawdz system chlodzenia.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Nie ustawiono sygnalu kontroli luku.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Nie ustawiono sygnalu kontroli napiecia.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Nie ustawiono sygnalu kontroli pradu.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Nie ustawiono sygnalu kontroli podawania drutu.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>Nie ustawiono sygnalu kontroli drutu. </Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>Zajarzenie luku nie powiodlo sie.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>Zajarzenie luku nie powiodlo sie na etapie wypelniania krateru.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Nie ustawiono sygnalu kontroli palnika.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Sprawdz palnik spawalniczy.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Nie ustawiono sygnalu kontroli spawania.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Nie ustawiono sygnalu kontroli wylaczania spawania.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Sprawdz urzadzenia spawalnicze.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Proces zostal zatrzymany podczas spawania przez</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="56">
+    <Value>wejscie cyfrowe „zatrzymanie procesu”.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Blad sledzenia.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Blad urzadzen spawalniczych.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Procedura uslugi nie zostala</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="60">
+    <Value>znaleziona</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="61">
+    <Value>Sprawdz</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="62">
+    <Value>instrukcje</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Luk</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Palnik spawalniczy</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Gaz</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Woda</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Napiecie</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Prad</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Nieznane</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="70">
+    <Value> na poczatku spawania.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="71">
+    <Value> na koncu spawania.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="72">
+    <Value>Procedura uzytkownika nie zostala</Value>
+    <Comment>WER</Comment>
+  </Text>
+</Resource>

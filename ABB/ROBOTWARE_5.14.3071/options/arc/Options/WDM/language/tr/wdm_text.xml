@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="wdm_text" Language="tr">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>WDM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Weld Data Monitor</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Voltaj</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>V</Value>
+    <Comment>voltage unit</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>voltaj</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Akim</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>A</Value>
+    <Comment>current unit</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>akim</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Yardimci</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>yardim</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Aux_1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Aux_2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>hafif</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Hafif</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>büyük</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Büyük</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Imza</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>imza</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>stabilite</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Stabilite</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>kalite</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Kalite</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Düzlük</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>düzlük</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Ögrenme</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ögrenilen çevrimler</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Ögrenilen Çevrimler</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>tolerans</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Tolerans</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>WDM yapilandirmasi baslatildi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>WDM yapilandirmasi tamamlandi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>birinci yardimci sinyal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>ikinci yardimci sinyal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Weld Data Monitor bir voltaj belirledi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Weld Data Monitor bir akim belirledi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Weld Data Monitor bir yardimci 1 belirledi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Weld Data Monitor bir yardimci 2 belirledi</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>kesir</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>islem</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Ölçülen deger</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Minimum limit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Maksimum limit</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

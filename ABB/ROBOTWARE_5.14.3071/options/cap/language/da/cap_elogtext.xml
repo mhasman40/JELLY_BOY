@@ -1,0 +1,425 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="da" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Procesovervågningsfasen PRE</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Procesovervågningsfasen PRE_START</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen PRE_START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Procesovervågningsfasen START</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Procesovervågningsfasen MAIN</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Procesovervågningsfasen END_MAIN</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen END_MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Procesovervågningsfasen POST1</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Procesovervågningsfasen END_POST1</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen END_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Procesovervågningsfasen POST2</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Procesovervågningsfasen END_POST2</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågning mislykkedes for procesfasen END_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der ikke virkede:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Timeout for start af bevægelse</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Tiden (<arg format="%s" ordinal="2" /> sekund(er)) mellem start af processen og robottens bevægelse er for lang.<p /></Description>
+    <Actions> Kontrollér procesudstyret.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Programprocessen blev afbrudt</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Programprocessen blev ikke afsluttet korrekt.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Den endelige efterbevægelsesfase blev ikke udført.</Consequences>
+    <Causes>1. De logiske RAPID-instruktioner i en sekvens af programinstruktioner for bevægelse bruger for meget kørselstid.<p />2. Den sidste instruktion i sekvensen af programinstruktioner for bevægelse, som ikke indikerer en sekvensafslutning.<p />3. En procesfejl opstod for tæt på processens slutpunkt: Der udføres ikke en proces-genstart.<p /></Causes>
+    <Actions>Fjern de logiske instruktioner, der er årsag til forsinkelsen,<p />eller<p />kontrollér, at den sidste programinstruktion for bevægelse indikerer, at det er den sidste.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Funktionen "Optical Tracking" eller "Weldguide" mangler</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Det valgfrie argument "\Track" kan muligvis ikke bruges uden funktionen "Optical Tracking" eller "Weldguide".<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fjern det valgfrie argument "\Track",<p />eller<p />bestil en RobotWare-nøgle, der – afhængigt af udstyret – indeholder funktionen "Optical Tracking" eller "Weldguide".</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Funktionen Path Offset mangler
+</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Skiftepunktet "\Corr" kan muligvis ikke bruges uden funktionen Path Offset.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fjern skiftepunktet "\Corr"<p />eller<p />bestil en RobotWare-nøgle, der indeholder funktionen "Path Offset".
+</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Usikkert flyvende stop</Title>
+    <Description>Programkørslen fortsatte til den næste RAPID-instruktion inden procesapplikationen blev tilendebragt.</Description>
+    <Consequences>Hvis en procesfejl opstår, vil applikationen blive stoppet i farten, men robotbevægelsen bliver ikke standset.</Consequences>
+    <Causes>Zonestørrelsen og fly_end-distancen i instruktionen til det flyvende stop stemmer ikke overens.</Causes>
+    <Actions>Forøg fly_end-distancen eller formindsk zonestørrelsen i instruktionen med flyvende stop.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Procesdatabuffer fuld</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Procesdatabufferen er fuld. Det seneste procesdatasæt og robtarget er blevet erstattet med den aktive instruktions datasæt og robtarget.</Description>
+    <Consequences>Et sæt med procesdata og en robtarget springes over. Dette kan resultere i bane-genveje og utilstrækkelige procesdata.</Consequences>
+    <Causes>RAPID-programmet indeholder for mange korte fortløbende procesinstruktioner efter hinanden.</Causes>
+    <Actions>Forøg enten længden af de fortløbende procesinstruktioner<p />eller<p />reducér proceshastigheden.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>For mange sideløbende flyvende svejsninger</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Der er for mange korte bevægelser med applikationsproces efter hinanden, som har flyvende start eller flyvende stop, og som er programmeret med en høj proceshastighed.</Description>
+    <Consequences>Robotcontrolleren er gået i en fejltilstand, fordi controllerens ressourcer er utilstrækkelige.</Consequences>
+    <Causes>1. For høj proceshastighed.<p />2. For korte procesbevægelser med flyvende start og stop.</Causes>
+    <Actions>Du kan:<p />1. Reducere proceshastigheden.<p />2. Fjerne flyvende start og/eller stop.<p />3. Forøge længden på procesbevægelserne.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Overvågningsgrænse</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Det maksimale antal signaler, der skal overvåges (maks. 32), er overskredet i en af overvågningsfaserne.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Fjern signaler fra overvågning af fasen <arg format="%s" ordinal="3" />, så grænsen på 32 overholdes.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Ukendt overvågningsliste</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågningslistetypen <arg format="%.3s" ordinal="3" /> er ukendt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Overvågningen er ikke installeret eller er fjernet.</Consequences>
+    <Actions>Skift overvågningslistetype.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Ingen aktiv CAP proces</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Der er ingen aktiv CAP proces til denne instruktion.<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Kontroller, at <arg format="%s" ordinal="3" /> bruges i henhold til dokumentationen.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Processtart ikke tilladt</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Det er ikke muligt at starte processen på den aktuelle instruktion<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Du forsøger at starte processen på en CAP-instruktion, hvor værdien for capdata.first_instr ikke er indstillet til TRUE.</Causes>
+    <Actions>Indstil enten værdien for capdata.first_instr til TRUE<p />  eller<p />Flyt PP til en CAP-instruktion, hvor capdata.first_instr = TRUE<p />  eller<p />Flyt PP til en instruktion, som ikke er en CAP-instruktion.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Robotbevægelse er blokeret</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Det er ikke muligt at starte robotbevægelsen.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>RAPID-instruktionen "StopMove" er blevet udført forud for denne bevægelsesinstruktion.</Causes>
+    <Actions>Du skal udføre RAPID-instruktionen "StartMove" eller "StartMoveRetry" for at fjerne blokeringen for bevægelse af robotten.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Ugyldig ICap-hændelse
+</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> er ugyldig som hændelse for instruktionen ICap.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Brug en af de gyldige ICap-hændelser, der er beskrevet i referencemanualen til CAP.
+</Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Ingen TRAP-rutine til CAP_STOP
+</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />CAP kræver en RAPID TRAP-rutine for at kunne defineres for hændelsen CAP_STOP.<p />Dette er nødvendigt for at stoppe eksternt udstyr, når RAPID-kørslen stopper.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Tilføj en TRAP-rutine til CAP_STOP i RAPID-koden.
+</Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Gå videre uden proces er afsluttet
+</Title>
+    <Description>Robotten har nået til slutningen af den afstand, den skulle flyttes til uden en aktiv programproces.
+</Description>
+    <Actions>Gendannelse:<p />Du kan behandle errno <arg format="%s" ordinal="1" /> i fejlbehandleren
+</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Procesovervågningsfasen END_PRE</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågningen mislykkedes for procesfasen END_PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der mislykkedes:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Procesovervågningsfasen START_POST1</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågningen mislykkedes for procesfasen START_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der mislykkedes:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Procesovervågningsfasen START_POST2</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Overvågningen mislykkedes for procesfasen START_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller det eller de signaler, der mislykkedes:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Gendannelse:<p />Du kan behandle errno <arg format="%.16s" ordinal="5" /> i fejlbehandleren</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Alvorlig procesfejl</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Der er rapporteret en alvorlig procesfejl. I de tidligere fejlmeddelelser finder du yderligere oplysninger om fejlårsagen.</Description>
+    <Actions>Det anbefales kraftigt at genstarte systemet eller flytte programmarkøren.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Ugyldig sidebevægelsesform</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte sidebevægelsesform er ugyldig:<p />[Ingen form = 0, zigzag-form = 1, V-form = 2, Trekantform = 3]<p /></Description>
+    <Actions>Ret komponenten shape.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Ugyldig sidebevægelseslængde</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte sidebevægelseslængde er ugyldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Ret komponenten length.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Ugyldig sidebevægelsescyklustid</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte sidebevægelsescyklustid er ugyldig:<p />(0 - 100) [s]<p /></Description>
+    <Actions>Ret komponenten cycle_time.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Ugyldig sidebevægelsesbredde</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte sidebevægelsesbredde er ugyldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Ret komponenten width.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Ugyldig sidebevægelseshøjde</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte sidebevægelseshøjde er ugyldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Ret komponenten height</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Ugyldig forsinkelse af sidebevægelse til venstre</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte dwell_left for sidebevægelse er ugyldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Ret komponenten dwell_left</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Ugyldig forsinkelse af sidebevægelse i midten</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte dwell_center for sidebevægelse er ugyldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Ret komponenten dwell_center</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Ugyldig forsinkelse af sidebevægelse til højre</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte dwell_right for sidebevægelse er ugyldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Ret komponenten dwell_right</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Ugyldig skævbelastning af sidebevægelse</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte skævbelastning af sidebevægelsen er ugyldig:<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Ret komponenten bias</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Ugyldig retningsvinkel for sidebevægelse</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte retningsvinkel for sidebevægelsen er ugyldig: <p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Ret komponenten dir</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Ugyldig hældningsvinkel for sidebevægelse</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte hældningsvinkel for sidebevægelsen er ugyldig: <p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Ret komponenten tilt</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Ugyldig rotationsvinkel for sidebevægelse</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den anvendte rotationsvinkel for sidebevægelsen er ugyldig: <p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Ret komponenten rot</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Ugyldig vandret sidebevægelsesforskydning
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den vandrette sidebevægelsesforskydning er ugyldig:
+</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Ugyldig lodret sidebevægelsesforskydning
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den lodrette sidebevægelsesforskydning er ugyldig:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Ugyldig synkronisering af sidebevægelse til venstre</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Værdien for synkronisering af sidebevægelsen mod venstre er ugyldig:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Ret komponenten ptrn_sync_left i capweavedata.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Ugyldig synkronisering af sidebevægelse til højre</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Værdien for synkronisering af sidebevægelsen mod højre er ugyldig:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Ret komponenten ptrn_sync_ right i capweavedata.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Skævbelastning af sidebevægelse ikke tilladt</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Det er kun tilladt at bruge skævbelastning til zigzag-form (=1).<p /></Description>
+    <Actions>Ret komponenterne 'bias' og/eller 'shape' i capweavedata.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Skævbelastning af sidebevægelse for stor</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Det er kun tilladt at bruge en skævbelastning, der højst svarer til halvdelen af bredden.<p /></Description>
+    <Actions>Ret komponenterne 'bias' og/eller 'width' i capweavedata.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>For stor forsinkelse af sidebevægelse</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Det er ikke tilladt at bruge en forsinkelse, der er større end længden.<p />Rampehældningen (amplitude/længde) er begrænset.<p /></Description>
+    <Actions>Ret komponenterne 'dwell_right/center/left' og/eller 'length' i capweavedata.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>For stor ændring af sidebevægelsens skævbelastning</Title>
+    <Description>Opgave: <arg format="%f" ordinal="1" /><p />Ændringen af sidebevægelsens skævbelastning er større end tilladt.<p />Maks. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Juster intervallet for indstilling af sidebevægelsens skævbelastning, og/eller kontroller at skævbelastningens ændring er mindre end maksimum.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Fejl ved indstilling af sidebevægelsens bredde</Title>
+    <Description>Opgave: <arg format="%f" ordinal="1" /><p />Ændringen af sidebevægelsens bredde er større end tilladt.<p />Maks. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Juster intervallet for indstilling af sidebevægelsens bredde, og/eller kontroller at breddens ændring er mindre end maksimum.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Fejl ved indstilling af sidebevægelsens højde</Title>
+    <Description>Opgave: <arg format="%f" ordinal="1" /><p />Ændringen af sidebevægelsens højde er større end tilladt.<p />Maks. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Juster intervallet for indstilling af sidebevægelsens højde, og/eller kontroller at højdens ændring er mindre end maksimum.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Signal ikke defineret
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Signalet <arg format="%16s" ordinal="3" /> er ikke defineret.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Definer signalet <arg format="%16s" ordinal="3" /> i eio.cfg
+</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Der er ikke angivet noget signal
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Der er ikke angivet noget signal!<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Angiv et DI-signal
+</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Der opstod en intern fejl
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Kontroller den "interne" log.
+</Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Forkert baneniveau</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Denne instruktion er ikke tilladt på dette baneniveau (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Brug RestoPath for at skifte til baneniveau 0.</Actions>
+  </Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Skift fra fine til z0</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Et "fine"-punkt er ikke tilladt midt i en processekvens.<p />Zonedataene blev ændret fra "fine" til "z0".</Description>
+    <Actions>Ret RAPID-instruktionens zonedata.</Actions>
+  </Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Sporingsfejl</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Sporingsfejl.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller svejsestedets definition.<p />Gendannelse: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Fejl ved start af sporing</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Fejl ved start af sporing.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller svejsestedets definition i captrackdata.<p />Gendannelse: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Track max path corr-fejl</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Track max path corr-fejl.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Kontroller svejsestedets definition og max_corr i captrackdata.<p />Gendannelse: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Fejl ved sporingskommunikation</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Ingen kommunikation mellem sensoren og kontrolskabet.</Description>
+    <Actions>Kontroller al hardware</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Sporingskorrektion mistet</Title>
+    <Description>Opgave: <arg format="%.16s" ordinal="1" /><p />Sporing tabt på grund af strømsvigt.<p /><p /></Description>
+    <Actions>Flyt PP til hovedrutinen, eller udfør resten af programmet <arg format="%.40s" ordinal="2" /> trinvist. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Ingen sensormåling
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Der er ingen sensormåling tilgængelig.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Sensor endnu ikke parat
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Sensoren er ikke parat.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Generel fejl fra sensor
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Generel sensorfejl.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Sensor optaget
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Sensoren er optaget.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Ukendt kommando til sensor
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Der blev sendt en kommando, som sensoren ikke kunne genkende.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Ulovlig variabel eller ulovligt bloknummer i sensor
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Variabelnummeret eller bloknummeret blev ikke genkendt af sensoren.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Ekstern alarm fra sensor
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Der opstod en ekstern sensoralarm.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Kameraalarm fra sensor
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Sensorkameraet sendte en alarm.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Temperaturalarm fra sensor
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Sensortemperaturen ligger uden for det tilladte område.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Værdi til sensor er uden for område
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Den værdi, der blev sendt til sensoren, er uden for det tilladte område.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Kamerakontrollen mislykkedes
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Det er ikke muligt at udføre en sensorkamerakontrol.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Timeout for sensorkommunikation
+</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Der opstod timeout for kommunikationen med sensoren.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Fejl i Tracker-kalibrering</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />Det var ikke muligt at udføre en gyldig tracker-kalibrering.<p /></Description>
+    <Consequences>Sensoren <arg format="%s" ordinal="4" /> er ikke kalibreret og skal derfor ikke bruges til sporing.</Consequences>
+    <Causes>De gennemsnitlige kalibreringsnøjagtigheder opnået på sensorværktøjets x-, y- og z-retninger er: <arg format="%s" ordinal="2" />. De ønskede er: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Kontrollér, at kalibreringspladen ikke er blevet flyttet. Kontrollér sensorindstillingerne. Start LTC for at køre en manuel kalibreringsopsætning efterfulgt af en ny kalibrering.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Fejl ved Tracker-kontrol</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />Det var ikke muligt at udføre en gyldig kontrol af tracker-kalibreringen.<p /></Description>
+    <Consequences>Sensoren <arg format="%s" ordinal="4" /> er ikke præcis nok til kalibrering og vil derfor være upålidelig til sporing.</Consequences>
+    <Causes>De gennemsnitlige kontrolnøjagtigheder opnået på sensorværktøjets x-, y- og z-retninger er: <arg format="%s" ordinal="2" />. De ønskede er: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Start LTC for at køre en manuel kontrol med et andet antal målinger. Hvis problemet varer ved, køres en ny manuel kalibrering fra LTC.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Definition af venstre overlapsamling ikke korrekt</Title>
+    <Description>Opgave: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />definitionen på den venstre samling (antal <arg format="%s" ordinal="3" />) er ikke korrekt.<p /></Description>
+    <Consequences>Det vil ikke være muligt at gennemføre en sensorkalibrering.</Consequences>
+    <Causes>Det opnåede mål i sensorværktøjets y-retning på den venstre overlapsamling er: <arg format="%s" ordinal="2" /> mm. Værdien skal være positiv.</Causes>
+    <Actions>Kontrollér definitionen på den venstre overlapsamling (<arg format="%s" ordinal="3" />) i sensorens (<arg format="%s" ordinal="4" />) PC-grænseflade. Skift om muligt mellem definitionerne af højre og venstre overlapsamling.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Sensorens kalibreringsdata er opdateret</Title>
+    <Description>Sensorens kalibreringsdata for <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> og <arg format="%s" ordinal="4" />) er opdaterede.<p />Opgave: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Hvis du bruger CAP uden RW Arc, skal du igen køre RAPID-instruktionen<p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />for at få CAP til at bruge de opdaterede censorkalibreringsdata.</Actions>
+  </Message>
+</Domain>

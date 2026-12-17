@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="tc_text" Language="fr">
+  <Text Name="100">
+    <Value>Erreur de Torch Services</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>L'alésoir est déployé.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>L'E/S n'a pas été configurée.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="114">
+    <Value>OK pour déplacement, la torche n'est PAS verrouillée.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="115">
+    <Value>Basculer le TC pour supprimer l'erreur</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="116">
+    <Value>Arrêter l'exécution</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="117">
+    <Value>Erreur de nettoyage mécanique de Torch Services</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="119">
+    <Value> - Effectuer l'opération de fraisage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="120">
+    <Value> - Effectuer l'opération de fraisage et continuer</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="121">
+    <Value> - Continuer sans effectuer de fraisage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="122">
+    <Value>Ouvrir et fermer l'attache</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="123">
+    <Value>Fraisage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="124">
+    <Value>Effectuer le fraisage et continuer</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="125">
+    <Value>Continuer</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="126">
+    <Value>Robot en position de nettoyage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="127">
+    <Value>Unité</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="129">
+    <Value>Robot en position de coupe</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="130">
+    <Value> - Effectuer l'opération de vaporisation</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="131">
+    <Value> - Effectuer l'opération de vaporisation et continuer</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="132">
+    <Value> - Continuer sans effectuer de vaporisation</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="133">
+    <Value>Vaporisation</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="134">
+    <Value>Effectuer la vaporisation et continuer</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="135">
+    <Value>Robot en position de vaporisation</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="136">
+    <Value>Erreur WireCut de Torch Services</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="137">
+    <Value>OK pour déplacement, lame non ouverte.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="138">
+    <Value>Basculerla lame pour supprimer l'erreur</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="139">
+    <Value>OK pour déplacement, lame non fermée.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="140">
+    <Value> - Couper</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="141">
+    <Value> - Couper et continuer</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="142">
+    <Value>Couper</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="143">
+    <Value>Couper et continuer</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="144">
+    <Value>Attache non ouverte</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="145">
+    <Value>Nettoyage non effectué</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

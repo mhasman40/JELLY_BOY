@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="2400" max="2441">
+  <Message number="2400" eDefine="">
+    <Title>Недопустимый параметр точной настройки</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p />Контекст: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> не является допустимым параметром точной настройки. <p /></Description>
+  </Message>
+  <Message number="2401" eDefine="">
+    <Title>Номер схемы вне допустимых пределов</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p />Контекст: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> не является допустимым номером схемы. <p /><p />Допустимые номера схемы лежат в диапазоне: <arg format="%s" ordinal="4" /> ... <arg format="%s" ordinal="5" />.<p /></Description>
+  </Message>
+  <Message number="2402" eDefine="">
+    <Title>Несовместимый SID-файл</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p />Контекст: <arg format="%s" ordinal="2" /><p /><p />Это несовместимая версия SID-файла.<p /></Description>
+    <Consequences>SID-файл не был загружен в память источника питания.</Consequences>
+    <Causes>Этот SID-файл был сохранен из источника питания другого типа или он был поврежден.</Causes>
+    <Actions>Если файл был передан с помощью FTP-программы. Вы уверены, что FTP-программа использовала для этого SID-файла двоичный режим передачи?<p /><p />Если возможно, попробуйте создать SID-файл еще раз из первоисточника.</Actions>
+  </Message>
+  <Message number="2403" eDefine="">
+    <Title>Не определен блок ввода-вывода по умолчанию</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><p />Блок ввода-вывода не определен в конфигурации.<p />InstancePath: /PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p />Атрибут: use_default_io</Description>
+  </Message>
+  <Message number="2404" eDefine="">
+    <Title>Не найдены данные конфигурации</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Атрибут: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2405" eDefine="">
+    <Title>SID-файл поврежден</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p />Контекст: <arg format="%s" ordinal="2" /><p /><p />SID-файл имеет неправильный формат или размер файла.<p /></Description>
+    <Consequences>Данные файла не были полностью восстановлены.</Consequences>
+    <Actions>Проверьте схемы в источнике питания. Все данные извлечь не удалось.</Actions>
+  </Message>
+  <Message number="2406" eDefine="">
+    <Title>Недопустимый параметр точной настройки</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p />Контекст: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> не является допустимым параметром точной настройки в экземпляре <arg format="%s" ordinal="4" />. <p /></Description>
+  </Message>
+  <Message number="2407" eDefine="">
+    <Title>Схема не существует</Title>
+    <Description>Схема <arg format="%s" ordinal="2" /> не существует в источнике питания <arg format="%s" ordinal="3" />, в <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Результаты сварки не будут соответствовать ожидаемым.</Consequences>
+    <Actions>Убедитесь, что схема была создана, прежде чем использовать ее в команде сварки.</Actions>
+  </Message>
+  <Message number="2410" eDefine="">
+    <Title>Ошибка программной памяти (EPROM)</Title>
+    <Description>Программная память повреждена в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Перезапустите устройство. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2411" eDefine="">
+    <Title>Ошибка ОЗУ микропроцессора</Title>
+    <Description>Микропроцессору не удалось напечатать или прочитать внутреннюю память в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Перезапустите устройство. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2412" eDefine="">
+    <Title>Ошибка внешнего ОЗУ</Title>
+    <Description>Микропроцессору не удалось напечатать или прочитать содержимое внешней памяти в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Перезапустите устройство. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2413" eDefine="">
+    <Title>Пониженное напряжение источника питания 5 В</Title>
+    <Description>Слишком низкое напряжение источника питания в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Текущий процесс сварки остановлен, его запуск не допускается.</Consequences>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2414" eDefine="">
+    <Title>Промежут. напряжение пост. тока за пределами допустимого диапазона</Title>
+    <Description>Повышенное или пониженное напряжение в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Блок питания выключен и не может быть включен.</Consequences>
+    <Causes>Повышение напряжения может являться следствием значительных помех в сети питания или нарушения электроснабжения (высокой индуктивности источника или отсутствия фазы).</Causes>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2415" eDefine="">
+    <Title>Высокая температура</Title>
+    <Description>Автоматическое срабатывание температурной защиты в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Текущий сварочный процесс остановлен и не может быть возобновлен до возвращения предохранителя в исходное положение.</Consequences>
+    <Actions>Убедитесь, что впускные и выпускные отверстия для охлаждающего воздуха не перекрыты и не загрязнены. Проверьте используемый рабочий цикл и убедитесь в отсутствии перегрузки оборудования.</Actions>
+  </Message>
+  <Message number="2416" eDefine="">
+    <Title>Высокий первичный ток</Title>
+    <Description>Блок питания <arg format="%s" ordinal="1" /> потребляет слишком большой постоянный ток от первичного источника.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Блок питания выключен и не может быть включен.</Consequences>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2417" eDefine="">
+    <Title>Низкое напряжение батареи или источника питания</Title>
+    <Description>Блок: <arg format="%s" ordinal="1" /><p />См. описание, соответствующее внутреннему блоку: <arg format="%s" ordinal="3" /><p /><p />Блок WDU: низкое напряжение батареи +3 В<p />Слишком низкое напряжение батареи в блоке <arg format="%s" ordinal="1" />. Если батарею не заменить, все сохраненные данные будут потреяны.<p /><p />PS: источник питания +15 В<p />Слишком высокое или слишком низкое напряжение источника питания в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2418" eDefine="">
+    <Title>Источник питания -15 В</Title>
+    <Description>Повышенное или пониженное напряжение источника питания в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2419" eDefine="">
+    <Title>Источник питания +24 В</Title>
+    <Description>Повышенное или пониженное напряжение источника питания в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2420" eDefine="">
+    <Title>Ошибка тока (серво)/скорости подачи проволоки (серво)</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2421" eDefine="">
+    <Title>Ошибка передачи данных (предупреждение)</Title>
+    <Description>Временное повышение нагрузки системной CAN-шины в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Блок питания или блок автоматической подачи проволоки потерял связь с блоком данных сварки.</Consequences>
+    <Actions>Убедитесь, что все оборудование подключено правильно. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2423" eDefine="">
+    <Title>Ошибка связи</Title>
+    <Description>Системная CAN-шина временно перестала работать из-за высокой нагрузки.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Текущий процесс сварки останавливается.</Consequences>
+    <Actions>Убедитесь, что все оборудование подключено правильно. Для перезагрузки блока отключите сетевой источник питания. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2424" eDefine="">
+    <Title>Сообщения потеряны</Title>
+    <Description>Микропроцессору не удалось своевременно обработать входящие сообщения, информация в блоке <arg format="%s" ordinal="1" /> потеряна.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2426" eDefine="">
+    <Title>Потеряна связь с MEK</Title>
+    <Description>Блок: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2427" eDefine="">
+    <Title>Потеряна связь</Title>
+    <Description>Блок данных сварки (WDU) потерял связь с блоком питания (PS) в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Текущий процесс сварки останавливается.</Consequences>
+    <Actions>Проверьте состояние кабелей. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2428" eDefine="">
+    <Title>Ошибка в оперативной памяти данных с батарейным питанием</Title>
+    <Description>Батарея разрядилась в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания. Производится сброс блока данных сварки.</Actions>
+  </Message>
+  <Message number="2429" eDefine="">
+    <Title>В ОЗУ сохранены неразрешенные установочные значения</Title>
+    <Description>При запуске в блоке <arg format="%s" ordinal="1" /> обнаружены неразрешенные значения.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Удалите все данные, хранящиеся в блоке данных сварки.<p />Для перезагрузки блока отключите сетевой источник питания. Производится сброс блока данных сварки. </Actions>
+  </Message>
+  <Message number="2430" eDefine="">
+    <Title>В ОЗУ сохранены несовместимые установочные значения</Title>
+    <Description>В блоке <arg format="%s" ordinal="1" /> заданы неразрешенные сочетания сварочных данных.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2431" eDefine="">
+    <Title>Переполнение передающего буфера</Title>
+    <Description>Блоку данных сварки не удается своевременно передавать информацию другим блокам в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания.</Actions>
+  </Message>
+  <Message number="2432" eDefine="">
+    <Title>Переполнение приемного буфера</Title>
+    <Description>Блоку данных сварки не удается своевременно обрабатывать информацию, поступающую от других блоков.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания.</Actions>
+  </Message>
+  <Message number="2434" eDefine="">
+    <Title>Несовместимый формат данных сварки</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2435" eDefine="">
+    <Title>Ошибка программы</Title>
+    <Description>В блоке <arg format="%s" ordinal="1" /> возникли сбои, не позволяющие процессору нормально вполнять программу.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Программа будет перезапущена автоматически. Текущий процесс сварки будет остановлен.</Consequences>
+    <Actions>Проверьте, как обрабатываются сварочные программы во время сварки. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2436" eDefine="">
+    <Title>Отсутствует проволока</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2437" eDefine="">
+    <Title>Потеряны данные программы</Title>
+    <Description>Программа не исполняется в блоке <arg format="%s" ordinal="1" />.<p /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Для перезагрузки блока отключите сетевой источник питания. При повторном возникновении сбоев вызовите наладчика.</Actions>
+  </Message>
+  <Message number="2438" eDefine="">
+    <Title>Отсутствует подача воды</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2439" eDefine="">
+    <Title>Потеряна связь с платой TIG</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2441" eDefine="">
+    <Title>Отсутствует подача газа</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+</Domain>

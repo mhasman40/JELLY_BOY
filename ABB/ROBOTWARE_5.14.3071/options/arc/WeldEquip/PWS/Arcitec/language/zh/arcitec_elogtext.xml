@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="zh" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>非法调节参数</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p />上下文： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> 不是有效的调节参数。<p /><p />Arcitune 仅允许 20 至 29 和 31 至 41的参数。<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>非法计划编号</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p />上下文： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> 不是有效计划编号。<p /><p />Arcitune 仅允许 1 至 99 的计划。<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>不受支持的 SID-file 版本</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p />上下文： <arg format="%s" ordinal="2" /><p /><p />不支持 SID-file 版本。<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>未指定默认 I/O 单元</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p /><p />未指定默认 io 单元<p />InstancePath：/PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />属性：use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>未找到配置数据</Title>
+    <Description>任务：<arg format="%.16s" ordinal="1" /><p /><p /> InstancePath： <arg format="%s" ordinal="2" /><p />属性： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROM 错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAM 错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>外部 RAM 错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>5V 电源电压错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>DC 高压错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>高温错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>主电流过高错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>DC 电压错误</Title>
+    <Description>WDU：3 V（电池）<p />PS：+15 VC<p /><p />I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>DC 电压错误</Title>
+    <Description>PS：-15 VC<p /><p />I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>DC 电压错误</Title>
+    <Description>PS：+15 VB<p /><p />I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>电流-伺服 / 送丝速度-伺服错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>通信错误</Title>
+    <Description>内部总线警告。<p /><p />I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>通信错误</Title>
+    <Description>内部总线断开。<p /><p />I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>信息丢失</Title>
+    <Description>信息在内部总线上丢失。<p /><p />I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>与 MEK 联络中断</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>与 LUD 联络中断</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>电池驱动存储器错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>拒接受的设置</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>不兼容的设置</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>发射缓冲区溢出</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>接收缓冲区溢出</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>不兼容的焊接数据格式</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>监控器错误</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>堆栈溢出</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>无水流</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>与 TIG 卡联络中断</Title>
+    <Description>I/O 单元： <arg format="%s" ordinal="1" /><p />错误代码： <arg format="%s" ordinal="2" /><p />内部单元： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

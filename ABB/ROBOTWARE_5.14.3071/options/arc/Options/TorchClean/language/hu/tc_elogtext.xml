@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1700" max="1749">
+  <Message number="1701" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>MechClean Hegesztő pisztoly szervíz  konfigurációs hiba. A(z) <arg format="%s" ordinal="1" /> I/O nem található.</Description>
+  </Message>
+  <Message number="1702" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>MechClean Hegesztő pisztoly szervíz  konfigurációs hiba. Ellenőrizze a PROC cfg domaint.</Description>
+  </Message>
+  <Message number="1703" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>MechClean Hegesztő pisztoly szervíz  konfigurációs hiba. Nem lehetett megtalálni a Hegesztő pisztoly szervíz t: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1704" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>MechClean Hegesztő pisztoly szervíz  konfigurációs hiba. A Hegesztő pisztoly szervíz  nem megengedett típust próbált meg elérni: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1705" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>MechClean Hegesztő pisztoly szervíz  konfigurációs hiba. A Hegesztő pisztoly szervíz  ismeretlen hibát tapasztalt, miközben megpróbálta elérni a következőt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1706" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>Wirecut Hegesztő pisztoly szervíz  konfigurációs hiba. Nem lehetett megtalálni a Hegesztő pisztoly szervíz t: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1707" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>Wirecut Hegesztő pisztoly szervíz  konfigurációs hiba. A Hegesztő pisztoly szervíz  nem megengedett típust próbált meg elérni: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1708" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>Wirecut Hegesztő pisztoly szervíz  konfigurációs hiba. A Hegesztő pisztoly szervíz  ismeretlen hibát tapasztalt, miközben megpróbálta elérni a következőt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1709" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>Wirecut Hegesztő pisztoly szervíz  konfigurációs hiba. A(z) <arg format="%s" ordinal="1" /> I/O nem található.</Description>
+  </Message>
+  <Message number="1710" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>MechClean Hegesztő pisztoly szervíz  konfigurációs hiba. Ellenőrizze a PROC cfg domaint.</Description>
+  </Message>
+  <Message number="1711" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>Spray Hegesztő pisztoly szervíz  konfigurációs hiba. Ellenőrizze a PROC cfg domaint.</Description>
+  </Message>
+  <Message number="1712" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>Spray Hegesztő pisztoly szervíz  konfigurációs hiba. Nem lehetett megtalálni a Hegesztő pisztoly szervíz t: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1713" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>Spray Hegesztő pisztoly szervíz  konfigurációs hiba. A Hegesztő pisztoly szervíz  nem megengedett típust próbált meg elérni: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1714" eDefine="">
+    <Title>Hegesztő pisztoly szervíz funkció hiba</Title>
+    <Description>Spray Hegesztő pisztoly szervíz  konfigurációs hiba. A Hegesztő pisztoly szervíz  ismeretlen hibát tapasztalt, miközben megpróbálta elérni a következőt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1715" eDefine="">
+    <Title>Hegesztő pisztoly szervíz  figyelmeztetés</Title>
+    <Description>A Spray Hegesztő pisztoly szervíz  I/O-ja nincs konfigurálva.</Description>
+  </Message>
+  <Message number="1716" eDefine="">
+    <Title>Hegesztő pisztoly szervíz  figyelmeztetés</Title>
+    <Description>A Wirecut Hegesztő pisztoly szervíz  I/O-ja nincs konfigurálva.</Description>
+  </Message>
+  <Message number="1717" eDefine="">
+    <Title>Hegesztő pisztoly szervíz  figyelmeztetés</Title>
+    <Description>A MechClean Hegesztő pisztoly szervíz  I/O-ja nincs konfigurálva.</Description>
+  </Message>
+</Domain>

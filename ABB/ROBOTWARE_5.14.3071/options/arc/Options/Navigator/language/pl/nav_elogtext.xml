@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="pl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Błąd konfiguracji programu Navigator</Title>
+    <Description>Błąd konfiguracji programu Navigator. Nie znaleziono WE/WY <arg format="%s" ordinal="1" />.</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Błąd konfiguracji programu Navigator</Title>
+    <Description>Błąd konfiguracji programu Navigator. Program Navigator nie może znaleźć: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> w konfiguracji PROC.</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Błąd konfiguracji programu Navigator</Title>
+    <Description>Błąd konfiguracji programu Navigator. Program Navigator próbował uzyskać dostęp do niedozwolonego typu: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> w konfiguracji PROC.</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Błąd konfiguracji programu Navigator</Title>
+    <Description>Błąd konfiguracji programu Navigator. Wystąpił nieznany błąd podczas próby uzyskania program Navigator dostępu do: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> w konfiguracji PROC.</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Błąd programu Navigator</Title>
+    <Description>Parametr Sphere z nazwą <arg format="%s" ordinal="1" /> nie został znaleziony.</Description>
+    <Causes>Punkt nominalny nie ma wystarczającej dokładności.<p />Promień wyszukiwania jest zbyt mały.</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Ostrzeżenie konfiguracji programu Navigator</Title>
+    <Description>Program Navigator nie ma skonfigurowanego WE/WY.</Description>
+  </Message>
+</Domain>

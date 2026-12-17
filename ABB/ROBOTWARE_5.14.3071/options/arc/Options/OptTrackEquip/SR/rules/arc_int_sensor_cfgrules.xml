@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="jeah" cfgRulesVersion="1.3">
+<!--=========================-->
+<!--===    ARC_SENSOR_INT ===-->
+<!--=========================-->
+<Type cfgName="ARC_SENSOR_INT" resourceID="intsens99" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="intsens10" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="arc_sensor_class" resourceID="intsens20" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="path" resourceID="intsens30" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+</Type>
+</Domain>

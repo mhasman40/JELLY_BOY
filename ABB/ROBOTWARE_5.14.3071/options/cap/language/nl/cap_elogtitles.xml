@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Procesbewakingsfase PRE</Title>
+    <Title domain="11" number="2">Procesbewakingsfase PRE_START</Title>
+    <Title domain="11" number="3">Procesbewakingsfase START</Title>
+    <Title domain="11" number="4">Procesbewakingsfase MAIN</Title>
+    <Title domain="11" number="5">Procesbewakingsfase END_MAIN</Title>
+    <Title domain="11" number="6">Procesbewakingsfase POST1</Title>
+    <Title domain="11" number="7">Procesbewakingsfase END_POST1</Title>
+    <Title domain="11" number="8">Procesbewakingsfase POST2</Title>
+    <Title domain="11" number="9">Procesbewakingsfase END_POST2</Title>
+    <Title domain="11" number="12">Wachttijd voor beweging verstreken</Title>
+    <Title domain="11" number="13">Onderbreking toepassingsproces</Title>
+    <Title domain="11" number="14">Optie ‘Optical Tracking’ of ‘Weldguide’ ontbreekt</Title>
+    <Title domain="11" number="15">Optie Path Offset ontbreekt
+</Title>
+    <Title domain="11" number="16">Onveilig vliegeinde</Title>
+    <Title domain="11" number="17">Buffer met procesgegevens vol</Title>
+    <Title domain="11" number="18">Teveel vliegende lassen tegelijk</Title>
+    <Title domain="11" number="20">Bewakingslimiet</Title>
+    <Title domain="11" number="21">Onbekende overzichtslijst</Title>
+    <Title domain="11" number="25">Geen actief CAP-proces</Title>
+    <Title domain="11" number="26">Starten proces niet toegestaan</Title>
+    <Title domain="11" number="27">Robotbeweging is geblokkeerd</Title>
+    <Title domain="11" number="30">Ongeldige ICap-gebeurtenis
+</Title>
+    <Title domain="11" number="32">Geen trap-routine voor CAP_STOP
+</Title>
+    <Title domain="11" number="34">Overslaan zonder dat proces is voltooid
+</Title>
+    <Title domain="11" number="40">Procesbewakingsfase END_PRE</Title>
+    <Title domain="11" number="41">Procesbewakingsfase START_POST1</Title>
+    <Title domain="11" number="42">Procesbewakingsfase START_POST2</Title>
+    <Title domain="11" number="100">Fatale procesfout</Title>
+    <Title domain="11" number="101">Ongeldige weefvorm</Title>
+    <Title domain="11" number="102">Ongeldige weeflengte</Title>
+    <Title domain="11" number="103">Ongeldige weefcyclustijd</Title>
+    <Title domain="11" number="104">Ongeldige weefbreedte</Title>
+    <Title domain="11" number="105">Ongeldige weefhoogte</Title>
+    <Title domain="11" number="106">Ongeldige weefstilstand links</Title>
+    <Title domain="11" number="107">Ongeldige weefstilstand midden</Title>
+    <Title domain="11" number="108">Ongeldige weefstilstand rechts</Title>
+    <Title domain="11" number="109">Ongeldige weefafwijking</Title>
+    <Title domain="11" number="110">Ongeldige weefrichtingshoek</Title>
+    <Title domain="11" number="111">Ongeldige weefkantelhoek</Title>
+    <Title domain="11" number="112">Ongeldige weefrotatiehoek</Title>
+    <Title domain="11" number="113">Ongeldige offset horizontaal weven
+</Title>
+    <Title domain="11" number="114">Ongeldige offset verticaal weven
+</Title>
+    <Title domain="11" number="115">Ongeldige weefsynchronisatie links</Title>
+    <Title domain="11" number="116">Ongeldige weefsynchronisatie rechts</Title>
+    <Title domain="11" number="117">Geen weefafwijking toegestaan</Title>
+    <Title domain="11" number="118">Weefafwijking te groot</Title>
+    <Title domain="11" number="119">Weefstilstand te groot</Title>
+    <Title domain="11" number="120">Verandering van weefafwijking te groot</Title>
+    <Title domain="11" number="121">Instelfout weefbreedte</Title>
+    <Title domain="11" number="122">Instelfout weefhoogte</Title>
+    <Title domain="11" number="130">Signaal niet gedefinieerd
+</Title>
+    <Title domain="11" number="131">Geen signaal gespecificeerd
+</Title>
+    <Title domain="11" number="132">Er is een interne fout opgetreden
+</Title>
+    <Title domain="11" number="133">Onjuist padniveau</Title>
+    <Title domain="11" number="134">Verander van fine naar z0</Title>
+    <Title domain="11" number="160">Baanfout</Title>
+    <Title domain="11" number="161">Baanstartfout</Title>
+    <Title domain="11" number="162">Fout in maximale routecorrectie</Title>
+    <Title domain="11" number="163">Baancommunicatiefout</Title>
+    <Title domain="11" number="164">Baancorrectie verloren gegaan</Title>
+    <Title domain="11" number="165">Geen sensormeting
+</Title>
+    <Title domain="11" number="166">Sensor nog niet gereed
+</Title>
+    <Title domain="11" number="167">Algemene fout van sensor
+</Title>
+    <Title domain="11" number="168">Sensor bezig
+</Title>
+    <Title domain="11" number="169">Onbekende opdracht aan sensor
+</Title>
+    <Title domain="11" number="170">Ongeldig variabele- of bloknummer in sensor
+</Title>
+    <Title domain="11" number="171">Extern alarm van sensor
+</Title>
+    <Title domain="11" number="172">Camera-alarm van sensor
+</Title>
+    <Title domain="11" number="173">Temperatuuralarm van sensor
+</Title>
+    <Title domain="11" number="174">Waarde naar sensor buiten bereik.
+</Title>
+    <Title domain="11" number="175">Cameracontrole mislukt
+</Title>
+    <Title domain="11" number="176">Timeout sensorcommunicatie
+</Title>
+    <Title domain="11" number="177">Kalibratiefout tracker</Title>
+    <Title domain="11" number="178">Verificatiefout bij tracker</Title>
+    <Title domain="11" number="179">De definitie van de linker lassen is niet juist</Title>
+    <Title domain="11" number="180">Kalibratiegegevens van sensor zijn bijgewerkt</Title>
+</ExtractTitles>

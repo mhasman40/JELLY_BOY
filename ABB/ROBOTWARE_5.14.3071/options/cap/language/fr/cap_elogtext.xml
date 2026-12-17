@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="fr" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Surveillance du processus - Phase PRE</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase PRE du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Surveillance du processus - Phase PRE_START</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase PRE_START du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Surveillance du processus - Phase START</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase START du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Surveillance du processus - Phase MAIN</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase MAIN du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Surveillance du processus - Phase END_MAIN</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase END_MAIN du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Surveillance du processus - Phase POST1</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase POST1 du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Surveillance du processus - Phase END_POST1</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase END_POST1 du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Surveillance du processus - Phase POST2</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase POST2 du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Surveillance du processus - Phase END_POST2</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance de la phase END_POST2 du processus.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier les signaux en erreur :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur <arg format="%.16s" ordinal="5" /> dans un gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR"><Title>Expiration délai début de mouvement</Title><Description>Tâche : <arg format="%.16s" ordinal="1" /><p />La durée (<arg format="%s" ordinal="2" /> secondes) entre le début du process et le mouvement du robot est trop longue.<p /></Description><Actions> Vérifier l'équipement process.</Actions></Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Processus d'application interrompu</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Le processus d'application ne s'est pas terminé correctement.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Les phases de post-mouvement éventuelles n'ont pas été exécutées.</Consequences>
+    <Causes>1. Les instructions logiques RAPID d'une séquence d'instructions de mouvement d'application consomment trop de temps.<p />2. La dernière instruction de la séquence d'instructions de mouvement d'application n'indique pas la fin de la séquence.<p />3. Une erreur de processus est survenue trop près du point de fin du processus =&gt; pas de redémarrage du processus.<p /></Causes>
+    <Actions>Supprimer les instructions logiques à l'origine du retard <p />ou <p />vérifier que la dernière instruction de mouvement d'application indique qu'elle est la dernière instruction.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Option 'Optical Tracking' ou 'Weldguide' manquante</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />L'argument facultatif \Track ne doit pas être utilisé sans l'option 'Optical Tracking' ou 'Weldguide' .<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Supprimer l’argument facultatif \Track<p />ou<p />commander une clé RobotWare (selon votre équipement) contenant l'option 'Optical Tracking' ou 'Weldguide' .</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Option Path Offset manquante </Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />L'interrupteur \Corr ne doit pas être utilisé sans l'option Path Offset.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Supprimer l'argument optionnel \Corr<p />ou<p />commander une clé RobotWare contenant l'option Path Offset. </Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Fin de process 'à la volée' non sûre</Title>
+    <Description>L’exécution du programme est passée à l'instruction RAPID suivante avant la fin du processus d'application.</Description>
+    <Consequences>Si une erreur de processus se produit, le processus d'application sera arrêté à la volée, mais le mouvement du robot ne sera pas arrêté.</Consequences>
+    <Causes>La taille de la zone du point et la distance fly_end de l’instruction exécutée à la volée ne correspondent pas.</Causes>
+    <Actions>Augmenter la distance fly_end ou diminuer la taille de la zone pour l’instruction de fin de process exécutée à la volée.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN"><Title>Mémoire tampon des données de processus pleine</Title><Description>Tâche : <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />La mémoire tampon des données de processus est pleine. Les dernières données de processus et le robtarget ont été remplacés par les données et le robtarget de l'instruction active.</Description><Consequences>Un jeu de données de processus et un robtarget ont été ignorés. Cela peut entraîner un saut de point, ainsi que des données de processus inappropriées.</Consequences><Causes>Le programme RAPID comporte une séquence avec trop d'instructions de processus continues courtes.</Causes><Actions>Vous pouvez soit augmenter la longueur des instructions de processus continues<p />soit<p />réduire la vitesse du processus.</Actions></Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN"><Title>Trop de soudures en séquence sur points de passage</Title><Description>Tâche : <arg format="%s" ordinal="1" /><p />Il y a trop de mouvements process courts et rapides avec des débuts et fins de process sur points de passage.</Description><Consequences>Les ressources du système de commande du robot ne sont pas suffisantes. Le système de commande est en erreur.</Consequences><Causes>1. Vitesse de processus trop élevée.<p />2. Mouvements de processus trop courts avec points de début et de fin process sur points de passage.</Causes><Actions>Vous pouvez :<p />1. Réduire la vitesse de processus.<p />2. Démarrer ou arrêter le processus sur des points d'arrêt.<p />3. Augmenter la longueur des mouvements de processus.</Actions></Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Limite de la surveillance</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Le nombre maximal de signaux à surveiller (32) a été dépassé dans l'une des phases de surveillance.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Supprimer la surveillance de certains signaux pour la phase <arg format="%s" ordinal="3" /> afin de respecter la limite de 32 signaux.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Liste de surveillance inconnue</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Le type de liste Surveillance <arg format="%.3s" ordinal="3" /> est inconnu.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>La surveillance n'est pas configurée ou est supprimée.</Consequences>
+    <Actions>Changer le type de liste de surveillance.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Aucun processus CAP actif</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Il n'existe aucun processus CAP actif pour cette instruction.<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Vérifier que l'utilisation de <arg format="%s" ordinal="3" /> est conforme à la documentation.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET"><Title>Démarrage de processus non autorisé</Title><Description>Tâche : <arg format="%s" ordinal="1" /><p />Il n'est pas possible de démarrer le processus sur l'instruction courante.<p /><arg format="%s" ordinal="2" /></Description><Causes>Vous essayez de lancer le processus sur une instruction CAP, où la valeur  de  capdata.first_instr n'est pas à TRUE.</Causes><Actions>Mettre à TRUE la valeur de capdata.first_instr<p />ou<p />Positionner le PP sur une instruction CAP avec capdata.first_instr = TRUE<p />ou<p />Positionner le PP sur une instruction qui n'est pas une instruction CAP.</Actions></Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE"><Title>Le mouvement du robot est bloqué</Title><Description>Tâche : <arg format="%s" ordinal="1" /><p />Il est impossible de lancer le mouvement du robot.<p /><arg format="%s" ordinal="2" /></Description><Causes>L'instruction RAPID 'StopMove' a été exécutée avant cette instruction de mouvement.</Causes><Actions>Vous devez exécuter l'instruction RAPID 'StartMove' ou 'StartMoveRetry' pour débloquer le mouvement du robot.</Actions></Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Événement ICap non valide
+</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> n'est pas valide en tant qu'événement de l'instruction ICap.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Utiliser l'un des événements ICap valides décrits dans le manuel de référence de CAP.
+</Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Aucune routine d'interruption pour CAP_STOP </Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Pour CAP, une routine d'interruption RAPID doit être définie pour l'événement CAP_STOP.<p />Cette routine permet d'arrêter l'équipement externe lorsque l'exécution RAPID s'arrête.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ajouter une routine d'interruption pour CAP_STOP dans le code RAPID. </Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Mouvement sans process terminé </Title>
+    <Description>Le robot a parcouru la distance souhaitée sans processus d'application actif. </Description>
+    <Actions>Récupération : <p />Vous pouvez gérer l'erreur <arg format="%s" ordinal="1" /> dans un gestionnaire d'erreurs. </Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Surveillance du processus - Phase END_PRE</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance pour la phase de processus END_PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier le ou les signaux en défaut :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur errno <arg format="%.16s" ordinal="5" /> dans votre gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Surveillance du processus - Phase START_POST1</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance pour la phase de processus START_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier le ou les signaux en défaut :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur errno <arg format="%.16s" ordinal="5" /> dans votre gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Surveillance du processus - Phase START_POST2</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Échec de la surveillance pour la phase de processus START_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier le ou les signaux en défaut :<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Récupération :<p />Vous pouvez gérer l'erreur errno <arg format="%.16s" ordinal="5" /> dans votre gestionnaire d'erreurs.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Erreur de processus fatale</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Une erreur de processus fatale a été signalée. Pour plus d'informations sur la cause de l'erreur, vérifier les messages d'erreur précédents.</Description>
+    <Actions>Il est fortement recommandé de redémarrer le système ou de déplacer le pointeur de programme.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Forme d'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La forme d'oscillation utilisée n'est pas valide :<p />[Aucune forme = 0, Forme en zigzag = 1, Forme en V = 2, Forme triangulaire = 3]<p /></Description>
+    <Actions>Corriger la composante 'shape'.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Longueur d'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La longueur d'oscillation utilisée n'est pas valide :<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corriger la composante 'length'.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Période de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La prériode de l'oscillation n'est pas valide :<p />(0 -100) [s]<p /></Description>
+    <Actions>Corriger la composante 'cycle_time'.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Largeur d'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La largeur d'oscillation utilisée n'est pas valide :<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corriger l'élément la composante 'width'.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Hauteur d'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La hauteur d'oscillation utilisée n'est pas valide :<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corriger la composante 'height'.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Palier gauche de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le palier gauche de l'oscillation n'est pas valide :<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corriger la composante 'dwell_left'.</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Palier central de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le palier central de l'oscillation n'est pas valide :<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corriger la composante 'dwell_center'.</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Palier droit de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le palier droit de l'oscillation n'est pas valide :<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corriger la composante 'dwell_right'.</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Décalage latéral de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le décalage latéral de l'oscillation n'est pas valide :<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Corriger la composante 'bias'.</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Angle de direction de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />L'angle de direction de l'oscillation n'est pas valide :<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corriger la composante 'dir'.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Angle d'inclinaison de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />L'angle d'inclinaison de l'oscillation n'est pas valide :<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corriger la composante 'tilt'.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Angle de rotation de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />L'angle de rotation de l'oscillation n'est pas valide :<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corriger la composante 'rot'.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Décalage de l'oscillation horizontale non valide </Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le décalage horizontal de l'oscillation n'est pas valide : </Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Décalage de l'oscillation verticale non valide </Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le décalage vertical de l'oscillation n'est pas valide :<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Synchronisation gauche de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La synchronisation gauche de l'oscillation n'est pas valide :<p />(0 -100) [%]<p /></Description>
+    <Actions>Corriger la composante ptrn_sync_left de capweavedata.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Synchronisation droite de l'oscillation non valide</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La synchronisation droite de l'oscillation n'est pas valide :<p />(0 -100) [%]<p /></Description>
+    <Actions>Corriger la composante ptrn_sync_right de capweavedata.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Décalage latéral de l'oscillation non autorisé</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le décalage latéral ne peut être utilisé que pour les formes en zigzag (=1).<p /></Description>
+    <Actions>Corriger les composantes 'bias' et/ou 'shape' dans capweavedata.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Décalage latéral de l'oscillation trop important</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le décalage latéral ne peut pas être supérieur à la moitié de la largeur.<p /></Description>
+    <Actions>Rectifier les composantes 'bias' et/ou 'width' dans capweavedata.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Palier de l'oscillation trop important</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le palier ne peut pas être supérieur à la longueur.<p />La pente de la rampe (amplitude/longueur) est limitée.<p /></Description>
+    <Actions>Rectifier les composantes 'dwell_right/center/left' et/ou 'length'dans capweavedata.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Ecart du décalage latéral d'oscillation trop important</Title>
+    <Description>Tâche : <arg format="%f" ordinal="1" /><p />La modification du décalage latéral de l'oscillation est supérieure à la limite autorisée.<p />Max : <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Ajuster l'incrément de réglage du décalage latéral de l'oscillation et/ou vérifier que le changement du décalage ne dépasse pas la valeur maximale.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Erreur de réglage de la largeur d'oscillation</Title>
+    <Description>Tâche : <arg format="%f" ordinal="1" /><p />Le changement de la largeur d'oscillation est supérieur à la limite autorisée.<p />Max : <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Ajuster l'incrément de réglage de la largeur d'oscillation et/ou vérifier que le changement de largeur ne dépasse pas la valeur maximale.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Erreur de réglage de la hauteur d'oscillation</Title>
+    <Description>Tâche : <arg format="%f" ordinal="1" /><p />Le changement de la hauteur d'oscillation est supérieur à la limite autorisée.<p />Max : <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Ajuster l'incrément de réglage de la hauteur d'oscillation et/ou vérifier que le changement de hauteur ne dépasse pas la valeur maximale.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Signal non défini
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le signal <arg format="%16s" ordinal="3" /> n'est pas défini.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Définir le signal <arg format="%16s" ordinal="3" /> dans eio.cfg.
+</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Aucun signal spécifié </Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Aucun signal spécifié !<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Spécifier un signal d'entrée logique. </Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Une erreur interne s'est produite
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Consulter le journal interne.
+</Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL"><Title>Niveau chemin incorrect</Title><Description>Tâche : <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Cette instruction n'est pas autorisée sur ce niveau de trajectoire (<arg format="%d" ordinal="3" />).</Description><Actions>Utilisez RestoPath, pour faire passer le niveau de trajectoire à 0.</Actions></Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0"><Title>Passer la zone de fine à z0</Title><Description>Tâche : <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Un point d'arrêt 'fin' n'est pas autorisé au milieu d'une séquence de processus. La donnée de zone a été modifiée de 'fine' à 'z0'.</Description><Actions>Corriger les données de zone de vos instructions RAPID.</Actions></Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Erreur de suivi</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Erreur de suivi.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier la définition de l'axe.<p />Récupération : <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Erreur départ du suivi</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Erreur de démarrage du suivi.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier la définition de l'axe dans captrackdata.<p />Récupération : <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Erreur correction maximale suivi de trajectoire</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Erreur de correction maximale du suivi de trajectoire.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Vérifier la définition de l'axe et la correction maximale dans captrackdata.<p />Récupération : <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Erreur de communication du suivi</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Aucune communication établie entre le capteur et le système de commande.</Description>
+    <Actions>Vérifier le matériel.</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Perte de la correction du suivi</Title>
+    <Description>Tâche : <arg format="%.16s" ordinal="1" /><p />Perte du suivi en raison d'une coupure d'alimentation.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Déplacer PP vers le menu principal ou se déplacer dans le reste de la séquence CAP. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Aucune mesure du capteur
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Aucune mesure du capteur disponible.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Capteur pas encore prêt
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le capteur n'est pas prêt.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Erreur générale du capteur
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Erreur générale du capteur.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Capteur occupé
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le capteur est occupé.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Commande inconnue envoyée au capteur
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Une commande inconnue a été envoyée au capteur.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Numéro de variable ou de bloc non autorisé dans le capteur </Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le numéro de variable ou de bloc est inconnu du capteur.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Alarme externe du capteur
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Une alarme externe du capteur s'est déclenchée.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Alarme de la caméra du capteur
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La caméra du capteur a déclenché une alarme.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Alarme de température du capteur
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La température du capteur est en dehors des limites admises.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Valeur envoyée au capteur hors plage
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />La valeur envoyée au capteur est hors plage.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Échec de la vérification de la caméra
+</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Impossible de vérifier la caméra du capteur.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Dépassement délai d'attente communication capteur </Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Le délai d'attente a été dépassé lors de la communication avec le capteur.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Erreur d’étalonnage du tracker</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Capteur : <arg format="%s" ordinal="4" /><p />Impossible d’effectuer un étalonnage valide du tracker.<p /></Description>
+    <Consequences>Le capteur <arg format="%s" ordinal="4" /> n’est pas étalonné et il ne doit pas être utilisé pour le suivi.</Consequences>
+    <Causes>Les précisions moyennes de l’étalonnage dans les directions x-, y-, z- du capteur sont : <arg format="%s" ordinal="2" />. Celles souhaitées sont : <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Vérifier que la plaque d’étalonnage n’a pas été déplacée. Vérifier les paramètres des capteurs. Lancer LTC pour effectuer une configuration manuelle de l’étalonnage, puis effectuer un nouvel étalonnage.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Erreur de vérification du tracker</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Capteur : <arg format="%s" ordinal="4" /><p />Impossible d’effectuer une vérification valide de l’étalonnage du tracker.<p /></Description>
+    <Consequences>Le capteur <arg format="%s" ordinal="4" /> n’a pas la précsion requise et ne sera donc pas fiable pour le suivi.</Consequences>
+    <Causes>Les précisions moyennes de vérification du capteur dans les directions x-, y-, z- sont : <arg format="%s" ordinal="2" />. Celles souhaitées sont : <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Lancer LTC pour effectuer une vérification manuelle avec un nombre de mesures différent. Si le problème persiste, effectuer un nouvel étalonnage manuel à partir du LTC.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Définition incorrecte joint de recouvrement gauche</Title>
+    <Description>Tâche : <arg format="%s" ordinal="1" /><p />Capteur : <arg format="%s" ordinal="4" /><p />La définition du  joint de recouvrement gauche (numéro <arg format="%s" ordinal="3" />) n’est pas correcte.<p /></Description>
+    <Consequences>Il ne sera pas possible de réaliser un étalonnage du capteur.</Consequences>
+    <Causes>La mesure obtenue dans la direction Y- de l’outil du capteur sur le  joint de recouvrement gauche est la suivante : <arg format="%s" ordinal="2" /> mm. La valeur devrait être positive.</Causes>
+    <Actions>Vérifier la définition du joint de recouvrement gauche (<arg format="%s" ordinal="3" />) dans l’interface PC (<arg format="%s" ordinal="4" />) du capteur. Échanger éventuellement les définitions gauche et droite du  joint de recouvrement.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Mise à jour des données d’étalonnage du capteur</Title>
+    <Description>Les données d’étalonnage du capteur pour <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> et <arg format="%s" ordinal="4" />) sont mises à jour.<p />Tâche : <arg format="%s" ordinal="2" /></Description>
+    <Actions>Si vous utilisez CAP sans ArcWare, vous devez de nouveau lancer l’instruction RAPID<p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />pour que CAP utilise les données d’étalonnage du capteur mises à jour.</Actions>
+  </Message>
+</Domain>

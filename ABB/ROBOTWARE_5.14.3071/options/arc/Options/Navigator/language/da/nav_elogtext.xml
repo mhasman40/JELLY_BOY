@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="da" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Navigator-konfigurationsfejl
+</Title>
+    <Description>Navigator-konfigurationsfejl. IO <arg format="%s" ordinal="1" /> IKKE fundet.
+</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Navigator-konfigurationsfejl
+</Title>
+    <Description>Navigator-konfigurationsfejl. Navigator kunne ikke finde: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.
+</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Navigator-konfigurationsfejl
+</Title>
+    <Description>Navigator-konfigurationsfejl. Navigator prøvede at oprette adgang til en ugyldig type: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.
+</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Navigator-konfigurationsfejl
+</Title>
+    <Description>Navigator-konfigurationsfejl. Navigator genererede en ukendt fejl under forsøg på at få adgang til: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.
+</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Navigator-fejl
+</Title>
+    <Description>Sphere med navnet <arg format="%s" ordinal="1" /> kunne ikke findes.
+</Description>
+    <Causes>Det nominelle punkt er ikke tilstrækkeligt nøjagtigt.<p />Søgeradiussen er for lille.
+</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Navigator-konfigurationsadvarsel
+</Title>
+    <Description>Navigator indeholder IO, der ikke er konfigureret.
+</Description>
+  </Message>
+</Domain>

@@ -1,0 +1,424 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="zh" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>PRE 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 PRE 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>PRE_START 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 PRE_START 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>START 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 START 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>MAIN 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 MAIN 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>END_MAIN 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 END_MAIN 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>POST1 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 POST1 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>END_POST1 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 END_POST1 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>POST2 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 POST2 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>END_POST2 过程监控</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />过程 END_POST2 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+<Title>运动启动超时</Title>
+<Description>任务：<arg format="%.16s" ordinal="1" /><p />从过程开始到机器人运动所间隔的时间（<arg format="%s" ordinal="2" /> 秒）过长。<p /></Description>
+<Actions> 检查处理设备。</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>应用程序进程中断</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p /> 应用程序进程非正常终止。<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>后动作最终阶段未执行。</Consequences>
+    <Causes>1. 应用程序移动指令序列内的逻辑 RAPID 指令耗费了太多执行时间。<p />2. 应用程序移动指令序列内的最后一个指令未指示序列结束。<p />3.发生进程错误的位置太靠近进程的终点：未执行重新启动进程。<p /></Causes>
+    <Actions>清除导致延迟的逻辑指令，<p />或者<p />检查最后一个应用程序移动指令是否指示其本身为最后一个指令。<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>'Optical Tracking' 或 'Weldguide' 选项缺失</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p />使用 'Optical Tracking' 或 'Weldguide' 选项才能使用可选变元 '\Track'。<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>删除可选变元 '\Track'<p /> 或 <p />根据设备情况，包含 'Optical Tracking' 或 'Weldguide' 选项的 Order a RobotWare 键值。</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>“Path Offset”选项丢失 </Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p />没有“Path Offset”选项就无法使用 '\Corr' 开关。<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>删除 '\Corr' 开关<p />或<p />购买包含“Path Offset”选项的 RobotWare 密钥。 </Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>危险的飞行终止</Title>
+    <Description>应用程序进程结束之前，程序执行已进行至下一个 RAPID 指令。</Description>
+    <Consequences>如果发生进程错误，应用程序进程将迅速停止，但是机器人运动不会停下。</Consequences>
+    <Causes>飞行终止指令的区尺寸和 fly_end 距离不匹配。</Causes>
+    <Actions>使用飞行终止指令增大 fly_end 距离或减小区尺寸。</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+<Title>过程数据缓冲器已满</Title>
+<Description>任务：<arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />过程数据缓冲器已满。最新的过程数据集和 robtarget 已替换为活动指令的数据集和 robtarget。</Description>
+<Consequences>一组过程数据和 robtarget 将被跳过。这可能导致路径截短和过程数据不足。</Consequences>
+<Causes>RAPID 程序包含太多短的顺次连续过程指令。</Causes>
+<Actions>增加连续过程指令的长度，<p />或者<p />减慢过程速度。</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+<Title>同时进行了过多的仓促焊接</Title>
+<Description>任务：<arg format="%s" ordinal="1" /><p />应用程序过程顺次出现太多短距离运动，存在仓促启动和仓促结束，并预设了很快的过程速度。</Description>
+<Consequences>由于机器人控制器资源不足，控制器进入错误状态。</Consequences>
+<Causes>1. 过程速度太快。<p />2. 存在仓促启动和仓促结束，过程运动太短。</Causes>
+<Actions>您可以：<p />1. 减慢过程速度。<p />2. 删除仓促启动和/或结束。<p />3. 增加过程运动的长度。</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>监控限量</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p />某个监控相中待监控的信号数量超出限量（最多 32 个）。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>从监控相 <arg format="%s" ordinal="3" /> 中移除信号，以符合限量（32 个）。</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>未知监控列表</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p />未知的监控列表类型 <arg format="%.3s" ordinal="3" /> 。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>未设置监控或监控已清除。</Consequences>
+    <Actions>更改监控列表类型。</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>无有效的 CAP process</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />该指令不存在有效的 CAP process。<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>验证 <arg format="%s" ordinal="3" /> 是否在按说明文件使用。</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+<Title>不允许启动过程</Title>
+<Description>任务：<arg format="%s" ordinal="1" /><p />无法在当前指令上启动过程<p /><arg format="%s" ordinal="2" /></Description>
+<Causes>您尝试在 CAP 指令上启动过程，而这里的 capdata.first_instr 的值未设置为 TRUE。</Causes>
+<Actions>将 capdata.first_instr 的值设置为 TRUE<p />  或者<p />将 PP 移至 CAP 指令，指令的 capdata.first_instr 设置为 TRUE<p />  或者<p />将 PP 移至非 CAP 指令。</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+<Title>机器人运动被锁定</Title>
+<Description>任务：<arg format="%s" ordinal="1" /><p />不能启动机器人运动。<p /><arg format="%s" ordinal="2" /></Description>
+<Causes>在执行此运动指令之前，已经执行了 RAPID 指令 "StopMove"。</Causes>
+<Actions>您需要执行 RAPID 的 "StartMove" 或 "StartMoveRetry" 指令，解除对机器人运动的锁定。</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>无效 ICap 事件
+</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> 是 ICap 指令的无效事件。<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>请按照《参考手册》所述为 CAP 选择一个有效的  ICap  事件。
+</Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>没有 CAP_STOP 的 TRAP 例行程序
+</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p />CAP 要求为事件  CAP_STOP 定义 RAPID TRAP 例行程序。<p />这样就能在 RAPID 执行停止时停止外部设备。<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>在 RAPID 代码中添加 CAP_STOP 的 TRAP 例行程序。
+</Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>进程未结束时跳过
+</Title>
+    <Description>在无活动应用程序进程的情况下，机器人已到达所请求距离的终点。
+</Description>
+    <Actions>恢复：<p />您可能需要处理错误处理程序中的 errno <arg format="%s" ordinal="1" /> 。
+</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>过程监控相 END_PRE</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p />过程相 END_PRE 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能希望在错误处理程序中处理 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>过程监控相 START_POST1</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p />过程相 START_POST1 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能希望在错误处理程序中处理 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>过程监控相 START_POST2</Title>
+    <Description>任务： <arg format="%.16s" ordinal="1" /><p />过程相 START_POST2 监控失败。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查失败的信号：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />恢复：<p />您可能希望在错误处理程序中处理 errno <arg format="%.16s" ordinal="5" /></Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>致命的过程错误</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />已报告致命的过程错误。有关出错原因的详情，请检查以前的错误消息。</Description>
+    <Actions>强烈建议重新启动系统，或移动程序指针。</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>摆动形状无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动形状无效：<p />[无形状 = 0，Z 形 = 1，V 形 = 2，三角形 = 3]<p /></Description>
+    <Actions>请纠正形状组件。</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>摆动长度无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动长度无效：<p />(0 - 1) [m]<p /></Description>
+    <Actions>请纠正长度组件。</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>摆动周期时间无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动周期时间无效：<p />(0 - 100) [s]<p /></Description>
+    <Actions>请纠正周期时间组件。</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>摆动宽度无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动宽度无效：<p />(0 - 1) [m]<p /></Description>
+    <Actions>请纠正宽度组件。</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>摆动高度无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动高度无效：<p />(0 - 1) [m]<p /></Description>
+    <Actions>请纠正高度组件</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>左摆宽无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的左摆宽无效：<p />(0 - 1) [m]<p /></Description>
+    <Actions>请纠正左摆宽组件</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>中摆宽无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的中摆宽无效：<p />(0 - 1) [m]<p /></Description>
+    <Actions>请纠正中摆宽组件</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>右摆宽无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的右摆宽无效：<p />(0 - 1) [m]<p /></Description>
+    <Actions>请纠正右摆宽组件</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>摆动偏差无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动偏差无效：<p />(-1 - 1) [m]<p /></Description>
+    <Actions>请纠正偏差组件</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>摆动方向角无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动方向角无效：<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>请纠正摆动方向角组件</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>摆动倾角无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动倾角无效：<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>请纠正倾斜组件</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>摆动旋转角无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的摆动旋转角无效：<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>请纠正摆动旋转角组件</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>无效的水平摆动偏移
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />水平摆动偏移无效：
+</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>无效的垂直摆动偏移
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />垂直摆动偏移无效：<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>左摆动同步无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />左摆动同步无效：<p />(0 - 100) [%]<p /></Description>
+    <Actions>请纠正 capweavedata 中的左摆动同步组件。</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>右摆动同步无效</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />使用的右摆动同步值无效：<p />(0 - 100) [%]<p /></Description>
+    <Actions>请纠正 capweavedata 中的右摆动同步组件。</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>不允许摆动偏差</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />除 Z 形 (=1) 外不允许在形状上使用偏差。<p /></Description>
+    <Actions>请纠正 capweavedata 中的"偏差"和/或"形状"组件。</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>摆动偏差过大</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />不允许使用大于宽度值二分之一的偏差值。<p /></Description>
+    <Actions>请纠正 capweavedata 中的"偏差"和/或"宽度"组件。</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>摆宽过大</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />不允许使用大于长度的摆宽值。<p />斜坡（摆幅/长度）有限制。<p /></Description>
+    <Actions>请纠正 capweavedata 中的"左/中/右摆宽"和/或"长度"组件。</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>摆动偏差变化过大</Title>
+    <Description>任务: <arg format="%f" ordinal="1" /><p />摆动偏差变化超过允许值。<p />最大： <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>调整偏差的摆动调节增量，并/或检查偏差变化是否小于最大值。</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>摆动宽度调节错误</Title>
+    <Description>任务: <arg format="%f" ordinal="1" /><p />摆动宽度变化超过允许值。<p />最大： <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>调整宽度的摆动调节增量，并/或检查宽度变化是否小于最大值。</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>摆动高度调节错误</Title>
+    <Description>任务: <arg format="%f" ordinal="1" /><p />摆动高度变化超过允许值。<p />最大： <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>调整摆动高度调节增量，并/或检查高度变化是否小于最大值。</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>未定义信号
+</Title>
+    <Description>任务：未定义 <arg format="%s" ordinal="1" /><p />信号 <arg format="%16s" ordinal="3" /> 。<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>定义 eio.cfg 中的信号 <arg format="%16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>未指定信号
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />未指定信号！<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>指定 DI 信号
+</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>出现内部错误。
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" />：
+</Description>
+    <Actions>检查‘内部’日志。
+</Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+<Title>错误的路径级别。</Title>
+<Description>任务：<arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />在此路径级别 (<arg format="%d" ordinal="3" />) 上不允许执行此指令。</Description>
+<Actions>使用 RestoPath 将路径级别更改为 0。</Actions>
+  </Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+<Title>从“小点”更改为 "z0"</Title>
+<Description>任务：<arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />在过程序列中间不允许出现“小点”。<p />区域数据从“小点”更改为 "z0"。</Description>
+<Actions>更正您的 RAPID 指令的区域数据。</Actions>
+  </Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>跟踪错误</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />跟踪错误。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查接点定义。<p />恢复： <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>跟踪启动错误</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />跟踪启动错误。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查 captrackdata 的接点定义。<p />恢复： <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>跟踪最大路径纠正错误</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />跟踪最大路径纠正错误。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>检查 captrackdata 的接点定义及 max_corr。<p />恢复： <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>跟踪通信错误</Title>
+    <Description>任务: <arg format="%s" ordinal="1" /><p />传感器与控制器之间无通信。</Description>
+    <Actions>检查硬件</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>跟踪纠正丢失</Title>
+    <Description>任务: <arg format="%.16s" ordinal="1" /><p />由于断电，跟踪数据丢失。<p /><p /></Description>
+    <Actions>将 PP 移至主程序，或者依次执行程序 <arg format="%.40s" ordinal="2" />余下的步骤. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>无传感器测量值
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />无可用的传感器测量值。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>传感器尚未就绪
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />传感器尚未就绪。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>传感器的一般错误
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />一般传感器错误。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>传感器忙
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />传感器忙。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>传感器不能识别的指令
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />发送了一些传感器不能识别的指令。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>传感器内的非法变量或数据块编号
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />传感器未知的变量编号或数据块编号。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>传感器的外部警报
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />发出传感器外部警报。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>传感器相机警报
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />传感器相机发送报警。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>传感器温度警报
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />传感器温度超出允许范围。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>传感器值超出范围
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />发送给传感器的值超出范围。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>相机检验失败
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />无法执行传感器相机检验。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>传感器通信超时
+</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p />与传感器通信的过程中发生超时。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>跟踪器校准错误</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p /> 传感器： <arg format="%s" ordinal="4" /><p /> 无法执行有效的跟踪器校准。<p /></Description>
+    <Consequences>传感器 <arg format="%s" ordinal="4" /> 未校准，因此不应用于跟踪。</Consequences>
+    <Causes>在传感器工具的 x-、y-、z- 方向获得的平均校准精度为： <arg format="%s" ordinal="2" />。所需精度为： <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>验证校准盘是否被移动。检查传感器设置。进行新校准后，启动 LTC 以运行手动校准设置。</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>跟踪器验证错误</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p /> 传感器： <arg format="%s" ordinal="4" /><p />无法执行有效的跟踪器校准验证。<p /></Description>
+    <Consequences>传感器 <arg format="%s" ordinal="4" /> 不符合校准精度，因此对于跟踪将会是不可靠的。</Consequences>
+    <Causes>在传感器工具的  x-、y-、z- 方向获得的平均验证精度为： <arg format="%s" ordinal="2" />。所需精度为： <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>启动 LTC 以对不同数量的测量值运行手动验证。如果问题继续存在，请从 LTC 运行新的手动校准。</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>左接搭点的定义不正确</Title>
+    <Description>任务： <arg format="%s" ordinal="1" /><p /> 传感器： <arg format="%s" ordinal="4" /><p /> 左接点（编号 <arg format="%s" ordinal="3" />）的定义不正确。<p /></Description>
+    <Consequences>无法执行传感器校准。</Consequences>
+    <Causes>在左接搭点的传感器工具的 y 方向获得的测量值为： <arg format="%s" ordinal="2" /> mm。该值应为正数。</Causes>
+    <Actions>请在传感器的（<arg format="%s" ordinal="4" />）PC 界面中检查左接搭点的定义（<arg format="%s" ordinal="3" />）。可以在右和左接搭点之间切换。</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>“传感器校准数据”已更新</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> 和 <arg format="%s" ordinal="4" />) 的传感器校准数据已更新。<p />任务： <arg format="%s" ordinal="2" /></Description>
+    <Actions>如果您使用不带 RW Arc 的 CAP，您必须重新运行 RAPID 指令 <p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p /> 以使 CAP 使用更新后的传感器校准数据。</Actions>
+  </Message>
+</Domain>

@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="401">Gasbewaking</Title>
+    <Title domain="11" number="402">Waterbewaking</Title>
+    <Title domain="11" number="403">Boogbewaking</Title>
+    <Title domain="11" number="404">Spanningsbewaking</Title>
+    <Title domain="11" number="405">Stroombewaking</Title>
+    <Title domain="11" number="406">Draadvoeringsbewaking</Title>
+    <Title domain="11" number="407">Draadklemmingsbewaking</Title>
+    <Title domain="11" number="408">Boogontsteking mislukt</Title>
+    <Title domain="11" number="409">Schema-strobe niet gedefinieerd</Title>
+    <Title domain="11" number="410">Schema-overdracht mislukt</Title>
+    <Title domain="11" number="411">Proces gestopt</Title>
+    <Title domain="11" number="412">Boogontsteking voor vullen mislukt</Title>
+    <Title domain="11" number="413">Branderbewaking</Title>
+    <Title domain="11" number="414">Lasbewaking
+</Title>
+    <Title domain="11" number="415">Timeout beveiliging Weld Off</Title>
+    <Title domain="11" number="416">Timeout beveiliging lassen uit</Title>
+    <Title domain="11" number="421">Gasbewaking</Title>
+    <Title domain="11" number="422">Waterbewaking</Title>
+    <Title domain="11" number="423">Boogbewaking</Title>
+    <Title domain="11" number="424">Spanningsbewaking</Title>
+    <Title domain="11" number="425">Stroombewaking</Title>
+    <Title domain="11" number="426">Draadvoeringsbewaking</Title>
+    <Title domain="11" number="427">Proces gestopt</Title>
+    <Title domain="11" number="428">Branderbewaking</Title>
+    <Title domain="11" number="429">Boogontsteking mislukt</Title>
+    <Title domain="11" number="430">Boogontsteking voor vullen mislukt</Title>
+    <Title domain="11" number="431">Lasbewaking
+</Title>
+    <Title domain="11" number="432">Boogontsteking mislukt
+</Title>
+    <Title domain="11" number="433">Boogontsteking voor vullen mislukt
+</Title>
+    <Title domain="11" number="435">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="436">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="437">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="438">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="439">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="440">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="441">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="442">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="443">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="444">Bewaking van zelfgedefinieerd signaal</Title>
+    <Title domain="11" number="445">Gasbewaking</Title>
+    <Title domain="11" number="446">Waterbewaking</Title>
+    <Title domain="11" number="447">Boogbewaking</Title>
+    <Title domain="11" number="448">Spanningsbewaking</Title>
+    <Title domain="11" number="449">Stroombewaking</Title>
+    <Title domain="11" number="450">Draadvoedingsbewaking</Title>
+    <Title domain="11" number="451">Toortsbewaking</Title>
+    <Title domain="11" number="460">Lasfout herstellen</Title>
+    <Title domain="11" number="461">Lasfout herstellen</Title>
+    <Title domain="11" number="462">Lasfout herstellen</Title>
+    <Title domain="11" number="463">Lasfout herstellen mislukt</Title>
+    <Title domain="11" number="464">ApparatuurClass-fout</Title>
+    <Title domain="11" number="465">ApparatuurClass-fout</Title>
+    <Title domain="11" number="466">RW Arc-installatie</Title>
+    <Title domain="11" number="467">RW Arc-installatie</Title>
+    <Title domain="11" number="468">RW Arc-installatie</Title>
+    <Title domain="11" number="469">RW Arc-installatie</Title>
+    <Title domain="11" number="470">Parameter-configuratiefout</Title>
+    <Title domain="11" number="471">Onbekende signaalfout</Title>
+    <Title domain="11" number="472">Parameter-configuratiefout
+</Title>
+    <Title domain="11" number="473">Fout bij Lasapparatuur</Title>
+    <Title domain="11" number="474">Signaalfout RW Arc I/O
+</Title>
+    <Title domain="11" number="475">Ontbrekende kalibratievariabele</Title>
+    <Title domain="11" number="476">Fout kalibratievariabele</Title>
+    <Title domain="11" number="477">Apparaatnamen komen niet overeen</Title>
+    <Title domain="11" number="478">De procedure is gestopt wegens een fout bij de WDM-stabiliteit</Title>
+    <Title domain="11" number="479">De procedure is gestopt wegens een fout bij de WDM-signatuur</Title>
+    <Title domain="11" number="480">Taak Booglassen bezet</Title>
+    <Title domain="11" number="481">Limiet voor opnieuw proberen van het systeem</Title>
+    <Title domain="11" number="482">Sensorkalibratiegegevens bijgewerkt</Title>
+    <Title domain="11" number="490">Lasfoutherstel IO-fout</Title>
+    <Title domain="11" number="491">Lasfoutherstel IO-fout</Title>
+    <Title domain="11" number="492">Lasfoutherstel IO-fout</Title>
+    <Title domain="11" number="493">Lasfoutherstel IO-fout</Title>
+    <Title domain="11" number="494">Lasfoutherstel IO-fout</Title>
+    <Title domain="11" number="495">IO-interface lasfoutherstel</Title>
+    <Title domain="11" number="500">Baanfout</Title>
+    <Title domain="11" number="501">Baanstartfout</Title>
+    <Title domain="11" number="502">Baancorrectiefout</Title>
+    <Title domain="11" number="503">Ongeldige arcflydata aangegeven</Title>
+    <Title domain="11" number="504">Ongeldige flydata-combinatie</Title>
+    <Title domain="11" number="505">Ongeldig zonepunt aangegeven</Title>
+    <Title domain="11" number="506">Ongeldige arcflydata-combinatie</Title>
+    <Title domain="11" number="507">Signaalfout RW Arc I/O</Title>
+    <Title domain="11" number="508">Draadklemmingsbewaking</Title>
+    <Title domain="11" number="1501">BullsEye-tekstfout</Title>
+    <Title domain="11" number="1502">BullsEye verouderd bericht</Title>
+    <Title domain="11" number="1503">BullsEye-fout</Title>
+    <Title domain="11" number="1504">BullsEye-fout</Title>
+    <Title domain="11" number="1505">BullsEye-fout</Title>
+    <Title domain="11" number="1506">BullsEye-gegevens geladen</Title>
+    <Title domain="11" number="1507">BullsEye-fout</Title>
+    <Title domain="11" number="1508">BullsEye-fout</Title>
+    <Title domain="11" number="1509">BullsEye-fout</Title>
+    <Title domain="11" number="1510">BullsEye-fout</Title>
+    <Title domain="11" number="1511">BullsEye-gegevens opgeslagen</Title>
+    <Title domain="11" number="1512">BullsEye-fout</Title>
+    <Title domain="11" number="1513">BullsEye-hulpprogramma geïnitialiseerd</Title>
+    <Title domain="11" number="1514">BullsEye-hulpprogramma toegevoegd</Title>
+    <Title domain="11" number="1515">BullsEye-hulpprogramma verwijderd</Title>
+    <Title domain="11" number="1516">BullsEye IO-fout</Title>
+    <Title domain="11" number="1517">BullsEye-fout</Title>
+    <Title domain="11" number="1518">BullsEye IO-fout</Title>
+    <Title domain="11" number="1519">BullsEye Bereikstest is mislukt</Title>
+    <Title domain="11" number="1520">BullsEye Bereikstest is mislukt</Title>
+    <Title domain="11" number="1521">BullsEye Bereikstest is mislukt</Title>
+    <Title domain="11" number="1522">BullsEye Bereikstest is mislukt</Title>
+    <Title domain="11" number="1523">Leesfout bij BullsEye-basisframe</Title>
+    <Title domain="11" number="1524">BullsEye TCP uitgebreid</Title>
+    <Title domain="11" number="1525">BullsEye-instellingen voltooid</Title>
+    <Title domain="11" number="1526">Instelling BullsEye is mislukt</Title>
+    <Title domain="11" number="1527">BullsEye-fout</Title>
+    <Title domain="11" number="1528">BullsEye-balk is verplaatst</Title>
+    <Title domain="11" number="1529">Bijgewerkte TCP van BullsEye</Title>
+    <Title domain="11" number="1530">BullsEye-fout</Title>
+    <Title domain="11" number="1531">BullsEye-fout</Title>
+    <Title domain="11" number="1532">BullsEye-fout</Title>
+    <Title domain="11" number="1533">BullsEye-fout</Title>
+    <Title domain="11" number="1534">BullsEye dag 1 TCP is bijgewerkt</Title>
+    <Title domain="11" number="1535">BullsEye dag 1 TCP is bijgewerkt</Title>
+    <Title domain="11" number="1536">De nieuwe TCP van BullsEye is afgewezen</Title>
+    <Title domain="11" number="1537">Bijgewerkte TCP van BullsEye</Title>
+    <Title domain="11" number="1538">De foutopsporing van BullsEye staat aan</Title>
+    <Title domain="11" number="1539">De foutopsporing van BullsEye staat uit</Title>
+    <Title domain="11" number="1540">BullsEye-fout</Title>
+    <Title domain="11" number="1541">BullsEye TCP OK</Title>
+    <Title domain="11" number="1551">SmarTac configuratiefout</Title>
+    <Title domain="11" number="1552">SmarTac configuratiefout</Title>
+    <Title domain="11" number="1553">SmarTac configuratiefout</Title>
+    <Title domain="11" number="1554">SmarTac configuratiefout</Title>
+    <Title domain="11" number="1555">SmarTac configuratiefout</Title>
+    <Title domain="11" number="1556">SmarTac resultaat</Title>
+    <Title domain="11" number="1557">SmarTac zoekkortsluiting</Title>
+    <Title domain="11" number="1558">SmarTac zoekkortsluiting</Title>
+    <Title domain="11" number="1559">SmarTac resultaat</Title>
+    <Title domain="11" number="1560">SmarTac zoekkortsluiting</Title>
+    <Title domain="11" number="1561">SmarTac zoekkortsluiting</Title>
+    <Title domain="11" number="1562">SmarTac resultaat</Title>
+    <Title domain="11" number="1563">SmarTac zoekkortsluiting</Title>
+    <Title domain="11" number="1564">SmarTac tekstfout</Title>
+    <Title domain="11" number="1601">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1602">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1603">Productiemonitorfout</Title>
+    <Title domain="11" number="1604">Productiemonitorfout</Title>
+    <Title domain="11" number="1605">Productiemonitorfout
+</Title>
+    <Title domain="11" number="1606">Productiemonitorfout
+</Title>
+    <Title domain="11" number="1607">Productiemonitor DB
+</Title>
+    <Title domain="11" number="1608">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1609">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1610">Productiemonitor DB
+</Title>
+    <Title domain="11" number="1611">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1612">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1613">Productiemonitor DB
+</Title>
+    <Title domain="11" number="1614">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1615">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1616">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1617">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1618">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1619">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1620">Productiemonitor "ongeordend"</Title>
+    <Title domain="11" number="1621">Productiemonitorfout</Title>
+    <Title domain="11" number="1622">Productiemonitorfout</Title>
+    <Title domain="11" number="1623">Productiemonitorfout</Title>
+    <Title domain="11" number="1624">Productiemonitorfout</Title>
+    <Title domain="11" number="1625">Monitorgegevens opgeslagen</Title>
+    <Title domain="11" number="1626">Productiemonitorfout</Title>
+    <Title domain="11" number="1627">Timer voor productiemonitor resetten</Title>
+    <Title domain="11" number="1628">Timer voor productiemonitor resetten</Title>
+    <Title domain="11" number="1629">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1630">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1631">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1632">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1633">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1634">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1635">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1636">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1637">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1638">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1639">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1640">Databasetabel aangemaakt
+</Title>
+    <Title domain="11" number="1641">Aanmaken databasetabel mislukt
+</Title>
+    <Title domain="11" number="1751">Configuratiefout Navigator
+</Title>
+    <Title domain="11" number="1752">Configuratiefout Navigator
+</Title>
+    <Title domain="11" number="1753">Configuratiefout Navigator
+</Title>
+    <Title domain="11" number="1754">Configuratiefout Navigator
+</Title>
+    <Title domain="11" number="1755">Navigatiefout
+</Title>
+    <Title domain="11" number="1756">Configuratiewaarschuwing Navigator
+</Title>
+    <Title domain="11" number="1701">Toortsdienstfout</Title>
+    <Title domain="11" number="1702">Toortsdienstfout</Title>
+    <Title domain="11" number="1703">Toortsdienstfout</Title>
+    <Title domain="11" number="1704">Toortsdienstfout</Title>
+    <Title domain="11" number="1705">Toortsdienstfout</Title>
+    <Title domain="11" number="1706">Toortsdienstfout</Title>
+    <Title domain="11" number="1707">Toortsdienstfout</Title>
+    <Title domain="11" number="1708">Toortsdienstfout</Title>
+    <Title domain="11" number="1709">Toortsdienstfout</Title>
+    <Title domain="11" number="1710">Toortsdienstfout</Title>
+    <Title domain="11" number="1711">Toortsdienstfout</Title>
+    <Title domain="11" number="1712">Toortsdienstfout</Title>
+    <Title domain="11" number="1713">Toortsdienstfout</Title>
+    <Title domain="11" number="1714">Toortsdienstfout</Title>
+    <Title domain="11" number="1715">Waarschuwing Toortsdiensten
+</Title>
+    <Title domain="11" number="1716">Waarschuwing Toortsdiensten
+</Title>
+    <Title domain="11" number="1717">Waarschuwing Toortsdiensten
+</Title>
+    <Title domain="11" number="1800">Ongeldige tuning-parameter</Title>
+    <Title domain="11" number="1801">Ongeldig schemanummer</Title>
+    <Title domain="11" number="1802">Niet ondersteunde SID-bestandsversie</Title>
+    <Title domain="11" number="1803">Standaard I/O-eenheid is niet opgegegeven</Title>
+    <Title domain="11" number="1804">Configuratiegegevens konden niet gevonden worden</Title>
+    <Title domain="11" number="1805">EPROM-fout</Title>
+    <Title domain="11" number="1806">RAM-fout</Title>
+    <Title domain="11" number="1807">Externe RAM-fout</Title>
+    <Title domain="11" number="1808">Fout vermogentoevoer voltage 5V</Title>
+    <Title domain="11" number="1809">Fout hoge DC-voltage</Title>
+    <Title domain="11" number="1810">Hoge temperatuurfout</Title>
+    <Title domain="11" number="1811">Hoge primaire spanningsfout</Title>
+    <Title domain="11" number="1812">DC-voltagefout</Title>
+    <Title domain="11" number="1813">DC-voltagefout</Title>
+    <Title domain="11" number="1814">DC-voltagefout</Title>
+    <Title domain="11" number="1815">Huidige servo / Foute voorloopsnelheid bij bedrading van servo</Title>
+    <Title domain="11" number="1816">Communicatiefout</Title>
+    <Title domain="11" number="1818">Communicatiefout</Title>
+    <Title domain="11" number="1819">Bericht is verloren gegaan</Title>
+    <Title domain="11" number="1821">Het contact met MEK is verloren</Title>
+    <Title domain="11" number="1822">Het contact met LUD is verloren</Title>
+    <Title domain="11" number="1823">Fout bij op batterij aangedreven geheugen</Title>
+    <Title domain="11" number="1824">Ongeaccepteerde instellingen</Title>
+    <Title domain="11" number="1825">Incompatibele instellingen</Title>
+    <Title domain="11" number="1826">Overloop in zendgeheugen</Title>
+    <Title domain="11" number="1827">Overloop in ontvangstgeheugen</Title>
+    <Title domain="11" number="1829">Incompatibele lasgegevensformaat</Title>
+    <Title domain="11" number="1830">Watchdog-fout</Title>
+    <Title domain="11" number="1832">Stack-overloop</Title>
+    <Title domain="11" number="1833">Geen watertoevoer</Title>
+    <Title domain="11" number="1834">Contact met TIG-kaart verloren</Title>
+    <Title domain="11" number="1850">Ongeldige tuning-parameter</Title>
+    <Title domain="11" number="1851">Ongeldig schemanummer</Title>
+    <Title domain="11" number="1852">Niet ondersteund SID-bestand</Title>
+    <Title domain="11" number="1853">Standaard I/O-eenheid is niet opgegegeven</Title>
+    <Title domain="11" number="1854">Configuratiegegevens konden niet gevonden worden</Title>
+    <Title domain="11" number="1855">Schema bestaat niet</Title>
+    <Title domain="11" number="1856">Fout bij programmageheugen (EPROM)</Title>
+    <Title domain="11" number="1857">Fout bij RAM van microprocessor</Title>
+    <Title domain="11" number="1858">Externe RAM-fout</Title>
+    <Title domain="11" number="1859">Lage stroomtoevoer van 5V</Title>
+    <Title domain="11" number="1860">Middelste gelijkspanning buiten limieten</Title>
+    <Title domain="11" number="1861">Temperatuur te hoog</Title>
+    <Title domain="11" number="1862">Hoge primaire spanning</Title>
+    <Title domain="11" number="1863">Lage batterijspanning of stroomtoevoer</Title>
+    <Title domain="11" number="1864">-15 V stroomtoevoer</Title>
+    <Title domain="11" number="1865">+24 V stroomtoevoer</Title>
+    <Title domain="11" number="1866">Huidige servo / foute voorloopsnelheid bij bedrading van servo</Title>
+    <Title domain="11" number="1867">Communicatiefout (waarschuwing)</Title>
+    <Title domain="11" number="1869">Communicatiefout</Title>
+    <Title domain="11" number="1870">Berichten verloren</Title>
+    <Title domain="11" number="1872">Het contact met MEK is verloren</Title>
+    <Title domain="11" number="1873">Contact verloren</Title>
+    <Title domain="11" number="1874">Geheugenfout in door batterij geleverd gegevensgeheugen RAM</Title>
+    <Title domain="11" number="1875">Niet toegestane ingestelde waarden zijn in RAM opgeslagen</Title>
+    <Title domain="11" number="1876">Incompatibel ingestelde waarde in RAM opgeslagen</Title>
+    <Title domain="11" number="1877">Overloop zendgeheugen</Title>
+    <Title domain="11" number="1878">Overloop ontvangstgeheugen</Title>
+    <Title domain="11" number="1880">Incompatibel formaat voor lasgegevens</Title>
+    <Title domain="11" number="1881">Programmafout</Title>
+    <Title domain="11" number="1883">Programmagegevens verloren</Title>
+    <Title domain="11" number="1884">Geen watertoevoer</Title>
+    <Title domain="11" number="1885">Contact met TIG-kaart verloren</Title>
+    <Title domain="11" number="2400">Ongeldige tuning-parameter</Title>
+    <Title domain="11" number="2401">Schemanummer buiten bereik</Title>
+    <Title domain="11" number="2402">SID-bestand is niet compatibel</Title>
+    <Title domain="11" number="2403">Er is geen standaard I/O-eenheid gedefinieerd</Title>
+    <Title domain="11" number="2404">Configuratiegegevens niet gevonden</Title>
+    <Title domain="11" number="2405">SID-bestand beschadigd</Title>
+    <Title domain="11" number="2406">Ongeldige tuning-parameter</Title>
+    <Title domain="11" number="2407">Schema bestaat niet</Title>
+    <Title domain="11" number="2410">Fout bij programmageheugen (EPROM)</Title>
+    <Title domain="11" number="2411">Fout bij RAM van microprocessor</Title>
+    <Title domain="11" number="2412">Externe RAM-fout</Title>
+    <Title domain="11" number="2413">Lage stroomtoevoer van 5V</Title>
+    <Title domain="11" number="2414">Middelste gelijkspanning buiten limieten</Title>
+    <Title domain="11" number="2415">Temperatuur te hoog</Title>
+    <Title domain="11" number="2416">Hoge primaire spanning</Title>
+    <Title domain="11" number="2417">Lage batterijspanning of stroomtoevoer</Title>
+    <Title domain="11" number="2418">-15 V stroomtoevoer</Title>
+    <Title domain="11" number="2419">+24 V stroomtoevoer</Title>
+    <Title domain="11" number="2420">Huidige servo / foute voorloopsnelheid bij bedrading van servo</Title>
+    <Title domain="11" number="2421">Communicatiefout (waarschuwing)</Title>
+    <Title domain="11" number="2423">Communicatiefout</Title>
+    <Title domain="11" number="2424">Berichten verloren</Title>
+    <Title domain="11" number="2426">Het contact met MEK is verloren</Title>
+    <Title domain="11" number="2427">Contact verloren</Title>
+    <Title domain="11" number="2428">Geheugenfout in door batterij geleverd gegevensgeheugen RAM</Title>
+    <Title domain="11" number="2429">Niet toegestane ingestelde waarden zijn in RAM opgeslagen</Title>
+    <Title domain="11" number="2430">Incompatibel ingestelde waarde in RAM opgeslagen</Title>
+    <Title domain="11" number="2431">Overloop zendgeheugen</Title>
+    <Title domain="11" number="2432">Overloop ontvangstgeheugen</Title>
+    <Title domain="11" number="2434">Incompatibel formaat voor lasgegevens</Title>
+    <Title domain="11" number="2435">Programmafout</Title>
+    <Title domain="11" number="2436">Geen bedrading</Title>
+    <Title domain="11" number="2437">Programmagegevens verloren</Title>
+    <Title domain="11" number="2438">Geen watertoevoer</Title>
+    <Title domain="11" number="2439">Contact met TIG-kaart verloren</Title>
+    <Title domain="11" number="2441">Geen gastoevoer</Title>
+    <Title domain="11" number="2500">Weld Data Monitor</Title>
+    <Title domain="11" number="2501">WDM-configuratiefout</Title>
+    <Title domain="11" number="2502">WDM alias IO-fout</Title>
+    <Title domain="11" number="2503">WDM kon niet de WDM-SETTINGS lezen</Title>
+    <Title domain="11" number="2504">WDM kon niet de WDM-SETTINGS lezen</Title>
+    <Title domain="11" number="2505">WDM kon de WDM-STABILITY niet lezen</Title>
+    <Title domain="11" number="2506">WDM kon de WDM-STABILITY niet lezen</Title>
+    <Title domain="11" number="2507">WDM kon de WDM-SIGNATURE niet lezen</Title>
+    <Title domain="11" number="2508">WDM kon de WDM-SIGNATURE niet lezen</Title>
+    <Title domain="11" number="2509">WDM kon WDM_TOLERANCE niet lezen</Title>
+    <Title domain="11" number="2510">WDM leerresultaten opgeslagen</Title>
+    <Title domain="11" number="2511">WDM-studie voltooid</Title>
+    <Title domain="11" number="2512">WDM-handtekeningenbestand ontoegankelijk</Title>
+    <Title domain="11" number="2513">WDM-handtekeningenbestand ontoegankelijk</Title>
+    <Title domain="11" number="2514">WDM-resultatenbestand ontoegankelijk</Title>
+    <Title domain="11" number="2515">Timeout WDM-gegevenslezing</Title>
+    <Title domain="11" number="2516">Fout bij controlesom van WDM-gegevens</Title>
+    <Title domain="11" number="2517">Onbekende fout WDM</Title>
+    <Title domain="11" number="2518">Onbekende fout WDM</Title>
+    <Title domain="11" number="2519">Bestand WDM-handtekening is te kort</Title>
+    <Title domain="11" number="2520">Toegangsfout WDM-bestand</Title>
+    <Title domain="11" number="2521">Toegangsfout WDM-bestand</Title>
+    <Title domain="11" number="2522">Toegangsfout WDM-bestand</Title>
+    <Title domain="11" number="2523">Fout bij WDM-voorbeeldgrootte</Title>
+    <Title domain="11" number="2524">Eindfout WDM-las</Title>
+    <Title domain="11" number="2525">Startfout WDM-las</Title>
+    <Title domain="11" number="2526">WDM-studie gestart</Title>
+    <Title domain="11" number="2527">Fout WDM-tekstbron</Title>
+    <Title domain="11" number="2528">WDM kleine overtreding</Title>
+    <Title domain="11" number="2529">WDM hoofdovertreding</Title>
+    <Title domain="11" number="2530">WDM-fout</Title>
+    <Title domain="11" number="2531">WDM-activering gereed</Title>
+    <Title domain="11" number="2532">WDM-activeringsinschrijvingen zijn mislukt</Title>
+    <Title domain="11" number="2533">IO-setup voor WDM-activering mislukt</Title>
+    <Title domain="11" number="2534">Fout WDM-weeffrequentie</Title>
+    <Title domain="11" number="2535">Fout WDM-weeffrequentie</Title>
+    <Title domain="11" number="2536">Fout wijziging WDM-weeffrequentie</Title>
+    <Title domain="11" number="2537">Fout wijziging WDM-snelheid</Title>
+    <Title domain="11" number="2538">WDM-naadlengte gewijzigd</Title>
+    <Title domain="11" number="2539">Fout WDM-testfrequentie</Title>
+    <Title domain="11" number="2540">Fout WDM-testfrequentie</Title>
+    <Title domain="11" number="2541">Fout wijziging WDM-lasgegevens</Title>
+    <Title domain="11" number="2542">WDM-synchronisatietests</Title>
+    <Title domain="11" number="2543">WDM-synchronisatietests</Title>
+    <Title domain="11" number="2544">WDM-voorbeeldafstand gewijzigd</Title>
+</ExtractTitles>

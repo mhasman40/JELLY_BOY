@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="arc_text" Language="fr">
+  <Text Name="1">
+    <Value>Menu de Récupération</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Choisir une action :</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>- Abandonner le processus et arrêter.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>- Avancer sur une courte distance et reprendre l'opération.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>- Avancer jusqu'au cordon de soudure suivant et reprendre l'opération.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>- Avancer jusqu'à la pièce suivante et reprendre l'opération.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>- Reprendre le soudage à l'emplacement de l'erreur.</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Abandonner</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Avancer</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Sauter le cordon</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Sauter la pièce</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Reprendre</Value>
+    <Comment>PROC RecoveryMenu()</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>L'erreur de soudage suivante s'est</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>produite :</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Choisir une action...</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Erreur inconnue</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Dégager le robot</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>Reculer</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>Erreur RobotWare Arc</Value>
+    <Comment>LOCAL FUNC ae_resumetype AE_GetResutype</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>distance d'avance</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>Vous avez choisi d'avancer sur une courte distance</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="22">
+    <Value> avant de reprendre la soudure.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Sélectionner la distance</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="24">
+    <Value> appropriée.</Value>
+    <Comment>RecoveryMenu</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Récupération d'erreur de soudage</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Le robot a été déplacé à partir de</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>l'emplacement de l'erreur. Le robot va tenter de</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>retourner à l'emplacement de l'erreur.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>point de rupture. Le robot va tenter de</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>retourner à l'emplacement de rupture.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Le signal de surveillance du gaz n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Vérifier le circuit de gaz.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Le signal de surveillance de l'eau n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Vérifier le circuit de refroidissement.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Le signal de surveillance de l'arc n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Le signal de surveillance tension n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Le signal de surveillance courant n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Le signal de surveillance avance fil n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>Le signal de surveillance de fil collé est à 1</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>Échec de l'amorçage de l'arc.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>Échec de l'amorçage de l'arc au cours du remplissage du cratère.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Le signal de surveillance torche n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Vérifier la torche.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Le signal de surveillance soudure n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Le signal de surveillance de fin de soudure n'est pas présent.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Vérifier l'équipement de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Le processus a été arrêté pendant le soudage par</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="56">
+    <Value>l'entrée logique « arrêt processus ».</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Erreur de suivi.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Erreur du matériel de soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="59">
+    <Value>La routine de service n'a pas été</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="60">
+    <Value>trouvée.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="61">
+    <Value>Vérifier</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="62">
+    <Value>l'instruction</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Arc</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Torche</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Gaz</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Eau</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Tension</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Courant</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Inconnu</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="70">
+    <Value> au démarrage du soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="71">
+    <Value> à la fin du soudage.</Value>
+    <Comment>WER</Comment>
+  </Text>
+  <Text Name="72">
+    <Value>La routine utilisateur n'a pas pu être</Value>
+    <Comment>WER</Comment>
+  </Text>
+</Resource>

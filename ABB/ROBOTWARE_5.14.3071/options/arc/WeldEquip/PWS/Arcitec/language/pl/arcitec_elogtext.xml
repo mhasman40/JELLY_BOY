@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="pl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1849">
+  <Message number="1800" eDefine="">
+    <Title>Nieprawidłowy parametr strojenia</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nie jest prawidłowym parametrem strojenia. <p /><p />Procedura Arcitune dopuszcza wyłącznie parametry od 20 do 29 oraz od 31 do 41.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Nieprawidłowy numer scheduli</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nie jest prawidłowym numerem scheduli. <p /><p />Procedura Arcitune dopuszcza wyłącznie wartości scheduli od 1 do 99.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>Nieobsługiwana wersja pliku SID.</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p />Wersja pliku SID nie jest obsługiwana.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Nie określono domyślnego modułu WE/WY</Title>
+    <Description>Zadanie:<arg format="%s" ordinal="1" /><p /><p />Nie określono domyślnego modułu WE/WY <p />Ścieżka InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Atrybut: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Nie odnaleziono danych konfiguracyjnych</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p /><p />Ścieżka InstancePath: <arg format="%s" ordinal="2" /><p />Atrybut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>Błąd pamięci EPROM</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>Błąd pamięci RAM</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Błąd zewnętrznej pamięci RAM</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Błąd napięcia zasilania 5 V</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Błąd wysokiego napięcia prądu stałego</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Błąd temperatura za wysoka</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Błąd wysokiego prądu pierwotnego</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>Błąd napięcia prądu stałego</Title>
+    <Description>WDU: 3 V (bateria)<p />PS: +15 VC<p /><p />Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>Błąd napięcia prądu stałego</Title>
+    <Description>PS: -15 VC<p /><p />Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>Błąd napięcia prądu stałego</Title>
+    <Description>PS: +15 VB<p /><p />Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Błąd serwo natężenie prądu / prędkość podawania drutu</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Błąd komunikacji</Title>
+    <Description>Ostrzeżenie dotyczące magistrali wewnętrznej.<p /><p />Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Błąd komunikacji</Title>
+    <Description>Magistrala wewnętrzna jest wyłączona.<p /><p />Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Utrata komunikatu</Title>
+    <Description>Komunikat został utracony w magistrali wewnętrznej.<p /><p />Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Utracono łączność z MEK</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Utracono łączność z LUD</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Błąd pamięci zasilanej baterią</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Niedopuszczalne nastawy</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Niekompatybilne nastawy</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Przepełnienie bufora transmisyjnego</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Przepełnienie bufora wejściowego</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Niekompatybilny format danych spawania</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Błąd układu alarmowego</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Przepełnienie stosu</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Brak przepływu wody</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Utracono łączność z kartą TIG</Title>
+    <Description>Moduł WE/WY: <arg format="%s" ordinal="1" /><p />Kod błędu: <arg format="%s" ordinal="2" /><p />Urządzenie wewnętrzne: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

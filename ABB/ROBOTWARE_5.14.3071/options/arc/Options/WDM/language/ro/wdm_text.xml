@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="wdm_text" Language="ro">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>WDM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Sistem monitorizare date sudura</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Tensiune</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>V</Value>
+    <Comment>voltage unit</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>tensiune</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Curent</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>A</Value>
+    <Comment>current unit</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>curent</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>auxiliar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>auxiliar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Aux_1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Aux_2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>minor</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Minor</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>major</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Major</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Semnatura</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>semnatura</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>stabilitate</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Stabilitate</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>calitate</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Calitate</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Planeitate</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>planeitate</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Învatare</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>cicluri învatate</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Cicluri învatate</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>toleranta</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Toleranta</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>Configurare WDM pornita</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Configurare WDM finalizata</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>primul semnal auxiliar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>al doilea semnal auxiliar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Sistemul de monitorizare a datelor de sudura a detectat o tensiune</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Sistemul de monitorizare a datelor de sudura a detectat un curent</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Sistemul de monitorizare a datelor de sudura a detectat un auxiliar 1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Sistemul de monitorizare a datelor de sudura a detectat un auxiliar 2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>eroare în</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>în sarcina</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Valoare masurata</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Limita inferioara</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Limita superioara</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-se" cfgTextVersion="1.0">
+<Text resourceID="intsens10">Name</Text>
+<Text resourceID="intsens20">Arc Sensor Class</Text>
+<Text resourceID="intsens30">Path</Text>
+<Text resourceID="intsens40">Arc Sensor Internal</Text>
+</Resources>

@@ -1,0 +1,426 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ja" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>フェーズPREのプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズPREに対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>フェーズPRE_STARTのプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズPRE_STARTに対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>フェーズSTARTのプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズSTARTに対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>フェーズMAINのプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズMAINに対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>フェーズEND_MAINのプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズEND_MAINに対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>フェーズPOST1のプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズPOST1に対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>フェーズEND__POST1のプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズEND_POST1に対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>フェーズPOST2のプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズPOST2に対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>フェーズEND_POST2のプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズEND_POST2に対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。<p /></Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+<Title>動作開始タイムアウト</Title>
+<Description>タスク:<arg format="%.16s" ordinal="1" /><p />プロセス開始とロボット動作間の時間 (<arg format="%s" ordinal="2" />秒) が長すぎます。<p /></Description>
+<Actions> プロセス装置を確認してください。</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>アプリケーションプロセスが中断されました</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />アプリケーションプロセスが適切に終了しませんでした。<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>段階別ポストモーションフェーズは実行されませんでした。</Consequences>
+    <Causes>1. アプリケーションの移動命令シーケンスにおける論理RAPID命令の実行に時間がかかりすぎています。<p /> 2. アプリケーションの移動命令シーケンスにおける最後の命令がシーケンスの終了を知らせていません。<p /> 3. プロセスエラーがプロセスの終了ポイント間近で発生したため、プロセスの再起動が実行されていません。<p /></Causes>
+    <Actions>遅延の原因となっている論理命令を削除するか、<p /><p />アプリケーションの最後の移動命令によってこれが最後であると伝えられていることを確認してください。<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>オプションの光学トラッキングまたは溶接ガイドが見つかりません。</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />オプションの引数「\TRACK」は、オプションの光学トラッキングまたは溶接ガイドがないと使用できません。<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>オプションの引数「\TRACK」を削除してください。<p />あるいは<p />使用している機器に合わせて、オプションの光学トラッキングまたは溶接ガイドを含むロボットウェアキーをオーダーしてください。</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>オプションの［Path Offset］が見つかりません。
+</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />スイッチ '\Corr' が、オプションの［Path Offset］で使用されていない可能性があります。<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>スイッチ '\Corr' を削除するか<p />あるいは<p />オプションの［Path Offset］を含む RobotWare キーをオーダーしてください。
+</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>フライエンドが安全ではない</Title>
+    <Description>アプリケーション処理が終了する前に、プログラムの実行が次の RAPID 命令に進みました。</Description>
+    <Consequences>処理エラーが発生した場合、アプリケーション処理はフライで停止されますが、ロボットの動作は停止されません。</Consequences>
+    <Causes>ゾーンサイズおよびフライエンド命令の fly_end 距離が合致しません。</Causes>
+    <Actions>fly_end 距離を大きくするか、フライエンド付きの命令のゾーンサイズを小さくしてください。</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+<Title>プロセスデータバッファがいっぱいです</Title>
+<Description>タスク:<arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />プロセスデータバッファがいっぱいです。最新のプロセスデータセットおよびrobtargetは、アクティブな命令のデータセットおよびrobtargetに置き換えられました。</Description>
+<Consequences>一連のプロセスデータおよびrobtargetはスキップされます。これにより、パスのショートカットおよび不適切なプロセスデータが生まれます。</Consequences>
+<Causes>RAPIDプログラムに含まれている一連の、短い連続プロセス命令が多すぎます。</Causes>
+<Actions>連続プロセス命令の長さを増やすか、<p />あるいは<p />プロセス速度を落としてください。</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+<Title>同時フライ溶接が多すぎます</Title>
+<Description>タスク:<arg format="%s" ordinal="1" /><p />一フライスタートおよびフライエンドがあり、高速プロセスでプログラムされている連のアプリケーションプロセスに短い動作が多すぎます。</Description>
+<Consequences>ロボットコントローラリソースが十分ではないため、コントローラがエラー状態になりました。</Consequences>
+<Causes>1. 速度が速すぎます。<p />2. フライスタートおよびフライエンドのプロセス動作が短すぎます。</Causes>
+<Actions>以下の操作を行ってください:<p />1. プロセスの速度を落とす。<p />2. フライスタートおよび/あるいはフライエンドを削除する。<p />3. プロセス動作の長さを増やす。</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>監視限界</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />監視フェーズの1つで、監視される信号の最大数（最大32）を超えています。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>限度数の32に抑えるためには、フェーズ <arg format="%s" ordinal="3" /> に対する監視から信号を削除してください。</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>未知の監視リスト</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />未知の監視リストのタイプ <arg format="%.3s" ordinal="3" /> です。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>監視が設定されていないか、削除されています。</Consequences>
+    <Actions>監視リストのタイプを変更してください。</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>アクティブなCAP processがありません。</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />この命令に対するアクティブなCAP processがありません。<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>マニュアルに基づいて <arg format="%s" ordinal="3" /> が使用されているか確認してください。</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+<Title>プロセスを開始することはできません</Title>
+<Description>タスク:<arg format="%s" ordinal="1" /><p />現在の命令でプロセスを開始することはできません<p /><arg format="%s" ordinal="2" /></Description>
+<Causes>CAP命令でプロセスを開始しようとしましたが、CAP命令では「capdata.first_instr」の値は「TRUE」に設定されません。</Causes>
+<Actions>「capdata.first_instr」の値を「TRUE」に設定するか、<p />あるいは<p />「capdata.first_instr = TRUE」でPPをCAP命令へ移動、<p />または<p />CAP命令ではない命令へPPを移動してください。</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+<Title>ロボットの動作がブロックされました</Title>
+<Description>タスク:<arg format="%s" ordinal="1" /><p />ロボットの動作を開始できません。<p /><arg format="%s" ordinal="2" /></Description>
+<Causes>この動作の命令よりも前にRAPID命令「StopMove」が実行されました。</Causes>
+<Actions>ロボットの動作のブロックを解除するには、RAPID命令「StartMove」または「StartMoveRetry」を実行する必要があります。</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>無効な ICap イベント
+</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> は、命令 ICap のイベントとして無効です。<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>CAP のリファレンスマニュアルに記載されている有効な ICap イベントを使用してください。
+</Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>CAP_STOP のトラップルーチンがありません
+</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />CAP では、イベント CAP_STOP に対して定義する RAPID トラップルーチンが必要です。<p />これは、RAPID 実行が停止したときに外部機器を停止させるために必要です。<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>RAPID コードにある CAP_STOP に対してトラップルーチンを追加してください。
+</Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>完了していない処理をスキップします
+</Title>
+    <Description>ロボットは移動距離の最後に到達し、アクティブなアプリケーションプロセスなしに移動するよう要求されました。
+</Description>
+    <Actions>リカバリ：<p />エラーハンドラにあるエラー番号 <arg format="%s" ordinal="1" /> を処理してください。
+</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>フェーズEND_PREのプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズEND_PREに対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>フェーズEND__POST1のプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズEND_POST1に対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>フェーズEND__POST2のプロセス監視</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />プロセスフェーズEND_POST2に対する監視に失敗しました。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>失敗した信号をチェックしてください：<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />リカバリ：<p />エラーハンドラでエラー番号 <arg format="%.16s" ordinal="5" /> を処理できます。</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>重大なプロセスエラー</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />重大なプロセスエラーがレポートされました。 エラーの原因について詳しくは、1つ前のエラーメッセージをチェックしてください。</Description>
+    <Actions>システムの再起動またはプログラムポインタの移動を必ず実行してください。</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>無効な織り形状</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織り形状：<p />[形状なし = 0, ジグザグ形状 = 1, V-形状 = 2, 三角形状 = 3]<p /></Description>
+    <Actions>コンポーネントのshapeを訂正してください。</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>無効な織りの長さ</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの長さ：<p />(0 - 1) [m]<p /></Description>
+    <Actions>コンポーネントのlengthを訂正してください。</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>無効な織り循環時間</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの循環時間：<p />(0 -100) [s]<p /></Description>
+    <Actions>コンポーネントのcycle_timeを訂正してください。</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>無効な織りの幅</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの幅：<p />(0 - 1) [m]<p /></Description>
+    <Actions>コンポーネントのwidthを訂正してください。</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>無効な織りの高さ</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの高さ：<p />(0 - 1) [m]<p /></Description>
+    <Actions>コンポーネントのheightを訂正してください。</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>無効な織りドエル左</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りのdwell_left：<p />(0 - 1) [m]<p /></Description>
+    <Actions>コンポーネントのdwell_leftを訂正してください。</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>無効な織りドエル中央</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りのdwell_center：<p />(0 - 1) [m]<p /></Description>
+    <Actions>コンポーネントのdwell_centerを訂正してください。</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>無効な織りドエル右</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りのdwell_right：<p />(0 - 1) [m]<p /></Description>
+    <Actions>コンポーネントのdwell_rightを訂正してください。</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>無効な織りのバイアス</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りのバイアス：<p />(-1 - 1) [m]<p /></Description>
+    <Actions>コンポーネントのbiasを訂正してください。</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>無効な織り方向角度</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの方向角度：<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>コンポーネントのdirを訂正してください。</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>無効な織り傾斜角度</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの傾斜角度：<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>コンポーネントのtiltを訂正してください。</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>無効な織り回転角度</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの回転角度：<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>コンポーネントのrotを訂正してください。</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>無効な横織りオフセット
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />横織りオフセットが無効です：
+</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>無効な縦織りオフセット
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />縦織りオフセットが無効です：<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>無効な織り同期左</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの同期左：<p />(0 -100) [s]<p /></Description>
+    <Actions>capweavedataでコンポーネントのptrn_sync_leftを訂正してください。</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>無効な織り同期右</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />無効な織りの同期右：<p />(0 -100) [s]<p /></Description>
+    <Actions>capweavedataでコンポーネントのptrn_sync_rightを訂正してください。</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>織りのバイアスの使用不可</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />ジグザグ（=1）以外の形状でバイアスを使用することはできません。<p /></Description>
+    <Actions>capweavedataでコンポーネントのbiasおよびshapeを訂正してください。</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>織りのバイアスが長すぎます。</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />幅の半分よりも長いバイアスを使用することはできません。<p /></Description>
+    <Actions>capweavedataでコンポーネントのbiasおよびwidthを訂正してください。</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>織りのドエルが長すぎます。</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />長さよりも長いドエルを使用することはできません。<p />傾斜スロープ（amplitude／length）は制限されています。<p /></Description>
+    <Actions>capweavedataでコンポーネントのdwell_right/center/leftおよび'lengthを訂正してください。</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>織りのバイアス変更が大きすぎます。</Title>
+    <Description>タスク： <arg format="%f" ordinal="1" /><p />織りのバイアスが使用可能な限度よりも大きすぎます。<p />最大 <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>バイアスの織り同調インクリメントを調整し、バイアスの変更が最大値よりも少ないかどうかチェックしてください。</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>織りの幅同調エラー</Title>
+    <Description>タスク： <arg format="%f" ordinal="1" /><p />織りの幅変更が限度よりも大きすぎます。<p />最大 <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>幅の織り同調インクリメントを調整し、幅の変更が最大値よりも少ないかどうかチェックしてください。</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>織りの高さ同調エラー</Title>
+    <Description>タスク： <arg format="%f" ordinal="1" /><p />織りの高さが限度よりも大きすぎます。<p />最大 <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>織りの高さ同調インクリメントを調整し、高さの変更が最大値よりも少ないかどうかチェックしてください。</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>定義されていない信号
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />信号 <arg format="%16s" ordinal="3" /> は定義されていません。<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>信号 <arg format="%16s" ordinal="3" /> を eio.cfg で定義してください。
+</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>信号の指定なし
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />信号が指定されていません。<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>DI 信号を指定してください。
+</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>内部エラーが発生しました
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>内部ログを参照してください。
+</Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+<Title>パスレベルが誤っています</Title>
+<Description>タスク:<arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />このパスレベル(<arg format="%d" ordinal="3" />)ではこの命令は許可されていません。</Description>
+<Actions>「RestoPath』を使用し、パスレベルを 0 に変更してください。</Actions>
+  </Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+<Title>「ファイン」から「z0」への変更</Title>
+<Description>タスク:<arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />プロセスシーケンス中は「ファイン」ポイントを使用できません。<p />ゾーンデータは「ファイン」から「z0」へ変更されました。</Description>
+<Actions>RAPID命令のゾーンデータを修正してください。</Actions>
+  </Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>追跡エラー</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />追跡エラーです。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>ジョイント定義をチェックしてください。<p />リカバリ： <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>追跡開始エラー</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />追跡開始エラーです。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>captrackdataのジョイント定義をチェックしてください。<p />リカバリ： <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>追跡最大パス補正エラー</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />追跡最大パス補正エラーです。<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>captrackdataのジョイント定義とmax_corrをチェックしてください。<p />リカバリ： <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>追跡通信エラー</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーとコントローラ間に通信がありません。</Description>
+    <Actions>ハードウェアをチェックしてください。</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>追跡補正の消失</Title>
+    <Description>タスク： <arg format="%.16s" ordinal="1" /><p />電源障害のため追跡が失われました。<p /><p /></Description>
+    <Actions>PPを本線に移動するか、プログラム <arg format="%.40s" ordinal="2" />の残りを順次実行してください。 </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>センサー測定なし
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサー測定ができません。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>センサーは準備できていません
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーは準備できていません。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>センサーの一般エラー
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーの一般エラー<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>センサーがビジーです
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーはビジー状態です。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>センサーへの未知のコマンド
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーのいくつかに未知のコマンドが送られました。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>センサーの不正な変数かブロック番号
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーの変数番号またはブロック番号が未知です。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>センサーからの外部アラームエラー
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />外部センサーアラームが発生しました。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>センサーからのカメラアラームエラー
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーのカメラがアラーム状態になりました。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>センサーの温度アラーム
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーの温度が規定範囲外です。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>センサーへの値が範囲外です。
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーに送られた値が範囲外です。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>カメラのチェックに失敗しました。
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーのカメラチェックを実行できませんでした。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>センサー通信のタイムアウト
+</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサーとの通信でタイムアウトが発生しました。<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>追跡キャリブレーションエラー</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサ： <arg format="%s" ordinal="4" /><p />有効な追跡キャリブレーションを実行できませんでした。<p /></Description>
+    <Consequences>センサ <arg format="%s" ordinal="4" /> のキャリブレーションが実行されていないため、追跡には使用できません。</Consequences>
+    <Causes>センサツールのx、y、z方向の平均キャリブレーション精度は以下のとおりです： <arg format="%s" ordinal="2" />。目標値： <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>キャリブレーションプレートが動いていないことを確認します。センサの設定を確認します。LTCを開始し、手動キャリブレーションを設定してから新たなキャリブレーションを実行します。</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>追跡検証エラー</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサ： <arg format="%s" ordinal="4" /><p />有効な追跡キャリブレーション検証を実行できませんでした。<p /></Description>
+    <Consequences>センサ <arg format="%s" ordinal="4" /> はキャリブレーション精度を満たしていないため、追跡については信頼できません。</Consequences>
+    <Causes>センサツールのx、y、z方向の平均検証精度は以下のとおりです： <arg format="%s" ordinal="2" />。目標値： <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>LTCを開始し、別の測定値を使用して手動で検証します。問題が継続する場合は、再度LTCから手動キャリブレーションを実行してください。</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>左ラップジョイントの定義が正しくありません。</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p />センサ： <arg format="%s" ordinal="4" /><p />左ジョイント（番号 <arg format="%s" ordinal="3" />）の定義が正しくありません。<p /></Description>
+    <Consequences>センサキャリブレーションを実行できません。</Consequences>
+    <Causes>左ラップジョイントのセンサツールのY方向に取得した測定値： <arg format="%s" ordinal="2" /> mm。値は正数でなくてはなりません。</Causes>
+    <Actions>センサ（<arg format="%s" ordinal="4" />)PCインターフェースの左ラップジョイントの定義（<arg format="%s" ordinal="3" />）を確認してください。場合によっては、右左のラップジョイントの定義との間で切り替えてください。</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>センサキャリブレーションデータが更新されました</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> （arg format="%s" ordinal="3"/&gt;および <arg format="%s" ordinal="4" />）のセンサキャリブレーションデータが更新されました。<p />タスク： <arg format="%s" ordinal="2" /></Description>
+    <Actions>RW Arcがない状態でCAPを使用している場合には、CAPが更新したセンサキャリブレーションデータを使用するよう、RAPID命令<p />CapLATRSetup <arg format="%s" ordinal="1" />、<arg format="%s" ordinal="3" />、<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />を再実行する必要があります。</Actions>
+  </Message>
+</Domain>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="cs" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Chyba konfigurace navigátora </Title>
+    <Description>Chyba konfigurace navigátora. NEBYL nalezen I/O <arg format="%s" ordinal="1" />. </Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Chyba konfigurace navigátora
+</Title>
+    <Description>Chyba konfigurace navigátora. Navigátor nenalezl v konfiguraci procesu objekt <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" />.
+</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Chyba konfigurace navigátora
+</Title>
+    <Description>Chyba konfigurace navigátora. Navigátor se pokusil o přístup k neplatnému typu: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> v konfiguraci procesu.
+</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Chyba konfigurace navigátora
+</Title>
+    <Description>Chyba konfigurace navigátora. V navigátoru došlo k neznámé chybě při pokusu o přístupu k objektu <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> v konfiguraci procesu.
+</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Chyba navigátora
+</Title>
+    <Description>Koule s názvem <arg format="%s" ordinal="1" /> nebyla lokalizována.
+</Description>
+    <Causes>Nominální bod nemá dostatečnou přesnost.<p />Poloměr prohledávání je příliš malý.
+</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Varování konfigurace navigátora </Title>
+    <Description>Navigátor má nekonfigurovaný I/O. </Description>
+  </Message>
+</Domain>

@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="it" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Monitor dati saldatura</Title>
+    <Description>La configurazione è completa per <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>Errore di configurazione WDM</Title>
+    <Description>La configurazione non è riuscita per <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor non sarà operativo.</Consequences>
+    <Actions>Rivedere le impostazioni PROC per correggere il problema.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>Errore di I/O alias WDM</Title>
+    <Description>I segnali definiti in PROC non sono validi.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor non sarà operativo.</Consequences>
+    <Actions>Rivedere le impostazioni PROC per correggere il problema.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM: lettura di WDM_SETTINGS non riuscita</Title>
+    <Description>Non è stato possibile leggere l'impostazione 'chart' nella sezione WDM_SETTINGS<p />di PROC.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor non salva i file di diagrammi.</Consequences>
+    <Actions>Rivedere le impostazioni PROC per correggere il problema.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM: lettura di WDM_SETTINGS non riuscita</Title>
+    <Description>Non è stato possibile leggere l'impostazione del segnale di I/O nella sezione WDM_SETTINGS<p />di PROC.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor non sarà operativo.</Consequences>
+    <Actions>Rivedere le impostazioni PROC per correggere il problema.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM: lettura di WDM_STABILITY non riuscita</Title>
+    <Description>Impossibile trovare la sezione WDM_STABILITY di PROC.<p />Verranno applicati i valori predefiniti.<p />Task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM: lettura di WDM_STABILITY non riuscita</Title>
+    <Description>Impossibile leggere la sezione WDM_STABILITY di PROC.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor può essere non operativo.</Consequences>
+    <Actions>Rivedere le impostazioni PROC per correggere il problema.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM: lettura di WDM_SIGNATURE non riuscita</Title>
+    <Description>Impossibile trovare la sezione WDM_SIGNATURE o WDM_SIGNATURE_DATA di PROC.<p />Verranno applicati i valori predefiniti.<p />Task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM: lettura di WDM_SIGNATURE non riuscita</Title>
+    <Description>Impossibile leggere la sezione WDM_SIGNATURE o WDM_SIGNATURE_DATA di PROC.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor può essere non operativo.</Consequences>
+    <Actions>Rivedere le impostazioni PROC per correggere il problema.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM: lettura di WDM_TOLERANCE non riuscita</Title>
+    <Description>Impossibile leggere la sezione WDM_TOLERANCE di PROC.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor può essere non operativo.</Consequences>
+    <Actions>Rivedere le impostazioni PROC per correggere il problema.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>Risultati apprendimento WDM memorizzati</Title>
+    <Description>È terminato un ciclo di apprendimento per <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> dei <arg format="%s" ordinal="4" /> cicli di apprendimento completati.<p />Dimensione campionamento: <arg format="%s" ordinal="5" /><arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>Apprendimento WDM completo</Title>
+    <Description>L'apprendimento è completo per <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> dei <arg format="%s" ordinal="4" /> cicli di apprendimento completati.<p />Dimensione campionamento: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Il monitoraggio sarà attivo alla successiva saldatura di questo cordolo.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>File di firma WDM inaccessibile</Title>
+    <Description>Impossibile leggere la firma memorizzata.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Il file potrebbe essere stato lasciato aperto da un'altra applicazione.</Description>
+    <Consequences>Weld Data Monitor non è in grado di valutare questo cordolo di saldatura.</Consequences>
+    <Actions>L'avvio a caldo del controller e l'avvio dalla routine main potrebbe risolvere il problema per il prossimo ciclo di apprendimento.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>File di firma WDM inaccessibile</Title>
+    <Description>Impossibile scrivere la firma memorizzata.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Il file potrebbe essere stato lasciato aperto da un'altra applicazione.</Description>
+    <Consequences>Weld Data Monitor non è in grado di valutare questo cordolo di saldatura.</Consequences>
+    <Actions>L'avvio a caldo del controller e l'avvio dalla routine main potrebbe risolvere il problema per il prossimo ciclo di apprendimento.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>File di risultati WDM inaccessibile</Title>
+    <Description>Impossibile leggere i risultati memorizzati.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Il file potrebbe essere stato lasciato aperto da un'altra applicazione.</Description>
+    <Consequences>Weld Data Monitor non è in grado di valutare questo cordolo di saldatura.</Consequences>
+    <Actions>L'avvio a caldo del controller e l'avvio dalla routine main potrebbe risolvere il problema per il prossimo ciclo di apprendimento.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Timeout lettura dati WDM</Title>
+    <Description>Impossibile leggere i dati dal file binario entro un tempo ragionevole.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Timeout: <arg format="%s" ordinal="3" /> secondi</Description>
+    <Consequences>Weld Data Monitor non è in grado di valutare questo cordolo di saldatura.</Consequences>
+    <Actions>Eliminare i file WDM memorizzati e ripetere l'apprendimento.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Errore di checksum dati WDM</Title>
+    <Description>La dimensione dei dati letti dal file binario non è quella prevista.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor non è in grado di valutare questo cordolo di saldatura.</Consequences>
+    <Actions>Eliminare i file WDM memorizzati e ripetere l'apprendimento.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Errore WDM sconosciuto</Title>
+    <Description>Errore imprevisto in WriteSigData.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor non è in grado di valutare questo cordolo di saldatura.</Consequences>
+    <Actions>Segnalare il problema al rappresentante di ABB.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Errore WDM sconosciuto</Title>
+    <Description>Errore imprevisto in EvalSigData.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor non è in grado di valutare questo cordolo di saldatura.</Consequences>
+    <Actions>Segnalare il problema al rappresentante di ABB.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>File di firma WDM troppo breve</Title>
+    <Description>Raggiunta la fine del file di firma prima dell'arresto della saldatura.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Numero corrente di campionamenti: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Weld Data Monitor non è in grado di valutare questo cordolo di saldatura.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Errore di accesso al file WDM</Title>
+    <Description>Impossibile aprire il file di dati binari descritto di seguito.<p />File: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Il file potrebbe essere stato lasciato aperto da un'altra applicazione.</Description>
+    <Consequences>Weld Data Monitor non sarà operativo.</Consequences>
+    <Actions>L'avvio a caldo del controller e l'avvio dalla routine main potrebbe risolvere il problema per il prossimo ciclo di apprendimento. Il problema potrebbe venire risolto anche eliminando il file.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Errore di accesso al file WDM</Title>
+    <Description>Impossibile chiudere un file di dati binario.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor può essere non operativo.</Consequences>
+    <Actions>L'avvio a caldo del controller e l'avvio dalla routine main potrebbe risolvere il problema per il prossimo ciclo di apprendimento. Il problema potrebbe venire risolto anche eliminando il file.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Errore di accesso al file WDM</Title>
+    <Description>Impossibile chiudere il file di dati descritto di seguito.<p />File: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor non sarà operativo.</Consequences>
+    <Actions>L'avvio a caldo del controller e l'avvio dalla routine main potrebbe risolvere il problema per il prossimo ciclo di apprendimento. Il problema potrebbe venire risolto anche eliminando il file.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Errore dimensione campione WDM</Title>
+    <Description>Il numero di punti memorizzati nell'ultimo cordolo di saldatura non corrisponde a quello memorizzato nel file di firma esistente.<p />Nome cordolo: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /><p />Campioni misurati: <arg format="%s" ordinal="3" /><p />Campioni firma: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Weld Data Monitor non sarà in grado di valutare i dati di questo cordolo.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>Errore fine saldatura WDM</Title>
+    <Description>Errore non specificato al termine della saldatura.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor può essere non operativo.</Consequences>
+    <Actions>Contattare il rappresentante di ABB.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>Errore inizio saldatura WDM</Title>
+    <Description>Errore non specificato all'inizio della saldatura.<p />Task: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor può essere non operativo.</Consequences>
+    <Actions>Contattare il rappresentante di ABB.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>Apprendimento WDM avviato</Title>
+    <Description>Non esiste una firma memorizzata in precedenza per <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />. L'apprendimento inizierà adesso.<p />Cicli di apprendimento necessari: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>Errore risorsa di testo WDM</Title>
+    <Description>Errore risorsa di testo.<p />Weld Data Monitor non ha potuto accedere al testo.<p />Indice: <arg format="%s" ordinal="1" /><p />File: <arg format="%s" ordinal="2" /><p />Task: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Contattare il rappresentante di ABB.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Violazione WDM minore</Title>
+    <Description>Si è verificata una violazione <arg format="%s" ordinal="1" /> minore nel cordolo <arg format="%s" ordinal="2" />. <p /><p />Valore misurato: <arg format="%s" ordinal="3" /><p />Limite massimo: <arg format="%s" ordinal="4" /><p />Limite minimo: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Violazione WDM di rilevo</Title>
+    <Description>Si è verificata una violazione <arg format="%s" ordinal="1" /> di rilievo nel cordolo <arg format="%s" ordinal="2" />. <p /><p />Valore misurato: <arg format="%s" ordinal="3" /><p />Limite massimo: <arg format="%s" ordinal="4" /><p />Limite minimo: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>Errore WDM</Title>
+    <Description>Errore non specificato in Weld Data Monitor per il task <arg format="%s" ordinal="1" /></Description>
+    <Actions>Contattare il rappresentante di ABB.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>Trigger WDM pronto</Title>
+    <Description>Weld Data Monitor è pronto per campionare i dati del task <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>Sottoscrizioni trigger WDM non riuscite</Title>
+    <Description>Sottoscrizioni trigger Weld Data Monitor non riuscite per il task <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor non sarà operativo.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>Configurazione I/O trigger WDM non riuscita</Title>
+    <Description>Collegamenti di I/O trigger Weld Data Monitor non riusciti per il task <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor non sarà operativo.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>Errore frequenza di pendolamento WDM</Title>
+    <Description>Frequenza di pendolamento troppo veloce per <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>WDM ridurrà la velocità di campionamento a una frazione della frequenza di pendolamento.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Errore frequenza di pendolamento WDM</Title>
+    <Description>Frequenza di pendolamento troppo veloce per <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Il monitoraggio non verrà eseguito.</Consequences>
+    <Actions>Ridurre la frequenza di pendolamento per attivare Weld Data Monitor.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Errore cambio di pendolamento WDM</Title>
+    <Description>I parametri di pendolamento sono cambiati dall'apprendimento del cordolo <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Il monitoraggio non verrà eseguito.</Consequences>
+    <Actions>Rimuovere la firma memorizzata e ripetere l'apprendimento con nuovi parametri di pendolamento.  Oppure, reinstallare i vecchi parametri.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>Errore cambio di velocità WDM</Title>
+    <Description>La velocità di spostamento della saldatura è cambiata dall'apprendimento del cordolo <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Il monitoraggio non verrà eseguito.</Consequences>
+    <Actions>Rimuovere la firma memorizzata e ripetere l'apprendimento con nuovi parametri di pendolamento.  Oppure, reinstallare i vecchi parametri.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>Lunghezza cordolo WDM cambiata</Title>
+    <Description>La lunghezza del cordolo di saldatura è cambiata dall'apprendimento del cordolo <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Il monitoraggio non verrà eseguito.</Consequences>
+    <Actions>Se i target che definiscono il cordolo sono stati modificati intenzionalmente, rimuovere la firma memorizzata e ripetere l'apprendimento con i nuovi target.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>Errore frequenza di campionatura WDM</Title>
+    <Description>Frequenza di campionatura troppo veloce per <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM ridurrà la velocità di campionatura a una frazione della frequenza di richiesta.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>Errore frequenza di campionatura WDM</Title>
+    <Description>Frequenza di campionatura troppo veloce per <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Il monitoraggio non verrà eseguito.</Consequences>
+    <Actions>Ridurre la frequenza di campionatura per attivare Weld Data Monitor.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Errore cambio dei welddata WDM</Title>
+    <Description>I parametri di saldatura sono cambiati dall'apprendimento del cordolo <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Il monitoraggio non verrà eseguito.</Consequences>
+    <Actions>Rimuovere la firma memorizzata e ripetere l'apprendimento con nuovi parametri di pendolamento.  Oppure, reinstallare i vecchi parametri.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>Campionature di sincronizzazione WDM</Title>
+    <Description>Il numero del segmento dei dati memorizzati è diverso dalla campionatura effettiva.  Si tratta di un comportamento normale, associato agli arresti d'esecuzione.<p />Seamname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Alcune campionature possono essere state ignorate durante la transizione tra i segmenti.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>Campionature di sincronizzazione WDM</Title>
+    <Description>Il numero del segmento della campionatura effettiva è diverso dai dati memorizzati.  Si tratta di un comportamento normale, associato agli arresti d'esecuzione.<p />Seamname: <arg format="%s" ordinal="1" /><p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Alcune campionature possono essere state ignorate durante la transizione tra i segmenti.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>Distanza di campionatura WDM cambiata</Title>
+    <Description>I parametri di pendolamento, oppure la distanza di campionatura senza pendolamento, sono cambiati dal termine dell’apprendimento per il cordolo <arg format="%s" ordinal="1" /> nel task <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Il monitoraggio non verrà eseguito.</Consequences>
+    <Actions>Rimuovere la firma memorizzata e ripetere l'apprendimento con nuovi parametri di pendolamento.  Oppure, reinstallare i vecchi parametri.</Actions>
+  </Message>
+</Domain>

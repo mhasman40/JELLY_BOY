@@ -1,0 +1,103 @@
+%%%
+VERSION:1
+LANGUAGE:ENGLISH
+%%%
+
+MODULE BE_Data (SYSMODULE,NOSTEPIN,READONLY)
+  ! This module was created programatically.
+  ! Creation Date: 2012-12-06
+  ! Creation Time: 14:59:22
+
+  LOCAL CONST pos CurToolList{5}:=[[-1.63281,0.857735,346.405],[0,0,0],[0,0,0],[0,0,0],[0,0,0]];
+  LOCAL CONST be_reftool RefToolList{5}:=[[[TRUE,[[-1.63281,0.857735,346.405],[0.926921,-0.00736889,0.374895,0.0147124]],[1,[0,0,0.1],[1,0,0,0],0,0,0]],0.4,5,15,TRUE],[[FALSE,[[0,0,0],[0,0,0,0]],[0,[0,0,0],[0,0,0,0],0,0,0]],0,0,0,FALSE],[[FALSE,[[0,0,0],[0,0,0,0]],[0,[0,0,0],[0,0,0,0],0,0,0]],0,0,0,FALSE],[[FALSE,[[0,0,0],[0,0,0,0]],[0,[0,0,0],[0,0,0,0],0,0,0]],0,0,0,FALSE],[[FALSE,[[0,0,0],[0,0,0,0]],[0,[0,0,0],[0,0,0,0],0,0,0]],0,0,0,FALSE]];
+  LOCAL CONST be_refpos RefPosList{5}:=[[[163.322,-371.369,994.535],[[163.322,-371.369,994.535],[0.340793,0.411454,0.827472,-0.172787],[-1,0,-1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]],[[310.232,-571.028,632.867],[0.0112419,0.455825,0.889983,0.00520247],[-1,0,-1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]],[[151.182,-371.112,989.721],[0.365746,0.411876,0.816799,-0.171543],[-1,0,-1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]],FALSE,[[0,0,0,0,0,0],[0,0,0,0,0,0]],[FALSE,FALSE,FALSE,FALSE,FALSE,FALSE],TRUE],[[0,0,0],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],FALSE,[[0,0,0,0,0,0],[0,0,0,0,0,0]],[FALSE,FALSE,FALSE,FALSE,FALSE,FALSE],FALSE],[[0,0,0],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],FALSE,[[0,0,0,0,0,0],[0,0,0,0,0,0]],[FALSE,FALSE,FALSE,FALSE,FALSE,FALSE],FALSE],[[0,0,0],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],FALSE,[[0,0,0,0,0,0],[0,0,0,0,0,0]],[FALSE,FALSE,FALSE,FALSE,FALSE,FALSE],FALSE],[[0,0,0],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],FALSE,[[0,0,0,0,0,0],[0,0,0,0,0,0]],[FALSE,FALSE,FALSE,FALSE,FALSE,FALSE],FALSE]];
+  LOCAL CONST be_refbeam RefBeamList{5}:=[[[-0.0234787,0,-0.0448806],[FALSE,TRUE,"",[[0,0,0],[1,0,0,0]],[[163.329,-371.344,994.507],[0.722248,-0.0089216,-0.00860143,0.691523]]],[[[310.821,-567.951,750.471],[0.722248,-0.0089216,-0.00860143,0.691523]],[[-1.62811,0.874252,346.367],[0.115863,-0.870942,-0.317582,0.356618]],[[0.0102669,0.00366569,-0.0214462],[1,4.90625E-06,-2.09178E-06,-9.96274E-07],[-1,0,-1,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]],[[0.397176,0.00229478,-0.0767441],[0.923883,9.5583E-07,-3.1404E-07,0.382675],[-1,0,-2,0],[9E+09,9E+09,9E+09,9E+09,9E+09,9E+09]]],TRUE],[[0,0,0],[FALSE,FALSE,"",[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0]]],[[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]]],FALSE],[[0,0,0],[FALSE,FALSE,"",[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0]]],[[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]]],FALSE],[[0,0,0],[FALSE,FALSE,"",[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0]]],[[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]]],FALSE],[[0,0,0],[FALSE,FALSE,"",[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0]]],[[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]],[[0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0,0,0]]],FALSE]];
+  LOCAL CONST be_tooldesign ToolDsgnList{5}:=[[TRUE,30,18,50,6,6,TRUE,TRUE,1.2,[150,120,100,100],[250,150,100,100]],[FALSE,0,0,0,0,0,FALSE,FALSE,0,[0,0,0,0],[0,0,0,0]],[FALSE,0,0,0,0,0,FALSE,FALSE,0,[0,0,0,0],[0,0,0,0]],[FALSE,0,0,0,0,0,FALSE,FALSE,0,[0,0,0,0],[0,0,0,0]],[FALSE,0,0,0,0,0,FALSE,FALSE,0,[0,0,0,0],[0,0,0,0]]];
+  LOCAL CONST be_scan ScanList{5}:=[[2,8,8,45,35,25],[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]];
+  LOCAL CONST be_device DeviceList{5}:=[["diBE_SEN1",TRUE,[6,45,100,100],[40,45,100,100],0.1,FALSE,TRUE,TRUE],["",FALSE,[0,0,0,0],[0,0,0,0],0,FALSE,FALSE,FALSE],["",FALSE,[0,0,0,0],[0,0,0,0],0,FALSE,FALSE,FALSE],["",FALSE,[0,0,0,0],[0,0,0,0],0,FALSE,FALSE,FALSE],["",FALSE,[0,0,0,0],[0,0,0,0],0,FALSE,FALSE,FALSE]];
+  LOCAL CONST be_setup SetupList{5}:=[["tWeldGun","",TRUE],["","",FALSE],["","",FALSE],["","",FALSE],["","",FALSE]];
+  LOCAL CONST num nBEToolCount:=1;
+  !@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+  LOCAL PROC GetCurToolList(
+    VAR pos Value{*})
+
+    Value:=CurToolList;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+  LOCAL PROC GetRefToolList(
+    VAR be_reftool Value{*})
+
+    Value:=RefToolList;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+  LOCAL PROC GetRefPosList(
+    VAR be_refpos Value{*})
+
+    Value:=RefPosList;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+  LOCAL PROC GetRefBeamList(
+    VAR be_refbeam Value{*})
+
+    Value:=RefBeamList;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+  LOCAL PROC GetToolDsgnList(
+    VAR be_tooldesign Value{*})
+
+    Value:=ToolDsgnList;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+  LOCAL PROC GetScanList(
+    VAR be_scan Value{*})
+
+    Value:=ScanList;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+  LOCAL PROC GetDeviceList(
+    VAR be_device Value{*})
+
+    Value:=DeviceList;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+  LOCAL PROC GetSetupList(
+    VAR be_setup Value{*})
+
+    Value:=SetupList;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+  LOCAL PROC GetnBEToolCount(
+    VAR num Value)
+
+    Value:=nBEToolCount;
+  ERROR
+    RAISE;
+  ENDPROC
+
+
+ENDMODULE

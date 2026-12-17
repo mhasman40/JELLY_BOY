@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="fron_text" Language="pt">
+  <Text Name="0">
+    <Value>A fonte de alimentação está correta
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Nenhum programa
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Sensor 1 secundário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Sensor 1 secundário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Sensor 3 secundário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="5">
+    <Value>Sensor 1 primário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Sensor 2 primário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Sensor 3 primário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Sensor 4 primário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Sensor 5 primário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Sensor 6 primário para excesso de temperatura
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Erro no termosensor secundário
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Erro no termosensor primário
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Erro no sensor 6
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="17">
+    <Value>DSP acusa erro interno
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="18">
+    <Value>DSP acusa erro BPS
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="19">
+    <Value>Sobrecarga primária
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="20">
+    <Value>DSP acusa erro geral
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="21">
+    <Value>Erro DSP
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Erro ao carregar Flex
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Erro Memória de Configuração UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="24">
+    <Value>Erro Memória de Configuração BPS
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Erro Memória de Configuração UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Erro Memória de Configuração
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="27">
+    <Value>VCC está fora dos limites
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="28">
+    <Value>O sensor de temperatura da unidade de resfriamento está ruim
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Erro DSP Softcom
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="30">
+    <Value>Erro de alimentação de cabo
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Erro de memória EEProm
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Erro de configuração BPS
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Excesso de temperatura na placa UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Sensor de temperatura com defeito na placa UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Erro interno
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Erro interno
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Polaridade secundária em U invertida
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="38">
+    <Value>QuickStop ativado pelo robô
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="39">
+    <Value>O fluxo do líquido para resfriamento é insuficiente
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="40">
+    <Value>The licence key is faulty</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="49">
+    <Value>O fluxo do líquido para resfriamento é insuficiente
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Erro de simetria do circuito intermediário
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Subtensão do circuito intermediário
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Sobretensão do circuito intermediário
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="53">
+    <Value>O detector de falha de aterramento é disparado
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Erro na ponta do fio
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Tempo limite de ignição
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="56">
+    <Value>Não há fio de soldar
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Erro de pressão do gás
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Falha na interrupção do arco
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Secondary overvoltage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="60">
+    <Value>SITRE1A has activated the safety cut-out</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="61">
+    <Value>DSP detected several unwanted arcs in quick succession</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="62">
+    <Value>Excesso de temperatura TP08
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Erro de interface
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Erro no sensor de temperatura - Unidade de resfriamento
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Excesso de temperatura na unidade de resfriamento
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Excesso de temperatura Jobmaster
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Termosensor Jobmaster com defeito
+r</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Secondary safety cut-out</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Alteração de modo ilegal durante a soldagem
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="70">
+    <Value>Erro no sensor digital de gás
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="71">
+    <Value>Erro de limite
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="72">
+    <Value>A configuração passou de dupla para simples
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="73">
+    <Value>Host computer not found</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="74">
+    <Value>Internal dummy for the Touchsensing display on the RCU</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="75">
+    <Value>MMArc error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="77">
+    <Value>Motor overcurrent</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="78">
+    <Value>Emergency stop</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="79">
+    <Value>VRD error Limitation of open-circuit voltage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="80">
+    <Value>Wirefeeder error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="100">
+    <Value>Comando desconhecido
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>Instrução em formato ilegal
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>Instrução para endereço variável
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="103">
+    <Value>Manobra para endereço variável
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="104">
+    <Value>Tentativa para acessar barramento indefinido
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="105">
+    <Value>Erro Interno
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="106">
+    <Value>Estouro de pilha
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="107">
+    <Value>Estouro de pilha
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="108">
+    <Value>Erro interno</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="109">
+    <Value>Erro interno</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="110">
+    <Value>HOST error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="150">
+    <Value>Sem força na fonte de solda</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

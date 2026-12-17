@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="zh" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac 配置错误</Title>
+    <Description>PROC 提供的信号名称未能在 EIO 中找到。</Description>
+    <Actions>请检查 PROC 配置和 EIO 配置。</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac 配置错误</Title>
+    <Description>试图建立与 I/O 的连接时发生错误。</Description>
+    <Actions>请检查 PROC 配置和 EIO 配置。</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac 配置错误</Title>
+    <Description>SmarTac 无法在 PROC 配置中 找到：<p /><arg format="%s" ordinal="1" /><p />。</Description>
+    <Causes>PROC 配置文件加载错误。</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac 配置错误</Title>
+    <Description>PROC 配置中 SmarTac 试图访问非法类型：<p /><arg format="%s" ordinal="1" /><p />。</Description>
+    <Causes>PROC 配置文件加载错误。</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac 配置错误</Title>
+    <Description>SmarTac 试图访问：PROC 配置中的 <p /><arg format="%s" ordinal="1" /><p /> 时遇到未知错误。</Description>
+    <Causes>PROC 配置文件加载错误。</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac 结果</Title>
+    <Description>搜索结果：  <arg format="%s" ordinal="1" /><p /><p />搜索类型：单维搜索<p /> 搜索名称： <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac 搜索超出</Title>
+    <Description>超过 Search_1D 的可选限值！<p /><p /> 搜索名称: <arg format="%s" ordinal="1" /><p /> 补偿量 <arg format="%s" ordinal="2" /><p /> 预设限值= <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac 搜索超出</Title>
+    <Description>搜索失败后已选择默认搜索结果。<p /> 选择手动覆盖。<p /><p /> 搜索类型：单维搜索 <p />搜索名称： <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac 结果</Title>
+    <Description>检测部件。<p /><p /> 搜索类型：零件搜索</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac 搜索超出</Title>
+    <Description>已选择默认搜索结果。<p /> 部件搜索中未找到部件。<p /><p />已选择手动覆盖“TRUE”。<p /><p /> 搜索类型：部件搜索</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac 搜索超出</Title>
+    <Description>选择默认搜索结果。<p /> 部件搜索中未找到部件。<p /><p />已选择手动覆盖“FALSE”。<p /><p /> 搜索类型：部件搜索</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac 结果</Title>
+    <Description>位置结果：  <arg format="%s" ordinal="1" /><p /> 宽度结果： <arg format="%s" ordinal="2" /><p /><p />搜索类型： Groove <p />搜索名称： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac 搜索超出</Title>
+    <Description>凹槽搜索失败后选择默认搜索结果。<p />已选择手动覆盖。<p /><p /> 搜索类型：Groove <p /> 搜索名称： <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac 文本错误</Title>
+    <Description>SmarTac不能访问文本。<p /> 给定索引： <arg format="%s" ordinal="1" /><p /> 文本表格： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac 将无法正确显示信息。</Consequences>
+    <Actions>向 ABB 报告。</Actions>
+  </Message>
+</Domain>

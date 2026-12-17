@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Proces monitorizare - faza PRE</Title>
+    <Title domain="11" number="2">Proces monitorizare - faza PRE_START</Title>
+    <Title domain="11" number="3">Proces monitorizare - faza START</Title>
+    <Title domain="11" number="4">Proces monitorizare - faza MAIN</Title>
+    <Title domain="11" number="5">Proces monitorizare - faza END_MAIN</Title>
+    <Title domain="11" number="6">Proces monitorizare - faza POST1</Title>
+    <Title domain="11" number="7">Proces monitorizare - faza END_POST1</Title>
+    <Title domain="11" number="8">Proces monitorizare - faza POST2</Title>
+    <Title domain="11" number="9">Proces monitorizare - faza END_POST2</Title>
+    <Title domain="11" number="12">Time-out pornire mişcare</Title>
+    <Title domain="11" number="13">Proces aplicaţie întrerupt</Title>
+    <Title domain="11" number="14">Opţiune 'Optical Tracking' sau 'Weldguide' lipsă</Title>
+    <Title domain="11" number="15">Opţiune Path Offset lipsă</Title>
+    <Title domain="11" number="16">Sfârşit de survol nesigur</Title>
+    <Title domain="11" number="17">Memorie tampon date proces plină</Title>
+    <Title domain="11" number="18">Prea multe suduri în secvenţă pe punctele de trecere</Title>
+    <Title domain="11" number="20">Limită monitorizare</Title>
+    <Title domain="11" number="21">Listă monitorizare necunoscută</Title>
+    <Title domain="11" number="25">Niciun  proces CAP activ</Title>
+    <Title domain="11" number="26">Pornire proces nepermisă</Title>
+    <Title domain="11" number="27">Mişcarea robotului este blocată</Title>
+    <Title domain="11" number="30">Eveniment ICap nevalid</Title>
+    <Title domain="11" number="32">Nicio rutină TRAP pentru CAP_STOP</Title>
+    <Title domain="11" number="34">Omitere fără proces terminat</Title>
+    <Title domain="11" number="40">Proces monitorizare - faza END_PRE</Title>
+    <Title domain="11" number="41">Proces monitorizare - faza START_POST1</Title>
+    <Title domain="11" number="42">Proces monitorizare - faza START_POST2</Title>
+    <Title domain="11" number="100">Eroare proces fatală</Title>
+    <Title domain="11" number="101">Formă oscilaţie nevalidă</Title>
+    <Title domain="11" number="102">Lungime oscilaţie nevalidă</Title>
+    <Title domain="11" number="103">Perioadă oscilaţie nevalidă</Title>
+    <Title domain="11" number="104">Lăţime oscilaţie nevalidă</Title>
+    <Title domain="11" number="105">Înălțime oscilaţie nevalidă</Title>
+    <Title domain="11" number="106">Palier stânga oscilaţie nevalid</Title>
+    <Title domain="11" number="107">Palier central oscilaţie nevalid</Title>
+    <Title domain="11" number="108">Palier dreapta oscilaţie nevalid</Title>
+    <Title domain="11" number="109">Decalaj lateral oscilație nevalid</Title>
+    <Title domain="11" number="110">Unghi direcţie oscilaţie nevalid</Title>
+    <Title domain="11" number="111">Unghi înclinare oscilaţie nevalid</Title>
+    <Title domain="11" number="112">Unghi rotaţie oscilaţie nevalid</Title>
+    <Title domain="11" number="113">Decalaj orizontal oscilaţie nevalid</Title>
+    <Title domain="11" number="114">Decalaj vertical oscilaţie nevalid</Title>
+    <Title domain="11" number="115">Sincronizare stânga oscilaţie nevalidă</Title>
+    <Title domain="11" number="116">Sincronizare dreapta oscilaţie nevalidă</Title>
+    <Title domain="11" number="117">Decalaj lateral oscilaţie nepermis</Title>
+    <Title domain="11" number="118">Decalaj lateral oscilaţie prea mare</Title>
+    <Title domain="11" number="119">Palier oscilaţie prea mare</Title>
+    <Title domain="11" number="120">Modificare decalaj lateral oscilaţie prea mare</Title>
+    <Title domain="11" number="121">Eroare reglare lăţime oscilaţie</Title>
+    <Title domain="11" number="122">Eroare reglare înălţime oscilaţie</Title>
+    <Title domain="11" number="130">Semnal nedefinit</Title>
+    <Title domain="11" number="131">Niciun semnal specificat</Title>
+    <Title domain="11" number="132">S-a produs o eroare internă</Title>
+    <Title domain="11" number="133">Nivel traiectorie incorect</Title>
+    <Title domain="11" number="134">Schimbare din fin pe z0</Title>
+    <Title domain="11" number="160">Eroare urmărire</Title>
+    <Title domain="11" number="161">Eroare pornire urmărire</Title>
+    <Title domain="11" number="162">Eroare corecţie maximă urmărire traiectorie</Title>
+    <Title domain="11" number="163">Eroare comunicare urmărire</Title>
+    <Title domain="11" number="164">Corecţie urmărire pierdută</Title>
+    <Title domain="11" number="165">Lipsă măsurătoare senzor</Title>
+    <Title domain="11" number="166">Senzor încă nepregătit</Title>
+    <Title domain="11" number="167">Eroare generală de la senzor</Title>
+    <Title domain="11" number="168">Senzor ocupat</Title>
+    <Title domain="11" number="169">Comandă necunoscută către senzor</Title>
+    <Title domain="11" number="170">Variabilă sau număr de bloc ilegal în senzor</Title>
+    <Title domain="11" number="171">Alarmă externă de la senzor</Title>
+    <Title domain="11" number="172">Alarmă cameră senzor</Title>
+    <Title domain="11" number="173">Alarmă temperatură senzor</Title>
+    <Title domain="11" number="174">Valoare către senzor în afara intervalului</Title>
+    <Title domain="11" number="175">Verificare cameră eşuată</Title>
+    <Title domain="11" number="176">Time-out comunicare senzor</Title>
+    <Title domain="11" number="177">Eroare calibrare instrument urmărire</Title>
+    <Title domain="11" number="178">Eroare verificare instrument urmărire</Title>
+    <Title domain="11" number="179">Definiţie incorectă articulaţie suprapusă stânga</Title>
+    <Title domain="11" number="180">Date calibrare senzor actualizate</Title>
+</ExtractTitles>

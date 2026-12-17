@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="en">
+  <Text Name="10">
+    <Value>Nem áll rendelkezésre</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Alkatrész észlelés szimulálva.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Alkatrészészlelés hiánya szimulálva.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Alkatrész észlelve</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Alkatrész nem észlelve</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>        SmarTac aktiválás sikertelen.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>ÚJRA:  Megpróbálja aktiválni és ismét</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>        megtalálni.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>VISSZA: A program folytatódik ezzel:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>        alapértelmezett keresési eredmény.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>MEGSZAKÍT:  Hiba küldése a meghívó rutinnak</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Mûvelet kiválasztása:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>        Gázterelovel és huzallal érzékelve.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>        Az alkatrész nem található.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>ÚJRA:  A keresés újbóli próbája</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>        50%-kal elmozdított végponttal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>        Alkatrész érzékelve a keresés kezdetekor.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>        50%-kal elmozdított kiinduló ponttal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>        A horony nem található.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>        Horony keresése sikertelen.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>ÚJRA:  A keresés újbóli próbája.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>A keresési eredmény kívül van a megadott</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Kiegyenlítés = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>A kiegyenlítés nagyságrendje = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Az elõre beállított határérték = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK:  A program végrehajtásának folytatása.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>ÉSZLELÉS: A program folytatódik ezzel:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>        észlelés IGAZ.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>ELUTASÍTÁS: A program folytatódik ezzel:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>        észlelés HAMIS.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>ÚJRA</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>ÉSZLELÉS</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>ELUTASÍTÁS</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>MEGSZAKÍT</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>VISSZA</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

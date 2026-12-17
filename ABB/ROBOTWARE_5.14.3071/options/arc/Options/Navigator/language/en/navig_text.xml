@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<Resource Name="navig_text" Language="en">
+	<Text Name="100">
+		<Value>Robot is</Value>
+		<Comment> </Comment>
+	</Text>	
+	<Text Name="101">
+		<Value>mm above point: </Value>
+		<Comment> </Comment>
+	</Text>	
+	<Text Name="102">
+		<Value>Do you want to move to the point?</Value>
+		<Comment> </Comment>
+	</Text>		
+	<Text Name="103">
+		<Value>Search sphere</Value>
+		<Comment> </Comment>
+	</Text>	
+	<Text Name="104">
+		<Value>The surface has moved</Value>
+		<Comment> </Comment>
+	</Text>
+	<Text Name="105">
+		<Value>No name ToPoint</Value>
+		<Comment> </Comment>
+	</Text>	
+	<Text Name="106">
+		<Value>Robot is above point: </Value>
+		<Comment> </Comment>
+	</Text>
+	<Text Name="109">
+		<Value>compared to its nominal value.</Value>
+		<Comment> </Comment>
+	</Text>
+	<Text Name="108">
+		<Value>Measure surface result</Value>
+		<Comment> </Comment>
+	</Text>	
+</Resource>

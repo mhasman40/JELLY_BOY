@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="wdm_text" Language="de">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>WDM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Weld Data Monitor</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Spannung</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>V </Value>
+    <Comment>voltage unit</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>Spannung</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Strom</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>A </Value>
+    <Comment>current unit</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Strom</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Zus. Signal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Zus. Signal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Aux_1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Aux_2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>gering</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Gering</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>hoch</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Hoch</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Signatur</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>Signatur</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>Stabilität</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Stabilität</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>Qualität</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Qualität</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Flachheit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>Flachheit</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Lernen</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Lernzyklen</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Lernzyklen</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>Toleranz</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Toleranz</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>WDM-Konfiguration gestartet</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>WDM-Konfiguration abgeschlossen</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>erstes zus. Signal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>zweites zus. Signal</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Weld Data Monitor hat Spannung erkannt</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Weld Data Monitor hat Strom erkannt</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Weld Data Monitor hat zus. Signal 1 erkannt </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Weld Data Monitor hat zus. Signal 2 erkannt </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Überschreitung in </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>in Task</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Messwert</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Untergrenze</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Obergrenze</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

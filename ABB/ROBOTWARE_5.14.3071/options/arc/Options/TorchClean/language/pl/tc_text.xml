@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="tc_text" Language="pl">
+  <Text Name="100">
+    <Value>Blad uslugi pistoletu</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>Rozwiertak jest wysuniety</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>Nie skonfigurowano WE/WY</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="114">
+    <Value>Mozliwy ruch, palnik NIE jest zacisniety.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="115">
+    <Value>Zamien TC, aby usunac blad.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="116">
+    <Value>Zatrzymaj wykonywanie.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="117">
+    <Value>Uslugi pistoletu — blad czyszczenia mechanicznego</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="119">
+    <Value> – Wykonaj operacje rozwiercania</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="120">
+    <Value> – Wykonaj operacje rozwiercania, a nastepnie kontynuuj</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="121">
+    <Value> – Kontynuuj bez rozwiercania</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="122">
+    <Value>Cykl zacisku</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="123">
+    <Value>Rozwierc</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="124">
+    <Value>Rozwierc i kontynuuj</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="125">
+    <Value>Kontynuuj</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="126">
+    <Value>Robot w pozycji czyszczenia</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="127">
+    <Value>Jednostka</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="129">
+    <Value>Robot w pozycji ciecia</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="130">
+    <Value> – Wykonaj operacje rozpylania</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="131">
+    <Value> – Wykonaj operacje rozpylania, a nastepnie kontynuuj</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="132">
+    <Value> – Kontynuuj bez rozpylania</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="133">
+    <Value>Rozpylaj</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="134">
+    <Value>Rozpylaj i kontynuuj</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="135">
+    <Value>Robot w pozycji rozpylania</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="136">
+    <Value>Uslugi pistoletu — blad przecinania drutu</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="137">
+    <Value>Mozliwy ruch, obcinak NIE jest otwarty.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="138">
+    <Value>Zamien obcinak, aby usunac blad.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="139">
+    <Value>Mozliwy ruch, obcinak NIE jest zamkniety.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="140">
+    <Value> – Wykonaj operacje ciecia</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="141">
+    <Value> – Wykonaj operacje ciecia, a nastepnie kontynuuj</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="142">
+    <Value>Wytnij</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="143">
+    <Value>Tnij i kontynuuj</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="144">
+    <Value>Zacisk nie jest otwarty</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="145">
+    <Value>Nie wykonano czyszczenia</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

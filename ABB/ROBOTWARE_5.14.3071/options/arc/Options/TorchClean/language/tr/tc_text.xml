@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="tc_text" Language="tr">
+  <Text Name="100">
+    <Value>Hamlaç Servisleri Hatasi</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>Rayba genisletildi</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>IO ayarlanmadi</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="114">
+    <Value>Hareket için Tamam, Hamlaç kelepçeli DEGIL</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="115">
+    <Value>Hatayi silmek için TC degistirin.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="116">
+    <Value>Yürütmeyi 'Durdurun'.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="117">
+    <Value>Hamlaç servisleri Mekanik Temizleme Hatasi</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="119">
+    <Value> - Rayba islemi gerçeklestir</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="120">
+    <Value> - Rayba islemi gerçeklestir ve devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="121">
+    <Value> - Raybalamadan devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="122">
+    <Value>Kelepçe Çevrimi</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="123">
+    <Value>Rayba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="124">
+    <Value>Raybala ve devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="125">
+    <Value>Devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="126">
+    <Value>Robo temiz konumunda</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="127">
+    <Value>Ünite</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="129">
+    <Value>Robot kesilmis konumunda</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="130">
+    <Value> - Sprey islemi gerçeklestir</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="131">
+    <Value> - Sprey islemi gerçeklestir ve devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="132">
+    <Value> - Spreylemeden devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="133">
+    <Value>Sprey</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="134">
+    <Value>Spreyle ve devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="135">
+    <Value>Robot sprey konumunda</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="136">
+    <Value>Hamlaç Servisleri Tel Kesme Hatasi</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="137">
+    <Value>Tasima için Tamam, kesici açik degil.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="138">
+    <Value>Hatayi silmek için kesiciyi degistirin.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="139">
+    <Value>Tasima için Tamam, kesici kapali degil.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="140">
+    <Value> - Kesme islemi gerçeklestir</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="141">
+    <Value> - Kesme islemi gerçeklestir ve devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="142">
+    <Value>Kes</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="143">
+    <Value>Kes ve devam et</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="144">
+    <Value>Kelepçe açik degil</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="145">
+    <Value>Temizleme gerçeklestirilmedi</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

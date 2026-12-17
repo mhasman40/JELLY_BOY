@@ -1,0 +1,425 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="nl" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Procesbewakingsfase PRE</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase PRE mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Procesbewakingsfase PRE_START</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase PRE_START mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Procesbewakingsfase START</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase START mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Procesbewakingsfase MAIN</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase MAIN mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Procesbewakingsfase END_MAIN</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase END_MAIN mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Procesbewakingsfase POST1</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase POST1 mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Procesbewakingsfase END_POST1</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase END_POST1 mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Procesbewakingsfase POST2</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase POST2 mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Procesbewakingsfase END_POST2</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking voor procesfase END_POST2 mislukt.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om foutnummer <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Wachttijd voor beweging verstreken</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />De tijd (<arg format="%s" ordinal="2" /> seconde(n)) tussen het starten van het proces en het in beweging komen van de robot is te lang. <p /></Description>
+    <Actions> Controleer de procesapparatuur.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Onderbreking toepassingsproces</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />De toepassing is incorrect beëindigd.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Eventuele 'post-beweging'-fases zijn niet uitgevoerd.</Consequences>
+    <Causes>1. Logische RAPID-instructies in een reeks bewegingsinstructies eisen te veel uitvoeringstijd.<p />2. De laatste instructie in de reeks van bewegingsinstructies geeft het einde van de reeks niet weer.<p />3. Er heeft zich een verwerkingsfout te dicht bij het eindpunt van de procedure voorgedaan: er wordt geen procedure opnieuw gestart.<p /></Causes>
+    <Actions>Wis de logische instructies die de vertraging veroorzaken<p />of <p /> controleer of de laatste bewegingsinstructie uit de reeks wel degelijk de laatste instructie is.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Optie ‘Optical Tracking’ of ‘Weldguide’ ontbreekt</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Het optionele argument '\Track' mag niet zonder de optie ‘Optical Tracking’ of ‘Weldguide’ worden gebruikt.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verwijder de schakeloptie '\Track'<p />of<p />bestel een RobotWare-sleutel die, afhankelijk van uw apparatuur, de optie 'Optical Tracking' of ‘Weldguide’ bevat.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Optie Path Offset ontbreekt
+</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />De schakeloptie '\Corr' mag niet gebruikt worden zonder de optie Path Offset.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verwijder de schakeloptie '\Corr'<p />of<p />bestel een RobotWare-sleutel die de optie 'Path Offset' bevat.
+</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Onveilig vliegeinde</Title>
+    <Description>De programma-uitvoering is naar de volgende RAPID-instructie doorgegaan, voordat de toepassingsprocedure was voltooid.</Description>
+    <Consequences>Als zich een verwerkingsfout voordoet, wordt de toepassingsprocedure in een beweging gestopt, maar de bewegende robot wordt niet gestopt.</Consequences>
+    <Causes>De zonegrootte en de afstand van het fly_end van de instructie passen niet bij elkaar.</Causes>
+    <Actions>Vergroot de afstand van het fly_end of verklein de zonegrootte van de instructie met het vliegeinde.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Buffer met procesgegevens vol</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />De buffer met procesgegevens is vol. De laatste reeks procesgegevens en robtarget zijn vervangen door de gegevensset en robtarget van de actieve instructie.</Description>
+    <Consequences>Een reeks procesgegevens en een robtarget zijn overgeslagen. Dit kan inkorten van paden en onvoldoende procesgegevens veroorzaken.</Consequences>
+    <Causes>Het RAPID-programma bevat teveel korte aaneensluitende procesinstructies.</Causes>
+    <Actions>Vergroot de lengte van de aaneengesloten procesinstructies<p />of<p />verlaag de processnelheid.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Teveel vliegende lassen tegelijk</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Er zijn teveel korte verplaatsingen achtereen met het toepassingsproces die een vliegende start en een vliegend einde hebben en die met een hoge processnelheid zijn geprogrammeerd.</Description>
+    <Consequences>Omdat de bronnen van de robot controller onvoldoende zijn, is de controller in een foutstaat gegaan.</Consequences>
+    <Causes>1. Te hoge processnelheid.<p />2. Te korte procesbewegingen met vliegende start en eind.</Causes>
+    <Actions>U kunt:<p />1. de processnelheid verlagen.<p />2. De vliegende start en/of einde verwijderen.<p />3. De lengte van de procesbewegingen vergroten.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Bewakingslimiet</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Het maximale aantal signalen voor bewaking (32) is overschreden in een van de bewakingsfasen.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Verwijder signalen voor bewaking uit fase <arg format="%s" ordinal="3" /> om binnen de limiet van 32 te blijven.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Onbekende overzichtslijst</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />de overzichtslijst van het type <arg format="%.3s" ordinal="3" /> is onbekend.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Het overzicht is nog niet opgesteld of gewist.</Consequences>
+    <Actions>Wijzig het type overzichtslijst</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Geen actief CAP-proces</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Er is geen actief CAP-proces voor deze instructie.<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Controleer of <arg format="%s" ordinal="3" /> in overeenstemming met de documentatie wordt gebruikt.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Starten proces niet toegestaan</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Het is niet mogelijk om het proces op de huidige instructie te starten.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>U probeert het proces op een CAP-instructie te starten, waarvan de waarde voor capdata.first_instr niet is ingesteld op TRUE.</Causes>
+    <Actions>Stel de waarde voor capdata.first_instr in op TRUE<p />  of<p />verplaats de PP naar een CAP-instructie met capdata.first_instr = TRUE<p />  of<p />verplaats de PP naar een instructie die geen CAP-instructie is.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Robotbeweging is geblokkeerd</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Het is niet mogelijk om de robotbeweging uit te voeren.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>De RAPID instructie 'StopMove' is uitgevoerd vóór de instructie van deze verplaatsing.</Causes>
+    <Actions>U moet de RAPID-instructie 'StartMove' of 'StartMoveRetry' om de verplaatsing van de Robot te deblokkeren.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Ongeldige ICap-gebeurtenis
+</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> is geen geldige gebeurtenis voor de instructie ICap.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Gebruik een van de geldige Icap-gebeurtenissen zoals beschreven in het naslagboek voor ICap.
+</Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Geen trap-routine voor CAP_STOP
+</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />CAP vereist dat er een RAPID trap-routine wordt gedefinieerd voor de gebeurtenis CAP_STOP.<p />Dit is nodig om externe apparatuur te stoppen als de RAPID-uitvoering stopt.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Voeg een trap-routine voor CAP_STOP toe aan uw RAPID-code.
+</Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Overslaan zonder dat proces is voltooid
+</Title>
+    <Description>De robot heeft het einde bereikt van de afstand die hij gevraagd was af te leggen zonder actief toepassingsproces.
+</Description>
+    <Actions>Herstel:<p />Het kan helpen om foutnummer <arg format="%s" ordinal="1" /> op te nemen in uw fouthandler.
+</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Procesbewakingsfase END_PRE</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking mislukt voor procesfase END_PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om errno <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Procesbewakingsfase START_POST1</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking mislukt voor proces fase START_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om errno <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Procesbewakingsfase START_POST2</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Bewaking mislukt voor proces fase START_POST2<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de betreffende signalen:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Herstel:<p />Het kan helpen om errno <arg format="%.16s" ordinal="5" /> op te nemen in uw fouthandler</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Fatale procesfout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Er is een fatale procesfout gerapporteerd. Controleer eerdere foutmeldingen voor meer informatie over de reden voor de fout.</Description>
+    <Actions>Het wordt sterk aanbevolen het systeem te herstarten of de programma-aanwijzer te verplaatsen.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Ongeldige weefvorm</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefvorm is ongeldig:<p />[Geen vorm = 0, Zigzagvorm = 1, V-vorm = 2, Driehoekige vorm = 3]<p /></Description>
+    <Actions>Corrigeer de component 'shape'.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Ongeldige weeflengte</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weeflengte is ongeldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corrigeer de component 'length'.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Ongeldige weefcyclustijd</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefcyclustijd is ongeldig:<p />(0 - 100) [s]<p /></Description>
+    <Actions>Corrigeer de component 'cycle_time'.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Ongeldige weefbreedte</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefbreedte is ongeldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corrigeer de component 'width'.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Ongeldige weefhoogte</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefhoogte is ongeldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corrigeer de component 'height'.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Ongeldige weefstilstand links</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefstilstand links is ongeldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corrigeer de component 'dwell_left'.</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Ongeldige weefstilstand midden</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefstilstand midden is ongeldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corrigeer de component 'dwell_center'.</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Ongeldige weefstilstand rechts</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefstilstand rechts is ongeldig:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Corrigeer de component 'dwell_right'.</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Ongeldige weefafwijking</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefafwijking is ongeldig:<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Corrigeer de component 'bias'</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Ongeldige weefrichtingshoek</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefrichtingshoek is ongeldig:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corrigeer de component 'dir'.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Ongeldige weefkantelhoek</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefkantelhoek is ongeldig:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corrigeer de component 'tilt'.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Ongeldige weefrotatiehoek</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gebruikte weefrotatiehoek is ongeldig:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Corrigeer de component 'rot'.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Ongeldige offset horizontaal weven
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De offset voor horizontaal weven is ongeldig:
+</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Ongeldige offset verticaal weven
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De offset voor verticaal weven is ongeldig:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Ongeldige weefsynchronisatie links</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De waarde voor de weefsynchronisatie links is ongeldig:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Corrigeer de component 'ptrn_sync_left' in capweavedata.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Ongeldige weefsynchronisatie rechts</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De waarde voor de weefsynchronisatie rechts is ongeldig:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Corrigeer de component 'ptrn_sync_right' in capweavedata.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Geen weefafwijking toegestaan</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Het is niet toegestaan om afwijking te gebruiken voor andere vormen dan Zigzag (=1).<p /></Description>
+    <Actions>Corrigeer de componenten 'bias' en/of 'shape' in capweavedata.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Weefafwijking te groot</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Het is niet toegestaan om een afwijking te gebruiken  van meer dan de helft van de breedte.<p /></Description>
+    <Actions>Corrigeer de componenten 'bias' en/of 'width' in capweavedata.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Weefstilstand te groot</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Het is niet toegestaan om een stilstand te gebruiken die groter is dan de lengte.<p />De ramp-gradiënt (amplitude/lengte) is beperkt.<p /></Description>
+    <Actions>Corrigeer de componenten 'dwell_right/center/left' en/of 'length' in capweavedata.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Verandering van weefafwijking te groot</Title>
+    <Description>Taak: <arg format="%f" ordinal="1" /><p />De verandering van de weefafwijking is groter dan toegestaan.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Pas de instelling van de weefafwijking aan en/of controleer of de verandering van de afwijking kleiner is dan het maximum.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Instelfout weefbreedte</Title>
+    <Description>Taak: <arg format="%f" ordinal="1" /><p />De verandering van de weefbreedte is groter dan toegestaan.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Pas de instelling van de weefbreedte aan en/of controleer of de verandering van de breedte kleiner is dan het maximum.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Instelfout weefhoogte</Title>
+    <Description>Taak: <arg format="%f" ordinal="1" /><p />De verandering van de weefhoogte is groter dan toegestaan.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Pas de instelling van de weefhoogte aan en/of controleer of de verandering van de hoogte kleiner is dan het maximum.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Signaal niet gedefinieerd
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Het signaal <arg format="%16s" ordinal="3" /> is niet gedefinieerd.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Definieer het signaal <arg format="%16s" ordinal="3" /> in eio.cfg
+</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Geen signaal gespecificeerd
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Geen signaal gespecificeerd.<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Specificeer een DI-signaal
+</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Er is een interne fout opgetreden
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Controleer het 'interne' logbestand.
+</Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Onjuist padniveau</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Deze instructie is op dit padniveau niet toegestaan (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Gebruik RestoPath om naar padniveau 0 te gaan.</Actions>
+  </Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Verander van fine naar z0</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Een 'fijn' punt is niet toegestaan in het midden van een procesreeks.<p />De zonegegevens zijn veranderd van 'fine' naar 'z0'.</Description>
+    <Actions>Corrigeer de zonegegevens van uw RAPID-instructies.</Actions>
+  </Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Baanfout</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Baanfout.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de definitie van de verbinding.<p />Herstel: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Baanstartfout</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Baanstartfout.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de definitie van de verbinding in captrackdata.<p />Herstel: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Fout in maximale routecorrectie</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />Fout in maximale routecorrectie.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Controleer de definitie van de verbinding en max_corr in captrackdata.<p />Herstel: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Baancommunicatiefout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Geen communicatie tussen de sensor en de besturingseenheid.</Description>
+    <Actions>Controleer de hardware</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Baancorrectie verloren gegaan</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p />De baan is verloren gegaan door een stroomstoring.<p /><p /></Description>
+    <Actions>Verplaats PP naar hoofd of ga stap voor stap door de rest van het programma <arg format="%.40s" ordinal="2" />. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Geen sensormeting
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Geen sensormeting beschikbaar.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Sensor nog niet gereed
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De sensor is niet gereed.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Algemene fout van sensor
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Algemene sensorfout.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Sensor bezig
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De sensor is bezig.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Onbekende opdracht aan sensor
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Er is een opdracht verstuurd die de sensor niet kent.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Ongeldig variabele- of bloknummer in sensor
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De sensor kent het variabele- of bloknummer niet.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Extern alarm van sensor
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Er is een extern sensoralarm opgetreden.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Camera-alarm van sensor
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De sensorcamera heeft een alarm verzonden.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Temperatuuralarm van sensor
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De temperatuur van de sensor bevindt zich buiten het toegestane bereik.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Waarde naar sensor buiten bereik.
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De waarde die naar de sensor is verstuurd is buiten het bereik.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Cameracontrole mislukt
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Het was niet mogelijk een cameracontrole uit te voeren.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Timeout sensorcommunicatie
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Er is een timeout opgetreden in de communicatie met de sensor.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Kalibratiefout tracker</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />Het was niet mogelijk om een geldige tracker-kalibratie uit te voeren.<p /></Description>
+    <Consequences>De sensor <arg format="%s" ordinal="4" /> is niet gekalibreerd en kan dus niet voor het traceren worden gebruikt.</Consequences>
+    <Causes>De gemiddelde kalibratienauwkeurigheden die in de x-, y-, z-richtingen van de sensor zijn verkregen, zijn als volgt: <arg format="%s" ordinal="2" />. De volgende nauwkeurigheden zijn gewenst: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Zorg dat de kalibratieplaat niet is verplaatst. Controleer de sensorinstellingen. Start LTC om een handmatige kalibratie in te stellen die door een nieuwe kalibratie wordt gevolgd.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Verificatiefout bij tracker</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />Het was niet mogelijk om een geldige tracker-kalibratie te verifiëren.<p /></Description>
+    <Consequences>De sensor <arg format="%s" ordinal="4" /> voldoet niet aan de kalibratienauwkeurigheid en is daarom onbetrouwbaar voor het traceren.</Consequences>
+    <Causes>De gemiddelde verificatienauwkeurigheden die in de x-, y-, z-richtingen van de sensor zijn verkregen, zijn als volgt: <arg format="%s" ordinal="2" />. De volgende nauwkeurigheden zijn gewenst: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Start LTC om met een ander aantal metingen een handmatige verificatie uit te voeren. Als het probleem aanhoudt, dient u vanuit LTC een nieuwe handmatige kalibratie uit te voeren.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>De definitie van de linker lassen is niet juist</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />De definitie van de linker las (nummer <arg format="%s" ordinal="3" />) is onjuist.<p /></Description>
+    <Consequences>Er kan geen sensorkalibratie worden uitgevoerd.</Consequences>
+    <Causes>De meting die in de y-richting van de sensor op de linker las is verkregen, is als volgt: <arg format="%s" ordinal="2" /> mm. De waarde moet positief zijn.</Causes>
+    <Actions>Controleer de definitie van de linker las (<arg format="%s" ordinal="3" />) in de PC-interface van de sensor (<arg format="%s" ordinal="4" />). Wissel, indien mogelijk, tussen de definities van de rechter en linker lassen.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Kalibratiegegevens van sensor zijn bijgewerkt</Title>
+    <Description>De kalibratiegegevens van de sensor voor <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> en <arg format="%s" ordinal="4" />) zijn bijgewerkt<p />.Taak: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Als u CAP zonder RW Arc gebruikt, dient u de RAPID-instructie<p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" /> ,<arg format="%s" ordinal="4" /> \SensorFreq:=xxx;<p />opnieuw uit te voeren zodat CAP de bijgewerkte kalibratiegegevens van de sensor zal gebruiken.</Actions>
+  </Message>
+</Domain>

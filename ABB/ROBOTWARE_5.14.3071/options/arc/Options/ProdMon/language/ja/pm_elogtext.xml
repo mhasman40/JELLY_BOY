@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ja" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblBullsEye の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblBullsEye の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Production Monitor のエラー</Title>
+    <Description>構成エラーです。<p />Production Monitor は次のアイテムを見つけることができませんでした：<p />PROC 構成内の<p /><arg format="%s" ordinal="1" /></Description>
+    <Actions>PROC 構成ファイルにエラーがないかチェックしてください。</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Production Monitor のエラー</Title>
+    <Description>構成エラーです。<p />Production Monitor は次のリーガルファイルにアクセスしようと試みました：<p />PROC 構成内の<p /><arg format="%s" ordinal="1" /></Description>
+    <Actions>PROC 構成ファイルにエラーがないかチェックしてください。</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>実働モニターのエラー
+</Title>
+    <Description>構成エラーです。<p />実働モニターが次のアイテムにアクセスしようとして未知のエラーが発生しました：<p />PROC 構成内の<p /><arg format="%s" ordinal="1" /></Description>
+    <Actions>PROC 構成ファイルにエラーがないかチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>実働モニターのエラー
+</Title>
+    <Description>テキストリソースのエラーです。<p />実働モニターはテキストにアクセスできませんでした。<p />インデックス：  <arg format="%s" ordinal="1" /><p />ファイル：  <arg format="%s" ordinal="2" /></Description>
+    <Actions>ABB にレポートしてください。
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>実働モニターの DB
+</Title>
+    <Description>WebWare データベースに tblCycRes テーブルを作成しています...
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblCycRes の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblCycRes の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>実働モニターのDB
+</Title>
+    <Description>WebWare データベースに tblSeamRes テーブルを作成しています...
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblSeamRes の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblSeamRes の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>実働モニターの DB
+</Title>
+    <Description>WebWare データベースに tblSeamEv テーブルを作成しています...
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblSeamEv の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblSeamEv の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblCycleEv の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblCycleEv の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblGapEv の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblGapEv の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Production Monitor の不一致</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> に対する部品情報が、タスク <arg format="%s" ordinal="2" /> で変更されています。 <p /></Description>
+    <Consequences>この部品に対して保存されていた参照情報は、部品プログラムからリンク解除されています。</Consequences>
+    <Actions>新しいデータを保存するには、参照ファイルを削除してください。</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Production Monitor のエラー</Title>
+    <Description>部品 <arg format="%s" ordinal="1" /> に対する参照データモジュールは既にロードされています。<p />モジュールのアンロードとリロードが試みられます。<p />タスク名： <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Production Monitor のエラー</Title>
+    <Description>部品 <arg format="%s" ordinal="1" /> に対する参照データモジュールは既にロードされています。 モジュールをアンロードしようと試みましたが失敗しました。 <p />タスク名： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>これは異常な状況で、問題が解決するまで Production Monitor は正しく動作しません。</Consequences>
+    <Actions>このタスクから参照モジュールを削除し、メインからプログラムの実行を再起動してください。</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Production Monitor のエラー</Title>
+    <Description>部品 <arg format="%s" ordinal="1" /> に対する参照データモジュールをアンロードできませんでした。<p />タスク名： <arg format="%s" ordinal="2" /></Description>
+    <Actions>メインからプログラムの実行を再起動してください。</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Production Monitor のエラー</Title>
+    <Description>部品 <arg format="%s" ordinal="1" /> に対する参照データを保存されていたデータファイルから読み込めませんでした。<p />タスク名：  <arg format="%s" ordinal="2" /></Description>
+    <Causes>データファイルに構文エラーが含まれている可能性があります。</Causes>
+    <Actions>新しいデータを保存するには、参照ファイルを削除してください。</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>モニターデータが保存されました</Title>
+    <Description>通常のデータが <arg format="%s" ordinal="1" /> に対して正しく保存されました。 <p />タスク名： <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Production Monitor のエラー</Title>
+    <Description>部品 <arg format="%s" ordinal="1" /> に対する参照データファイルの保存中にエラーが発生しました。 <p />タスク名：  <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Production Monitor はモニタリング作業を実行できません。</Consequences>
+    <Actions>ABB までご連絡ください。</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Production Monitor のタイマーリセット</Title>
+    <Description>オーバーフローを防ぐために、サイクルタイマーがリセットされました。 <p />タスク名：  <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Production Monitor のタイマーリセット</Title>
+    <Description>オーバーフローを防ぐために、アークタイマーがリセットされました。 <p />タスク名：  <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblSmtc1D の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblSmtc1D の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblSmtcPart の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblSmtcPart の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblSmtcGroove の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblSmtcGroove の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblTchClean の作成に失敗しました。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblTchClean の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblNavigSrchSp の作成に失敗しました。.
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblNavigSrchSp の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare テーブル：tblNavigMeas1D の作成に失敗しました。.
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>WebWare サーバーをチェックしてください。
+</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>DB テーブル作成
+</Title>
+    <Description>WebWare データベースへのテーブル tblNavigMeas1D の追加に成功しました。
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>DB テーブル作成に失敗
+</Title>
+    <Description>WebWare データベーステーブルは自動モードで作成する必要があります。
+</Description>
+    <Consequences>実働モニターはデータをデータベースへログできませんでした。
+</Consequences>
+    <Actions>自動モードに切り替えてからやり直してください。
+</Actions>
+  </Message>
+</Domain>

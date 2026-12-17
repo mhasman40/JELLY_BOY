@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="de" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac-Konfigurationsfehler</Title>
+    <Description>Die in PROC angegebenen Signalnamen können in EIO nicht gefunden werden.</Description>
+    <Actions>Die PROC- und EIO-Konfiguration überprüfen.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac-Konfigurationsfehler</Title>
+    <Description>Beim Versuch, eine Verbindung zu E/A herzustellen, ist ein Fehler aufgetreten.</Description>
+    <Actions>Die PROC- und EIO-Konfiguration überprüfen.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac-Konfigurationsfehler</Title>
+    <Description>SmarTac konnte:<p /><arg format="%s" ordinal="1" /><p />in der PROC-Konfiguration nicht finden.</Description>
+    <Causes>Eine PROC-Konfigurationsdatei wurde mit Fehlern geladen.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac-Konfigurationsfehler</Title>
+    <Description>SmarTac wollte auf unzulässigen Typ:<p /><arg format="%s" ordinal="1" /><p />in PROC-Konfiguration zugreifen.</Description>
+    <Causes>Eine PROC-Konfigurationsdatei wurde mit Fehlern geladen.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac-Konfigurationsfehler</Title>
+    <Description>Beim Zugreifen von SmarTac auf:<p /><arg format="%s" ordinal="1" /><p />in der PROC-Konfiguration ist ein Fehler aufgetreten.</Description>
+    <Causes>Eine PROC-Konfigurationsdatei wurde mit Fehlern geladen.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac-Ergebnis</Title>
+    <Description>Suchergebnis: <arg format="%s" ordinal="1" /><p /><p />Suchtyp: Such-ID<p />Suchname: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac Such-Override</Title>
+    <Description>Optionale Grenze überschritten bei Search_1D!<p /><p />Suchname: <arg format="%s" ordinal="1" /><p />Größe des Offsets = <arg format="%s" ordinal="2" /><p />Voreingestellte Grenze = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac Such-Override</Title>
+    <Description>Standardsuchergebnis bei fehlgeschlagener Suche.<p />Manueller Override gewählt.<p /><p />Suchtyp: Such-ID<p />Suchname: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac-Ergebnis</Title>
+    <Description>Bauteil gefunden.<p /><p />Suchtyp: Bauteilsuche</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac Such-Override</Title>
+    <Description>Standardsuchergebnis gewählt.<p />Kein Bauteil gefunden bei Bauteilsuche.<p /><p />Manueller Override TRUE gewählt.<p /><p />Suchtyp: Bauteilsuche</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac Such-Override</Title>
+    <Description>Standardsuchergebnis gewählt.<p />Kein Bauteil gefunden bei Bauteilsuche.<p /><p />Manueller Override FALSE gewählt.<p /><p />Suchtyp: Bauteilsuche</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac-Ergebnis</Title>
+    <Description>Positionsergebnis: <arg format="%s" ordinal="1" /><p />Breitenergebnis: <arg format="%s" ordinal="2" /><p /><p />Suchtyp: Spalt<p />Suchname: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac Such-Override</Title>
+    <Description>Standardsuchergebnis bei fehlgeschlagener Nutsuche.<p />Manueller Override gewählt.<p /><p />Suchtyp: Spalt<p />Suchname: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac-Textfehler</Title>
+    <Description>SmarTac konnte nicht auf Text zugreifen.<p />Index gegeben: <arg format="%s" ordinal="1" /><p />Texttabelle: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac kann Meldungen nicht korrekt anzeigen.</Consequences>
+    <Actions>Bericht an ABB senden.</Actions>
+  </Message>
+</Domain>

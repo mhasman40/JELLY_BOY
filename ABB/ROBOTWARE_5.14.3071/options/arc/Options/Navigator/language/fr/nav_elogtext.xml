@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="fr" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Erreur de configuration du navigateur </Title>
+    <Description>Erreur de configuration du navigateur. E/S <arg format="%s" ordinal="1" /> introuvable. </Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Erreur de configuration du navigateur </Title>
+    <Description>Erreur de configuration du navigateur. Le navigateur n'a pas pu trouver <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> dans la configuration PROC. </Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Erreur de configuration du navigateur </Title>
+    <Description>Erreur de configuration du navigateur. Le navigateur a tenté d'accéder à un type non autorisé (<arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" />) dans la configuration PROC. </Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Erreur de configuration du navigateur </Title>
+    <Description>Erreur de configuration du navigateur. Le navigateur a rencontré une erreur inconnue en tentant d'accéder à <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> dans la configuration PROC. </Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Erreur du navigateur </Title>
+    <Description>Impossible de localiser la sphère nommée <arg format="%s" ordinal="1" />. </Description>
+    <Causes>Le point nominal n'est pas assez précis.<p />Le rayon indiqué est trop réduit. </Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Avertissement configuration du navigateur </Title>
+    <Description>Le navigateur a des E/S non configurées. </Description>
+  </Message>
+</Domain>

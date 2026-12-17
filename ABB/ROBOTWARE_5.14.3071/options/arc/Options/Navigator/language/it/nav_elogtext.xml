@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="it" elogTextVersion="1.0" min="1750" max="1799">
+<Message number="1751" eDefine="">
+<Title>Errore di configurazione del navigatore
+</Title>
+<Description>Errore di configurazione del navigatore. I/O <arg format="%s" ordinal="1" /> NON trovato.
+</Description>
+</Message>
+<Message number="1752" eDefine="">
+<Title>Errore di configurazione del navigatore
+</Title>
+<Description>Errore di configurazione del navigatore. Il navigatore non è stato in grado di trovare: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> nella configurazione PROC.
+</Description>
+</Message>
+<Message number="1753" eDefine="">
+<Title>Errore di configurazione del navigatore
+</Title>
+<Description>Errore di configurazione del navigatore. Il navigatore ha tentato di accedere a un tipo non valido: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> nella configurazione PROC.
+</Description>
+</Message>
+<Message number="1754" eDefine="">
+<Title>Errore di configurazione del navigatore
+</Title>
+<Description>Errore di configurazione del navigatore. Il navigatore ha rilevato un errore sconosciuto nel tentativo di accedere a: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> nella configurazione PROC.
+</Description>
+</Message>
+<Message number="1755" eDefine="">
+<Title>Errore del navigatore
+</Title>
+<Description>Impossibile localizzare Sphere con il nome <arg format="%s" ordinal="1" />.
+</Description>
+<Causes>La precisione del punto nominale non è sufficiente.<p /> Il raggio di ricerca è troppo piccolo.
+</Causes>
+</Message>
+<Message number="1756" eDefine="">
+<Title>Avviso di configurazione del navigatore
+</Title>
+<Description>Il navigatore ha I/O non configurato.
+</Description>
+</Message>
+</Domain>

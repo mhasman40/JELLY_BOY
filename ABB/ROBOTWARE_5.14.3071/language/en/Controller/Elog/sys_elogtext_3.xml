@@ -1,0 +1,641 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="SYS" domainNo="2" lang="en" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="291" max="470">
+  <Message number="291" eDefine="SYS_ERR_SYS_IO_UNKNOWN_RESTR_TYPE_ERR">
+    <Title>Unknown System Input Restriction Type</Title>
+    <Description>The configured System Input Restriction Type is unknown by the system.<p />Unknown System Input Restriction: <arg format="%s" ordinal="1" /></Description>
+    <Actions>Verify that the System Input Restriction name is correctly spelled.</Actions>
+  </Message>
+  <Message number="292" eDefine="SYS_ERR_SYS_IO_UNKNOWN_RESTR_ERR">
+    <Title>Unknown System Input Restriction</Title>
+    <Description>The configured System Input Restriction is unknown by the system.<p />System Input Restriction Type: <arg format="%s" ordinal="1" /><p />Unknown System Input Restriction: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Verify that the System Input Restriction name is correctly spelled.</Actions>
+  </Message>
+  <Message number="293" eDefine="SYS_ERR_SYS_IO_SYSIN_RESTRICTED_ERR">
+    <Title>System Input is Restricted</Title>
+    <Description>The system input <arg format="%s" ordinal="1" /> is restricted by the system input <arg format="%s" ordinal="2" /> set by I/O signal <arg format="%s" ordinal="3" />.</Description>
+    <Consequences>The action called for by system input <arg format="%s" ordinal="4" /> will not take place, and the operation will NOT be affected.</Consequences>
+    <Causes>System input <arg format="%s" ordinal="5" /> may be set by external equipment, such as PLCs, etc, for a number of reasons.</Causes>
+    <Actions>1) Investigate why the system input was set, and, if required, correct the reason.</Actions>
+  </Message>
+  <Message number="294" eDefine="SYS_ERR_SYS_IO_FAILURE_READ_IO">
+    <Title>Action <arg format="%s" ordinal="1" /> can not be fulfilled.</Title>
+    <Description>The requested action cannot be fulfilled since the IO unit is not responding.</Description>
+    <Consequences>It is not possible to decide if there are any restrictions set to the action.</Consequences>
+    <Causes>The requested action will not be fulfilled until the I/O unit is enabled again.</Causes>
+    <Actions>Never disable a unit with System Inputs/Outputs.<p /></Actions>
+  </Message>
+  <Message number="295" eDefine="SYS_ERR_SYS_IO_CFG_SYSOUT_ERR_SAF">
+    <Title>Signal cannot be used as System Output.</Title>
+    <Description>The System Output <arg format="%s" ordinal="1" /> is configured with an I/O-signal with wrong category. The I/O-signal <arg format="%s" ordinal="2" /> has category Safety and can not be used as System Output.</Description>
+    <Actions>Choose another signal or set to another category.</Actions>
+  </Message>
+  <Message number="296" eDefine="SYS_ERR_SYS_IO_ARG_TASK_SYSIN_ERR">
+    <Title>Wrong task name configured</Title>
+    <Description>Wrong task name <arg format="%s" ordinal="1" /> configured for System Output <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>The digital output signal will not be connected to the specified event.</Consequences>
+    <Actions>Change the configuration and restart the system.</Actions>
+  </Message>
+  <Message number="297" eDefine="SYS_ERR_SYS_IO_SYSHALT">
+    <Title>System Output Communication Failure</Title>
+    <Description>Unable to set the value of the I/O signal <arg format="%s" ordinal="1" /> connected to the System Output <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>The system goes to status SYS HALT</Consequences>
+    <Causes>- The connection to the I/O unit may have been lost.</Causes>
+  </Message>
+  <Message number="307" eDefine="SYS_ERR_SYS_ACTIVE_MOTOR_FAN1">
+    <Title>Motor cooling fan malfunction, axis 1</Title>
+    <Description>The axis 1 motor cooling fan on the robot connected to Drive Module <arg format="%d" ordinal="1" /> does not work correctly.</Description>
+    <Consequences>The full meaning of this status is described in the Trouble Shooting Manual, IRC5.</Consequences>
+    <Causes>-The fan power cabling may be damaged or not connected correctly to motor or contactor unit. <p />-The fan or the Drive Module Power Supply may be faulty.</Causes>
+    <Actions>1) Make sure the fan cable is correctly connected  <p />2) Make sure the fan is free to rotate and that the air flow is not obstructed. <p />3) Make sure the Drive Module Power Supply output and input voltages are within specified limits as detailed in the Trouble shooting manual. Replace any faulty unit.<p /><p /></Actions>
+  </Message>
+  <Message number="308" eDefine="SYS_ERR_SYS_ACTIVE_MOTOR_FAN2">
+    <Title>Motor cooling fan malfunction, axis 2</Title>
+    <Description>The axis 2 motor cooling fan on the robot connected to Drive Module <arg format="%d" ordinal="1" /> does not work correctly.</Description>
+    <Consequences>The full meaning of this status is described in the Trouble Shooting Manual, IRC5.</Consequences>
+    <Causes>-The fan power cabling may be damaged or not connected correctly to motor or contactor unit. <p />-The fan or the Drive Module Power Supply may be faulty.</Causes>
+    <Actions>1) Make sure the fan cable is correctly connected  <p />2) Make sure the fan is free to rotate and that the air flow is not obstructed. <p />3) Make sure the Drive Module Power Supply output and input voltages are within specified limits as detailed in the Trouble shooting manual. Replace any faulty unit.<p /><p /></Actions>
+  </Message>
+  <Message number="309" eDefine="SYS_ERR_SYS_ACTIVE_MOTOR_FAN3">
+    <Title>Motor cooling fan malfunction, axis 3</Title>
+    <Description>The axis 3 motor cooling fan on the robot connected to Drive Module <arg format="%d" ordinal="1" /> does not work correctly.</Description>
+    <Consequences>The full meaning of this status is described in the Trouble Shooting Manual, IRC5.</Consequences>
+    <Causes>-The fan power cabling may be damaged or not connected correctly to motor or contactor unit. <p />-The fan or the Drive Module Power Supply may be faulty.</Causes>
+    <Actions>1) Make sure the fan cable is correctly connected  <p />2) Make sure the fan is free to rotate and that the air flow is not obstructed. <p />3) Make sure the Drive Module Power Supply output and input voltages are within specified limits as detailed in the Trouble shooting manual. Replace any faulty unit.<p /><p /></Actions>
+  </Message>
+  <Message number="310" eDefine="SYS_ERR_SYS_PSC_COMM_ERR">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Communication Failed
+    </Title>
+    <Description>
+      An error occurred while trying to communicate with Safety Controller (SC) <arg format="%d" ordinal="1" /></Description>
+    <Actions>
+      - Check Safety Controller cabling.<p />- Check Safety Controller health.<p /><p />Warm start controller, after performing recommended actions.
+    </Actions>
+  </Message>
+  <Message number="311" eDefine="SYS_ERR_SYS_OPEN_ENABLE1">
+    <Title>Enable 1 open </Title>
+    <Description>The ENABLE 1 circuit monitoring the Safety System has been opened.</Description>
+    <Consequences>The system goes to status SYS HALT.</Consequences>
+    <Causes>There may be an internal fault in the Safety System or the internal supervision has detected a fault.</Causes>
+    <Actions>1) Check all connections to the Safety System.<p />2) If faulty, replace the faulty board.</Actions>
+  </Message>
+  <Message number="312" eDefine="SYS_ERR_SYS_OPEN_ENABLE2">
+    <Title>Enable 2 open </Title>
+    <Description>The ENABLE 2 circuit monitoring the Axis Computer has been opened.</Description>
+    <Consequences>The system goes to status SYS HALT.</Consequences>
+    <Causes>There may be a connection problem between Main Computer and Axis Computer.</Causes>
+    <Actions>
+		1) Check all connections to the axis computer.<p />
+		2) Check cables conntected to the Safety System.<p /></Actions>
+  </Message>
+  <Message number="313" eDefine="SYS_ERR_SYS_ENABLE1_SUPERV">
+    <Title>Enable1 supervision fault </Title>
+    <Description>The ENABLE1 circuit has been broken. This circuit monitors the function of the Safety System and the main computer.</Description>
+    <Consequences>The system goes to status SYS HALT.</Consequences>
+    <Causes>A fault, probably a software fault, has been detected by any of the units supervised by the ENABLE1 circuit.</Causes>
+    <Actions>1) Attempt restarting by pressing the Motors ON button. If restarting is IMPOSSIBLE it indicates a hardware fault in Safety System, axis computer. If restarting is POSSIBLE, it indicates a software fault. In such case, contact your local ABB representative. <p />2) Determine which unit is faulty by checking its indication LEDs. The LEDs are described in the Trouble Shooting Manual. Replace the faulty unit.</Actions>
+  </Message>
+  <Message number="314" eDefine="SYS_ERR_SYS_ENABLE2_DRV1_SUPERV">
+    <Title>Enable2 supervision fault </Title>
+    <Description>The ENABLE2 circuit to drive module 1 has been broken. This circuit monitors e.g. the function of the Safety System and the axis computer.</Description>
+    <Consequences>The system goes to status SYS HALT.</Consequences>
+    <Causes>A fault, probably a software fault, has been detected by any of the units supervised by the ENABLE2 circuit.</Causes>
+    <Actions>1) Attempt restarting by pressing the Motors ON button. If restarting is IMPOSSIBLE it indicates a hardware fault in Safety System, axis computer. If restarting is POSSIBLE, it indicates a software fault. In such case, contact your local ABB representative. <p />2) Determine which unit is faulty by checking its indication LEDs. The LEDs are described in the Trouble Shooting Manual. Replace the faulty unit.</Actions>
+  </Message>
+  <Message number="315" eDefine="SYS_ERR_SYS_ENABLE2_DRV2_SUPERV">
+    <Title>Enable2 Supervision fault</Title>
+    <Description>The ENABLE2 circuit to drive module 2 has been broken. This circuit monitors e.g. the function of the Safety System and the axis computer.<p /></Description>
+    <Consequences>The system goes to status SYS HALT.</Consequences>
+    <Causes>A fault, probably a software fault, has been detected by any of the units supervised by the ENABLE2 circuit.</Causes>
+    <Actions>1) Attempt restarting by pressing the Motors ON button. If restarting is IMPOSSIBLE it indicates a hardware fault in safety board, axis computer. If restarting is POSSIBLE, it indicates a software fault. In such case, contact your local ABB representative. <p />2) Determine which unit is faulty by checking its indication LEDs. The LEDs are described in the Trouble Shooting Manual. Replace the faulty unit.</Actions>
+  </Message>
+  <Message number="316" eDefine="SYS_ERR_SYS_ENABLE2_DRV3_SUPERV">
+    <Title>Enable2 Supervision fault</Title>
+    <Description>The ENABLE2 circuit to drive module 3 has been broken. This circuit monitors e.g. the function of the Safety System and the axis computer.<p /></Description>
+    <Consequences>The system goes to status SYS HALT.</Consequences>
+    <Causes>A fault, probably a software fault, has been detected by any of the units supervised by the ENABLE2 circuit.</Causes>
+    <Actions>1) Attempt restarting by pressing the Motors ON button. If restarting is IMPOSSIBLE it indicates a hardware fault in Safety System, axis computer. If restarting is POSSIBLE, it indicates a software fault. In such case, contact your local ABB representative. <p />2) Determine which unit is faulty by checking its indication LEDs. The LEDs are described in the Trouble Shooting Manual. Replace the faulty unit.</Actions>
+  </Message>
+  <Message number="317" eDefine="SYS_ERR_SYS_ENABLE2_DRV4_SUPERV">
+    <Title>Enable2 Supervision fault</Title>
+    <Description>The ENABLE2 circuit to drive module 4 has been broken. This circuit monitors e.g. the function of the Safety System and the axis computer.</Description>
+    <Consequences>The system goes to status SYS HALT.</Consequences>
+    <Causes>A fault, probably a software fault, has been detected by any of the units supervised by the ENABLE2 circuit.</Causes>
+    <Actions>1) Attempt restarting by pressing the Motors ON button. If restarting is IMPOSSIBLE it indicates a hardware fault in Safety System, Axis computer. If restarting is POSSIBLE, it indicates a software fault. In such case, contact your local ABB representative. <p />2) Determine which unit is faulty by checking its indication LEDs. The LEDs are described in the Trouble Shooting Manual. Replace the faulty unit.</Actions>
+  </Message>
+  <Message number="321" eDefine="SYS_ERR_SYS_NOT_A_NUMBER">
+    <Title>Not-a-Number</Title>
+    <Description>Not-a-Number was found in task <arg format="%s" ordinal="1" />. <p />A symbol of type '<arg format="%s" ordinal="2" />' was found holding an undefined number.</Description>
+    <Consequences>The undefined number was replaced with '<arg format="%s" ordinal="3" />'.</Consequences>
+  </Message>
+  <Message number="322" eDefine="SYS_ERR_SYS_POSITIVE_INFINITY">
+    <Title>Positive infinity</Title>
+    <Description>Positive infinity was found in task <arg format="%s" ordinal="1" />. <p />A symbol of type '<arg format="%s" ordinal="2" />' was found holding positive infinity.</Description>
+    <Consequences>The positive infinity was replaced with '<arg format="%s" ordinal="3" />'.</Consequences>
+  </Message>
+  <Message number="323" eDefine="SYS_ERR_SYS_NEGATIVE_INFINITY">
+    <Title>Negative infinity</Title>
+    <Description>Negative infinity was found in task <arg format="%s" ordinal="1" />. <p />A symbol of type '<arg format="%s" ordinal="2" />' was found holding negative infinity.</Description>
+    <Consequences>The negative infinity was replaced with '<arg format="%s" ordinal="3" />'.</Consequences>
+  </Message>
+  <Message number="324" eDefine="SYS_ERR_SYS_IO_ERR_ARG_MODE">
+    <Title>Incorrect argument for System IO Signal</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> set to signal <arg format="%s" ordinal="2" /> has an incorrect argument.</Description>
+    <Consequences>It will not be possible to use <arg format="%s" ordinal="1" />.</Consequences>
+    <Causes>The configuration has probably been edited outside a proper configuraton editor.</Causes>
+    <Actions>The system IO signal must be reconfigured, preferebly with the configuraton editor on RobotStudio or on Flex Pendant.</Actions>
+  </Message>
+  <Message number="350" eDefine="SYS_ERR_SYS_TASK_NAME_NOT_VALID">
+    <Title>Not a valid task name</Title>
+    <Description>The task name <arg format="%s" ordinal="1" /> cannot be used as a name of a task. It is either already used as an installed symbol, a reserved word in the system or too long (max. 16 characters).</Description>
+    <Consequences>The task will not be installed in the system.</Consequences>
+    <Actions>Change the configuration of the task name and restart the controller.</Actions>
+  </Message>
+  <Message number="351" eDefine="SYS_ERR_SYS_MAX_NO_OF_TASK_EXCEEDED">
+    <Title>Max number of tasks exceeded</Title>
+    <Description>The maximum number of tasks, <arg format="%s" ordinal="1" />, of the configuration type <arg format="%s" ordinal="2" /> is exceeded.</Description>
+    <Consequences>All configured tasks will not be installed.</Consequences>
+    <Actions>Change the configuration and restart the system.</Actions>
+  </Message>
+  <Message number="352" eDefine="SYS_ERR_SYS_MOTION_PLANER_NAME">
+    <Title>Not a valid Motion Planner name</Title>
+    <Description>The Motion Planner name for Mechanical Unit Group <arg format="%s" ordinal="1" /> in <arg format="%s" ordinal="2" /> is not correct.<p />The reason can be one of the following:<p />1. empty name<p />2. not present in the Motion configuration<p />3. already in use by another Mechanical Unit Group</Description>
+    <Consequences>The system will not be able to use.</Consequences>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="353" eDefine="SYS_ERR_SYS_MECHANICAL_UNIT_NAME">
+    <Title>Mechanical unit not found</Title>
+    <Description>The mechanical unit <arg format="%s" ordinal="1" /> in <arg format="%s" ordinal="2" /> can not be found in the list of configured mechanical units.</Description>
+    <Consequences>It is not possible to execute any RAPID instructions that use the configured mechanical units.</Consequences>
+    <Causes>The unit is probably not present in the Motion configuration.</Causes>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="354" eDefine="SYS_ERR_SYS_UNDEFINED_ARG_NAME">
+    <Title>The argument is undefined</Title>
+    <Description>The configured argument <arg format="%s" ordinal="1" /> for task <arg format="%s" ordinal="2" /> is not a valid type.</Description>
+    <Consequences>The behaviour of the task will be undefined.</Consequences>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="355" eDefine="SYS_ERR_SYS_MEC_UNIT_GROUP_NAME">
+    <Title>Mechanical Unit Group name not correct</Title>
+    <Description>The configured name of <arg format="%s" ordinal="1" /> in task <arg format="%s" ordinal="2" /> is not correct.<p />The reason could be:<p />1. The argument is not used in the configuration<p />2. The configured name is not a member of the Mechanical Unit Group<p />3. The configured name is already used by another task.</Description>
+    <Consequences>The task will not be installed or it will not be possible to execute RAPID motion instructions.</Consequences>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="356" eDefine="SYS_ERR_SYS_MAX_NO_OF_MOTION_TASK">
+    <Title>Maximum number of Motion tasks exceeded</Title>
+    <Description>Only <arg format="%s" ordinal="1" /> tasks are allowed to control mechanical units i.e. execute RAPID move instructions.</Description>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="357" eDefine="SYS_ERR_SYS_NO_CONFIG_MOTION_TASK">
+    <Title>No configured Motion task</Title>
+    <Description>No task is configured to control mechanical units i.e. execute RAPID move instructions.</Description>
+    <Consequences>It is not possible to execute any RAPID move instructions.</Consequences>
+    <Actions>Change the configuration to include a task controlling mechanical units.<p />Restart the controller.</Actions>
+  </Message>
+  <Message number="358" eDefine="SYS_ERR_SYS_NO_MEC_UNIT_GROUP">
+    <Title>No members of <arg format="%s" ordinal="1" /> configured</Title>
+    <Description>The configuration type is required in a multi robot system.</Description>
+    <Consequences>It is not possible to execute any RAPID move instructions.</Consequences>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="359" eDefine="SYS_ERR_SYS_MEC_UNIT_GROUP">
+    <Title>Cfg type <arg format="%s" ordinal="1" /> is configured</Title>
+    <Description>The type was found but not expected in a system with current options.</Description>
+    <Actions>Check if the right configuration file is loaded or remove all instances of the type.<p />Restart the controller.</Actions>
+  </Message>
+  <Message number="360" eDefine="SYS_ERR_SYS_UNDEFINED_SHELF_NAME">
+    <Title>Unknown event in cfg type <arg format="%s" ordinal="1" /></Title>
+    <Description>The event <arg format="%s" ordinal="2" /> is not a system event.</Description>
+    <Actions>Change the configuration and restart the system.</Actions>
+  </Message>
+  <Message number="361" eDefine="SYS_ERR_SYS_ONLY_SHARED_MOD">
+    <Title>Only shared modules in the shared task</Title>
+    <Description>The module <arg format="%s" ordinal="1" /> is not configured shared and cannot be loaded into the shared task.</Description>
+    <Actions>Change the configuration and restart the system.</Actions>
+  </Message>
+  <Message number="362" eDefine="SYS_ERR_SYS_NOT_DEFINED_TASK_NMAE">
+    <Title>Not defined task name</Title>
+    <Description>The task <arg format="%s" ordinal="1" /> in cfg type <arg format="%s" ordinal="2" /> is not configured in the system.</Description>
+    <Actions>Change the configuration and restart the system.</Actions>
+  </Message>
+  <Message number="363" eDefine="SYS_ERR_SYS_SYSMOD_NO_SYSMOD">
+    <Title>Module not a system module</Title>
+    <Description>The module <arg format="%s" ordinal="1" /> loaded from the file <arg format="%s" ordinal="2" /> is not a system module.</Description>
+    <Actions>Change the file suffix or add a module attribute to the module.<p />Load the module again or restart the system.</Actions>
+  </Message>
+  <Message number="364" eDefine="SYS_ERR_SYS_MAX_NO_OF_GROUP_EXCEEDED">
+    <Title>Max number of Mechanical Unit Groups exceeded</Title>
+    <Description>The maximum number of Mechanical Unit Groups, <arg format="%s" ordinal="1" />, of the configuration type <arg format="%s" ordinal="2" /> is exceeded.</Description>
+    <Consequences>Exceeded instances are ignored.</Consequences>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="365" eDefine="SYS_ERR_SYS_CFG_UPDATED_PP_TO_MAIN">
+    <Title>Update of configuration is done</Title>
+    <Description>All tasks are reset to its main routine due to configuration changes.</Description>
+    <Actions />
+  </Message>
+  <Message number="366" eDefine="SYS_ERR_SYS_MOTION_TASK_WRONG_TYPE">
+    <Title>Type error in task configuration</Title>
+    <Description>The task <arg format="%s" ordinal="1" /> is configured with wrong type. Task configured to control mechanical units i.e. execute RAPID move instructions must be of type <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>The task will not be installed.</Consequences>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="367" eDefine="SYS_ERR_SYS_NO_MEC_IN_MEC_UNIT_GROUP">
+    <Title>No configured mechanical units</Title>
+    <Description>The instance <arg format="%s" ordinal="1" /> of configuration type <arg format="%s" ordinal="2" /> has no mechanical unit argument.</Description>
+    <Consequences>It will not be possible to perform any actions against the motion system, i.e. execute RAPID move instructions.</Consequences>
+    <Actions>Change the configuration and restart the controller.</Actions>
+  </Message>
+  <Message number="368" eDefine="SYS_ERR_SYS_NO_TASK_CTRL_MEC_GROUP">
+    <Title>Not connected Mechanical Unit Group</Title>
+    <Description>There is no Motion task connected with the Mechanical Unit Group <arg format="%s" ordinal="1" />.<p /></Description>
+    <Consequences>It will not be possible to use the mechanical units that belong to this group.</Consequences>
+    <Causes>The cause of this error can be a missing RAPID task instance in the Controller domain of the configuration or a task that has not been configured as a Motion task.</Causes>
+    <Actions>1. Add a Motion task instance that is connected to the Mechanical Unit Group.<p />2. Change an existing non Motion task to a Motion task.<p />3. Remove the Mechanical Unit Group.<p />4. Check for misspelled names.</Actions>
+  </Message>
+  <Message number="369" eDefine="SYS_ERR_SYS_MIX_OF_SYS_MISC">
+    <Title>Confusing configuration of system parameters.</Title>
+    <Description>There is a mixture of old and new structure of type System Misc.</Description>
+    <Consequences>It is possible that not the correct parameters are configured.</Consequences>
+    <Causes>Configuration of old and new structure has been loaded into the system.</Causes>
+    <Actions>1. Check that the correct parameters are configured.<p />2. Update the parameters in System Misc with correct values.<p />3. Save the Controller domain and replace the old config file.</Actions>
+  </Message>
+  <Message number="370" eDefine="SYS_ERR_SYS_MISSING_REGAIN_DIST_CFG">
+    <Title>Failed to read configuration data for regain distance</Title>
+    <Description>The system failed to read the configuration data for the type &lt;<arg format="%s" ordinal="1" />&gt;. The regain distance is the limit when the system will warn before a start with regain movement.</Description>
+    <Consequences>Default value for the regain distance will be used.</Consequences>
+    <Causes>-The sys.cfg file loaded into the system does not contain any regain distance information. <p />-No sys.cfg file has been loaded due to file errors.</Causes>
+    <Actions>1) Load a new sys.cfg file and restart the system</Actions>
+  </Message>
+  <Message number="371" eDefine="SYS_ERR_SYS_DEFAULT_MEC_UNIT_GROUP">
+    <Title>A default Mechanical Unit Group is used</Title>
+    <Description>The configuration of task <arg format="%s" ordinal="1" /> has no connection to <arg format="%s" ordinal="2" />. The attribute <arg format="%s" ordinal="3" /> is required in a multimove system and is missing. </Description>
+    <Consequences>The task performs no movement by the mechanical unit, but can read motion data. The RAPID functions may fail, if they read motion data and is connected to the wrong mechanical unit. The Mechanical Unit Group in <arg format="%s" ordinal="4" /> has been connected to the task.</Consequences>
+    <Causes>-The attribute was not specified when the configuration was created. <p />-The configuration file could have been created in a non-multi move system.</Causes>
+    <Actions>1) Make sure the correct Mechanical Unit Group is connected to the task.</Actions>
+  </Message>
+  <Message number="372" eDefine="SYS_ERR_SYS_MISSING_MODPOS_CFG">
+    <Title>Failed to read configuration data.</Title>
+    <Description>The system failed to read the configuration data for the type &lt;<arg format="%s" ordinal="1" />&gt;.</Description>
+    <Consequences>Hotedit or modpos will not be possible.</Consequences>
+    <Causes>-The sys.cfg file loaded into the system does not contain hotedit and modpos information. <p />-No sys.cfg file has been loaded due to file errors.</Causes>
+    <Actions>Load a new sys.cfg file and restart the system</Actions>
+  </Message>
+  <Message number="380" eDefine="SYS_ERR_SYS_MECUNIT_WITHOUT_MOTIONP">
+    <Title>No Motion Planner connected to mechanical unit</Title>
+    <Description>The mechanical unit <arg format="%s" ordinal="2" /> has no Motion Planner connected.</Description>
+    <Consequences>It is not possible to use this mechanical unit in any operations such as calibration or activation.</Consequences>
+    <Causes>The cause of this error is probably an error in the configuration.</Causes>
+    <Actions>Check the Motion and/or Controller configuration.</Actions>
+  </Message>
+  <Message number="381" eDefine="SYS_ERR_POWER_FAIL_RECREATE">
+    <Title>Error when recreating path after power fail</Title>
+    <Description>The path wasn't successfully recreated.</Description>
+    <Consequences>The Program Pointer must be moved before restarting the program. It's recommended to move the robot to a safe position though the robot might not follow the original path when restarted.</Consequences>
+    <Causes>A number of errors may cause this. Faults causing the system to go to status SYS FAIL will generally also cause path recreate after powerfail to fail.</Causes>
+    <Actions>1) Check other event log messages occurring at the same time to determine the actual cause. <p />2) Fix the cause of the fault. <p />3) Move the robot to a safe position before restarting. The robot may not follow the original path. </Actions>
+  </Message>
+  <Message number="390" eDefine="SYS_ERR_SYS_MASTER_REJ_START">
+    <Title>Start rejected</Title>
+    <Description>Start/restart of program, via System IO, was rejected.<p />The reason is that write access is held by<p /><arg format="%s" ordinal="1" /> using <arg format="%s" ordinal="2" /></Description>
+    <Actions />
+  </Message>
+  <Message number="391" eDefine="SYS_ERR_SYS_MASTER_REJ_START_MAIN">
+    <Title>Start at main rejected</Title>
+    <Description>Start of program at main, via System IO, was rejected.<p />The reason is that write access is held by<p /><arg format="%s" ordinal="1" /> using <arg format="%s" ordinal="2" /></Description>
+    <Actions />
+  </Message>
+  <Message number="392" eDefine="SYS_ERR_SYS_MASTER_REJ_MANINT">
+    <Title>Manual interrupt rejected</Title>
+    <Description>Manual interrupt of program, via System IO, was rejected.<p />The reason is that write access is held by<p /><arg format="%s" ordinal="1" /> using <arg format="%s" ordinal="2" /></Description>
+    <Actions />
+  </Message>
+  <Message number="393" eDefine="SYS_ERR_SYS_MASTER_REJ_LOADSTART">
+    <Title>Load and start rejected</Title>
+    <Description>Load and start of program, via System IO, was rejected.<p />The reason is that write access is held by<p /><arg format="%s" ordinal="1" /> using <arg format="%s" ordinal="2" /></Description>
+    <Actions />
+  </Message>
+  <Message number="394" eDefine="SYS_ERR_SYS_MASTER_REJ_MOTONSTART">
+    <Title>Motors On and Start rejected.</Title>
+    <Description>Motors On and Start/restart of program, via System IO, was rejected.<p />The reason is that write access is held by<p /><arg format="%s" ordinal="1" /> using <arg format="%s" ordinal="2" /></Description>
+    <Actions />
+  </Message>
+  <Message number="395" eDefine="SYS_ERR_SYS_MASTER_REJ_LOAD">
+    <Title>Load rejected</Title>
+    <Description>Load of program via System IO, was rejected.<p />The reason is that write access is held by <p /><arg format="%s" ordinal="1" /> using <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="396" eDefine="SYS_ERR_SYS_REJ_SYNC_STATE">
+    <Title>Manual interrupt rejected </Title>
+    <Description>Manual interrupt of program, via System IO, was rejected in task <arg format="%s" ordinal="2" />.<p />Manual interrupt is not allowed during synchronized movement.</Description>
+  </Message>
+  <Message number="397" eDefine="SYS_ERR_SYS_REJ_PRCNAM">
+    <Title>Manual interrupt rejected</Title>
+    <Description>Manual interrupt of program, via System IO, was rejected in task <arg format="%s" ordinal="2" />.<p />The interrupt is connected to <arg format="%s" ordinal="3" />, which is not a valid RAPID procedure.</Description>
+    <Consequences>
+      <arg format="%s" ordinal="3" /> will not be executed.</Consequences>
+    <Causes>1. <arg format="%s" ordinal="3" /> does not exist.<p />2. <arg format="%s" ordinal="3" /> is not a procedure (PROC) that takes zero (0) parameters.</Causes>
+    <Actions>Make sure that <arg format="%s" ordinal="3" /> is an existing procedure (PROC) that takes zero (0) parameters.</Actions>
+  </Message>
+  <Message number="398" eDefine="SYS_ERR_SYS_START_EXEC">
+    <Title>Automatic Mode Rejected</Title>
+    <Description>A stopped static/semistatic task (alias background task) could not be started when automatic mode was requested.</Description>
+    <Consequences>The system can not enter automatic mode.</Consequences>
+    <Causes>A stopped static/semistatic task could not be started.</Causes>
+    <Actions>1) Switch back to manual mode.<p />2) Make sure that all static/semistatic tasks has a program/module containing the configured production entry.<p />3) Make sure that no static/semistatic task has any syntax errors.<p />4) Switch back to automatic mode and confirm.</Actions>
+  </Message>
+  <Message number="399" eDefine="SYS_ERR_SYS_START_EXEC_RESET">
+    <Title>Static/Semistatic task started</Title>
+    <Description>At least on static/semistatic task (alias background task) was not executing after startup in automatic mode.</Description>
+    <Consequences>Execution was started in at least one static/semistatic task.</Consequences>
+    <Causes>System was switched to automatic mode during warm start.</Causes>
+    <Actions>None, system has automatically reset debug settings.<p /><p />To keep debug settings in auto:<p />1) Switch back to auto mode<p />2) Set system parameter Controller/Auto Condition Reset/AllDebugSettings/Reset to NO.<p />3) Switch back to automatic mode and confirm. <p />4) For more info, see the Technical Reference Manual - System Parameters.</Actions>
+  </Message>
+  <Message number="400" eDefine="SYS_ERR_SYS_START_EXEC_KEEP">
+    <Title>Debug Settings In Auto</Title>
+    <Description>A static/semistatic task (alias background task) has been stopped.</Description>
+    <Consequences>The static/semistatic task will not be started.<p />System will not be in full production mode in auto.</Consequences>
+    <Actions>For full production mode:<p />1) Switch back to manual mode.<p />2) Set system parameter Controller/Auto Condition Reset/AllDebugSettings/Reset to Yes.<p />3) Switch back to automatic mode and confirm.<p />4) For more info, see the Technical Reference Manual - System Parameters.</Actions>
+  </Message>
+  <Message number="401" eDefine="SYS_ERR_SYS_TOO_MANY_INSTANCES">
+    <Title>Too many CFG instances </Title>
+    <Description>There are too many instances <arg format="%s" ordinal="1" /> of type <arg format="%s" ordinal="2" /> in topic <arg format="%s" ordinal="3" />.</Description>
+    <Consequences>The wrong instance may be used and cause unexpected behavior.</Consequences>
+    <Causes>There are multiple instances of <arg format="%s" ordinal="1" />of type <arg format="%s" ordinal="2" /> in topic <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Remove all instances but one.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_SYS_RAPID_SPY">
+    <Title>Automatic Mode Rejected</Title>
+    <Description>An active RAPID Spy session could not be deactivated when automatic mode was requested.</Description>
+    <Consequences>The system cannot enter automatic mode.</Consequences>
+    <Causes>RAPID Spy could not be deactivated.</Causes>
+    <Actions>1) Switch back to manual mode. <p />2) Use an external client, e.g. RobotStudio, to deactivate RAPID Spy. <p />3) Switch back to automatic mode and confirm.</Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_SYS_RAPID_SPY_RESET">
+    <Title>RAPID Spy deactivated</Title>
+    <Description>RAPID Spy was deactivated after startup in automatic mode.</Description>
+    <Consequences>RAPID Spy was deactivated.</Consequences>
+    <Causes>System was switched to automatic mode during warm start.</Causes>
+    <Actions>None, system has automatically reset debug settings.<p /><p />To keep debug settings in auto:<p />1) Switch back to manual mode<p />2) Set system parameter Controller / Auto Condition Reset / AllDebugSettings / Reset to NO.<p />3) Switch back to automatic mode and confirm.<p />4) For more info, see the Technical Reference Manual - System Parameters.</Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_SYS_RAPID_SPY_KEEP">
+    <Title>Debug Settings In Auto</Title>
+    <Description>RAPID Spy is active.</Description>
+    <Consequences>RAPID Spy will not be deactivated.<p />System will not be in full production mode in auto.</Consequences>
+    <Actions>For full production mode:<p />1) Switch back to manual mode.<p />2) Set system parameter Controller / Auto Condition Reset / AllDebugSettings / Reset to Yes.<p />3) Switch back to automatic mode and confirm.<p />4) For more info, see the Technical Reference Manual - System Parameters.</Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_SYS_UPGRADE_FAILED_TO_INITIALIZE">
+    <Title>Failed to initialize FW upgrade framework</Title>
+    <Description>The firmware upgrade framework for hardware boards could not be initialized</Description>
+    <Consequences>No firmware upgrade of hardware boards will be performed</Consequences>
+    <Causes>An invalid xml file in the controller installation:<p /><arg format="%s" ordinal="1" /></Causes>
+    <Actions>For developers:<p />- Correct the file. Use the hw_compatibility.xsd schema to verify.<p />For other users:<p />- Reinstall the system.</Actions>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_SYS_UPGRADE_PATCH_FAILED_TO_INITIALIZE">
+    <Title>Failed to initialize firmware patch</Title>
+    <Description>Failed to initialize the firmware patch handling for hardware boards.</Description>
+    <Consequences>No firmware patches for hardware boards will be applied</Consequences>
+    <Causes>The firmware patch file was invalid:<p /><arg format="%s" ordinal="1" /></Causes>
+    <Actions>Correct the patch file. Use the schema hw_compatibility.xsd to verify.</Actions>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_SYS_UPGRADE_MULTIPLE_RESTARTS">
+    <Title>Multiple firmware upgrade restarts</Title>
+    <Description>A new restart to firmware upgrade mode was ordered after two consecutive upgrade restarts.</Description>
+    <Consequences>No further restart to firmware upgrade mode was performed.</Consequences>
+    <Causes>Firmware upgrade of a hardware board has most likely failed. The board's firmware or hardware may be corrupt.</Causes>
+    <Actions>Check the event log for previous error messages.</Actions>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_SYS_PSC_0">
+    <Title>
+      SC <arg format="%d" ordinal="1" />CBC Speed exceeded
+    </Title>
+    <Description>
+      Cyclic Brake Check (CBC) speed limit is exceeded in Safety Controller (SC) on Mechanical unit <arg format="%s" ordinal="2" />. Either CBC test interval has expired or
+      a previous Brake Check failed.
+    </Description>
+    <Actions>Decrease speed and execute Brake check </Actions>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_SYS_PSC_1">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Not synchronized
+    </Title>
+    <Description>
+      Safety Controller (SC) <arg format="%d" ordinal="1" /> is not synchronized with supervised Mechanical units.<p /></Description>
+    <Actions>
+      Move all Mechanical units supervised by Safety Controller <arg format="%d" ordinal="1" /> to the synchronization positions defined in the Safety Configuration.
+    </Actions>
+  </Message>
+  <Message number="452" eDefine="SYS_ERR_SYS_PSC_2">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Synchronized
+    </Title>
+    <Description>
+      Safety Controller (SC) <arg format="%d" ordinal="1" /> is now synchronized to supervised Mechanical units. Safety supervision can be used.
+    </Description>
+  </Message>
+  <Message number="453" eDefine="SYS_ERR_SYS_PSC_3">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Wrong Sync. Position
+    </Title>
+    <Description>
+      The positions of the supervised Mechanical units do not match the synchronization positions defined in the Safety Configuration for Safety Controller (SC) <arg format="%d" ordinal="1" /> on axis <arg format="%d" ordinal="3" />.
+    </Description>
+    <Actions>
+      - Check that all supervised Mechanical units are positioned at the configured synchronization position.<p />
+      - Check that the synchronization switch is working properly.<p />
+      - Check that motor calibration and revolution counters are updated and correct.<p />
+      - Check that the synchronization position in the Safety Configuration is correct.<p />
+      - Check for configuration error.<p />
+      - Download Motor calibration values.<p />
+      - Check if axis 4 or 6 is configured as independent, if YES, check that the EPS configuration is configured likewise.
+    </Actions>
+  </Message>
+  <Message number="454" eDefine="SYS_ERR_SYS_PSC_4">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Servo-Lag Limit exceeded
+    </Title>
+    <Description>
+      Safety Controller (SC) <arg format="%d" ordinal="1" /> detected a too big difference between the ordered and actual position, for Mechanical unit <arg format="%s" ordinal="2" /> on axis <arg format="%d" ordinal="3" />.
+    </Description>
+    <Actions>
+      - Check for collision.<p />
+      - If using external axis, check Servo Lag settings in the Safety Configuration.<p />
+      - If using Soft Servo, Check that the Operational Safety Range (OSR) Tolerance in the Safety Configuration is not set too low<p />
+      - Verify that revolution counters are updated.<p />
+      - Check for communication problems to the Main Computer, Axis Computer or the Serial Measurement Board.<p />
+      - Check if tool weight is correctly defined.<p /></Actions>
+  </Message>
+  <Message number="455" eDefine="SYS_ERR_SYS_PSC_5">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Incorrect Position Value
+    </Title>
+    <Description>
+      Incorrect position value from Serial Measurement Board detected by Safety Controller (SC) <arg format="%d" ordinal="1" /> on Mechanical unit <arg format="%s" ordinal="2" />.
+    </Description>
+    <Actions>
+      - Check resolver and resolver connections.<p />- Replace Serial Measurement Board.<p />- Replace resolver.
+    </Actions>
+  </Message>
+  <Message number="456" eDefine="SYS_ERR_SYS_PSC_6">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Reference Data Timeout
+    </Title>
+    <Description>
+      The Robot Controller has stopped sending reference data to Safety Controller (SC) <arg format="%d" ordinal="1" />.
+    </Description>
+    <Actions>
+      1. Check previous error logs for possible causes.<p />2. Restart System.
+    </Actions>
+  </Message>
+  <Message number="457" eDefine="SYS_ERR_SYS_PSC_7">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Changed Safety Configuration
+    </Title>
+    <Description>
+      The Safety Configuration for Safety Controller (SC) <arg format="%d" ordinal="1" /> has changed contents or doesn't fit with the used hardware.
+    </Description>
+    <Causes>
+	  - New Safety Configuration has been downloaded, the normal case. <p />
+	  - The configuration doesn't fit with the used hardware. Typically when the elog with request for new pin code is repeated. <p />
+	  - Corrupt Safety Configuration. Typically when the elog with request for new pin code is repeated.
+	</Causes>
+    <Actions>
+      1. Check for new elog messages that indicates if a new Safety Configuration has been downloaded.<p />
+	  2. If no new Safety Configuration has been downloaded and this elog comes after a warmstart, download a new Safety Configuration to the Safety Controller.<p />
+	  3. Create and download a new Safety Configuration if this elog comes after every warmstart and there is a request for new pin code again.
+    </Actions>
+  </Message>
+  <Message number="458" eDefine="SYS_ERR_SYS_PSC_8">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Internal Failure
+    </Title>
+    <Description>
+      Internal Failure in Safety Controller (SC) <arg format="%d" ordinal="1" />.
+    </Description>
+    <Actions>
+      - Check Safety Controller cabling.<p />
+      - Check Safety Controller health on LED<p />
+      - Replace Safety Controller if remaining error<p /></Actions>
+  </Message>
+  <Message number="459" eDefine="SYS_ERR_SYS_PSC_9">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Input/Output Failure
+    </Title>
+    <Description>
+      I/O Error on Safety Controller (SC) <arg format="%d" ordinal="1" />.
+    </Description>
+    <Actions>
+      - Check Safety Controller cabling.<p />- Check Safety Controller health.<p /><p />Warm start Robot Controller, after performing recommended actions.
+    </Actions>
+  </Message>
+  <Message number="460" eDefine="SYS_ERR_SYS_PSC_10">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Safety Configuration not found
+    </Title>
+    <Description>
+      Failed to retrieve Safety Configuration for Safety Controller (SC) <arg format="%d" ordinal="1" />.
+    </Description>
+    <Actions>
+      - Warm start Robot Controller.<p />- Download a Safety Configuration to the SC.<p />- Reinstall System.
+    </Actions>
+  </Message>
+  <Message number="461" eDefine="SYS_ERR_SYS_PSC_11">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Robot Configuration not found
+    </Title>
+    <Description>
+      Failed to retrieve Robot Configuration for Safety Controller (SC) <arg format="%d" ordinal="1" />.
+    </Description>
+    <Actions>
+      - Warm start Robot Controller.<p />- Reinstall System.
+    </Actions>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_SYS_PSC_12">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Calibration Offset not found
+    </Title>
+    <Description>
+      Failed to retrieve Motor Calibration offsets for Safety Controller (SC) <arg format="%d" ordinal="1" />.
+    </Description>
+    <Actions>Download new Calibration offsets to the SC.</Actions>
+  </Message>
+  <Message number="463" eDefine="SYS_ERR_SYS_PSC_13">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Safety Configuration downloaded
+    </Title>
+    <Description>
+      Download of Safety Configuration was successful for Safety Controller (SC) <arg format="%d" ordinal="1" />.
+    </Description>
+  </Message>
+  <Message number="464" eDefine="SYS_ERR_SYS_PSC_14">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> OSR Limit exceeded
+    </Title>
+    <Description>
+      Safety Controller (SC) <arg format="%d" ordinal="1" /> detected a too big difference between the ordered and actual position inside Operational Safety Range (OSR) , for Mechanical unit <arg format="%s" ordinal="2" /> on axis <arg format="%d" ordinal="3" />.
+    </Description>
+    <Actions>
+      - Check for collision.<p />- Check that Operational Safety Range (OSR) Tolerance in the Safety Configuration is not set too low.<p />- Synchronize the Safety Controller, if the revolution counters have been updated since last synchronization.
+    </Actions>
+  </Message>
+  <Message number="465" eDefine="SYS_ERR_SYS_PSC_15">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> SAS Speed exceeded
+    </Title>
+    <Description>
+      Safe Axis Speed (SAS) violation on Mechanical unit <arg format="%s" ordinal="2" /> Axis <arg format="%d" ordinal="3" /> on Safety Controller (SC)
+    </Description>
+    <Actions>
+      Decrease speed on Axis <arg format="%d" ordinal="3" /></Actions>
+  </Message>
+  <Message number="466" eDefine="SYS_ERR_SYS_PSC_16">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Input/Output Failure
+    </Title>
+    <Description>
+      I/O Error on Safety Controller (SC) <arg format="%d" ordinal="1" /> I/O <arg format="%d" ordinal="3" /> Type <arg format="%d" ordinal="4" /><p />
+      Type 1: Input<p />
+      Type 2: Output<p /></Description>
+    <Causes>
+      - Wrong connection to I/O terminals on SC<p />- Two channel I/O mismatch<p /></Causes>
+    <Actions>
+      - Check SC cabling.<p />- Check SC health.<p /><p />Warm start Robot Controller, after performing recommended actions.
+    </Actions>
+  </Message>
+  <Message number="467" eDefine="SYS_ERR_SYS_PSC_17">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> STS speed exceeded
+    </Title>
+    <Description>
+      Safe reduced Tool Speed (STS) in Safety Controller (SC) on Mechanical unit <arg format="%s" ordinal="2" /> too high. Cause <arg format="%d" ordinal="3" />.
+    </Description>
+    <Causes>
+      1. Tool0 speed<p />2. Elbow speed<p />3. Tool speed<p />4. Additional axis speed
+    </Causes>
+    <Actions>Reduce tool speed.</Actions>
+  </Message>
+  <Message number="468" eDefine="SYS_ERR_SYS_PSC_18">
+    <Title> SC <arg format="%d" ordinal="1" /> STZ violation </Title>
+    <Description> Safe Tool Zone (STZ) <arg format="%d" ordinal="3" /> is violated on Mechanical unit <arg format="%s" ordinal="2" />. <p /> Tool <arg format="%s" ordinal="5" /> was active.<p /> Cause <arg format="%d" ordinal="4" /></Description>
+    <Causes> 1. Exceeded speed<p /> 2. Wrong tool position<p /> 3. Wrong tool orientation<p /> 4. Wrong elbow position<p /> 11. Wrong tool point 1 position<p /> 12. Wrong tool point 2 position<p /> 13. Wrong tool point 3 position<p /> 14. Wrong tool point 4 position<p /> 15. Wrong tool point 5 position<p /> 16. Wrong tool point 6 position<p /> 17. Wrong tool point 7 position<p /> 18. Wrong tool point 8 position<p /></Causes>
+    <Actions> - Reduce speed<p /> - Move Robot tool to safe position<p /> - Adjust tool orientation<p /></Actions>
+  </Message>
+  <Message number="469" eDefine="SYS_ERR_SYS_PSC_19">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> SAR violation
+    </Title>
+    <Description>
+      Safe Axis Range (SAR) <arg format="%d" ordinal="3" /> is violated on Mechanical unit <arg format="%s" ordinal="2" /> Axis <arg format="%d" ordinal="4" /></Description>
+    <Actions>Move Mechanical unit to safe position </Actions>
+  </Message>
+  <Message number="470" eDefine="SYS_ERR_SYS_PSC_20">
+    <Title>
+      SC <arg format="%d" ordinal="1" /> Synchronization Pre-warning
+    </Title>
+    <Description>
+      Synchronization required for Mechanical units supervised by Safety Controller (SC) <arg format="%d" ordinal="1" /> in less than <arg format="%d" ordinal="3" /> hour(s).
+    </Description>
+    <Actions>Perform synchronization before the time limit expires.</Actions>
+  </Message>
+</Domain>

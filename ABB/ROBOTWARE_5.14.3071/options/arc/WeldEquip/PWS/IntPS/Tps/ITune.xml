@@ -1,0 +1,3 @@
+<ITune>
+   <Arcitec LoadAssembly="TpsViewIntegratedPS.dll" Class="ABB.Robotics.AW.PowerSources.Arcitec.ArcitecTuningPlugin"/>
+</ITune>

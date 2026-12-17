@@ -1,0 +1,436 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages  -->
+<!-- $Revision: 1.7 $                            -->
+<!--                                             -->
+<!--  Arc:         (400-599)                     -->
+<!--  BullsEye:    (1500-1549)                   -->
+<!--  Smartac:     (1550-1599)                   -->
+<!--  ProdMon:     (1600-1699)                   -->
+<!--  TorchClean:  (1700-1749)                   -->
+<!--  Navigator:   (1750-1799)                   -->
+<!--  Arcitec:     (1800-1849)                   -->
+<!--  MigRob:      (1850-1899)                   -->
+<!--  AristoMig:   (2400-2449)                   -->
+<!--  WeldGuide:   (2450-2499)                   -->
+<!--  WDM:         (2500-2599)                   -->
+<!--                                             -->
+<!--  Booking list:                              -->
+<!--  Y:\Projects\syspool\sys\classlib\errtxt    -->
+<!--  proc_edef.h                                -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" min="401" max="508">
+  <Message number="401" eDefine="SYS_ERR_AWD_GAS_SUPERVISION">
+    <Title>Gasövervakning</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Gasövervakningssignalen var inte inställd när svetsning startades.<p /></Description>
+    <Actions>Kontrollera gasutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_AWD_WATER_SUPERVISION">
+    <Title>Vattenövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för vattenövervakning var inte inställd när svetsning startades.<p /></Description>
+    <Actions>Kontrollera utrustningen för vattenkylning.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Bågövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av bågtändning var inte inställd när svetsning startades.<p /></Description>
+    <Actions>Kontrollera strömkällan.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_AWD_VOLTAGE_SUPERVISION">
+    <Title>Övervakning av spänning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för spänningsövervakning var inte inställd när svetsning startades.<p /></Description>
+    <Actions>Kontrollera strömkällan.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.<p /><p /></Actions>
+  </Message>
+  <Message number="405" eDefine="SYS_ERR_AWD_CURRENT_SUPERVISION">
+    <Title>Övervakning av strömstyrka</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för strömstyrkeövervakning var inte inställd när svetsning startades.<p /></Description>
+    <Actions>Kontrollera strömkällan.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.<p /><p /></Actions>
+  </Message>
+  <Message number="406" eDefine="SYS_ERR_AWD_WIREFEED_SUPERVISION">
+    <Title>Trådmatad övervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för ledningsmatad övervakning var inte inställd när svetsning startades.<p /></Description>
+    <Actions>Kontrollera enheten för trådmatning.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="407" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Trådövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av trådmatning inställd när svetsning startades.<p /></Description>
+    <Actions>Kontrollera om tråden fastnade i objektet.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.<p /><p /></Actions>
+  </Message>
+  <Message number="408" eDefine="SYS_ERR_AWD_ARC_IGNITION">
+    <Title>Bågtändning misslyckades</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Bågtändning misslyckades när svetsning startades.<p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="409" eDefine="SYS_ERR_AWD_SCHED_STROBE_UNDEF">
+    <Title>Schemaläggning av strobpuls har inte definierats</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Schemaläggning av strobpuls har inte definierats.<p /></Description>
+    <Actions>Definiera ett svetsschema för strobpulsinmatning.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.<p /><p /></Actions>
+  </Message>
+  <Message number="410" eDefine="SYS_ERR_AWD_SCHED_BUSY">
+    <Title>Fel vid överföring av schema</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Det var inte möjligt att överföra schemat.<p /></Description>
+    <Causes>Schemaporten var upptagen med tidigare överföring.</Causes>
+    <Actions>Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="411" eDefine="SYS_ERR_AWD_PROC_STOPPED">
+    <Title>Processen stoppades</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Processen stoppades av digitala indata 'stop process'.<p /><p /></Description>
+    <Actions>Kontrollera signalen <arg format="%s" ordinal="3" />. <p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="4" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="412" eDefine="SYS_ERR_AWD_ARC_FILL_IGNITION">
+    <Title>Bågfyllningständning misslyckades</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Bågfyllningständningen misslyckades.<p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="413" eDefine="SYS_ERR_AWD_TORCH_SUPERVISION">
+    <Title>Övervakning av svetslåga</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av svetslåga blev låg under svetsning.<p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="414" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Svetsövervakning
+</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av svetständning var inte inställd när svetsning startades.<p /></Description>
+    <Actions>Kontrollera strömkällan.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="415" eDefine="SYS_ERR_AWD_WELD_OFF_ARCOK">
+    <Title>Timeout för Weld Off-övervakning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />ArcEst-signalen återställdes inte inom angiven tid vid slutet av svetsningen. (<arg format="%s" ordinal="3" /> sekunder)</Description>
+    <Actions>Kontrollera svetsutrustningen och/eller justera timeoutvärdet för Weld Off <p />i egenskaperna för svetsutrustningen.</Actions>
+  </Message>
+  <Message number="416" eDefine="SYS_ERR_AWD_WELD_OFF_WELDOK">
+    <Title>Timeout för Weld Off-övervakning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />WeldOK-signalen återställdes inte inom angiven tid vid slutet av svetsningen.<p />(<arg format="%s" ordinal="3" /> sekunder)</Description>
+    <Actions>Kontrollera svetsutrustningen och/eller justera timeoutvärdet för Weld Off <p />i egenskaperna för svetsutrustningen.</Actions>
+  </Message>
+  <Message number="421" eDefine="SYS_ERR_AWD_TIME_GAS_SUP">
+    <Title>Gasövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för gasövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" /> min.<p /></Description>
+    <Actions>Kontrollera gasutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="422" eDefine="SYS_ERR_AWD_TIME_WATER_SUP">
+    <Title>Vattenövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för vattenövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Kontrollera utrustningen för vattenkylning.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="423" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Bågövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för bågövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="424" eDefine="SYS_ERR_AWD_TIME_VOLTAGE_SUP">
+    <Title>Övervakning av spänning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för spänningsövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" /><p /> Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="425" eDefine="SYS_ERR_AWD_TIME_CURRENT_SUP">
+    <Title>Övervakning av strömstyrka</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av strömstyrka blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" /><p /> Tid från svetsningsstart: <arg format="%s" ordinal="4" /><p />.</Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="426" eDefine="SYS_ERR_AWD_TIME_WIREFEED_SUP">
+    <Title>Trådmatad övervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för trådmatning blev låg under svetsning.<p />Fognamn: <arg format="%s" ordinal="3" /><p />Tid från svetsningsstart: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Kontrollera enheten för trådmatning.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="427" eDefine="SYS_ERR_AWD_TIME_PROC_STOPPED">
+    <Title>Processen stoppades</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Processen stoppades under svetsning, av digitala indata 'stop process'.<p />Fognamn: <arg format="%s" ordinal="3" /><p />Tid från svetsningsstart: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="428" eDefine="SYS_ERR_AWD_TIME_TORCH_SUP">
+    <Title>Övervakning av svetslåga</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av svetslåga blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.</Actions>
+  </Message>
+  <Message number="429" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Bågtändning misslyckades</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /><p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="430" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Bågfyllningständning misslyckades</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Bågtändning misslyckades under kraterfyllning.<p />Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="431" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Svetsövervakning
+</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för svetsövervakning blev svag under svetsning.<p />Fognamn: <arg format="%s" ordinal="3" />.<p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Kontrollera svetsutrustningen.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="432" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Bågtändning misslyckades
+</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Fognamn: <arg format="%s" ordinal="3" />.<p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Kontrollera svetsutrustningen. Signalen WeldOK.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="5" /> i felhanteraren.<p /><p /></Actions>
+  </Message>
+  <Message number="433" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Bågfyllningständning misslyckades
+</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Bågtändning misslyckades med signalen WeldOk under kraterfyllning.<p />Fognamn: <arg format="%s" ordinal="3" />.<p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+  </Message>
+  <Message number="435" eDefine="SYS_ERR_AWD_USER_SIG1_ERROR">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Den användardefinierade signalen som definierats av USERIO1 blev låg under svetsning.<p /><p />Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Återställning: Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="436" eDefine="SYS_ERR_AWD_USER_SIG2_ERROR">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Den användardefinierade signalen som definierats av USERIO2 blev låg under svetsning.<p /><p />Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Återställning: Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="437" eDefine="SYS_ERR_AWD_USER_SIG3_ERROR">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Den användardefinierade signalen som definierats av USERIO3 blev låg under svetsning.<p /><p />Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Återställning: Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="438" eDefine="SYS_ERR_AWD_USER_SIG4_ERROR">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Den användardefinierade signalen som definierats av USERIO4 blev låg under svetsning.<p /><p />Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Återställning: Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="439" eDefine="SYS_ERR_AWD_USER_SIG5_ERROR">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Den användardefinierade signalen som definierats av USERIO5 blev låg under svetsning.<p /><p />Fognamn: <arg format="%s" ordinal="3" />. <p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Återställning: Du kanske vill hantera errno <arg format="%.16s" ordinal="5" /> i felhanteraren.<p /></Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_AWD_USER_SIG1_INFO">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><p />Den användardefinierade signalen <arg format="%s" ordinal="2" /> som definierats av USERIO1 blev låg under svetsning.<p /></Description>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_AWD_USER_SIG2_INFO">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><p />Den användardefinierade signalen <arg format="%s" ordinal="2" /> som definierats av USERIO2 blev låg under svetsning.<p /></Description>
+  </Message>
+  <Message number="442" eDefine="SYS_ERR_AWD_USER_SIG3_INFO">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><p />Den användardefinierade signalen <arg format="%s" ordinal="2" /> som definierats av USERIO3 blev låg under svetsning.<p /></Description>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_AWD_USER_SIG4_INFO">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><p />Den användardefinierade signalen <arg format="%s" ordinal="2" /> som definierats av USERIO4 blev låg under svetsning.<p /></Description>
+  </Message>
+  <Message number="444" eDefine="SYS_ERR_AWD_USER_SIG5_INFO">
+    <Title>Användardefinierad signalövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><p />Den användardefinierade signalen <arg format="%s" ordinal="2" /> som definierats av USERIO5 blev låg under svetsning.<p /></Description>
+  </Message>
+  <Message number="445" eDefine="SYS_ERR_AWD_GAS_SUP_INFO">
+    <Title>Gasövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för gasövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" /><p /> Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="446" eDefine="SYS_ERR_AWD_WATER_SUP_INFO">
+    <Title>Vattenövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för vattenövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" /><p /> Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="447" eDefine="SYS_ERR_AWD_ARC_SUP_INFO">
+    <Title>Bågövervakning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för bågövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" /><p /> Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="448" eDefine="SYS_ERR_AWD_VOLTAGE_SUP_INFO">
+    <Title>Övervakning av spänning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för spänningsövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" /><p /> Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="449" eDefine="SYS_ERR_AWD_CURRENT_SUP_INFO">
+    <Title>Övervakning av strömstyrka</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av strömstyrka blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" /><p /> Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_AWD_WIREFEED_SUP_INFO">
+    <Title>Övervakning av trådmatning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av trådmatning blev låg under svetsning.<p />Fognamn: <arg format="%s" ordinal="3" /><p />Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_AWD_TORCH_SUP_INFO">
+    <Title>Övervakning av svetslåga</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för svetslågeövervakning blev låg under svetsning.<p /> Fognamn: <arg format="%s" ordinal="3" /><p /> Tid från svetsningsstart: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="460" eDefine="">
+    <Title>Svetsfelsåterställning</Title>
+    <Description>PROC-parametrar lästes in av <arg format="%s" ordinal="1" /><p />Konfigurationen av svetsfelsåterställning är fullständig.</Description>
+  </Message>
+  <Message number="461" eDefine="">
+    <Title>Svetsfelsåterställning</Title>
+    <Description>PROC-parametrar för svetsfelsåterställning kunde inte läsas in i <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_AWD_WER_3">
+    <Title>Svetsfelsåterställning</Title>
+    <Description>Robot <arg format="%s" ordinal="1" /> flyttad från felets plats.<p />Roboten kommer att försöka återgå till felplatsen.</Description>
+  </Message>
+  <Message number="463" eDefine="">
+    <Title>Svetsfelsåterställning misslyckades</Title>
+    <Description>Felaktig användning av svetsåterställning.<p />En användardefinierad servicerutin måste återställa roboten till en plats inom 50 mm från brytpunkten.</Description>
+    <Actions>Programmera om servicerutinen.</Actions>
+  </Message>
+  <Message number="464" eDefine="">
+    <Title>Utrustningsklassfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Angiven utrustningsklass <arg format="%s" ordinal="5" /> kunde inte avlastas.</Description>
+  </Message>
+  <Message number="465" eDefine="">
+    <Title>Utrustningsklassfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Angiven utrustningsklass <arg format="%s" ordinal="3" /> kunde inte hittas.<p /></Description>
+  </Message>
+  <Message number="466" eDefine="">
+    <Title>RW Arc-installation</Title>
+    <Description>Svetssystem <arg format="%s" ordinal="3" /> (av <arg format="%s" ordinal="4" /> installerade) startade i task <arg format="%s" ordinal="1" /><p />Aktiv utrustningsklass <arg format="%s" ordinal="5" /><p />Status OK</Description>
+  </Message>
+  <Message number="467" eDefine="">
+    <Title>RW Arc-installation</Title>
+    <Description>Avaktivering och avlastning av utrustningsklass <arg format="%s" ordinal="5" /> misslyckades.</Description>
+  </Message>
+  <Message number="468" eDefine="">
+    <Title>RW Arc-installation</Title>
+    <Description>Svetssystem <arg format="%s" ordinal="3" /> är avaktiverad i task <arg format="%s" ordinal="1" /><p />Status OK</Description>
+  </Message>
+  <Message number="469" eDefine="">
+    <Title>RW Arc-installation</Title>
+    <Description>Inläsning och initiering av utrustningsklass <arg format="%s" ordinal="3" /> misslyckades.</Description>
+  </Message>
+  <Message number="470" eDefine="">
+    <Title>Konfigurationsparameterfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />PROC-konfigurationsparameter <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />kunde inte hittas i cfg-databas.  </Description>
+    <Actions>Kontrollera installationen av PROC-domänparametrarna.</Actions>
+  </Message>
+  <Message number="471" eDefine="">
+    <Title>Odefinierat signalfel</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />
+      <p />Vilken signal som sviktade under svetsningsfas <arg format="%s" ordinal="3" /> gick inte att fastställa.</Description>
+  </Message>
+  <Message number="472" eDefine="">
+    <Title>Konfigurationsparameterfel
+</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Konfigurationsparametern PROC <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />är en obligatorisk parameter.
+</Description>
+    <Actions>Kontrollera installationen av PROC-domänparametrarna.
+</Actions>
+  </Message>
+  <Message number="473" eDefine="SYS_ERR_AWD_FRON_1">
+    <Title>Svetsutrustningsfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Fel: <arg format="%s" ordinal="3" /><p />(format: felkod feltext)<p /></Description>
+    <Actions>Kontrollera strömkällan.</Actions>
+  </Message>
+  <Message number="474" eDefine="">
+    <Title>RW Arc EIO-signalfel
+</Title>
+    <Description>Ingen kommunikation med signal <arg format="%s" ordinal="3" /> på enhet <arg format="%s" ordinal="4" />.
+</Description>
+    <Consequences>Svetsning är inte möjlig utan kommunikation med denna EIO-enhet.
+</Consequences>
+    <Actions>Kontrollera kommunikationslänken till EIO-enheten.
+</Actions>
+  </Message>
+  <Message number="475" eDefine="SYS_ERR_AWD_CAL_1">
+    <Title>Kalibreringsvariabel saknas</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Ingen kalibreringsvariabel angiven i egenskaperna för Arc Sensor. <p />Standardkalibreringsdata används. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Kalibreringsdata behövs för optimal givarfunktion.</Consequences>
+  </Message>
+  <Message number="476" eDefine="SYS_ERR_AWD_CAL_2">
+    <Title>Kalibreringsvariabelfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Den angivna kalibreringsvariabeln <arg format="%s" ordinal="3" /> i egenskaperna för Arc Sensor kunde inte hittas i någon av de inlästa RAPID-modulerna. <p />Standardkalibreringsdata används. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Kalibreringsdata behövs för optimal givarfunktion.</Consequences>
+    <Actions>Kontrollera variabelnamnet i egenskaperna för Arc Sensor och se till att givarkalibreringsprogrammet är inläst. </Actions>
+  </Message>
+  <Message number="477" eDefine="SYS_ERR_AWD_CAL_3">
+    <Title>Oöverensstämmande enhetsnamn</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Enhetsnamnet <arg format="%s" ordinal="3" /> i egenskaperna för Arc Sensor och kommunikationsinställningarna stämmer inte överens.</Description>
+    <Consequences>Samma enhetsnamn måste anges både i egenskaperna för Arc Sensor och i kommunikationsinställningarna för att givaren ska fungera korrekt.</Consequences>
+  </Message>
+  <Message number="478" eDefine="">
+    <Title>Processstopp på grund av WDM-stabilitetsfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />.</Description>
+    <Consequences>RW Arc har stoppat svetsprocessen på grund av ett stabilitetsbrott i Weld Data Monitor.<p /><p /></Consequences>
+    <Actions>Se händelseloggen för Weld Data Monitor för mer information.</Actions>
+  </Message>
+  <Message number="479" eDefine="">
+    <Title>Processstopp på grund av WDM-signaturfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" />.</Description>
+    <Consequences>RW Arc har stoppat svetsprocessen på grund av ett signaturbrott i Weld Data Monitor.<p /></Consequences>
+    <Actions>Se händelseloggen för Weld Data Monitor för mer information.</Actions>
+  </Message>
+  <Message number="480" eDefine="">
+    <Title>Arc Welding-task upptaget</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Allvarligt problem i filsystemet påträffat.</Description>
+    <Actions>Styrenheten måste varmstartas för att problemet ska lösas.</Actions>
+  </Message>
+  <Message number="481" eDefine="">
+    <Title>Gräns för systemförsök</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Maximalt antal försök har nåtts på systemnivå.<p />System Misc, NoOfRetry=<arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>Öka parametervärdet för att undvika att gränsen nås.</Actions>
+  </Message>
+  <Message number="482" eDefine="">
+    <Title>Givarkalibreringsdata uppdaterade</Title>
+    <Description>Givarkalibreringsdata uppdaterade i task: <arg format="%s" ordinal="3" /><p />Aktiva kalibreringsdata: <arg format="%s" ordinal="4" />=<arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="490" eDefine="">
+    <Title>I/O-fel vid svetsfelsåterställning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Utbrytningsingången lämnades på. Den externa enheten måste återställa signalen. <p />I/O-gränssnittet för svetsfelsåterställning är avaktiverat. Svara FlexPendant.</Description>
+  </Message>
+  <Message number="491" eDefine="">
+    <Title>I/O-fel vid svetsfelsåterställning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Ogiltigt svar <arg format="%s" ordinal="3" /> gett på signalen agiWER_Response.<p />Giltigt intervall: (<arg format="%s" ordinal="4" />)<p />Begäran har ändrats till Avbryt.<p /></Description>
+  </Message>
+  <Message number="492" eDefine="">
+    <Title>I/O-fel vid svetsfelsåterställning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Alternativet Avsluta är inte tillgängligt. Begäran har ändrats till MoveOut.</Description>
+  </Message>
+  <Message number="493" eDefine="">
+    <Title>I/O-fel vid svetsfelsåterställning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Systemet väntar på att ingången diWERAck ska bli låg.</Description>
+  </Message>
+  <Message number="494" eDefine="">
+    <Title>I/O-fel vid svetsfelsåterställning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Givet värde på giWER_Response (<arg format="%s" ordinal="3" />) är inte inom intervallet: (<arg format="%s" ordinal="4" />)<p />Begäran har ändrats till: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="495" eDefine="">
+    <Title>I/O-gränssnitt för svetsfelsåterställning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p />I/O-gränssnittet för svetsfelsåterställning har konfigurerats för <arg format="%s" ordinal="3" /><p />och är klart för användning.<p /></Description>
+  </Message>
+  <Message number="500" eDefine="SYS_ERR_AWD_TRACK_ERROR">
+    <Title>Spårningsfel</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Robotens styrsystem har begärt 'blindcount'(spårningsdata) flera gånger för att få korrigeringsdata från givaren, men inte fått några data.   </Description>
+    <Actions>Klicka på givarinställning och spårningsdata.Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.  </Actions>
+  </Message>
+  <Message number="501" eDefine="SYS_ERR_AWD_TRACKSTA_ERROR">
+    <Title>Fel vid start av spårning</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Inga giltiga korrigeringsdata från givaren under tiden som aktuell ArcX-instruktion utfördes.  </Description>
+    <Actions>Klicka på givarinställning och spårningsdata.Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.   </Actions>
+  </Message>
+  <Message number="502" eDefine="SYS_ERR_AWD_TRACK_CORR_ERROR">
+    <Title>Fel vid spårningskorrigering</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Korrigeringen är för stor.   </Description>
+    <Actions>1. Kontrollera att fogdefinitionerna i programmet visar aktuella fogar. 2. Öka 'max_corr' i 'trackdata'.  Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.  </Actions>
+  </Message>
+  <Message number="503" eDefine="">
+    <Title>Ogiltiga arcflydata angivna</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Värdet på parametern <arg format="%s" ordinal="3" /> i arcflydata är <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>Rörelse <arg format="%s" ordinal="5" /> kommer inte att fungera korrekt med det här värdet.</Consequences>
+    <Actions>Öka värdet på <arg format="%s" ordinal="3" /> i arcflydata till ett värde större än noll.</Actions>
+  </Message>
+  <Message number="504" eDefine="">
+    <Title>Ogiltig flydata-kombination</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Rörelse <arg format="%s" ordinal="3" /> är inte möjlig med finpunkt.</Description>
+    <Consequences>Det blir ingen rörelse <arg format="%s" ordinal="3" /></Consequences>
+    <Actions>Ändra till zonpunkt i ArcX<arg format="%s" ordinal="3" />-instruktionen.</Actions>
+  </Message>
+  <Message number="505" eDefine="">
+    <Title>Ogiltig zonpunkt angiven</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />En zonpunkt används i svetsinstruktionen <arg format="%s" ordinal="3" /> utan valfri arcflydata i instruktionen.</Description>
+    <Consequences>Zonpunkten kommer att konverteras till en finpunkt.</Consequences>
+    <Actions>Lägg till det valfria argumentet arcflydata i ArcX<arg format="%s" ordinal="3" />-instruktionen om rörelse <arg format="%s" ordinal="3" /> önskas.</Actions>
+  </Message>
+  <Message number="506" eDefine="">
+    <Title>Ogiltig arcflydata-kombination</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Arcflydata-parametern <arg format="%s" ordinal="3" /> har ett värde som är större än värdet på parametern <arg format="%s" ordinal="4" />. </Description>
+    <Consequences>Värdet på <arg format="%s" ordinal="3" /> kommer att reduceras till värdet på <arg format="%s" ordinal="4" />.</Consequences>
+    <Actions>Reducera värdet på parametern <arg format="%s" ordinal="3" /> så att värdet är mindre än eller lika med värdet på parametern <arg format="%s" ordinal="4" />.<p /></Actions>
+  </Message>
+  <Message number="507" eDefine="">
+    <Title>RW Arc EIO-signalfel</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Värdet på <arg format="%s" ordinal="4" /> för signalen <arg format="%s" ordinal="3" /> är under det minsta logiska värdet (<arg format="%s" ordinal="5" />)<p /></Description>
+    <Consequences>Värdet på signalen <arg format="%s" ordinal="3" /> kommer att anges till minvärdet <arg format="%s" ordinal="5" />.</Consequences>
+    <Actions>Kontrollera värdet på komponenterna <arg format="%s" ordinal="3" /> i seamdata och welddata. Ändra värdet eller ändra minsta logiska parameter för signalen <arg format="%s" ordinal="3" /> så undviker du det här meddelandet. </Actions>
+  </Message>
+  <Message number="508" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Trådövervakning</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signalen för övervakning av trådmatning inställd när svetsning avslutades.</Description>
+    <Actions>Kontrollera om tråden fastnade i objektet.<p />Återställning: Du kanske vill hantera errno <arg format="%s" ordinal="3" /> i felhanteraren.</Actions>
+  </Message>
+</Domain>

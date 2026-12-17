@@ -1,0 +1,436 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages  -->
+<!-- $Revision: 1.7 $                            -->
+<!--                                             -->
+<!--  Arc:         (400-599)                     -->
+<!--  BullsEye:    (1500-1549)                   -->
+<!--  Smartac:     (1550-1599)                   -->
+<!--  ProdMon:     (1600-1699)                   -->
+<!--  TorchClean:  (1700-1749)                   -->
+<!--  Navigator:   (1750-1799)                   -->
+<!--  Arcitec:     (1800-1849)                   -->
+<!--  MigRob:      (1850-1899)                   -->
+<!--  AristoMig:   (2400-2449)                   -->
+<!--  WeldGuide:   (2450-2499)                   -->
+<!--  WDM:         (2500-2599)                   -->
+<!--                                             -->
+<!--  Booking list:                              -->
+<!--  Y:\Projects\syspool\sys\classlib\errtxt    -->
+<!--  proc_edef.h                                -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="nl" elogTextVersion="1.0" min="401" max="508">
+  <Message number="401" eDefine="SYS_ERR_AWD_GAS_SUPERVISION">
+    <Title>Gasbewaking</Title>
+    <Description>Taak:<arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Gasbewakingssignaal niet ingesteld bij de start van het lasproces.<p /></Description>
+    <Actions>Controleer de gasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_AWD_WATER_SUPERVISION">
+    <Title>Waterbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Waterbewakingssignaal niet ingesteld bij de start van het lasproces.<p /></Description>
+    <Actions>Controleer de koelwaterinrichting.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.<p /></Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Boogbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Signaal boogontstekingsbewaking niet ingesteld bij de start van het lasproces.<p /></Description>
+    <Actions>Controleer de voedingsbron.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.<p /></Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_AWD_VOLTAGE_SUPERVISION">
+    <Title>Spanningsbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Spanningsbewakingssignaal niet ingesteld bij de start van het lasproces.<p /></Description>
+    <Actions>Controleer de voedingsbron.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.<p /><p /></Actions>
+  </Message>
+  <Message number="405" eDefine="SYS_ERR_AWD_CURRENT_SUPERVISION">
+    <Title>Stroombewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Stroombewakingssignaal niet ingesteld bij de start van het lasproces.<p /></Description>
+    <Actions>Controleer de voedingsbron.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.<p /><p /></Actions>
+  </Message>
+  <Message number="406" eDefine="SYS_ERR_AWD_WIREFEED_SUPERVISION">
+    <Title>Draadvoeringsbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p /> Draadvoeringsbewakingssignaal niet ingesteld bij de start van het lasproces.<p /></Description>
+    <Actions>Controleer de draadvoereenheid.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.<p /></Actions>
+  </Message>
+  <Message number="407" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Draadklemmingsbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Draadklemmingsbewakingssignaal ingesteld op lasbegin.<p /></Description>
+    <Actions>Controleer of de draad vast zit op het voorwerp.<p />Herstel: U kunt errno <arg format="%s" ordinal="3" /> afhandelen in uw fouthandler.<p /><p /></Actions>
+  </Message>
+  <Message number="408" eDefine="SYS_ERR_AWD_ARC_IGNITION">
+    <Title>Boogontsteking mislukt</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Boogontsteking mislukt bij de start van het lasproces.<p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="409" eDefine="SYS_ERR_AWD_SCHED_STROBE_UNDEF">
+    <Title>Schema-strobe niet gedefinieerd</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Schema-strobe niet gedefinieerd.<p /></Description>
+    <Actions>Definieer een invoer voor de lasschema-strobe.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.<p /><p /></Actions>
+  </Message>
+  <Message number="410" eDefine="SYS_ERR_AWD_SCHED_BUSY">
+    <Title>Schema-overdracht mislukt</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />De overdracht van het schema is mislukt.<p /></Description>
+    <Causes>De poort was bezet door de voorgaande overdracht.</Causes>
+    <Actions>Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="411" eDefine="SYS_ERR_AWD_PROC_STOPPED">
+    <Title>Proces gestopt</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het proces is gestopt door de digitale invoer 'stop process'.<p /><p /></Description>
+    <Actions>Controleer het signaal <arg format="%s" ordinal="3" />. <p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="4" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="412" eDefine="SYS_ERR_AWD_ARC_FILL_IGNITION">
+    <Title>Boogontsteking voor vullen mislukt</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Boogontsteking voor vullen mislukt.<p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="413" eDefine="SYS_ERR_AWD_TORCH_SUPERVISION">
+    <Title>Branderbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het branderbewakingssignaal is naar laag gegaan tijdens het lassen.<p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="414" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Lasbewaking
+</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Lasbewakingssignaal niet ingesteld bij de start van het lasproces.<p /></Description>
+    <Actions>Controleer de voedingsbron.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler.<p /></Actions>
+  </Message>
+  <Message number="415" eDefine="SYS_ERR_AWD_WELD_OFF_ARCOK">
+    <Title>Timeout beveiliging Weld Off</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Het ArcEst-signaal is aan het einde van het lassen niet binnen de opgegeven tijd opnieuw ingesteld. (<arg format="%s" ordinal="3" /> seconden)</Description>
+    <Actions>Controleer de lasapparatuur en/of stel de timeout-waarde van het Lassen uit bij. <p /> Dit vindt u in Eigenschappen Arc-apparatuur.</Actions>
+  </Message>
+  <Message number="416" eDefine="SYS_ERR_AWD_WELD_OFF_WELDOK">
+    <Title>Timeout beveiliging lassen uit</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Het WeldOK-signaal is aan het einde van het lassen niet binnen de opgegeven tijd opnieuw ingesteld. <p /> (<arg format="%s" ordinal="3" /> seconden)</Description>
+    <Actions>Controleer de lasapparatuur en/of stel de timeout-waarde van het Lassen uit bij. <p /> Dit vindt u in Eigenschappen Arc-apparatuur.</Actions>
+  </Message>
+  <Message number="421" eDefine="SYS_ERR_AWD_TIME_GAS_SUP">
+    <Title>Gasbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het gasbewakingssignaal is naar laag gegaan tijdens het lassen.<p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" /> min.<p /></Description>
+    <Actions>Controleer de gasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="422" eDefine="SYS_ERR_AWD_TIME_WATER_SUP">
+    <Title>Waterbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het waterbewakingssignaal is naar laag gegaan tijdens het lassen.<p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Controleer de koelwaterinrichting.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="423" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Boogbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het boogbewakingssignaal is naar laag gegaan tijdens het lassen.<p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="424" eDefine="SYS_ERR_AWD_TIME_VOLTAGE_SUP">
+    <Title>Spanningsbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het spanningsbewakingssignaal is naar laag gegaan tijdens het lassen.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="425" eDefine="SYS_ERR_AWD_TIME_CURRENT_SUP">
+    <Title>Stroombewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het stroombewakingssignaal is naar laag gegaan tijdens het lassen.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="426" eDefine="SYS_ERR_AWD_TIME_WIREFEED_SUP">
+    <Title>Draadvoeringsbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het draadvoeringsbewakingssignaal is naar laag gegaan tijdens het lassen.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Controleer de draadvoereenheid.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="427" eDefine="SYS_ERR_AWD_TIME_PROC_STOPPED">
+    <Title>Proces gestopt</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het lasproces is gestopt door de digitale invoer 'stop process'.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="428" eDefine="SYS_ERR_AWD_TIME_TORCH_SUP">
+    <Title>Branderbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het branderbewakingssignaal is naar laag gegaan tijdens het lassen.<p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.</Actions>
+  </Message>
+  <Message number="429" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Boogontsteking mislukt</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /><p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.<p /></Actions>
+  </Message>
+  <Message number="430" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Boogontsteking voor vullen mislukt</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />De boogontsteking is mislukt bij het vullen van de laskrater.<p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.<p /></Actions>
+  </Message>
+  <Message number="431" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Lasbewaking
+</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het lasbewakingssignaal is tijdens het lassen naar laag gegaan.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Controleer de lasapparatuur.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.<p /></Actions>
+  </Message>
+  <Message number="432" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Boogontsteking mislukt
+</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Naam naad: <arg format="%s" ordinal="3" />.<p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Controleer de lasapparatuur. Signaal WeldOK.<p />Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="5" /> op te nemen in uw fouthandler.<p /><p /></Actions>
+  </Message>
+  <Message number="433" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Boogontsteking voor vullen mislukt
+</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Boogontsteking mislukt met signaal WeldOK tijdens het vullen van de laskrater.<p />Naam naad: <arg format="%s" ordinal="3" />.<p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+  </Message>
+  <Message number="435" eDefine="SYS_ERR_AWD_USER_SIG1_ERROR">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het zelfgedefinieerde signaal dat door USERIO1 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /><p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Herstellen: Het kan praktisch zijn om het foutnummer <arg format="%.16s" ordinal="5" /> in uw errorhandler op te nemen.<p /></Actions>
+  </Message>
+  <Message number="436" eDefine="SYS_ERR_AWD_USER_SIG2_ERROR">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het zelfgedefinieerde signaal dat door USERIO2 gedefinieerd is, is naar laag gegaan tijdens het lassen.<p /><p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Herstellen: Het kan praktisch zijn om het foutnummer <arg format="%.16s" ordinal="5" /> in uw errorhandler op te nemen.<p /></Actions>
+  </Message>
+  <Message number="437" eDefine="SYS_ERR_AWD_USER_SIG3_ERROR">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het zelfgedefinieerde signaal dat door USERIO3 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /><p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Herstellen: Het kan praktisch zijn om het foutnummer <arg format="%.16s" ordinal="5" /> in uw errorhandler op te nemen.<p /></Actions>
+  </Message>
+  <Message number="438" eDefine="SYS_ERR_AWD_USER_SIG4_ERROR">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het zelfgedefinieerde signaal dat door USERIO4 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /><p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Herstellen: Het kan praktisch zijn om het foutnummer <arg format="%.16s" ordinal="5" /> in uw errorhandler op te nemen.<p /></Actions>
+  </Message>
+  <Message number="439" eDefine="SYS_ERR_AWD_USER_SIG5_ERROR">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het zelfgedefinieerde signaal dat door USERIO5 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /><p />Naam naad: <arg format="%s" ordinal="3" />. <p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /></Description>
+    <Actions>Herstellen: Het kan praktisch zijn om het foutnummer <arg format="%.16s" ordinal="5" /> in uw errorhandler op te nemen.<p /></Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_AWD_USER_SIG1_INFO">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><p />Het zelfgedefinieerde signaal <arg format="%s" ordinal="2" /> dat door USERIO1 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /></Description>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_AWD_USER_SIG2_INFO">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><p />Het zelfgedefinieerde signaal <arg format="%s" ordinal="2" /> dat door USERIO2 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /></Description>
+  </Message>
+  <Message number="442" eDefine="SYS_ERR_AWD_USER_SIG3_INFO">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><p />Het zelfgedefinieerde signaal <arg format="%s" ordinal="2" /> dat door USERIO3 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /></Description>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_AWD_USER_SIG4_INFO">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><p />Het zelfgedefinieerde signaal <arg format="%s" ordinal="2" /> dat door USERIO4 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /></Description>
+  </Message>
+  <Message number="444" eDefine="SYS_ERR_AWD_USER_SIG5_INFO">
+    <Title>Bewaking van zelfgedefinieerd signaal</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><p />Het zelfgedefinieerde signaal <arg format="%s" ordinal="2" /> dat door USERIO5 gedefinieerd is, is tijdens het lassen naar laag gegaan.<p /></Description>
+  </Message>
+  <Message number="445" eDefine="SYS_ERR_AWD_GAS_SUP_INFO">
+    <Title>Gasbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het gasbewakingssignaal is tijdens het lassen naar laag gegaan.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="446" eDefine="SYS_ERR_AWD_WATER_SUP_INFO">
+    <Title>Waterbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het waterbewakingssignaal is tijdens het lassen naar laag gegaan.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="447" eDefine="SYS_ERR_AWD_ARC_SUP_INFO">
+    <Title>Boogbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het boogbewakingssignaal is tijdens het lassen naar laag gegaan.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="448" eDefine="SYS_ERR_AWD_VOLTAGE_SUP_INFO">
+    <Title>Spanningsbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het spanningsbewakingssignaal is tijdens het lassen naar laag gegaan.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="449" eDefine="SYS_ERR_AWD_CURRENT_SUP_INFO">
+    <Title>Stroombewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het stroombewakingssignaal is tijdens het lassen naar laag gegaan.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_AWD_WIREFEED_SUP_INFO">
+    <Title>Draadvoedingsbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het draadvoedingsbewakingssignaal is tijdens het lassen naar laag gegaan.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_AWD_TORCH_SUP_INFO">
+    <Title>Toortsbewaking</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Het toortsbewakingssignaal is tijdens het lassen naar laag gegaan.<p />Naam naad: <arg format="%s" ordinal="3" /><p />Tijd vanaf start lasproces: <arg format="%s" ordinal="4" />. <p /><p /></Description>
+  </Message>
+  <Message number="460" eDefine="">
+    <Title>Lasfout herstellen</Title>
+    <Description>PROC-parameters is geladen door <arg format="%s" ordinal="1" /><p />De configuratie voor het herstellen van de lasfout is voltooid.</Description>
+  </Message>
+  <Message number="461" eDefine="">
+    <Title>Lasfout herstellen</Title>
+    <Description>De PROC-parameters voor het herstellen van de lasfout kunnen niet in de taak geladen worden <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_AWD_WER_3">
+    <Title>Lasfout herstellen</Title>
+    <Description>Robot <arg format="%s" ordinal="1" /> is van foutlocatie verplaatst. <p /> De robot zal proberen naar de foutlocatie terug te keren.</Description>
+  </Message>
+  <Message number="463" eDefine="">
+    <Title>Lasfout herstellen mislukt</Title>
+    <Description>Incorrect gebruik van de herstelprocedure voor lasfouten.<p />Een serviceroutine die door de gebruiker geschreven is, moet de robot tot op 50 mm van de foutlocatie brengen.</Description>
+    <Actions>De serviceroutine opnieuw programmeren.</Actions>
+  </Message>
+  <Message number="464" eDefine="">
+    <Title>ApparatuurClass-fout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gespecificeerde "EquipmentClass"<arg format="%s" ordinal="5" /> kan niet geladen worden.</Description>
+  </Message>
+  <Message number="465" eDefine="">
+    <Title>ApparatuurClass-fout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De gespecificeerde "EquipmentClass"<arg format="%s" ordinal="5" /> kan niet gevonden worden.<p /></Description>
+  </Message>
+  <Message number="466" eDefine="">
+    <Title>RW Arc-installatie</Title>
+    <Description>Het lassysteem <arg format="%s" ordinal="3" /> (voor <arg format="%s" ordinal="4" /> installatie) is in de taak <arg format="%s" ordinal="1" /><p /> gestart. Actieve "EquipmentClass" <arg format="%s" ordinal="5" /><p />Status OK</Description>
+  </Message>
+  <Message number="467" eDefine="">
+    <Title>RW Arc-installatie</Title>
+    <Description>Het deactiveren en laden van "EquipmentClass" <arg format="%s" ordinal="5" /> is mislukt.</Description>
+  </Message>
+  <Message number="468" eDefine="">
+    <Title>RW Arc-installatie</Title>
+    <Description>Lassysteem <arg format="%s" ordinal="3" /> gedeactiveerd in taak <arg format="%s" ordinal="1" /><p />Status OK</Description>
+  </Message>
+  <Message number="469" eDefine="">
+    <Title>RW Arc-installatie</Title>
+    <Description>Ht laden van Init voor "EquipmentClass" <arg format="%s" ordinal="3" /> is mislukt.</Description>
+  </Message>
+  <Message number="470" eDefine="">
+    <Title>Parameter-configuratiefout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />PROC-parameter-configuratie <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />niet aanwezig in de config. database. </Description>
+    <Actions>Controleer de installatie van de PROC-domeinparameters.</Actions>
+  </Message>
+  <Message number="471" eDefine="">
+    <Title>Onbekende signaalfout</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />
+      <p />Foutsignaal tijdens een lasfase <arg format="%s" ordinal="3" /> kan niet herkend worden.</Description>
+  </Message>
+  <Message number="472" eDefine="">
+    <Title>Parameter-configuratiefout
+</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />PROC-configuratieparameter <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />is een verplichte parameter.
+</Description>
+    <Actions>Controleer de installatie van de PROC-domeinparameters.
+</Actions>
+  </Message>
+  <Message number="473" eDefine="SYS_ERR_AWD_FRON_1">
+    <Title>Fout bij Lasapparatuur</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Fout: <arg format="%s" ordinal="3" /><p />(formaat: ErrorCode ErrorText)<p /></Description>
+    <Actions>Controleer de voedingsbron.</Actions>
+  </Message>
+  <Message number="474" eDefine="">
+    <Title>Signaalfout RW Arc I/O
+</Title>
+    <Description>Er is geen communicatie met signaal <arg format="%s" ordinal="3" /> op eenheid <arg format="%s" ordinal="4" />.
+</Description>
+    <Consequences>Zonder communicatie met deze I/O-eenheid is lassen niet mogelijk.
+</Consequences>
+    <Actions>Controleer de communicatieverbinding met de I/O-eenheid.
+</Actions>
+  </Message>
+  <Message number="475" eDefine="SYS_ERR_AWD_CAL_1">
+    <Title>Ontbrekende kalibratievariabele</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Geen kalibratievariabele opgegeven in Arc Sensor-eigenschappen. <p />Er zijn standaard kalibratiegegevens gebruikt. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Voor optimale sensorprestaties zijn er kalibratiegegevens nodig.</Consequences>
+  </Message>
+  <Message number="476" eDefine="SYS_ERR_AWD_CAL_2">
+    <Title>Fout kalibratievariabele</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />De opgegeven kalibratievariabele <arg format="%s" ordinal="3" /> in de Arc Sensor Properties is in geen van de geladen RAPID-modules aangetroffen. <p />Er zijn standaard kalibratiegegevens gebruikt. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Voor optimale sensorprestaties zijn er kalibratiegegevens nodig.</Consequences>
+    <Actions>Controleer de naam van de variabele in de Arc Sensor-eigenschappen en controleer of het sensorkalibratieprogramma geladen is. </Actions>
+  </Message>
+  <Message number="477" eDefine="SYS_ERR_AWD_CAL_3">
+    <Title>Apparaatnamen komen niet overeen</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p />Apparaatnamen <arg format="%s" ordinal="3" /> in de instellingen voor Arc Sensor Properties-instellingen en die voor Communication komen niet overeen.</Description>
+    <Consequences>Voor een correcte werking van de sensor moet in de instellingen voor Arc Sensor Properties en Communication dezelfde apparaatnaam worden gebruikt.</Consequences>
+  </Message>
+  <Message number="478" eDefine="">
+    <Title>De procedure is gestopt wegens een fout bij de WDM-stabiliteit</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>RW Arc heeft de lasprocedure gestopt wegens een slechte stabiliteit van de Lasgegevensmonitor. <p /><p /></Consequences>
+    <Actions>Raadpleeg het logboek Lasgegevensmonitor voor meer informatie.</Actions>
+  </Message>
+  <Message number="479" eDefine="">
+    <Title>De procedure is gestopt wegens een fout bij de WDM-signatuur</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /></Description>
+    <Consequences>RW Arc heeft de lasprocedure gestopt wegens een slechte signatuur van de Lasgegevensmonitor. <p /></Consequences>
+    <Actions>Raadpleeg het logboek Lasgegevensmonitor voor meer informatie.</Actions>
+  </Message>
+  <Message number="480" eDefine="">
+    <Title>Taak Booglassen bezet</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> Er is een ernstig probleem bij het bestandssysteem opgetreden.</Description>
+    <Actions>De besturingseenheid moet warmlopen om het probleem op te lossen.</Actions>
+  </Message>
+  <Message number="481" eDefine="">
+    <Title>Limiet voor opnieuw proberen van het systeem</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> Op het systeemniveau is het maximum aantal meldingen bereikt. <p /> System Misc, NoOfRetry=<arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>Verhoog de parameterwaarde om te voorkomen dat het limiet wordt bereikt.</Actions>
+  </Message>
+  <Message number="482" eDefine="">
+    <Title>Sensorkalibratiegegevens bijgewerkt</Title>
+    <Description>Sensorkalibratiegegevens bijgewerkt in taak: <arg format="%s" ordinal="3" /><p />Actieve kalibratiegegevens: <arg format="%s" ordinal="4" />=<arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="490" eDefine="">
+    <Title>Lasfoutherstel IO-fout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> De ingang voor uitbraak is ingeschakeld gebleven. Het externe apparaat moet het signaal resetten. De IO-interface lasfoutherstel is uitgeschakeld. Op FlexPendant reageren.</Description>
+  </Message>
+  <Message number="491" eDefine="">
+    <Title>Lasfoutherstel IO-fout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Ongeldige respons <arg format="%s" ordinal="3" /> die op het signaal agiWER_Response is gegeven.<p />Geldig bereik: (<arg format="%s" ordinal="4" />)<p />Het verzoek is naar Afbreken gewijzigd.<p /></Description>
+  </Message>
+  <Message number="492" eDefine="">
+    <Title>Lasfoutherstel IO-fout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />De optie Escape is niet beschikbaar. Verzoek is naar MoveOut gewijzigd.</Description>
+  </Message>
+  <Message number="493" eDefine="">
+    <Title>Lasfoutherstel IO-fout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Het systeem wacht tot de invoer diWERAck laag wordt.</Description>
+  </Message>
+  <Message number="494" eDefine="">
+    <Title>Lasfoutherstel IO-fout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Geleverde waarde op giWER_Response (<arg format="%s" ordinal="3" />) ligt niet binnen het bereik: (<arg format="%s" ordinal="4" />)<p />Het verzoek is naar veranderd naar:  <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="495" eDefine="">
+    <Title>IO-interface lasfoutherstel</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><p />De IO-interface lasfoutherstel is succesvol voor <arg format="%s" ordinal="3" /><p /> geconfigureerd en is klaar voor gebruik.<p /></Description>
+  </Message>
+  <Message number="500" eDefine="SYS_ERR_AWD_TRACK_ERROR">
+    <Title>Baanfout</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> De robotbesturingseenheid heeft de sensor verzocht om 'blindcount'-tijden (trackdata), maar deze niet ontvangen. </Description>
+    <Actions>Controleer de sensorinstelling en de trackdata. Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler. </Actions>
+  </Message>
+  <Message number="501" eDefine="SYS_ERR_AWD_TRACKSTA_ERROR">
+    <Title>Baanstartfout</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> Geen geldige correctiegegevens van de sensor bij het uitvoeren van de huidige ArcX-instructie. </Description>
+    <Actions>Controleer de sensorinstelling en de trackdata. Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler. </Actions>
+  </Message>
+  <Message number="502" eDefine="SYS_ERR_AWD_TRACK_CORR_ERROR">
+    <Title>Baancorrectiefout</Title>
+    <Description>Taak: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> De correctie is te groot. </Description>
+    <Actions>1. Controleer of de naaddefinities in het programma overeenkomen met de fysieke naden. 2. Vergroot 'max_corr' in 'trackdata'. Herstel: Het kan helpen om foutnummer <arg format="%s" ordinal="3" /> op te nemen in uw fouthandler. </Actions>
+  </Message>
+  <Message number="503" eDefine="">
+    <Title>Ongeldige arcflydata aangegeven</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> De waarde van parameter <arg format="%s" ordinal="3" /> in arcflydata is <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>Vliegende <arg format="%s" ordinal="5" /> werkt niet goed met deze waarde.</Consequences>
+    <Actions>Verhoog de waarde van <arg format="%s" ordinal="3" /> in arcflydata tot een grotere waarde dan nul.</Actions>
+  </Message>
+  <Message number="504" eDefine="">
+    <Title>Ongeldige flydata-combinatie</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Vliegende <arg format="%s" ordinal="3" /> is niet mogelijk met fijn-punt.</Description>
+    <Consequences>Er zullen geen vliegende <arg format="%s" ordinal="3" /> zijn</Consequences>
+    <Actions>Ga over naar het zonepunt in de instructie ArcX<arg format="%s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="505" eDefine="">
+    <Title>Ongeldig zonepunt aangegeven</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> Een zonepunt wordt zonder enige optionele arcflydata in de instructie, in de las <arg format="%s" ordinal="3" /> instructie gebruikt.</Description>
+    <Consequences>Het zonepunt wordt naar een fijn-punt omgezet.</Consequences>
+    <Actions>Voeg het optionele argument arcflydata toe aan de instructie ArcX<arg format="%s" ordinal="3" /> als vliegende <arg format="%s" ordinal="3" /> worden gewenst.</Actions>
+  </Message>
+  <Message number="506" eDefine="">
+    <Title>Ongeldige arcflydata-combinatie</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> De arcflydata-parameter <arg format="%s" ordinal="3" /> heeft een waarde die groter is dan de waarde van parameter <arg format="%s" ordinal="4" />. </Description>
+    <Consequences>De waarde van <arg format="%s" ordinal="3" /> wordt verminderd tot de waarde van <arg format="%s" ordinal="4" />.</Consequences>
+    <Actions>Verminder de waarde van parameter <arg format="%s" ordinal="3" /> zodat de waarde lager is dan, of gelijk is aan de waarde van parameter <arg format="%s" ordinal="4" />.<p /></Actions>
+  </Message>
+  <Message number="507" eDefine="">
+    <Title>Signaalfout RW Arc I/O</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> De waarde van <arg format="%s" ordinal="4" /> voor signaal <arg format="%s" ordinal="3" /> is onder de minimale logische waarde (<arg format="%s" ordinal="5" />)<p /></Description>
+    <Consequences>De waarde van signaal <arg format="%s" ordinal="3" /> wordt op de minimale waarde van <arg format="%s" ordinal="5" /> ingesteld.</Consequences>
+    <Actions>Controleer de waarden van <arg format="%s" ordinal="3" /> componenten in seamdata en welddata. Verander de waarde of verander de min logische parameter voor signaal <arg format="%s" ordinal="3" /> om dit bericht te vermijden. </Actions>
+  </Message>
+  <Message number="508" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Draadklemmingsbewaking</Title>
+    <Description>Taak: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Draadklemmingsbewakingssignaal ingesteld op lasbegin.</Description>
+    <Actions>Controleer of de draad vast zit op het voorwerp.<p />Herstel: U kunt errno <arg format="%s" ordinal="3" /> afhandelen in uw fouthandler.</Actions>
+  </Message>
+</Domain>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1" ?> 
+<Resource Name="smtc_text" Language="en">
+	<Text Name="10">
+		<Value>Not Available</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="14">
+		<Value>Part detection simulated.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="15">
+		<Value>No-Part detection simulated.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="16">
+		<Value>Part Detected</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="17">
+		<Value>No Part Detected</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="21">
+		<Value>        SmarTac Activation failed.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="22">
+		<Value>RETRY:  Tries to activate and search</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="23">
+		<Value>        again.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="24">
+		<Value>RETURN: Continues the program with</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="25">
+		<Value>        default search result.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="26">
+		<Value>ABORT:  Sends error to calling routine</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="27">
+		<Value>Select action:</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="28">
+		<Value>        Detected with cup and wire.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="29">
+		<Value>        Part not found.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="30">
+		<Value>RETRY:  Tries to search again with</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="31">
+		<Value>        end point moved 50%</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="32">
+		<Value>        Part detected at search start.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="33">
+		<Value>        start point moved 50%</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="34">
+		<Value>        Groove not found.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="35">
+		<Value>        Groove search failed.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="36">
+		<Value>RETRY:  Tries to search again.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="37">
+		<Value>The search result is outside spec.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="38">
+		<Value>Offset = </Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="39">
+		<Value>The magnitude of the offset = </Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="40">
+		<Value>The preset limit = </Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="41">
+		<Value>OK:  Continues program execution.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="42">
+		<Value>DETECT: Continues the program with</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="43">
+		<Value>        detection TRUE.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="44">
+		<Value>REJECT: Continues the program with</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="45">
+		<Value>        detection FALSE.</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="46">
+		<Value>RETRY</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="47">
+		<Value>DETECT</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="48">
+		<Value>REJECT</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="49">
+		<Value>ABORT</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="50">
+		<Value>OK</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="51">
+		<Value>RETURN</Value>
+		<Comment>none</Comment>		
+	</Text>
+	<Text Name="67">
+		<Value>SmarTac</Value>
+		<Comment>none</Comment>		
+	</Text>
+</Resource>

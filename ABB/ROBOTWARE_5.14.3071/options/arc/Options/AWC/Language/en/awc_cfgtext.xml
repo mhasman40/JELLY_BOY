@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-se" cfgTextVersion="1.0">
+<Text resourceID="awcLb0">PROC</Text>
+<Text resourceID="awcLb1">WG Sensor Properties</Text>
+<Text resourceID="awcLb2">Name</Text>
+<Text resourceID="awcLb3">Device (required)</Text>
+<Text resourceID="awcLb4">Max Incremental Correction</Text>
+<Text resourceID="awcLb5">Adapt Start Delay</Text>
+<Text resourceID="awcLb6">Ptrn Sync Threshold</Text>
+<Text resourceID="awcLb7">Left Weave Sync DO (required)</Text>
+<Text resourceID="awcLb8">Right Weave Sync DO (required)</Text>
+<Text resourceID="awcLb9">NO_SIGNAL</Text>
+<Text resourceID="awcLb10">LogFile</Text>
+<Text resourceID="awcLb11">Voltage Offset</Text>
+<Text resourceID="awcLb12">Current Offset</Text>
+<Text resourceID="awcLb13">Voltage Analog Meter Min</Text>
+<Text resourceID="awcLb14">Voltage Analog Meter Max</Text>
+<Text resourceID="awcLb15">Current Analog Meter Min</Text>
+<Text resourceID="awcLb16">Current Analog Meter Max</Text>
+<Text resourceID="awcLb17">Disable startup check</Text>
+<Text resourceID="awcLb18">TRUE</Text>
+<Text resourceID="awcLb19">FALSE</Text>
+<Text resourceID="awcLb20">Sensor check interval (s)</Text>
+<Text resourceID="awcLb21">Enable WeldData voltage field</Text>
+</Resources>

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="tr" elogTextVersion="1.0" min="1550" max="1599">
+	<Message number="1551" eDefine="">
+		<Title>SmarTac Yapılandırma Hatası</Title>
+		<Description>PROC’ta sağlanan sinyal adları EIO’da bulunamıyor.</Description>
+		<Actions>Lütfen PROC yapılandırmasını ve EIO yapılandırmasını kontrol edin.</Actions>
+	</Message>
+	<Message number="1552" eDefine="">
+		<Title>SmarTac Yapılandırma Hatası</Title>
+		<Description>I/O bağlantıları kurmaya çalışırken bir hata gerçekleşti.</Description>
+		<Actions>Lütfen PROC yapılandırmasını ve EIO yapılandırmasını kontrol edin.</Actions>
+	</Message>
+	<Message number="1553" eDefine="">
+		<Title>SmarTac Yapılandırma Hatası</Title>
+		<Description>SmarTac, PROC yapılandırmasında<p /><arg format="%s" ordinal="1" /><p />bulamadı.</Description>
+		<Causes>Hatalarla birlikte bir PROC yapılandırma dosyası yüklendi.</Causes>
+	</Message>
+	<Message number="1554" eDefine="">
+		<Title>SmarTac Yapılandırma Hatası</Title>
+		<Description>SmarTac, PROC yapılandırmasında<p /><arg format="%s" ordinal="1" /><p />geçersiz tipe erişmeye çalıştı.</Description>
+		<Causes>Hatalarla birlikte bir PROC yapılandırma dosyası yüklendi.</Causes>
+	</Message>
+	<Message number="1555" eDefine="">
+		<Title>SmarTac Yapılandırma Hatası</Title>
+		<Description>SmarTac, PROC yapılandırmasında<p /><arg format="%s" ordinal="1" /><p />erişmeye çalışırken bilinmeyen hatayla karşılaştı.</Description>
+		<Causes>Hatalarla birlikte bir PROC yapılandırma dosyası yüklendi.</Causes>
+	</Message>
+	<Message number="1556" eDefine="">
+		<Title>SmarTac Sonucu</Title>
+		<Description>Arama Sonucu:  <arg format="%s" ordinal="1" /><p /><p />Arama Tipi:  1D Arama<p />Arama Adı: <arg format="%s" ordinal="2" /></Description>
+	</Message>
+	<Message number="1557" eDefine="">
+		<Title>SmarTac Arama İptal</Title>
+		<Description>Opsiyonel limit Search_1D’de aşıldı!<p /><p />Arama Adı: <arg format="%s" ordinal="1" /><p />Ofset büyüklüğü = <arg format="%s" ordinal="2" /><p />Ön ayarlı limit = <arg format="%s" ordinal="3" /></Description>
+	</Message>
+	<Message number="1558" eDefine="">
+		<Title>SmarTac Arama İptal</Title>
+		<Description>Başarısız aramanın ardından seçilen varsayılan arama sonucu.<p />Manuel iptal seçildi.<p /><p />Arama Tipi:  1D Arama<p />Arama Adı:  <arg format="%s" ordinal="1" /></Description>
+	</Message>
+	<Message number="1559" eDefine="">
+		<Title>SmarTac Sonucu</Title>
+		<Description>Parça tespit edildi.<p /><p />Arama Tipi: Parça Arama</Description>
+	</Message>
+	<Message number="1560" eDefine="">
+		<Title>SmarTac Arama İptal</Title>
+		<Description>Varsayılan arama sonucu seçildi.<p />Parça arama sırasında parça bulunamadı.<p /><p />Manuel iptal 'TRUE' seçildi.<p /><p />Arama Tipi:  Parça Arama</Description>
+	</Message>
+	<Message number="1561" eDefine="">
+		<Title>SmarTac Arama İptal</Title>
+		<Description>Varsayılan arama sonucu seçildi.<p />Parça arama sırasında parça bulunamadı.<p /><p />Manuel iptal 'FALSE' seçildi.<p /><p />Arama Tipi:  Parça Arama</Description>
+	</Message>
+	<Message number="1562" eDefine="">
+		<Title>SmarTac Sonucu</Title>
+		<Description>Konum Sonucu:  <arg format="%s" ordinal="1" /><p />Genişlik Sonucu:  <arg format="%s" ordinal="2" /><p /><p />Arama Tipi:  Groove<p />Arama Adı:  <arg format="%s" ordinal="3" /><p /></Description>
+	</Message>
+	<Message number="1563" eDefine="">
+		<Title>SmarTac Arama İptal</Title>
+		<Description>Başarısız Groove Arama ardından varsayılan arama sonucu seçildi.<p />Manuel iptal seçildi.<p /><p />Arama Tipi:  Groove<p />Arama Adı:  <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+	</Message>
+	<Message number="1564" eDefine="">
+		<Title>SmarTac Metin Hatası</Title>
+		<Description>SmarTac metne erişemedi.<p />Verilen indeks: <arg format="%s" ordinal="1" /><p />Metin Tablosu: <arg format="%s" ordinal="2" /></Description>
+		<Consequences>SmarTac mesajları doğru görüntülemez.</Consequences>
+		<Actions>ABB’ye bildirin.</Actions>
+	</Message>
+</Domain>

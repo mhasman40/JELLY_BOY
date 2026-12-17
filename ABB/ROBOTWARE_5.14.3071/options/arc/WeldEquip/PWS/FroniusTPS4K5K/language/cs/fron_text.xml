@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="fron_text" Language="cs">
+  <Text Name="0">
+    <Value>Zdroj napájení je OK
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Bez programu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Prehrátí sekundárního snímace 1
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Prehrátí sekundárního snímace 2
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Prehrátí sekundárního snímace 3
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="5">
+    <Value>Prehrátí primárního snímace 1
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Prehrátí primárního snímace 2
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Prehrátí primárního snímace 3
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Prehrátí primárního snímace 4
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Prehrátí primárního snímace 5
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Prehrátí primárního snímace 6
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Chyba v sekundárním teplotním snímaci
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Chyba v primárním teplotním snímaci
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="13">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Temperature sensor fault</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Chyba ve snímaci 6
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="17">
+    <Value>DSP hlásí interní chybu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="18">
+    <Value>DSP hlásí chybu BPS
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="19">
+    <Value>Primární nadproud
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="20">
+    <Value>DSP hlásí obecnou chybu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="21">
+    <Value>Chyba DSP
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Chyba behem nacítání Flex
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Chyba konf. pameti UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="24">
+    <Value>Chyba konf. pameti BPS
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Chyba konf. pameti UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="26">
+    <Value>Chyba konf. pameti
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="27">
+    <Value>VVC je mimo meze
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="28">
+    <Value>Špatný teplotní snímac chladicí jednotky
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Chyba soft. kom. DSP
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="30">
+    <Value>Chyba podávání svarovacího drátu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Chyba pameti EEProm
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="32">
+    <Value>Chyba konfigurace BPS
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="33">
+    <Value>Prehrátí na desce UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Vadný teplotní snímac na desce UST
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Interní chyba
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Interní chyba
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Obrácená U-sekundární polarita
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Rychlé zastavení aktivované robotem
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Nedostatecný prutok chladiva
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="40">
+    <Value>The licence key is faulty</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="49">
+    <Value>Nedostatecný prutok chladiva
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="50">
+    <Value>Chyba symetrie meziokruhu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="51">
+    <Value>Podpetí meziokruhu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="52">
+    <Value>Prepetí meziokruhu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="53">
+    <Value>Aktivován detektor chybného uzemnení
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="54">
+    <Value>Chyba svárevího drátu (prilepení)
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="55">
+    <Value>Vyprsení limitu zázehu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="56">
+    <Value>Dosel svarovací drát
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="57">
+    <Value>Chyba tlaku plynu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="58">
+    <Value>Chyba prerusení oblouku
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="59">
+    <Value>Secondary overvoltage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="60">
+    <Value>SITRE1A has activated the safety cut-out</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="61">
+    <Value>DSP detected several unwanted arcs in quick succession</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="62">
+    <Value>TP08 prehrátí
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="63">
+    <Value>Chyba rozhraní
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="64">
+    <Value>Chyba teplotního snímace - chladicí jednotka
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="65">
+    <Value>Prehrátá chladicí jednotka
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="66">
+    <Value>Jobmaster nadmerné teploty
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="67">
+    <Value>Vadný teplotní snímac Jobmaster
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="68">
+    <Value>Secondary safety cut-out</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="69">
+    <Value>Neprípustná zmena rezimu pri svarování
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="70">
+    <Value>Chyba digitálního snímace plynu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="71">
+    <Value>Chyba limitu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="72">
+    <Value>Konfigurace zmenena z dvojité na jednoduchou
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="73">
+    <Value>Host computer not found</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="74">
+    <Value>Internal dummy for the Touchsensing display on the RCU</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="75">
+    <Value>MMArc error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="77">
+    <Value>Motor overcurrent</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="78">
+    <Value>Emergency stop</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="79">
+    <Value>VRD error Limitation of open-circuit voltage</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="80">
+    <Value>Wirefeeder error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="100">
+    <Value>Neznámý príkaz
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>Instrukce v neprípustném formátu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>Instrukce na liché adrese
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="103">
+    <Value>Skok na lichou adresu
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="104">
+    <Value>Pokus o prístup na nedefinovanou sbernici
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="105">
+    <Value>Interní chyba
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="106">
+    <Value>Preplnení zásobníku
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="107">
+    <Value>Preplnení zásobníku
+</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="108">
+    <Value>Interní chyba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="109">
+    <Value>Interní chyba</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="110">
+    <Value>HOST error</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="150">
+    <Value>Svárecka nemá napájení</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

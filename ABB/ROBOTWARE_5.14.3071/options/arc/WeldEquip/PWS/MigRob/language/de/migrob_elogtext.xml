@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="de" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Ungültiger Einstellungsparameter</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ist kein gültiger Einstellungsparameter. <p /><p />MigRobTune erlaubt nur Parameter von 20 bis 29 und 31 bis 41.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Ungültige Parameternummer</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ist keine gültige Parameternummer. <p /><p />MigRobTune erlaubt nur Parameter von 1 bis 99.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>Nicht unterstützte SID-Datei</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p />Die SID-Datei-Version wird nicht unterstützt.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>Keine Standard-E/A-Einheit angegeben</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p />Keine Standard-E/A-Einheit angegeben.<p />Instanzpfad: /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribut: use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Keine Konfigurationsdaten gefunden</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><p />Instanzpfad: <arg format="%s" ordinal="2" /><p />Attribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>Parameter existiert nicht</Title>
+    <Description>Der Parameter <arg format="%s" ordinal="2" /> existiert nicht in der Spannungsquelle <arg format="%s" ordinal="3" /> in <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Die Schweißergebnisse werden unerwartet ausfallen.</Consequences>
+    <Actions>Prüfen Sie, ob der Parameter erstellt wurde, bevor Sie ihn in einer Schweißinstruktion verwenden.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Programmspeicherfehler (EPROM)</Title>
+    <Description>Der Programmspeicher in Einheit <arg format="%s" ordinal="1" /> ist beschädigt.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Computer neu starten. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>Mikroprozessor-RAM-Fehler</Title>
+    <Description>Der Mikroprozessor kann den internen Speicher in Einheit <arg format="%s" ordinal="1" /> nicht ausgeben/lesen.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Computer neu starten. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Externer RAM-Fehler</Title>
+    <Description>Der Mikroprozessor kann den externen Speicher in Einheit <arg format="%s" ordinal="1" /> nicht ausgeben/lesen.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Computer neu starten. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>5V-Versorgungsspannung niedrig</Title>
+    <Description>Die Versorgungsspannung in Einheit <arg format="%s" ordinal="1" /> ist zu niedrig.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Der aktuelle Schweißvorgang wurde angehalten und ein Starten ist nicht möglich.</Consequences>
+    <Actions>Netzspannung ausschalten und Einheit zurücksetzen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>DC-Zwischenspannung außerhalb der Grenzwerte</Title>
+    <Description>Die Spannung in Einheit <arg format="%s" ordinal="1" /> ist zu hoch oder zu niedrig.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Das Netzteil ist deaktiviert und kann nicht gestartet werden.</Consequences>
+    <Causes>Eine zu hohe Spannung kann durch hohe Störspannungen im Stromnetz oder eine schwache Stromversorgung (hohe Induktion des Netzes oder eine fehlende Phase) verursacht werden.</Causes>
+    <Actions>Netzspannung ausschalten und Einheit zurücksetzen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Zu hohe Temperatur</Title>
+    <Description>In Einheit <arg format="%s" ordinal="1" /> wurde der thermische Überlastschutz ausgelöst.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Der aktuelle Schweißvorgang wurde angehalten und kann erst neu gestartet werden, wenn der Überlastschutz zurückgesetzt wurde.</Consequences>
+    <Actions>Überprüfen, ob die Luftkühlungseingänge oder -ausgänge blockiert oder mit Schmutz verstopft sind. Den verwendeten Betriebszyklus überprüfen, um eine Überlastung der Ausrüstung zu verhindern.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Hoher Primärstrom</Title>
+    <Description>Das Netzteil <arg format="%s" ordinal="1" /> zieht zu viel Strom von der DC-Versorgungsspannung.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Das Netzteil ist deaktiviert und kann nicht gestartet werden.</Consequences>
+    <Actions>Netzspannung ausschalten und Einheit zurücksetzen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Geringe Batteriespannung oder Stromversorgung</Title>
+    <Description>Einheit: <arg format="%s" ordinal="1" /><p />Siehe Beschreibung der entsprechenden internen Einheit: <arg format="%s" ordinal="3" /><p /><p />WDU: Zu niedrige Batteriespannung +3V <p />Batteriespannung in Einheit <arg format="%s" ordinal="1" /> zu niedrig. Wenn die Batterie nicht ersetzt wird, gehen alle gespeicherten Daten verloren.<p /><p />PS: +15V-Stromversorgung<p />Die Stromversorgung in Einheit <arg format="%s" ordinal="1" /> ist zu hoch oder zu niedrig <p /><p />Fehlercode: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>-15V-Stromversorgung</Title>
+    <Description>Die Stromversorgung in Einheit <arg format="%s" ordinal="1" /> ist zu hoch oder zu niedrig.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>+24V-Stromversorgung</Title>
+    <Description>Die Stromversorgung in Einheit <arg format="%s" ordinal="1" /> ist zu hoch oder zu niedrig.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Strom Servo / Fehler Servo Drahtgeschwindigkeit</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Kommunikationsfehler (Warnung)</Title>
+    <Description>Die Last im CAN-Bus des Systems ist in Einheit <arg format="%s" ordinal="1" /> zeitweilig zu hoch.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Das Netzteil/der Drahtvorschub hat keine Verbindung mehr zur Schweißdateneinheit.</Consequences>
+    <Actions>Prüfen, ob die gesamte Ausrüstung ordnungsgemäß angeschlossen ist. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  
+  <Message number="1869" eDefine="">
+    <Title>Kommunikationsfehler</Title>
+    <Description>Wegen einer zu hohen Last arbeitet der CAN-Bus des Systems zeitweilig nicht mehr.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Der aktuelle Schweißvorgang wird angehalten.</Consequences>
+    <Actions>Prüfen, ob die gesamte Ausrüstung ordnungsgemäß angeschlossen ist. Netzstrom ausschalten und Einheit zurücksetzen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Meldungsverlust</Title>
+    <Description>Der Mikroprozessor kann eingehende Meldungen nicht schnell genug verarbeiten und Informationen in Einheit <arg format="%s" ordinal="1" /> sind verloren gegangen.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Netzstrom ausschalten und Einheit zurücksetzen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  
+  <Message number="1872" eDefine="">
+    <Title>Kein Kontakt mit MEK</Title>
+    <Description>Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Kontaktverlust</Title>
+    <Description>Die Schweißdateneinheit (WDU) hat keine Verbindung mehr zum Netzteil (PS) in Einheit <arg format="%s" ordinal="1" />.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Der aktuelle Schweißvorgang wird angehalten.</Consequences>
+    <Actions>Kabel prüfen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Speicherfehler in batteriegestütztem Datenspeicher-RAM</Title>
+    <Description>Spannungsabfall der Batterie in Einheit <arg format="%s" ordinal="1" />.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Netzstrom ausschalten und Einheit zurücksetzen. Die Schweißdateneinheit wurde zurückgesetzt.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>Unzulässige Werte in RAM gespeichert</Title>
+    <Description>Beim Start wurden in Einheit <arg format="%s" ordinal="1" /> unzulässige Werte festgestellt.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Alle Daten in Schweißdateneinheit löschen.<p />Netzstrom ausschalten, um Einheit zurückzusetzen. Die Schweißeinheit wurde zurückgesetzt.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>Inkompatible Werte in RAM gespeichert</Title>
+    <Description>In Einheit <arg format="%s" ordinal="1" /> wurden unzulässige Kombinationen von Schweißdaten angegeben.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Netzstrom ausschalten und Einheit zurücksetzen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Übertragungspuffer-Überlauf</Title>
+    <Description>In Einheit <arg format="%s" ordinal="1" /> kann die Schweißdateneinheit Informationen nicht in ausreichender Geschwindigkeit an die anderen Einheiten übertragen.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Netzstrom ausschalten und Einheit zurücksetzen.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Empfangspuffer-Überlauf</Title>
+    <Description>Die Schweißdateneinheit kann Informationen von den anderen Einheiten nicht in ausreichender Geschwindigkeit verarbeiten.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Netzstrom ausschalten und Einheit zurücksetzen.</Actions>
+  </Message>
+  
+  <Message number="1880" eDefine="">
+    <Title>Inkompatibles Schweißdatenformat</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Programmfehler</Title>
+    <Description>Der Prozessor kann seine normalen Aufgaben im Programm in Einheit <arg format="%s" ordinal="1" /> nicht ausführen.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Das Programm wird automatisch neu gestartet. Der aktuelle Schweißvorgang wird angehalten.</Consequences>
+    <Actions>Die Handhabung von Schweißprogrammen während des Schweißens überprüfen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  
+  <Message number="1883" eDefine="">
+    <Title>Verlust von Programmdaten</Title>
+    <Description>Programm wird in Einheit <arg format="%s" ordinal="1" /> nicht abgearbeitet.<p /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Netzstrom ausschalten und Einheit zurücksetzen. Wenn der Fehler weiterhin auftritt, Servicetechniker anfordern.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>Kein Wasserfluss</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>Kein Kontakt mit TIG-Karte</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Prozessüberwachung Phase PRE</Title>
+    <Title domain="11" number="2">Prozessüberwachung Phase PRE_START</Title>
+    <Title domain="11" number="3">Prozessüberwachung Phase START</Title>
+    <Title domain="11" number="4">Prozessüberwachung Phase MAIN</Title>
+    <Title domain="11" number="5">Prozessüberwachung Phase END_MAIN</Title>
+    <Title domain="11" number="6">Prozessüberwachung Phase POST1</Title>
+    <Title domain="11" number="7">Prozessüberwachung Phase END_POST1</Title>
+    <Title domain="11" number="8">Prozessüberwachung Phase POST2</Title>
+    <Title domain="11" number="9">Prozessüberwachung Phase END_POST2</Title>
+    <Title domain="11" number="12">Timeout Bewegungsstart</Title>
+    <Title domain="11" number="13">Anwendungsprozess unterbrochen</Title>
+    <Title domain="11" number="14">Option "Optical Tracking" oder "Weldguide" fehlt</Title>
+    <Title domain="11" number="15">Option Bahn-Offset fehlt </Title>
+    <Title domain="11" number="16">Unsicheres - fliegendes Ende -</Title>
+    <Title domain="11" number="17">Prozessdatenpuffer voll</Title>
+    <Title domain="11" number="18">Zu viele gleichzeitige fliegende Start/Ende beim Schweißen</Title>
+    <Title domain="11" number="20">Überwachungsgrenze</Title>
+    <Title domain="11" number="21">Unbekannte Überwachungsliste</Title>
+    <Title domain="11" number="25">Kein CAP-Prozess aktiv</Title>
+    <Title domain="11" number="26">Prozessstart nicht zulässig</Title>
+    <Title domain="11" number="27">Roboterbewegung blockiert</Title>
+    <Title domain="11" number="30">Ungültiges ICap-Ereignis </Title>
+    <Title domain="11" number="32">Keine Interrupt-Routine für CAP_STOP </Title>
+    <Title domain="11" number="34">Weiter, ohne Prozess zu beenden </Title>
+    <Title domain="11" number="40">Prozessüberwachung Phase END_PRE</Title>
+    <Title domain="11" number="41">Prozessüberwachung Phase START_POST1</Title>
+    <Title domain="11" number="42">Prozessüberwachung Phase START_POST2</Title>
+    <Title domain="11" number="100">Schwerer Prozessfehler</Title>
+    <Title domain="11" number="101">Ungültige Pendelfigur</Title>
+    <Title domain="11" number="102">Ungültige Pendellänge</Title>
+    <Title domain="11" number="103">Ungültige Pendelzyklusdauer</Title>
+    <Title domain="11" number="104">Ungültiger Pendelhub</Title>
+    <Title domain="11" number="105">Ungültige Pendelhöhe</Title>
+    <Title domain="11" number="106">Ungültige Pendelverzögerung links</Title>
+    <Title domain="11" number="107">Ungültige Pendelverzögerung Mitte</Title>
+    <Title domain="11" number="108">Ungültige Pendelverzögerung rechts</Title>
+    <Title domain="11" number="109">Ungültige Pendeltendenz</Title>
+    <Title domain="11" number="110">Ungültiger Pendel-Richtungswinkel</Title>
+    <Title domain="11" number="111">Ungültiger Pendel-Neigungswinkel</Title>
+    <Title domain="11" number="112">Ungültiger Pendel-Drehwinkel</Title>
+    <Title domain="11" number="113">Ungültiger horizontaler Pendeloffset </Title>
+    <Title domain="11" number="114">Ungültiger vertikaler Pendeloffset </Title>
+    <Title domain="11" number="115">Ungültige Pendelsynchronisierung links</Title>
+    <Title domain="11" number="116">Ungültige Pendelsynchronisierung rechts</Title>
+    <Title domain="11" number="117">Pendeltendenz nicht zulässig.</Title>
+    <Title domain="11" number="118">Pendeltendenz zu groß.</Title>
+    <Title domain="11" number="119">Pendelverzögerung zu groß.</Title>
+    <Title domain="11" number="120">Pendelverlagerung zu groß.</Title>
+    <Title domain="11" number="121">Fehler beim Einstellen des Pendelhubs</Title>
+    <Title domain="11" number="122">Fehler beim Einstellen der Pendelhöhe</Title>
+    <Title domain="11" number="130">Signal nicht definiert </Title>
+    <Title domain="11" number="131">Kein Signal angegeben </Title>
+    <Title domain="11" number="132">Ein interner Fehler ist aufgetreten </Title>
+    <Title domain="11" number="133">Falsche Bahnebene</Title>
+    <Title domain="11" number="134">Von fine auf z0 ändern</Title>
+    <Title domain="11" number="160">Track-Fehler</Title>
+    <Title domain="11" number="161">Track-Start-Fehler</Title>
+    <Title domain="11" number="162">Track max. Bahnkorrektur-Fehler</Title>
+    <Title domain="11" number="163">Track-Kommunikationsfehler</Title>
+    <Title domain="11" number="164">Track-Korrektur verloren</Title>
+    <Title domain="11" number="165">Keine Sensormessung </Title>
+    <Title domain="11" number="166">Sensor noch nicht bereit </Title>
+    <Title domain="11" number="167">Allgemeiner Fehler vom Sensor </Title>
+    <Title domain="11" number="168">Sensor belegt </Title>
+    <Title domain="11" number="169">Unbekannter Befehl an Sensor </Title>
+    <Title domain="11" number="170">Unzulässige Variable oder Blocknummer in Sensor </Title>
+    <Title domain="11" number="171">Externer Alarm vom Sensor </Title>
+    <Title domain="11" number="172">Kamera-Alarm vom Sensor </Title>
+    <Title domain="11" number="173">Temperatur-Alarm vom Sensor </Title>
+    <Title domain="11" number="174">Wert an Sensor außerhalb des gültigen Bereichs </Title>
+    <Title domain="11" number="175">Kameraprüfung fehlgeschlagen </Title>
+    <Title domain="11" number="176">Sensorkommunikations-Timeout </Title>
+    <Title domain="11" number="177">Kalibrierungsfehler Nahtverfolgungsensor</Title>
+    <Title domain="11" number="178">Fehler bei Überprüfung des Nahtverfolgungsensors</Title>
+    <Title domain="11" number="179">Definition des linken Überlappstoßes nicht korrekt</Title>
+    <Title domain="11" number="180">Sensorkalibrierdaten aktualisiert</Title>
+</ExtractTitles>

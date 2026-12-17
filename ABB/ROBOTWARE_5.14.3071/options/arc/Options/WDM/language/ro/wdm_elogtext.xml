@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ro" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="2500" max="2599">
+  <Message number="2500" eDefine="">
+    <Title>Sistem monitorizare date sudură</Title>
+    <Description>Configuraţie finalizată pentru <arg format="%s" ordinal="1" />.</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>Eroare configurare sistem monitorizare date sudură</Title>
+    <Description>Configuraţia pentru <arg format="%s" ordinal="1" /> nu a reuşit.</Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură nu va putea fi utilizat.</Consequences>
+    <Actions>Vă rugăm corectaţi setările PROC.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare I/O alias</Title>
+    <Description>Semnalele definite în PROC sunt nevalide.<p />Sarcină: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură nu va putea fi utilizat.</Consequences>
+    <Actions>Vă rugăm corectaţi setările PROC.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare citire WDM_SETTINGS</Title>
+    <Description>Setarea 'chart' din secţiunea WDM_SETTINGS<p />a PROC nu a putut fi citită.<p />Sarcină: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură nu poate să reprezinte fişierele.</Consequences>
+    <Actions>Vă rugăm corectaţi setările PROC.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare citire WDM_SETTINGS</Title>
+    <Description>Setarea semnalului I/O din secţiunea WDM_SETTINGS<p />a PROC nu a putut fi citită.<p />Sarcină: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură nu va putea fi utilizat.</Consequences>
+    <Actions>Vă rugăm corectaţi setările PROC.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare citire WDM_STABILITY</Title>
+    <Description>Secţiunea WDM_STABILITY a PROC nu a putut fi găsită.<p />Au fost aplicate valorile implicite.<p />Sarcină: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare citire WDM_STABILITY</Title>
+    <Description>Secţiunea WDM_STABILITY a PROC nu a putut fi citită.<p />Sarcină: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură ar putea fi inutilizabil.</Consequences>
+    <Actions>Vă rugăm corectaţi setările PROC.</Actions>
+  </Message>
+  <Message number="2507" eDefine=""><Title>Sistem monitorizare date sudură:eroare citire WDM_SIGNATURE</Title><Description>Secţiunea WDM_SIGNATURE sau secţiunea WDM_SIGNATURE_DATA a PROC nu a putut fi găsită.<p />Au fost aplicate valorile implicite.<p />Sarcină: <arg format="%s" ordinal="1" /></Description></Message>
+  <Message number="2508" eDefine=""><Title>Sistem monitorizare date sudură:eroare citire WDM_SIGNATURE</Title><Description>Secţiunea WDM_SIGNATURE sau secţiunea WDM_SIGNATURE_DATA a PROC nu a putut fi citită.<p />Sarcină: <arg format="%s" ordinal="1" /></Description><Consequences>Sistemul de monitorizare a datelor de sudură ar putea fi inutilizabil.</Consequences><Actions>Vă rugăm corectaţi setările PROC.</Actions></Message>
+  <Message number="2509" eDefine=""><Title>Sist. monitorizare date sudură:eroare citire WDM_TOLERANCE</Title><Description>Secţiunea WDM_TOLERANCE a PROC nu a putut fi citită.<p />Sarcină: <arg format="%s" ordinal="1" /></Description><Consequences>Sistemul de monitorizare a datelor de sudură ar putea fi inutilizabil.</Consequences><Actions>Vă rugăm corectaţi setările PROC.</Actions></Message>
+  <Message number="2510" eDefine="">
+    <Title>Rezultate învăţare sistem monitorizare date sudură înregistrate</Title>
+    <Description>Un ciclu de învăţare a fost finalizat pentru <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> din <arg format="%s" ordinal="4" /> cicluri de învăţare finalizate.<p />Dimensiune mostră: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>Învăţare sistem monitorizare date sudură finalizată</Title>
+    <Description>Procesul de învăţare a fost finalizat pentru <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> din <arg format="%s" ordinal="4" /> cicluri de învăţare finalizate.<p />Dimensiune mostră: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Monitorizarea va fi activă la următoarea sudură a cordonului.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>Fişier de semnătură sistem monitorizare date sudură inaccesibil</Title>
+    <Description>Semnătura înregistrată nu a putut fi citită.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /><p />Este posibil ca fişierul să fi fost deschis de o altă aplicaţie.</Description>
+    <Consequences>Sistemul de monitorizare date sudură nu poate evalua acest cordon de sudură.</Consequences>
+    <Actions>Problema poate fi rezolvată prin pornirea controlerului la cald şi pornirea din rutina principală, pentru următorul ciclu de învăţare.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>Fişier de semnătură sistem monitorizare date sudură inaccesibil</Title>
+    <Description>Nu s-a putut scrie pe semnătura înregistrată.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /><p />Este posibil ca fişierul să fi fost deschis de o altă aplicaţie.</Description>
+    <Consequences>Sistemul de monitorizare date sudură nu poate evalua acest cordon de sudură.</Consequences>
+    <Actions>Problema poate fi rezolvată prin pornirea controlerului la cald şi pornirea din rutina principală, pentru următorul ciclu de învăţare.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>Fişier rezultate sistem monitorizare date sudură inaccesibil</Title>
+    <Description>Rezultatele măsurate nu au putut fi citite.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /><p />Este posibil ca fişierul să fi fost deschis de o altă aplicaţie.</Description>
+    <Consequences>Sistemul de monitorizare date sudură nu poate evalua acest cordon de sudură.</Consequences>
+    <Actions>Problema poate fi rezolvată prin pornirea controlerului la cald şi pornirea din rutina principală, pentru următorul ciclu de învăţare.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Time-out citire date sistem de monitorizare date sudură</Title>
+    <Description>Datele din fişierul binar nu au putut fi citite într-un interval de timp rezonabil.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /><p />Time-out: <arg format="%s" ordinal="3" /> secunde</Description>
+    <Consequences>Sistemul de monitorizare date sudură nu poate evalua acest cordon de sudură.</Consequences>
+    <Actions>Ştergeţi fişierele sistem de monitorizare date sudură înregistrate şi refaceţi procesul de învăţare.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare sumă de verificare date</Title>
+    <Description>Datele citite din fişierul binar nu s-au potrivit cu mărimea aşteptată.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Sistemul de monitorizare date sudură nu poate evalua acest cordon de sudură.</Consequences>
+    <Actions>Ştergeţi fişierele sistem de monitorizare date sudură înregistrate şi refaceţi procesul de învăţare.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare necunoscută</Title>
+    <Description>S-a produs o eroare neaşteptată în WriteSigData.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Sistemul de monitorizare date sudură nu poate evalua acest cordon de sudură.</Consequences>
+    <Actions>Vă rugăm semnalaţi-i această eroare reprezentanţei dvs. ABB.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare necunoscută</Title>
+    <Description>S-a produs o eroare neaşteptată în EvalSigData.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Sistemul de monitorizare date sudură nu poate evalua acest cordon de sudură.</Consequences>
+    <Actions>Vă rugăm semnalaţi-i această eroare reprezentanţei dvs. ABB.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>Sistem monitorizare date sudură: fişier de semnătură prea scurt</Title>
+    <Description>S-a ajuns la sfârşitul fişierului de semnătură înaintea finalizării sudurii.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /><p />Număr de mostre curent: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Sistemul de monitorizare date sudură nu poate evalua acest cordon de sudură.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare acces la fişier</Title>
+    <Description>Nu s-a putut deschide fişierul de date binare descris mai jos.<p />Fişier: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /><p />Este posibil ca fişierul să fi fost deschis de o altă aplicaţie.</Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură nu va putea fi utilizat.</Consequences>
+    <Actions>Problema poate fi rezolvată prin pornirea controlerului la cald şi pornirea din rutina principală, pentru următorul ciclu de învăţare.  Problema poate fi rezolvată şi prin ştergerea fişierului.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare acces la fişier</Title>
+    <Description>Nu s-a putut închide un fişier de date binare.<p />Sarcină: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură ar putea fi inutilizabil.</Consequences>
+    <Actions>Problema poate fi rezolvată prin pornirea controlerului la cald şi pornirea din rutina principală, pentru următorul ciclu de învăţare.  Problema poate fi rezolvată şi prin ştergerea fişierului.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare acces la fişier</Title>
+    <Description>Nu s-a putut închide fişierul de date binare descris mai jos.<p />Fişier: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură nu va putea fi utilizat.</Consequences>
+    <Actions>Problema poate fi rezolvată prin pornirea controlerului la cald şi pornirea din rutina principală, pentru următorul ciclu de învăţare.  Problema poate fi rezolvată şi prin ştergerea fişierului.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare dimensiune mostră</Title>
+    <Description>Numărul de puncte înregistrate în ultimul cordon de sudură nu se potriveşte cu numărul stocat în fişierul de semnătură existent.<p />Nume cordon: <arg format="%s" ordinal="1" /><p />Sarcină: <arg format="%s" ordinal="2" /><p />Mostre măsurate: <arg format="%s" ordinal="3" /><p />Mostre semnătură: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură nu va putea evalua datele acestui cordon.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare final sudură</Title>
+    <Description>S-a produs o eroare nespecificată la sfârşitul cordonului.<p />Sarcină: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură ar putea fi inutilizabil.</Consequences>
+    <Actions>Vă rugăm contactaţi-vă reprezentanţa ABB.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare pornire sudură</Title>
+    <Description>S-a produs o eroare nespecificată la începutul cordonului.<p />Sarcină: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură ar putea fi inutilizabil.</Consequences>
+    <Actions>Vă rugăm contactaţi-vă reprezentanţa ABB.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>Învăţare sistem de monitorizare date sudură pornită</Title>
+    <Description>Nu există nicio semnătură înregistrată anterior pentru <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.  Învăţarea va începe acum.<p />Cicluri obligatorii de învăţare: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>Eroare resursă text sistem monitorizare date sudură</Title>
+    <Description>Eroare resursă text.<p />Sistemul de monitorizare a datelor de sudură nu a putut accesa textul.<p />Index:  <arg format="%s" ordinal="1" /><p />Fişier:  <arg format="%s" ordinal="2" /><p />Sarcină:  <arg format="%s" ordinal="3" /></Description>
+    <Actions>Vă rugăm contactaţi-vă reprezentanţa ABB.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Eroare minoră sistem de monitorizare date sudură</Title>
+    <Description>S-a produs o eroare minoră <arg format="%s" ordinal="1" /> în cordonul <arg format="%s" ordinal="2" />.<p /><p />Valoare măsurată: <arg format="%s" ordinal="3" /><p />Limită superioară: <arg format="%s" ordinal="4" /><p />Limită inferioară: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Eroare majoră sistem monitorizare date sudură</Title>
+    <Description>S-a produs o eroare majoră <arg format="%s" ordinal="1" /> în cordonul <arg format="%s" ordinal="2" />.<p /><p />Valoare măsurată: <arg format="%s" ordinal="3" /><p />Limită superioară: <arg format="%s" ordinal="4" /><p />Limită inferioară: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>Eroare sistem monitorizare date sudură</Title>
+    <Description>S-a produs o eroare nespecificată în sistemul de monitorizare a datelor de sudură pentru sarcina <arg format="%s" ordinal="1" />.</Description>
+    <Actions>Vă rugăm contactaţi-vă reprezentanţa ABB.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>Sistem monitorizare date sudură declanşat</Title>
+    <Description>Sistemul de monitorizare a datelor de sudură este gata de eşantionarea datelor pentru sarcina <arg format="%s" ordinal="1" />.</Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>Sistem monitorizare date sudură: eşec abonamente declanşare</Title>
+    <Description>Abonamentele la semnalele de declanşare ale sistemului de monitorizare a datelor de sudură au eşuat pentru sarcina <arg format="%s" ordinal="1" />.</Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură nu va putea fi utilizat.</Consequences>
+  </Message>
+  <Message number="2533" eDefine=""><Title>Sistem monitorizare date sudură:config. I/O  declanşare eşuată</Title><Description>Conexiunile I/O de declanşare ale sistemului de monitorizare a datelor de sudură au eşuat pentru sarcina <arg format="%s" ordinal="1" />.</Description><Consequences>Sistemul de monitorizare a datelor de sudură nu va putea fi utilizat.</Consequences></Message>
+  <Message number="2534" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare frecvenţă oscilaţie</Title>
+    <Description>Frecvenţa oscilaţiei este prea ridicată pentru <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură va reduce sarcinile de eşantionare la o fracţiune din frecvenţa oscilaţiei.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare frecvenţă oscilaţie</Title>
+    <Description>Frecvenţa oscilaţiei este prea ridicată pentru <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Nu se va produce nicio monitorizare.</Consequences>
+    <Actions>Vă rugăm reduceţi frecvenţa oscilaţiei pentru a activa sistemul de monitorizare date sudură.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare modificare oscilaţie</Title>
+    <Description>Parametrii de oscilaţie au fost modificaţi după învăţarea cordonului <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Nu se va produce nicio monitorizare.</Consequences>
+    <Actions>Vă rugăm eliminaţi semnătura înregistrată şi refaceţi procesul de învăţare cu noii parametri.  Sau restabiliţi vechii parametri.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare modificare viteză</Title>
+    <Description>Viteza de deplasare a sudurii a fost modificată după învăţarea cordonului <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Nu se va produce nicio monitorizare.</Consequences>
+    <Actions>Vă rugăm eliminaţi semnătura înregistrată şi refaceţi procesul de învăţare cu noii parametri.  Sau restabiliţi vechii parametri.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>Lungime cordon sistem monitorizare date sudură modificată</Title>
+    <Description>Lungimea cordonului de sudură a fost modificată după învăţarea cordonului <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Nu se va produce nicio monitorizare.</Consequences>
+    <Actions>Dacă poziţiile cordonului au fost modificate intenţionat, vă rugăm eliminaţi semnătura înregistrată şi refaceţi procesul de învăţare cu noii parametri.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare frecvenţă eşantionare</Title>
+    <Description>Frecvenţa eşantionării este prea ridicată pentru <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Sistemul de monitorizare a datelor de sudură va reduce sarcinile de eşantionare la o fracţiune din frecvenţa cerută.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare frecvenţă eşantionare</Title>
+    <Description>Frecvenţa eşantionării este prea ridicată pentru <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Nu se va produce nicio monitorizare.</Consequences>
+    <Actions>Vă rugăm reduceţi frecvenţa eşantionării pentru a activa sistemul de monitorizare date sudură.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Sistem monitorizare date sudură: eroare modificare date sudură</Title>
+    <Description>Parametrii de sudură au fost modificaţi după învăţarea cordonului <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Nu se va produce nicio monitorizare.</Consequences>
+    <Actions>Vă rugăm eliminaţi semnătura înregistrată şi refaceţi procesul de învăţare cu noii parametri.  Sau restabiliţi vechii parametri.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>Mostre sincronizare sistem monitorizare date sudură</Title>
+    <Description>Numărul segmentelor de date înregistrate întârzie procesul de eşantionare actual.  Este un comportament normal asociat cu opriri de execuţie.<p />Seamname: <arg format="%s" ordinal="1" /> <p />Sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Este posibil ca unele mostre să fi fost ignorate în timpul tranziţiei dintre segmente.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>Mostre sincronizare sistem monitorizare date sudură</Title>
+    <Description>Numărul curent de segmente de mostre întârzie procesul de înregistrare a datelor.  Este un comportament normal asociat cu opriri de execuţie.<p />Seamname: <arg format="%s" ordinal="1" /> <p />Sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Este posibil ca unele mostre să fi fost ignorate în timpul tranziţiei dintre segmente.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>Distanţă eşantionare sistem monitorizare date sudură modificată</Title>
+    <Description>Parametrii de oscilaţie sau distanţa de eşantionare fără oscilaţie a fost modificată după învăţarea cordonului <arg format="%s" ordinal="1" /> în sarcina <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Nu se va produce nicio monitorizare.</Consequences>
+    <Actions>Vă rugăm eliminaţi semnătura înregistrată şi refaceţi procesul de învăţare cu noii parametri.  Sau restabiliţi vechii parametri.</Actions>
+  </Message>
+</Domain>

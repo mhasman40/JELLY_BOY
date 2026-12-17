@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="nl">
+  <Text Name="10">
+    <Value>Niet beschikbaar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Detectie werkstuk gesimuleerd.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Detectie geen werkstuk gesimuleerd.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Werkstuk gedetecteerd</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Geen werkstuk gedetecteerd</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> SmarTac activering mislukt.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>RETRY: Probeert opnieuw te activeren en</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> zoeken.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>RETURN: Zet de programma-uitvoering voort met</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> standaard-zoekresultaat.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ABORT: Stuurt fout naar aanroeproutine</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Selecteer actie:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Gedetecteerd met kom en draad.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Werkstuk niet gevonden.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>RETRY: Probeert opnieuw te zoeken met</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> eindpunt 50% verplaatst</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Werkstuk gedetecteerd bij start zoekopdracht.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> startpunt 50% verplaatst</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Groef niet gevonden.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Groefzoekopdracht mislukt.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>RETRY: Probeert opnieuw te zoeken.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Het zoekresultaat is buiten spec.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Offset =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>De grootte van de offset =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>De vooringestelde grens =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK: Zet programma-uitvoering voort.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>DETECT: Zet de programma-uitvoering voort met</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> detectie TRUE.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>REJECT: Zet de programma-uitvoering voort met</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> detectie FALSE.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>RETRY</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>DETECT</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>REJECT</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>ABORT</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>RETURN</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

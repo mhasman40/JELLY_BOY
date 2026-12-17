@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="nl" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Configuratiefout Navigator
+</Title>
+    <Description>Configuratiefout Navigator. I/O <arg format="%s" ordinal="1" /> NIET gevonden.
+</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Configuratiefout Navigator
+</Title>
+    <Description>Configuratiefout Navigator. Navigator kan <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> niet in de PROC-configuratie vinden.
+</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Configuratiefout Navigator
+</Title>
+    <Description>Configuratiefout Navigator. Navigator heeft getracht het ongeldige type <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> in de PROC-configuratie op te vragen.
+</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Configuratiefout Navigator
+</Title>
+    <Description>Configuratiefout Navigator. Navigator heeft bij het opvragen van <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> in de PROC-configuratie een onbekende fout ervaren.
+</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Navigatiefout
+</Title>
+    <Description>Bol met de naam <arg format="%s" ordinal="1" /> kon niet worden gevonden.
+</Description>
+    <Causes>Nominaal punt is niet nauwkeurig genoeg.<p />Zoekradius te klein.
+</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Configuratiewaarschuwing Navigator
+</Title>
+    <Description>Navigator heeft de I/O-configuratie ongedaan gemaakt.
+</Description>
+  </Message>
+</Domain>

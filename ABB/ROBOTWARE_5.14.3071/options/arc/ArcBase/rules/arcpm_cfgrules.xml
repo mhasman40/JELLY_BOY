@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="arcpm10" cfgRulesVersion="1.3">
+  <Type cfgName="ARC_PROD_MONITOR" resourceID="arcpm20" addRemoveInstances="true" instanceVisibility="showAll">
+    <Parameter cfgName="name" resourceID="arcpm30" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="default"/>
+    <Parameter cfgName="len_compare_factor" resourceID="arcpm40" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="1.00" minVal="0.01" initVal="0.98"/>
+	  <Parameter cfgName="seam_results_log" resourceID="arcpm50" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="2" minVal="0" initVal="0">
+	    <ListValue userEdit="false">
+	      <CfgValue resourceID="arcpm60">0</CfgValue>
+	      <CfgValue resourceID="arcpm70">1</CfgValue>
+	      <CfgValue resourceID="arcpm80">2</CfgValue>
+	    </ListValue>
+	  </Parameter>
+	  <Parameter cfgName="seam_events_log" resourceID="arcpm90" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="2" minVal="0" initVal="0">
+	    <ListValue userEdit="false">
+	      <CfgValue resourceID="arcpm100">0</CfgValue>
+	      <CfgValue resourceID="arcpm110">1</CfgValue>
+	      <CfgValue resourceID="arcpm120">2</CfgValue>
+	    </ListValue>
+	  </Parameter>
+	  <Parameter cfgName="cycle_results_log" resourceID="arcpm130" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="2" minVal="0" initVal="0">
+	    <ListValue userEdit="false">
+	      <CfgValue resourceID="arcpm140">0</CfgValue>
+	      <CfgValue resourceID="arcpm150">1</CfgValue>
+	      <CfgValue resourceID="arcpm160">2</CfgValue>
+	    </ListValue>
+	  </Parameter>
+  </Type>
+</Domain>
+
+
+
+  
+
+

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+  <Text resourceID="smt10">Process</Text>
+  <Text resourceID="smt20">SmarTac Settings</Text>
+  <Text resourceID="smt30">Name</Text>
+  <Text resourceID="smt40">Uses Signals</Text>
+  <Text resourceID="smt50">Uses Speeds</Text>
+  <Text resourceID="smt80">SmarTac Signals</Text>
+  <Text resourceID="smt90">Name</Text>
+  <Text resourceID="smt100">Detection Input</Text>
+  <Text resourceID="smt110">Reference Set Output</Text>
+  <Text resourceID="smt120">Wire Select Output</Text>
+  <Text resourceID="smt130">Sensor On Output</Text>
+  <Text resourceID="smt140">SmarTac Speeds</Text>
+  <Text resourceID="smt150">Name</Text>
+  <Text resourceID="smt160">Main Search Speed</Text>
+  <Text resourceID="smt170">Groove Search Speed</Text>
+</Resources>

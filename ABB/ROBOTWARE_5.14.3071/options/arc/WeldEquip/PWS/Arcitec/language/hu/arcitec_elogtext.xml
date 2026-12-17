@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1849">
+  <Message number="1800" eDefine="">
+    <Title>Illegális hangolási paraméter</Title>
+    <Description>Feladat:<arg format="%.16s" ordinal="1" /><p />Kontextus: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nem érvényes hangolási paraméter. <p /><p />Az Arcitune csak a 20 és 29, illetve a 31 és 41 közötti paramétereket engedi meg.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Illegális heg. program szám</Title>
+    <Description>Feladat:<arg format="%.16s" ordinal="1" /><p />Kontextus: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nem érvényes hegesztési program szám. <p /><p />Az Arcitune csak az 1 és 99 közötti programszámokat engedi meg.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>Nem támogatott SID fájlverzió</Title>
+    <Description>Feladat:<arg format="%.16s" ordinal="1" /><p />Kontextus: <arg format="%s" ordinal="2" /><p /><p />A rendszer nem támogatja a SID fájl verzióját.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Nincs megadva alapértelmezett I/O egység</Title>
+    <Description>Feladat:<arg format="%s" ordinal="1" /><p /><p />Nincs megadva alapértelmezett I/O egység <p />Útvonal: /PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribútum: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Nem találhatók konfigurációs adatok</Title>
+    <Description>Feladat:<arg format="%.16s" ordinal="1" /><p /><p />Útvonal: <arg format="%s" ordinal="2" /><p />Jellemző: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROM hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAM hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Külső RAM hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>5 V áramellátási feszültség hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Magas DC feszültség hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Magas hőmérséklet hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Magas primer áramerősség hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>DC feszültség hiba</Title>
+    <Description>Hegesztési adatfeldolgozó egység: 3 V (akkumulátor)<p />Áramellátás: +15 VC<p /><p />I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>DC feszültség hiba</Title>
+    <Description>Áramellátás: -15 VC<p /><p />I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>DC feszültség hiba</Title>
+    <Description>Áramellátás: +15 VB<p /><p />I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Áramszervó / Huzalsebesség-szervó hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Kommunikációs hiba</Title>
+    <Description>Belső kommunikációs csatornával (busz) kapcsolatos figyelmeztetés<p /><p />I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Kommunikációs hiba</Title>
+    <Description>A belső kommunikációs csatorna (busz) ki van kapcsolva<p /><p />I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Üzenet veszett el</Title>
+    <Description>Elveszett egy üzenet a belső kommunikációs csatornán (busz).<p /><p />I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Megszakadt a kapcsolat a MEK-kel</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Megszakadt a kapcsolat a LUD-dal</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Akkumulátorral táplált memória hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Nem elfogadott beállítások</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Inkompatibilis beállítások</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Túlcsordulás a küldési puffertárban</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Túlcsordulás a fogadási puffertárban</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Inkompatibilis hegesztési adatformátum</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Watchdog hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Veremtúlcsordulás</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Nincs vízáramlás</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Megszakadt a kapcsolat a TIG kártyával</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

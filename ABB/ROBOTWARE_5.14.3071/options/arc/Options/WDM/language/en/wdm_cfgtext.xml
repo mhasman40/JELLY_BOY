@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+<Text resourceID="wdm10">Process</Text>
+<Text resourceID="wdm20">WDM Settings</Text>
+<Text resourceID="wdm30">Task Name</Text>
+<Text resourceID="wdm40">Store data for charting</Text>
+<Text resourceID="wdm50">Voltage Signal</Text>
+<Text resourceID="wdm55">Voltage Scaling Factor</Text>
+<Text resourceID="wdm60">Current Signal</Text>
+<Text resourceID="wdm65">Current Scaling Factor</Text>
+<Text resourceID="wdm70">Auxillary Signal 1</Text>
+<Text resourceID="wdm75">Aux 1 Scaling Factor</Text>
+<Text resourceID="wdm80">Auxillary Signal 2</Text>
+<Text resourceID="wdm85">Aux 2 Scaling Factor</Text>
+<Text resourceID="wdm100">WDM Stability</Text>
+<Text resourceID="wdm110">Task Name</Text>
+<Text resourceID="wdm120">Uses Data</Text>
+<Text resourceID="wdm200">WDM Stability Data</Text>
+<Text resourceID="wdm210">Name</Text>
+<Text resourceID="wdm220">Enable at Start</Text>
+<Text resourceID="wdm230">Rolling Average Sample Size</Text>
+<Text resourceID="wdm240">Voltage Tolerance Parameters</Text>
+<Text resourceID="wdm250">Current Tolerance Parameters</Text>
+<Text resourceID="wdm260">Auxillary 1 Tolerance Parameters</Text>
+<Text resourceID="wdm270">Auxillary 2 Tolerance Parameters</Text>
+<Text resourceID="wdm300">WDM Signature</Text>
+<Text resourceID="wdm310">Task Name</Text>
+<Text resourceID="wdm320">Uses Data</Text>
+<Text resourceID="wdm400">WDM Signature Data</Text>
+<Text resourceID="wdm410">Name</Text>
+<Text resourceID="wdm420">Learning Cycles</Text>
+<Text resourceID="wdm440">Required Quality</Text>
+<Text resourceID="wdm500">WDM Tolerance Parameters</Text>
+<Text resourceID="wdm510">Name</Text>
+<Text resourceID="wdm520">Minor Variation Filter</Text>
+<Text resourceID="wdm530">Minor Variation Allowance</Text>
+<Text resourceID="wdm540">Major Variation Allowance</Text>
+<Text resourceID="wdm550">Flatness</Text>
+<Text resourceID="wdm560">Start Sampling Delay</Text>
+<Text resourceID="wdm570">Restart Sampling Delay</Text>
+<Text resourceID="wdm575">No-Weave Sample Distance</Text>
+<Text resourceID="wdm577">Sample Period</Text>
+<Text resourceID="wdm580">Enabled</Text>
+<Text resourceID="wdm590">Disabled</Text>
+</Resources>

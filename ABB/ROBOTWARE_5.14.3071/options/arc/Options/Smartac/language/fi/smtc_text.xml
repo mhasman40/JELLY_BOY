@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="fi">
+  <Text Name="10">
+    <Value>Ei käytettävissä</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Osien havaitseminen simuloitu.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Osien havaitsemista ei simuloitu.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Osa havaittu</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Osia ei havaittu</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> SmarTac-aktivointi epäonnistui.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>UUDELLEEN: Yrittää aktivoida ja hakea</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> uudelleen.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>PALAUTA: Jatkaa ohjelmaa oletus-</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> hakuarvolla.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>KESKEYTÄ: Lähettää virheen kutsurutiiniin</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Valitse toiminto:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Havaittu cup:n ja wire:n avulla.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Osaa ei löytynyt.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>UUDELLEEN: Yrittää etsiä uudelleen</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> loppupiste 50 % siirrettynä</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Osa havaittu haun alussa.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> alkupiste 50 % siirrettynä</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Railoa ei löytynyt.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Railon haku epäonnistui.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>UUDELLEEN: Yrittää etsiä uudelleen.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Hakutulos on määritetyn alueen ulkopuolella.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Siirtymä =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Siirtymän määrä =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Esiasetettu rajoite =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK: Jatkaa ohjelman suorittamista.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>HAVAITSE: Jatkaa ohjelmaa oletuksella</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> TOSI.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>HYLKÄÄ: Jatkaa ohjelmaa oletuksella</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> EPÄTOSI.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>UUDELLEEN</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>HAVAITSE</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>HYLKÄÄ</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>KESKEYTÄ</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>PALAUTA</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

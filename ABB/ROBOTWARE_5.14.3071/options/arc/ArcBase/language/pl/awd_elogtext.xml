@@ -1,0 +1,424 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages  -->
+<!-- $Revision: 1.7 $                            -->
+<!--                                             -->
+<!--  Arc:         (400-599)                     -->
+<!--  BullsEye:    (1500-1549)                   -->
+<!--  Smartac:     (1550-1599)                   -->
+<!--  ProdMon:     (1600-1699)                   -->
+<!--  TorchClean:  (1700-1749)                   -->
+<!--  Navigator:   (1750-1799)                   -->
+<!--  Arcitec:     (1800-1849)                   -->
+<!--  MigRob:      (1850-1899)                   -->
+<!--  AristoMig:   (2400-2449)                   -->
+<!--  WeldGuide:   (2450-2499)                   -->
+<!--  WDM:         (2500-2599)                   -->
+<!--                                             -->
+<!--  Booking list:                              -->
+<!--  Y:\Projects\syspool\sys\classlib\errtxt    -->
+<!--  proc_edef.h                                -->
+<!--                                             -->
+<Domain elogDomain="PROC" domainNo="11" lang="pl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="401" max="508">
+  <Message number="401" eDefine="SYS_ERR_AWD_GAS_SUPERVISION">
+    <Title>Nadzór gazu</Title>
+    <Description>Zadanie:<arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru gazu nie został ustawiony na początku spawania.<p /></Description>
+    <Actions>Sprawdź urządzenia gazowe.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_AWD_WATER_SUPERVISION">
+    <Title>Nadzór wody</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru wody nie został ustawiony na początku spawania.<p /></Description>
+    <Actions>Sprawdź urządzenia chłodzenia wodą.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Nadzór łuku</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru zapłonu łuku nie został ustawiony na początku spawania.<p /></Description>
+    <Actions>Sprawdź źródło zasilania.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_AWD_VOLTAGE_SUPERVISION">
+    <Title>Nadzór napięcia</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru napięcia nie został ustawiony na początku spawania.<p /></Description>
+    <Actions>Sprawdź źródło zasilania.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.<p /><p /></Actions>
+  </Message>
+  <Message number="405" eDefine="SYS_ERR_AWD_CURRENT_SUPERVISION">
+    <Title>Nadzór prądu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru prądu nie został ustawiony na początku spawania.<p /></Description>
+    <Actions>Sprawdź źródło zasilania.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.<p /><p /></Actions>
+  </Message>
+  <Message number="406" eDefine="SYS_ERR_AWD_WIREFEED_SUPERVISION">
+    <Title>Nadzór podawania drutu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru podawania drutu nie został ustawiony na początku spawania.<p /></Description>
+    <Actions>Sprawdź urządzenie podające drut.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="407" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Nadzór wysuwania drutu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru wysuwania drutu został ustawiony na początku spawania.<p /></Description>
+    <Actions>Sprawdź, czy drut zablokował się na obiekcie.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.<p /><p /></Actions>
+  </Message>
+  <Message number="408" eDefine="SYS_ERR_AWD_ARC_IGNITION">
+    <Title>Zapłon łuku zakończony niepowodzeniem</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Zapłon łuku zakończony niepowodzeniem na początku spawania.<p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="409" eDefine="SYS_ERR_AWD_SCHED_STROBE_UNDEF">
+<Title>Niezdefiniowana bramka harmonogramu</Title>
+<Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Niezdefiniowana bramka schematu.<p /></Description>
+<Actions>Zdefiniuj wejście bramki schematu spawania.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.<p /><p /></Actions>
+</Message>
+  <Message number="410" eDefine="SYS_ERR_AWD_SCHED_BUSY">
+<Title>Błąd transferu schematu</Title>
+<Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Transfer schematu nie był możliwy.<p /></Description>
+<Causes>Port schematu był zajęty poprzednim transferem.</Causes>
+<Actions>Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+</Message>
+  <Message number="411" eDefine="SYS_ERR_AWD_PROC_STOPPED">
+    <Title>Proces zatrzymany</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Proces został zatrzymany przez wejście cyfrowe „zatrzymanie procesu”.<p /><p /></Description>
+    <Actions>Sprawdź wejście cyfrowe „zatrzymanie procesu”.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="412" eDefine="SYS_ERR_AWD_ARC_FILL_IGNITION">
+    <Title>Zapłon wypełniający łuku zakończony niepowodzeniem</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Zapłon wypełniający łuku zakończony niepowodzeniem.<p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="413" eDefine="SYS_ERR_AWD_TORCH_SUPERVISION">
+    <Title>Nadzór palnika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru palnika obniżył poziom podczas spawania.<p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="414" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Nadzór spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał zapłonu spawania nie został ustawiony na początku spawania.<p /></Description>
+    <Actions>Sprawdź źródło zasilania.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="415" eDefine="SYS_ERR_AWD_WELD_OFF_ARCOK">
+    <Title>Przekroczenie czasu nadzoru wyłączania spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /> <p /><arg format="%s" ordinal="2" /> <p />Sygnał ArcEst nie został zresetowany na koniec spawania w określonym czasie. (<arg format="%s" ordinal="3" /> sekund) </Description>
+    <Actions>Sprawdź urządzenia spawalnicze i/lub dostosuj wartość przekroczenia czasu wyłączania spawania<p />dostępny we Właściwościach urządzeń łukowych.</Actions>
+  </Message>
+  <Message number="416" eDefine="SYS_ERR_AWD_WELD_OFF_WELDOK">
+    <Title>Przekroczenie czasu nadzoru wyłączania spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /> <p /><arg format="%s" ordinal="2" /> <p />Sygnał WeldOK nie został zresetowany na koniec spawania w określonym czasie. <p />(<arg format="%s" ordinal="3" /> sekund)</Description>
+    <Actions>Sprawdź urządzenia spawalnicze i/lub dostosuj wartość przekroczenia czasu wyłączania spawania<p />dostępny we Właściwościach urządzeń łukowych.</Actions>
+  </Message>
+  <Message number="421" eDefine="SYS_ERR_AWD_TIME_GAS_SUP">
+    <Title>Nadzór gazu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru gazu obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" /> min<p /></Description>
+    <Actions>Sprawdź urządzenia gazowe.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="422" eDefine="SYS_ERR_AWD_TIME_WATER_SUP">
+    <Title>Nadzór wody</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru wody obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Sprawdź urządzenia wody chłodzącej.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="423" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Nadzór łuku</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru łuku obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="424" eDefine="SYS_ERR_AWD_TIME_VOLTAGE_SUP">
+    <Title>Nadzór napięcia</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru napięcia obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="425" eDefine="SYS_ERR_AWD_TIME_CURRENT_SUP">
+    <Title>Nadzór prądu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru prądu obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="426" eDefine="SYS_ERR_AWD_TIME_WIREFEED_SUP">
+    <Title>Nadzór podawania drutu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru podawania drutu obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Sprawdź urządzenie podające drut.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="427" eDefine="SYS_ERR_AWD_TIME_PROC_STOPPED">
+    <Title>Proces zatrzymany</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Proces został zatrzymany podczas spawania przez wejście cyfrowe „zatrzymanie procesu”.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="428" eDefine="SYS_ERR_AWD_TIME_TORCH_SUP">
+    <Title>Nadzór palnika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru palnika obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+  <Message number="429" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Zapłon łuku zakończony niepowodzeniem</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="430" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Zapłon wypełniający łuku zakończony niepowodzeniem</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Zapłon łuku nie powiódł się podczas napełniania lejka.<p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="431" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Nadzór spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru spawania obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="432" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Zapłon łuku zakończony niepowodzeniem</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Sprawdź urządzenia spawalnicze. Sygnał WeldOK.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /><p /></Actions>
+  </Message>
+  <Message number="433" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Zapłon wypełniający łuku zakończony niepowodzeniem</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Zapłon łuku zakończony niepowodzeniem z sygnałem WeldOk podczas napełniania lejka.<p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+  </Message>
+  <Message number="435" eDefine="SYS_ERR_AWD_USER_SIG1_ERROR">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał zdefiniowany przez użytkownika USERIO1 obniżył poziom podczas spawania.<p /><p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Przywracanie do stanu normalnego: Błąd nr <arg format="%.16s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="436" eDefine="SYS_ERR_AWD_USER_SIG2_ERROR">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał zdefiniowany przez użytkownika USERIO2 obniżył poziom podczas spawania.<p /><p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Przywracanie do stanu normalnego: Błąd nr <arg format="%.16s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="437" eDefine="SYS_ERR_AWD_USER_SIG3_ERROR">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał zdefiniowany przez użytkownika USERIO3 obniżył poziom podczas spawania.<p /><p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Przywracanie do stanu normalnego: Błąd nr <arg format="%.16s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="438" eDefine="SYS_ERR_AWD_USER_SIG4_ERROR">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał zdefiniowany przez użytkownika USERIO4 obniżył poziom podczas spawania.<p /><p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Przywracanie do stanu normalnego: Błąd nr <arg format="%.16s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="439" eDefine="SYS_ERR_AWD_USER_SIG5_ERROR">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał zdefiniowany przez użytkownika USERIO5 obniżył poziom podczas spawania.<p /><p />Nazwa spoiny: <arg format="%s" ordinal="3" />.<p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Przywracanie do stanu normalnego: Błąd nr <arg format="%.16s" ordinal="5" /> można usunąć przy użyciu programu obsługi błędów.<p /></Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_AWD_USER_SIG1_INFO">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><p />Sygnał <arg format="%s" ordinal="2" /> zdefiniowany przez użytkownika USERIO1 obniżył poziom podczas spawania.<p /></Description>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_AWD_USER_SIG2_INFO">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><p />Sygnał <arg format="%s" ordinal="2" /> zdefiniowany przez użytkownika USERIO2 obniżył poziom podczas spawania.<p /></Description>
+  </Message>
+  <Message number="442" eDefine="SYS_ERR_AWD_USER_SIG3_INFO">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><p />Sygnał <arg format="%s" ordinal="2" /> zdefiniowany przez użytkownika USERIO3 obniżył poziom podczas spawania.<p /></Description>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_AWD_USER_SIG4_INFO">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><p />Sygnał <arg format="%s" ordinal="2" /> zdefiniowany przez użytkownika USERIO4 obniżył poziom podczas spawania.<p /></Description>
+  </Message>
+  <Message number="444" eDefine="SYS_ERR_AWD_USER_SIG5_INFO">
+    <Title>Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><p />Sygnał <arg format="%s" ordinal="2" /> zdefiniowany przez użytkownika USERIO5 obniżył poziom podczas spawania.<p /></Description>
+  </Message>
+  <Message number="445" eDefine="SYS_ERR_AWD_GAS_SUP_INFO">
+    <Title>Nadzór gazu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru gazu obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="446" eDefine="SYS_ERR_AWD_WATER_SUP_INFO">
+    <Title>Nadzór wody</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru wody obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="447" eDefine="SYS_ERR_AWD_ARC_SUP_INFO">
+    <Title>Nadzór łuku</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru łuku obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="448" eDefine="SYS_ERR_AWD_VOLTAGE_SUP_INFO">
+    <Title>Nadzór napięcia</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru napięcia obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="449" eDefine="SYS_ERR_AWD_CURRENT_SUP_INFO">
+    <Title>Nadzór prądu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru prądu obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_AWD_WIREFEED_SUP_INFO">
+    <Title>Nadzór podawania drutu</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru podawania drutu obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_AWD_TORCH_SUP_INFO">
+    <Title>Nadzór palnika</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru palnika obniżył poziom podczas spawania.<p />Nazwa spoiny: <arg format="%s" ordinal="3" /><p />Czas od rozpoczęcia spawania: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="460" eDefine="SYS_ERR_AWD_WER_1">
+    <Title>Przywracanie po błędzie spawania</Title>
+    <Description>Parametry PROC wczytane przez <arg format="%s" ordinal="1" /><p />Zakończona konfiguracja przywracania po błędzie spawania.</Description>
+  </Message>
+  <Message number="461" eDefine="SYS_ERR_AWD_WER_2">
+    <Title>Przywracanie po błędzie spawania</Title>
+    <Description>Parametry PROC dla Przywracania po błędzie spawania nie mogły zostać wczytane w zadaniu <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_AWD_WER_3">
+    <Title>Przywracanie po błędzie spawania</Title>
+    <Description>Robot <arg format="%s" ordinal="1" /> przesunął się z pozycji błędu.<p />Robot dokona próby powrotu do pozycji błędu.</Description>
+  </Message>
+  <Message number="463" eDefine="SYS_ERR_AWD_EQ_CLASS_1">
+    <Title>Przywracanie po błędzie spawania zakończone niepowodzeniem</Title>
+    <Description>Nieprawidłowe użycie procedury Przywracanie po błędzie spawania.<p />Procedura serwisowa zdefiniowana przez użytkownika musi cofnąć robota na odległość do 50 mm od punktu przecięcia.</Description>
+    <Actions>Przeprogramuj procedurę serwisową.</Actions>
+  </Message>
+  <Message number="464" eDefine="SYS_ERR_AWD_EQ_CLASS_2">
+    <Title>Błąd klasy EquipmentClass</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p />Nie udało się wyładować określonej klasy EquipmentClass <arg format="%s" ordinal="3" />.</Description>
+  </Message>
+  <Message number="465" eDefine="SYS_ERR_AWD_EQ_CLASS_3">
+    <Title>Błąd klasy EquipmentClass</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p />Określona klasa EquipmentClass <arg format="%s" ordinal="3" /> nie została znaleziona w lokalizacji określonej ścieżką:<p /><arg format="%s" ordinal="4" /><p /></Description>
+  </Message>
+  <Message number="466" eDefine="SYS_ERR_AWD_INSTALL_1">
+    <Title>Instalacja aplikacji RW Arc </Title>
+    <Description>System spawania <arg format="%s" ordinal="3" /> (z <arg format="%s" ordinal="4" /> zainstalowanych) rozpoczęty w zadaniu <arg format="%s" ordinal="1" /><p />Aktywna klasa EquipmentClass <arg format="%s" ordinal="5" /><p />Status OK</Description>
+  </Message>
+  <Message number="467" eDefine="SYS_ERR_AWD_INSTALL_2">
+    <Title>Instalacja aplikacji RW Arc </Title>
+    <Description>Dezaktywacja i wyładowanie klasy EquipmentClass <arg format="%s" ordinal="5" /> zakończone niepowodzeniem.</Description>
+  </Message>
+  <Message number="468" eDefine="SYS_ERR_AWD_INSTALL_3">
+    <Title>Instalacja aplikacji RW Arc </Title>
+    <Description>System spawania <arg format="%s" ordinal="3" /> dezaktywowany w zadaniu <arg format="%s" ordinal="1" /><p />Status OK</Description>
+  </Message>
+  <Message number="469" eDefine="SYS_ERR_AWD_INSTALL_4">
+    <Title>Instalacja aplikacji RW Arc </Title>
+    <Description>Załadowanie i inicjalizacja klasy EquipmentClass <arg format="%s" ordinal="3" /> zakończone niepowodzeniem.</Description>
+  </Message>
+  <Message number="470" eDefine="SYS_ERR_AWD_CONFIG_1">
+    <Title>Błąd parametru konfiguracji</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p />Parametr konfiguracji PROC <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />nie został znaleziony w bazie danych konfiguracji.  </Description>
+    <Actions>Sprawdź instalację parametrów domeny PROC. </Actions>
+  </Message>
+  <Message number="471" eDefine="SYS_ERR_AWD_UNDEF_SIG">
+    <Title>Niezdefiniowany błąd sygnału</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> <p />Nie udało się określić wadliwego sygnału podczas fazy spawania <arg format="%s" ordinal="3" />.</Description>
+  </Message>
+  <Message number="472" eDefine="SYS_ERR_AWD_CONFIG_2">
+    <Title>Błąd parametru konfiguracji</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p />Parametr konfiguracji PROC <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />jest parametrem wymaganym.  </Description>
+    <Actions>Sprawdź instalację parametrów domeny PROC. </Actions>
+  </Message>
+  <Message number="473" eDefine="SYS_ERR_AWD_FRON_1">
+    <Title>Błąd urządzeń spawalniczych</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Błąd: <arg format="%s" ordinal="3" /><p />(format: ErrorCode ErrorText)<p /></Description>
+    <Actions>Sprawdź źródło zasilania.</Actions>
+  </Message>
+  <Message number="474" eDefine="SYS_ERR_AWD_SIGNAL_1">
+    <Title>Błąd sygnału EIO aplikacji RW Arc</Title>
+    <Description>Brak połączenia z sygnałem <arg format="%s" ordinal="3" /> w urządzeniu <arg format="%s" ordinal="4" />. </Description>
+    <Consequences>Spawanie nie będzie możliwe bez komunikacji z tym urządzeniem EIO. </Consequences>
+    <Actions>Sprawdź łącze komunikacyjne z urządzeniem EIO.</Actions>
+  </Message>
+  <Message number="475" eDefine="SYS_ERR_AWD_CAL_1">
+    <Title>Brak zmiennej kalibracji</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p />Brak zmiennej kalibracji określonej we właściwościach czujnika łuku. <p />Zostaną użyte domyślne dane kalibracji. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /> </Description>
+    <Consequences>Dane kalibracji są wymagane do optymalnej wydajności czujnika.</Consequences>
+  </Message>
+  <Message number="476" eDefine="SYS_ERR_AWD_CAL_2">
+    <Title>Błąd zmiennej kalibracji</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p />Określona zmienna Kalibracji <arg format="%s" ordinal="3" /> we właściwościach czujnika łuku nie została znaleziona w żadnym wczytanym module RAPID. <p />Zostaną użyte domyślne dane kalibracji. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /> </Description>
+    <Consequences>Dane kalibracji są wymagane do optymalnej wydajności czujnika.</Consequences>
+    <Actions>Sprawdź nazwę zmiennej właściwości czujnika łuku i upewnij się, że wczytany jest program kalibracji czujnika. </Actions>
+  </Message>
+  <Message number="477" eDefine="SYS_ERR_AWD_CAL_3">
+    <Title>Niezgodność nazwy urządzenia</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p />Nazwa urządzenia <arg format="%s" ordinal="3" /> we właściwościach czujnika łuku i ustawieniach komunikacji nie są zgodne.</Description>
+    <Consequences>Ta sama nazwa urządzenia musi być określona we właściwościach czujnika łuku i ustawieniach komunikacji, aby czujnik działał prawidłowo. </Consequences>
+  </Message>
+  <Message number="478" eDefine="">
+    <Title>Zatrzymanie procesu z powodu błędu stabilności WDM</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Aplikacja RW Arc zatrzymała proces spawania z powodu naruszenia stabilności Monitora danych spawania.<p /><p /></Consequences>
+    <Actions>Zobacz dziennik błędów Monitora danych spawania, aby uzyskać więcej informacji.</Actions>
+  </Message>
+  <Message number="479" eDefine="">
+    <Title>Zatrzymanie procesu z powodu błędu podpisu WDM</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /></Description>
+    <Consequences>Aplikacja RW Arc zatrzymała proces spawania z powodu naruszenia podpisu Monitora danych spawania.<p /></Consequences>
+    <Actions>Zobacz dziennik błędów Monitora danych spawania, aby uzyskać więcej informacji.</Actions>
+  </Message>
+  <Message number="480" eDefine="">
+    <Title>Zadanie spawania łukowego zajęte</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Wystąpił poważny problem z systemem plików.</Description>
+    <Actions>Należy wykonać ciepły start sterownika, aby rozwiązać problem.</Actions>
+  </Message>
+  <Message number="481" eDefine="">
+    <Title>Systemowy limit powtórzeń</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Osiągnięto maksymalną liczbę powtórzeń na poziomie systemowym. <p />System Misc, NoOfRetry=<arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>Zwiększ wartość parametru, aby uniknąć osiągnięcia limitu.</Actions>
+  </Message>
+  <Message number="482" eDefine="">
+    <Title>Zaktualizowano dane kalibracji czujnika</Title>
+    <Description>Zaktualizowano dane kalibracji czujnika w zadaniu: <arg format="%s" ordinal="3" /><p />Aktywne dane kalibracji:  <arg format="%s" ordinal="4" />=<arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="490" eDefine="">
+    <Title>Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Wejście przerwania zostało pozostawione włączone. Urządzenie zewnętrzne musi zresetować sygnał. <p />Interfejs WE/WY przywracania po błędzie spawania został wyłączony. Prześlij odpowiedź do panelu FlexPendant.</Description>
+  </Message>
+  <Message number="491" eDefine="">
+    <Title>Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Nieprawidłowa odpowiedź <arg format="%s" ordinal="3" /> dostarczona przez sygnał agiWER_Response.<p />Prawidłowy zakres: (<arg format="%s" ordinal="4" />)<p />Żądanie zostało zmienione na Przerwij.<p /></Description>
+  </Message>
+  <Message number="492" eDefine="">
+    <Title>Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Opcja wyjścia jest niedostępna. Żądanie zostało zmienione na MoveOut.</Description>
+  </Message>
+  <Message number="493" eDefine="">
+    <Title>Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />System oczekuje na powrót wejścia diWERAck do niskiego poziomu.</Description>
+  </Message>
+  <Message number="494" eDefine="">
+    <Title>Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Dostarczona wartość giWER_Response (<arg format="%s" ordinal="3" />) nie zawiera się w zakresie: (<arg format="%s" ordinal="4" />)<p />Żądanie zostało zmienione na: <arg format="%s" ordinal="5" /> </Description>
+  </Message>
+  <Message number="495" eDefine="">
+    <Title>Interfejs WE/WY przywracania po błędzie spawania</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><p />Interfejs przywracania po błędzie spawania został poprawnie skonfigurowany dla <arg format="%s" ordinal="3" /> <p />i jest gotowy do użycia.<p /></Description>
+  </Message>
+  <Message number="500" eDefine="SYS_ERR_AWD_TRACK_ERROR">
+    <Title>Błąd toru</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Sterownik robota przesłał 'blindcount'(trackdata) razy zapytanie o dane korekty z czujnika, ale nie otrzymał żadnych.   </Description>
+    <Actions>Sprawdź konfigurację i dane trackdata. Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.  </Actions>
+  </Message>
+  <Message number="501" eDefine="SYS_ERR_AWD_TRACKSTA_ERROR">
+    <Title>Błąd na początku toru</Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Brak jakichkolwiek prawidłowych danych z czujnika podczas wykonywania bieżącej instrukcji ArcX.  </Description>
+    <Actions>Sprawdź konfigurację i dane trackdata. Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.   </Actions>
+  </Message>
+  <Message number="502" eDefine="SYS_ERR_AWD_TRACK_CORR_ERROR">
+    <Title>Błąd korekty toru </Title>
+    <Description>Zadanie: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Korekta jest zbyt duża.   </Description>
+    <Actions>1. Sprawdź, czy definicje spoin w programie odzwierciedlają rzeczywiste spoiny. 2. Zwiększ wartość 'max_corr' w danych 'trackdata'.  Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.  </Actions>
+  </Message>
+  <Message number="503" eDefine="">
+    <Title>Określono nieprawidłowe dane arcflydata</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Wartość parametru <arg format="%s" ordinal="3" /> w danych arcflydata to <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>Przelot <arg format="%s" ordinal="5" /> nie będzie działał prawidłowo z tą wartością.</Consequences>
+    <Actions>Zwiększ wartość <arg format="%s" ordinal="3" /> w danych arcflydata na wartość większą niż zero.</Actions>
+  </Message>
+  <Message number="504" eDefine="">
+    <Title>Nieprawidłowe połączenie danych flydata</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Przelot <arg format="%s" ordinal="3" /> nie jest możliwy przy dokładnym punkcie.</Description>
+    <Consequences>Nie wystąpi przelot <arg format="%s" ordinal="3" /></Consequences>
+    <Actions>Zmień na punkt strefy w instrukcji ArcX<arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="505" eDefine="">
+    <Title>Określono nieprawidłowy punkt strefy</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Punkt strefy jest używany w instrukcji spawania <arg format="%s" ordinal="3" /> bez żadnych opcjonalnych danych arcflydata w instrukcji.</Description>
+    <Consequences>Punkt strefy zostanie przekształcony na punkt dokładny.</Consequences>
+    <Actions>Dodaj opcjonalny argument danych arcflydata do instrukcji ArcX<arg format="%s" ordinal="3" />, jeżeli wymagany jest przelot <arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="506" eDefine="">
+    <Title>Nieprawidłowe połączenie danych arcflydata</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Parametr arcflydata <arg format="%s" ordinal="3" /> ma wartość, która jest większa niż wartość parametru <arg format="%s" ordinal="4" />. </Description>
+    <Consequences>Wartość <arg format="%s" ordinal="3" /> zostanie zmniejszona do wartości <arg format="%s" ordinal="4" />.</Consequences>
+    <Actions>Zmniejsz wartość parametru <arg format="%s" ordinal="3" />, aby wartość była niższa lub równa wartości parametru <arg format="%s" ordinal="4" />.<p /></Actions>
+  </Message>
+  <Message number="507" eDefine="">
+    <Title>Błąd sygnału EIO aplikacji RW Arc</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Wartość argumentu <arg format="%s" ordinal="4" /> dla sygnału <arg format="%s" ordinal="3" /> jest poniżej minimalnej wartości logicznej (<arg format="%s" ordinal="5" />)<p /></Description>
+    <Consequences>Wartość sygnału <arg format="%s" ordinal="3" /> zostanie ustawiona na wartość minimalną <arg format="%s" ordinal="5" />.</Consequences>
+    <Actions>Sprawdź wartości <arg format="%s" ordinal="3" /> składników w danych seamdata i welddata. Zmień wartość lub zmień minimalną wartość logiczną dla sygnału <arg format="%s" ordinal="3" />, aby uniknąć pojawiania się tego komunikatu. </Actions>
+  </Message>
+  <Message number="508" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Nadzór wysuwania drutu</Title>
+    <Description>Zadanie: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Sygnał nadzoru wysuwania drutu został ustawiony na końcu spawania.</Description>
+    <Actions>Sprawdź, czy drut zablokował się na obiekcie.<p />Przywracanie do stanu normalnego: Błąd nr <arg format="%s" ordinal="3" /> można usunąć przy użyciu programu obsługi błędów.</Actions>
+  </Message>
+</Domain>

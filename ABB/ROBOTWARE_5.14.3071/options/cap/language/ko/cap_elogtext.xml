@@ -1,0 +1,362 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.3 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ko" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>PRE 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />PRE 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>PRE_START 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />PRE_START 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>START 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />START 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>MAIN 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />MAIN 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>END_MAIN 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />END_MAIN 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>POST1 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />POST1 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>END_POST1 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />END_POST1 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>POST2 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />POST2 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>END_POST2 프로세스 감시 단계</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />END_POST2 프로세스 단계를 감시하지 못했습니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구: <p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR"><Title>이동 시작 시간초과</Title><Description>태스크: <arg format="%.16s" ordinal="1" /><p />프로세스 시작과 로봇 이동 사이의 시간(<arg format="%s" ordinal="2" />초)이 너무 깁니다.</Description><Actions>프로세스 장치를 확인하십시오.</Actions></Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>응용 프로그램 프로세스 중단</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />응용 프로그램 프로세스가 올바르게 중단되지 않았습니다.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>후속 모션 단계를 실행할 수 없습니다.</Consequences>
+    <Causes>1. 응용 프로그램 이동 명령어 시퀀스의 논리 RAPID 명령어가 너무 많은 실행 시간을 소모합니다. <p />2. 응용 프로그램 이동 명령어 시퀀스의 마지막 명령어가 시퀀스 끝을 나타내지 않습니다.<p />3. 프로세스 종단점 너무 가까이에서 프로세스 오류가 발생했습니다. 프로세스 재시작이 수행되지 않습니다.<p /></Causes>
+    <Actions>지연의 원인이 되는 논리 명령어를 제거하거나<p />또는 <p />마지막 응용프로그램 이동 명령어가 끝 명령어임을 나타내는지 확인합니다.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>'Optical Tracking' 또는 'Weldguide' 옵션이 없습니다.</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />'Optical Tracking' 또는 'Weldguide' 옵션이 없으면 옵션 독립 변수 '\Track'을 사용할 수 없습니다.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>옵션 독립 변수 '\Track'을 제거하거나<p />또는 <p />장치에 적합한 'Optical Tracking' 또는 'Weldguide'를 포함하는 RobotWare 키를 주문하십시오.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Path Offset 옵션을 찾을 수 없습니다.</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />Path Offset 옵션이 없으면 '\Corr' 스위치를 사용할 수 없습니다.<p /><p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>'\Corr' 스위치를 제거하거나<p />또는<p />'Path Offset' 옵션을 포함하는 RobotWare 키를 주문합니다.</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>안전하지 않은 플라잉 엔드</Title>
+    <Description>응용 프로세스가 끝나기 전에 다음 RAPID 명령어까지 프로그램 실행이 진행하였습니다.</Description>
+    <Consequences>프로세스 오류가 발생하면 응용 프로세스는 작동 중 중지하지만 로봇 이동은 중지하지 않습니다.</Consequences>
+    <Causes>fly_end 명령어의 반경 및 fly_end 거리가 서로 일치하지 않습니다.</Causes>
+    <Actions>fly_end 거리를 늘리거나 fly_end가 포함된 명령어의 반경을 줄이십시오.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN"><Title>프로세스 데이터 버퍼 가득 참</Title><Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />프로세스 데이터 버퍼가 가득 찼습니다. 최신 프로세스 데이터 세트와 robtarget는 활성 명령어의 데이터 세트와 robtarget으로 교체되었습니다.</Description><Consequences>프로세스 데이터 세트와 robtarget를 건너 뛰었습니다. 경로 바로가기와 부적절한 프로세스 데이터로 이어질 수 있습니다.</Consequences><Causes>RAPID 프로그램에 순서대로 너무 많고 짧은 연속적인 프로세스 명령어가 들어있습니다.</Causes><Actions>연속적인 프로세스 명령의 길이를 늘리거나 프로세스 속도를 줄입니다.</Actions></Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN"><Title>동시 플라잉 용접이 너무 많음</Title><Description>태스크: <arg format="%s" ordinal="1" /><p />응용 프로그램 프로세스로 플라잉 시작과 플라잉 끝을 가지고 높은 프로세스 속도로 프로그램된 짧은 이동이 너무 많습니다.</Description><Consequences>로봇 컨트롤러 자원이 충분하지 않기 때문에 컨트롤러는 오류 상태로 들어갔습니다.</Consequences><Causes>1. 프로세스 속도가 너무 빠릅니다.<p />2. 플라잉 시작과 끝을 가진 프로세스 이동이 너무 짧습니다.</Causes><Actions>1. 프로세스 속도를 줄입니다.<p />2. 플라잉 시작 및/또는 끝을 제거합니다.<p />3. 프로세스 이동 길이를 늘립니다.</Actions></Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>감시 제한</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />감시 단계 중 하나에서 감시할 신호의 최대 수(최대 32)가 초과되었습니다.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>단계 <arg format="%s" ordinal="3" /> 의 감시에서 32개 제한을 충족하도록 신호를 제거합니다.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>알 수 없는 감시 목록</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />감시 목록 유형 <arg format="%.3s" ordinal="3" /> 을(를) 알 수 없습니다.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Consequences>감시가 설정되거나 제거되지 않습니다.</Consequences>
+    <Actions>감시 목록 유형을 변경합니다.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>활성 CAP 프로세스 없음</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />이 명령어의 활성 CAP 프로세스가 없습니다.<p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>설명서에 따라 <arg format="%s" ordinal="3" /> 을(를) 사용하고 있는지 확인합니다.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET"><Title>프로세스 시작을 허용하지 않음</Title><Description>태스크: <arg format="%s" ordinal="1" /><p />현재 명령어에서 프로세스를 시작할 수 없습니다<p /><arg format="%s" ordinal="2" /></Description><Causes>capdata.first_instr 값이 TRUE로 설정되지 않은 프로세스를 CAP 명령어 프로세스에서 시작해 보십시오.</Causes><Actions>capdata.first_instr에 대한 값을 TRUE로 설정하거나 capdata.first_instr = TRUE인 상태로 PP를 CAP 명령어로 이동하거나 또는 PP를 CAP 명령어가 아닌 명령어로 이동합니다.</Actions></Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE"><Title>로봇 이동 차단</Title><Description>태스크: <arg format="%s" ordinal="1" /><p />로봇 이동을 시작할 수 없습니다.<p /><arg format="%s" ordinal="2" /></Description><Causes>RAPID 명령어 'StopMove'가 이 이동 명령어 전에 실행되었습니다.</Causes><Actions>RAPID 명령어 'StartMove' 또는 'StartMoveRetry'를 실행하여 로봇 이동을 해제해야 합니다.</Actions></Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>잘못된 ICap 이벤트</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> 이(가) ICap 명령어에 대한 이벤트로 적합하지 않습니다.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>CAP 참조 설명서의 설명에 따라 유효한 ICap 이벤트 중 하나를 사용합니다. </Actions>
+  </Message>
+  
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>CAP_STOP의 TRAP 루틴 없음</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />CAP에는 CAP_STOP 이벤트에 대해 정의된 RAPID TRAP 루틴이 있어야 합니다.<p />이것은 RAPID 실행이 중지될 때 외부 장치를 중지하기 때문에 필수적입니다.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>RAPID 코드에 CAP_STOP에 대한 TRAP 루틴을 추가합니다. </Actions>
+  </Message>
+  
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>프로세스를 마치지 않고 건너뜁니다.</Title>
+    <Description>로봇이 이동 거리의 끝에 도달했습니다. 활성 응용프로그램 프로세스 없이 이동하기 위해 필요합니다. </Description>
+    <Actions>복구: <p />오류 핸들러에서 errno <arg format="%s" ordinal="1" /> 을(를) 처리할 수 있습니다. </Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>프로세스 감시 단계 END_PRE</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />프로세스 단계 END_PRE에 대한 감시 실패.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구:<p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>프로세스 감시 단계 START_POST1</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />프로세스 단계 START_POST1에 대한 감시 실패.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구:<p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>프로세스 감시 단계 START_POST2</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />프로세스 단계 START_POST2에 대한 감시 실패.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>실패한 신호를 확인합니다.<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />복구:<p />오류 핸들러에서 errno <arg format="%.16s" ordinal="5" /> 을(를) 처리할 수 있습니다.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>심각한 프로세스 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />심각한 프로세스 오류가 보고되었습니다. 오류 원인에 대한 자세한 내용은 이전 오류 메시지를 참조하십시오.</Description>
+    <Actions>시스템을 재시작하거나 프로그램 포인터를 이동하는 것이 좋습니다.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>잘못된 위브 형태</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 형태가 잘못되었습니다.<p />[형태 없음 = 0, 지그재그 형태 = 1, V-형태 = 2, 삼각형 형태 = 3]<p /></Description>
+    <Actions>형태 구성 요소를 수정합니다.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>잘못된 위브 길이</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 길이가 잘못되었습니다.<p />(0 - 1) [m]<p /></Description>
+    <Actions>구성 요소 길이를 수정합니다.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>잘못된 위브 사이클 시간</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 사이클 시간이 잘못되었습니다.<p />(0 -100) [s]<p /></Description>
+    <Actions>구성 요소 cycle_time을 수정합니다.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>잘못된 위브 너비</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 너비가 잘못되었습니다.<p />(0 - 1) [m]<p /></Description>
+    <Actions>구성 요소 너비를 수정합니다.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>잘못된 위브 높이</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 높이가 잘못되었습니다.<p />(0 - 1) [m]<p /></Description>
+    <Actions>구성 요소 높이를 수정합니다.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>잘못된 위브 dwell_left</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 dwell_left가 잘못되었습니다.<p />(0 - 1) [m]<p /></Description>
+    <Actions>구성 요소 dwell_left를 수정합니다.</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>잘못된 위브 dwell_center</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 dwell_center가 잘못되었습니다.<p />(0 - 1) [m]<p /></Description>
+    <Actions>구성 요소 dwell_center를 수정합니다.</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>잘못된 위브 dwell_right</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 dwell_right가 잘못되었습니다.<p />(0 - 1) [m]<p /></Description>
+    <Actions>구성 요소 dwell_right를 수정합니다.</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>잘못된 위브 기울기</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 기울기가 잘못되었습니다.<p />(-1 - 1) [m]<p /></Description>
+    <Actions>구성 요소 기울기를 수정합니다.</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>잘못된 위브 방향 각도</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 방향 각도가 잘못되었습니다.<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>구성 요소 방향을 수정합니다.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>잘못된 위브 기울기 각도</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 기울기 각도가 잘못되었습니다.<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>구성 요소 기울기를 수정합니다.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>잘못된 위브 회전 각도</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 회전 각도가 잘못되었습니다.<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>구성 요소 회전을 수정합니다.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>잘못된 수평 위브 오프셋입니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />잘못된 수평 위브 오프셋: </Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>잘못된 수직 위브 오프셋입니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />잘못된 수직 위브 오프셋:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>잘못된 위브 왼쪽 동기화</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 왼쪽 동기화 값이 잘못되었습니다.<p />(0 -100) [%]<p /></Description>
+    <Actions>capweavedata에서 구성 요소 ptrn_sync_left를 수정합니다.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>잘못된 위브 오른쪽 동기화</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />사용된 위브 오른쪽 동기화 값이 잘못되었습니다.<p />(0 -100) [%]<p /></Description>
+    <Actions>capweavedata에서 구성 요소 ptrn_sync_right를 수정합니다.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>허용되지 않는 위브 기울기</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />지그재그(=1) 이외의 형태에 기울기를 사용할 수 없습니다.<p /></Description>
+    <Actions>capweavedata에서 구성 요소 '기울기' 및/또는 '형태'를 수정합니다.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>너무 큰 위브 기울기</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />너비의 절반보다 큰 기울기를 사용할 수 없습니다.<p /></Description>
+    <Actions>capweavedata에서 구성 요소 '기울기' 및/또는 '너비'를 수정합니다.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>너무 큰 위브 dwell</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />길이보다 큰 dwell을 사용할 수 없습니다.<p />램프 기울기(진폭/길이)가 제한됩니다.<p /></Description>
+    <Actions>capweavedata에서 구성 요소 'dwell_right/center/left' 및/또는 'length'를 수정합니다.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>너무 큰 위브 기울기 변경</Title>
+    <Description>태스크: <arg format="%f" ordinal="1" /><p />허용되지 않는 큰 위브 기울기 변경입니다.<p />최대 <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>기울기에 대한 위브 조정 증분을 조정하거나 기울기 변경이 최대값보다 작은지 확인합니다.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>위브 너비 조정 오류</Title>
+    <Description>태스크: <arg format="%f" ordinal="1" /><p />허용되지 않는 큰 위브 너비 변경입니다.<p />최대 <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>너비에 대한 위브 조정 증분을 조정하거나 너비 변경이 최대값보다 작은지 확인합니다.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>위브 높이 조정 오류</Title>
+    <Description>태스크: <arg format="%f" ordinal="1" /><p />허용되지 않는 큰 위브 높이 변경입니다.<p />최대 <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>높이에 대한 위브 조정 증분을 조정하거나 높이 변경이 최대값보다 작은지 확인합니다.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>신호가 정의되지 않았습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><arg format="%16s" ordinal="3" /> 신호가 정의되지 않았습니다.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>eio.cfg에서 <arg format="%16s" ordinal="3" /> 신호를 정의합니다. </Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>신호가 지정되지 않았습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />신호가 지정되지 않았습니다.<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>DI 신호를 지정합니다. </Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>내부 오류가 발생했습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>'내부' 로그를 확인합니다. </Actions>
+  </Message>
+  
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL"><Title>잘못된 경로 수준</Title><Description>태스크: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />이 명령어는 이 경로 수준에서 허용되지 않습니다(<arg format="%d" ordinal="3" />).</Description><Actions>RestoPath를 이용하여 경로 수준 0로 변경합니다.</Actions></Message>
+  
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0"><Title>fine에서 z0으로 변경</Title><Description>태스크: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />'fine' 포인트는 프로세스 시퀀스 중간에 허용하지 않습니다.<p />영역 데이터는 'fine'에서 'z0'로 변경되었습니다.</Description><Actions>RAPID 명령어의 영역 데이터를 수정하십시오.</Actions></Message>
+  
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>추적 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />추적 오류입니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>조인트 정의를 확인합니다.<p />복구: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>추적 시작 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />추적 시작 오류입니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>captrackdata에서 조인트 정의를 확인합니다.<p />복구: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Track max path corr 오류</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />Track max path corr 오류입니다.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>captrackdata에서 조인트 정의와 max_corr를 확인합니다.<p />복구: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>통신 추적 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서와 컨트롤러 사이에 통신이 없습니다.</Description>
+    <Actions>하드웨어를 확인합니다.</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>추적 수정 손실</Title>
+    <Description>태스크: <arg format="%.16s" ordinal="1" /><p />전력 오류로 인해 추적이 손실되었습니다.<p /><p /></Description>
+    <Actions>PP를 메인으로 이동하거나 <arg format="%.40s" ordinal="2" /> 프로그램의 나머지 단계를 실행합니다. </Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>센서 측정이 없습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서 측정을 사용할 수 없습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>아직 센서가 준비되지 않았습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서가 준비되지 않았습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>센서에서 일반 오류가 발생했습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />일반 센서 오류입니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>센서를 사용 중입니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서를 사용 중입니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>알 수 없는 센서 명령입니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />일부 센서에 알 수 없는 명령이 전송되었습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>센서의 변수 또는 블록 번호가 잘못되었습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서에 대한 변수 번호나 블록 번호를 알 수 없습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>센서에서 외부 경보가 발생했습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />외부 센서 경보가 발생했습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>센서에서 카메라 경보가 발생했습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서 카메라에서 경보가 전송되었습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>센서에서 온도 경보가 발생했습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서 온도가 허용된 범위를 벗어났습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>센서 값이 범위를 벗어났습니다.</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서로 전송된 값이 범위를 벗어났습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>카메라 확인 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서 카메라 확인을 수행할 수 없습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>센서 통신 시간 초과</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서 통신에서 시간 초과가 발생했습니다.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>트래커 조정 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서: <arg format="%s" ordinal="4" /><p />올바른 트래커 조정을 수행하지 못했습니다.<p /></Description>
+    <Consequences>센서 <arg format="%s" ordinal="4" /> 이(가) 조정되지 않았으므로 추적에 사용할 수 없습니다.</Consequences>
+    <Causes>센서 툴의 x-, y-, z- 방향에서 구한 평균 조정 정밀도는 <arg format="%s" ordinal="2" />입니다. 원하는 평균 확인 정밀도는 다음과 같습니다: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>조정 판이 움직이지 않았는지 확인합니다. 센서 설정을 확인합니다. LTC를 시작하여 수동 조정 설정과 새로운 조정을 실행합니다.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>트래커 확인 오류</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서: <arg format="%s" ordinal="4" /><p />올바른 트래커 조정 확인을 수행하지 못했습니다.<p /></Description>
+    <Consequences>센서 <arg format="%s" ordinal="4" /> 이(가) 조정 정밀을 충족하지 않으므로 추적에 사용하기 불안정합니다.</Consequences>
+    <Causes>센서 툴의 x-, y-, z- 방향에서 구한 평균 확인 정밀도는 <arg format="%s" ordinal="2" />입니다. 원하는 평균 확인 정밀도는 다음과 같습니다: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>LTC를 시작하여 여러 가지 다른 측정 방법을 사용하여 수동 확인을 실행합니다. 문제가 지속되면 LTC에서 새로운 수동 조정을 실행합니다.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>왼쪽 랩 조인트 정의가 올바르지 않음</Title>
+    <Description>태스크: <arg format="%s" ordinal="1" /><p />센서: <arg format="%s" ordinal="4" /><p />왼쪽 조인트의 정의(숫자 <arg format="%s" ordinal="3" />)가 잘못되었습니다.<p /></Description>
+    <Consequences>센서 조정을 수행할 수 없습니다.</Consequences>
+    <Causes>왼쪽 랩 조인트에서 센서 툴의 y-방향에서 구한 측정치는 <arg format="%s" ordinal="2" /> mm입니다. 값은 양수여야 합니다.</Causes>
+    <Actions>센서(<arg format="%s" ordinal="4" />)의 PC 인터페이스에서 왼쪽 랩 조인트 정의(<arg format="%s" ordinal="3" />)를 확인하십시오. 오른쪽과 왼쪽 랩 조인트 정의 간에 교환도 가능합니다.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>센서 조정 데이터가 업데이트됨</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> 에 대한 센서 조정 데이터가 업데이트되었습니다(<arg format="%s" ordinal="3" /> 에서 <arg format="%s" ordinal="4" />).<p />태스크: <arg format="%s" ordinal="2" /></Description>
+    <Actions>RW Arc 없이 CAP를 사용하는 경우 RAPID 명령어<p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />를 다시 실행하여 CAP에서 업데이트된 센서 조정 데이터가 사용되도록 해야 합니다.</Actions>
+  </Message>
+</Domain>

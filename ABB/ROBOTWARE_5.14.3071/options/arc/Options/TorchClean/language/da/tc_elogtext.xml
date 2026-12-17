@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="da" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1700" max="1717">
+  <Message number="1701" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>MechClean-konfigurationsfejl for svejsebrænderservices. IO <arg format="%s" ordinal="1" /> IKKE fundet.</Description>
+  </Message>
+  <Message number="1702" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>MechClean-konfigurationsfejl for svejsebrænderservices. Kontroller PROC-konfig.-domæne.</Description>
+  </Message>
+  <Message number="1703" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>MechClean-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices kunne ikke finde: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1704" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>MechClean-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices prøvede at oprette adgang til en ugyldig type: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1705" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>MechClean-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices genererede en ukendt fejl under forsøg på at få adgang til: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1706" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>Wirecut-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices kunne ikke finde: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1707" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>Wirecut-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices prøvede at oprette adgang til en ugyldig type: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1708" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>Wirecut-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices genererede en ukendt fejl under forsøg på at få adgang til: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1709" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>Wirecut-konfigurationsfejl for svejsebrænderservices. IO <arg format="%s" ordinal="1" /> IKKE fundet.</Description>
+  </Message>
+  <Message number="1710" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>MechClean-konfigurationsfejl for svejsebrænderservices. Kontroller PROC-konfig.-domæne.</Description>
+  </Message>
+  <Message number="1711" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>Spray-konfigurationsfejl for svejsebrænderservices. Kontroller PROC-konfig.-domæne.</Description>
+  </Message>
+  <Message number="1712" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>Spray-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices kunne ikke finde: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1713" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>Spray-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices prøvede at oprette adgang til en ugyldig type: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1714" eDefine="">
+    <Title>Svejsebrænderservicefejl</Title>
+    <Description>Spray-konfigurationsfejl for svejsebrænderservices. Svejsebrænderservices genererede en ukendt fejl under forsøg på at få adgang til: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1715" eDefine="">
+    <Title>Advarsel for svejsebrænderservices
+</Title>
+    <Description>Spray-svejsebrænderservices indeholder IO, der ikke er konfigureret.
+</Description>
+  </Message>
+  <Message number="1716" eDefine="">
+    <Title>Advarsel for svejsebrænderservices
+</Title>
+    <Description>Wirecut-svejsebrænderservices indeholder IO, der ikke er konfigureret.
+</Description>
+  </Message>
+  <Message number="1717" eDefine="">
+    <Title>Advarsel for svejsebrænderservices
+</Title>
+    <Description>MechClean-svejsebrænderservices indeholder IO, der ikke er konfigureret.
+</Description>
+  </Message>
+</Domain>

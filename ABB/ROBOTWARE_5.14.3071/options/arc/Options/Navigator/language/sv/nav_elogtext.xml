@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Navigator-konfigurationsfel
+</Title>
+    <Description>Navigator-konfigurationsfel. IO <arg format="%s" ordinal="1" /> Hittades INTE.
+</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Navigator-konfigurationsfel
+</Title>
+    <Description>Navigator-konfigurationsfel. Navigator kunde inte hitta: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> i PROC-konfigurationen.
+</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Navigator-konfigurationsfel
+</Title>
+    <Description>Navigator-konfigurationsfel. Navigator försökte komma åt en ogiltig typ: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> i PROC-konfigurationen.
+</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Navigator-konfigurationsfel
+</Title>
+    <Description>Navigator-konfigurationsfel. Navigator erhöll ett okänt fel vid försök att komma åt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-konfigurationen.
+</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Navigator-fel.
+</Title>
+    <Description>Sfär med namnet <arg format="%s" ordinal="1" /> gick inte att hitta.
+</Description>
+    <Causes>Nominell punkt har inte tillräcklig noggrannhet.<p />Sökradien är för liten.
+</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Navigator-konfigurationsvarning
+</Title>
+    <Description>Navigator har okonfigurerad IO.
+</Description>
+  </Message>
+</Domain>

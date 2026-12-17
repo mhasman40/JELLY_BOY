@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="401">Gaz denetimi</Title>
+    <Title domain="11" number="402">Su denetimi</Title>
+    <Title domain="11" number="403">Ark denetimi</Title>
+    <Title domain="11" number="404">Voltaj denetimi</Title>
+    <Title domain="11" number="405">Akım denetimi</Title>
+    <Title domain="11" number="406">Tel beslemesi denetimi</Title>
+    <Title domain="11" number="407">Tel çubuk denetimi</Title>
+    <Title domain="11" number="408">Ark ateşleme başarısız</Title>
+    <Title domain="11" number="409">Stroboskop çizelgesi tanımsız</Title>
+    <Title domain="11" number="410">Çizelge aktarma hatası</Title>
+    <Title domain="11" number="411">İşleme durduruldu</Title>
+    <Title domain="11" number="412">Ark dolgusu ateşleme başarısız</Title>
+    <Title domain="11" number="413">Hamlaç denetimi</Title>
+    <Title domain="11" number="414">Kaynak denetimi</Title>
+    <Title domain="11" number="415">Kaynak Kapalı Denetimi zaman aşımı</Title>
+    <Title domain="11" number="416">Kaynak Kapalı Denetimi zaman aşımı</Title>
+    <Title domain="11" number="421">Gaz denetimi</Title>
+    <Title domain="11" number="422">Su denetimi</Title>
+    <Title domain="11" number="423">Ark denetimi</Title>
+    <Title domain="11" number="424">Voltaj denetimi</Title>
+    <Title domain="11" number="425">Akım denetimi</Title>
+    <Title domain="11" number="426">Tel beslemesi denetimi</Title>
+    <Title domain="11" number="427">İşleme durduruldu</Title>
+    <Title domain="11" number="428">Hamlaç denetimi</Title>
+    <Title domain="11" number="429">Ark ateşleme başarısız</Title>
+    <Title domain="11" number="430">Ark dolgusu ateşleme başarısız</Title>
+    <Title domain="11" number="431">Kaynak denetimi</Title>
+    <Title domain="11" number="432">Ark ateşleme başarısız</Title>
+    <Title domain="11" number="433">Ark dolgusu ateşleme başarısız</Title>
+    <Title domain="11" number="435">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="436">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="437">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="438">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="439">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="440">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="441">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="442">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="443">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="444">Kullanıcı tanımlı sinyal denetimi</Title>
+    <Title domain="11" number="445">Gaz denetimi</Title>
+    <Title domain="11" number="446">Su denetimi</Title>
+    <Title domain="11" number="447">Ark denetimi</Title>
+    <Title domain="11" number="448">Voltaj denetimi</Title>
+    <Title domain="11" number="449">Akım denetimi</Title>
+    <Title domain="11" number="450">Tel beslemesi denetimi</Title>
+    <Title domain="11" number="451">Hamlaç denetimi</Title>
+    <Title domain="11" number="460">Kaynak Hatası Kurtarma</Title>
+    <Title domain="11" number="461">Kaynak Hatası Kurtarma</Title>
+    <Title domain="11" number="462">Kaynak Hatası Kurtarma</Title>
+    <Title domain="11" number="463">Kaynak Hatası Kurtarma Başarısız</Title>
+    <Title domain="11" number="464">EquipmentClass Hatası</Title>
+    <Title domain="11" number="465">EquipmentClass Hatası</Title>
+    <Title domain="11" number="466">RW Ark Kurulumu </Title>
+    <Title domain="11" number="467">RW Ark Kurulumu </Title>
+    <Title domain="11" number="468">RW Ark Kurulumu </Title>
+    <Title domain="11" number="469">RW Ark Kurulumu </Title>
+    <Title domain="11" number="470">Yapılandırma Parametresi Hatası</Title>
+    <Title domain="11" number="471">Tanımsız Sinyal Hatası</Title>
+    <Title domain="11" number="472">Yapılandırma Parametresi Hatası</Title>
+    <Title domain="11" number="473">Kaynak Ekipmanı Hatası</Title>
+    <Title domain="11" number="474">RW Ark EIO sinyal hatası</Title>
+    <Title domain="11" number="475">Kalibrasyon değişkeni eksik</Title>
+    <Title domain="11" number="476">Kalibrasyon değişkeni hatası</Title>
+    <Title domain="11" number="477">Aygıt adı uyumsuzluğu</Title>
+    <Title domain="11" number="478">WDM Stabilite hatasından dolayı işleme durdu</Title>
+    <Title domain="11" number="479">WDM imza hatasından dolayı işleme durdu</Title>
+    <Title domain="11" number="480">Ark Kaynağı İşlemi Meşgul</Title>
+    <Title domain="11" number="481">Sistem yeniden deneme limiti</Title>
+    <Title domain="11" number="482">Sensör kalibrasyon verileri güncellendi</Title>
+    <Title domain="11" number="490">Kaynak Hatası Kurtarma IO Hatası</Title>
+    <Title domain="11" number="491">Kaynak Hatası Kurtarma IO Hatası</Title>
+    <Title domain="11" number="492">Kaynak Hatası Kurtarma IO Hatası</Title>
+    <Title domain="11" number="493">Kaynak Hatası Kurtarma IO Hatası</Title>
+    <Title domain="11" number="494">Kaynak Hatası Kurtarma IO Hatası</Title>
+    <Title domain="11" number="495">Kaynak Hatası Kurtarma IO Arayüzü</Title>
+    <Title domain="11" number="500">İzleme hatası</Title>
+    <Title domain="11" number="501">İzleme başlatma hatası</Title>
+    <Title domain="11" number="502">İzleme düzeltme hatası </Title>
+    <Title domain="11" number="503">Geçersiz arcflydata belirtildi</Title>
+    <Title domain="11" number="504">Geçersiz flydata kombinasyonu</Title>
+    <Title domain="11" number="505">Geçersiz zonepoint belirtildi</Title>
+    <Title domain="11" number="506">Geçersiz arcflydata kombinasyonu</Title>
+    <Title domain="11" number="507">RW Ark EIO sinyal hatası</Title>
+    <Title domain="11" number="508">Tel çubuk denetimi</Title>
+    <Title domain="11" number="1501">BullsEye Metin Hatası</Title>
+    <Title domain="11" number="1502">BullsEye Eski Mesajı</Title>
+    <Title domain="11" number="1503">BullsEye Hatası</Title>
+    <Title domain="11" number="1504">BullsEye Hatası</Title>
+    <Title domain="11" number="1505">BullsEye Hatası</Title>
+    <Title domain="11" number="1506">BullsEye Verisi Yüklendi</Title>
+    <Title domain="11" number="1507">BullsEye Hatası</Title>
+    <Title domain="11" number="1508">BullsEye Hatası</Title>
+    <Title domain="11" number="1509">BullsEye Hatası</Title>
+    <Title domain="11" number="1510">BullsEye Hatası</Title>
+    <Title domain="11" number="1511">BullsEye Verisi Kaydedildi</Title>
+    <Title domain="11" number="1512">BullsEye Hatası</Title>
+    <Title domain="11" number="1513">BullsEye Aleti Başlatıldı</Title>
+    <Title domain="11" number="1514">BullsEye Aleti Eklendi</Title>
+    <Title domain="11" number="1515">BullsEye Aleti Kaldırıldı</Title>
+    <Title domain="11" number="1516">BullsEye IO Hatası</Title>
+    <Title domain="11" number="1517">BullsEye Hatası</Title>
+    <Title domain="11" number="1518">BullsEye IO Hatası</Title>
+    <Title domain="11" number="1519">BullsEye RangeCheck Başarısız</Title>
+    <Title domain="11" number="1520">BullsEye RangeCheck Başarısız</Title>
+    <Title domain="11" number="1521">BullsEye RangeCheck Başarısız</Title>
+    <Title domain="11" number="1522">BullsEye RangeCheck Başarısız</Title>
+    <Title domain="11" number="1523">BullsEye BaseFrame Okuma Hatası</Title>
+    <Title domain="11" number="1524">BullsEye TCP Genişletildi</Title>
+    <Title domain="11" number="1525">BullsEye Kurulumu Tamamlandı</Title>
+    <Title domain="11" number="1526">BullsEye Kurulumu Başarısız</Title>
+    <Title domain="11" number="1527">BullsEye Hatası</Title>
+    <Title domain="11" number="1528">BullsEye Işını Hareket Etti</Title>
+    <Title domain="11" number="1529">BullsEye TCP’yi Güncelledi</Title>
+    <Title domain="11" number="1530">BullsEye Hatası</Title>
+    <Title domain="11" number="1531">BullsEye Hatası</Title>
+    <Title domain="11" number="1532">BullsEye Hatası</Title>
+    <Title domain="11" number="1533">BullsEye Hatası</Title>
+    <Title domain="11" number="1534">BullsEye Day1 TCP Güncellendi</Title>
+    <Title domain="11" number="1535">BullsEye Day1 TCP Güncellendi</Title>
+    <Title domain="11" number="1536">BullsEye Yeni TCP Reddedildi</Title>
+    <Title domain="11" number="1537">BullsEye TCP’yi Güncelledi</Title>
+    <Title domain="11" number="1538">BullsEye Hata Ayıklama Açık</Title>
+    <Title domain="11" number="1539">BullsEye Hata Ayıklama Kapalı</Title>
+    <Title domain="11" number="1540">BullsEye Hatası</Title>
+    <Title domain="11" number="1541">BullsEye TCP Sorunsuz</Title>
+    <Title domain="11" number="1551">SmarTac Yapılandırma Hatası</Title>
+    <Title domain="11" number="1552">SmarTac Yapılandırma Hatası</Title>
+    <Title domain="11" number="1553">SmarTac Yapılandırma Hatası</Title>
+    <Title domain="11" number="1554">SmarTac Yapılandırma Hatası</Title>
+    <Title domain="11" number="1555">SmarTac Yapılandırma Hatası</Title>
+    <Title domain="11" number="1556">SmarTac Sonucu</Title>
+    <Title domain="11" number="1557">SmarTac Arama İptal</Title>
+    <Title domain="11" number="1558">SmarTac Arama İptal</Title>
+    <Title domain="11" number="1559">SmarTac Sonucu</Title>
+    <Title domain="11" number="1560">SmarTac Arama İptal</Title>
+    <Title domain="11" number="1561">SmarTac Arama İptal</Title>
+    <Title domain="11" number="1562">SmarTac Sonucu</Title>
+    <Title domain="11" number="1563">SmarTac Arama İptal</Title>
+    <Title domain="11" number="1564">SmarTac Metin Hatası</Title>
+    <Title domain="11" number="1601">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1602">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1603">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1604">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1605">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1606">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1607">Üretim Monitörü Veritabanı</Title>
+    <Title domain="11" number="1608">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1609">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1610">Üretim Monitörü Veritabanı</Title>
+    <Title domain="11" number="1611">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1612">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1613">Üretim Monitörü Veritabanı</Title>
+    <Title domain="11" number="1614">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1615">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1616">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1617">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1618">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1619">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1620">Üretim Monitörü Eşleşmiyor</Title>
+    <Title domain="11" number="1621">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1622">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1623">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1624">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1625">Monitör Verileri Kaydedildi</Title>
+    <Title domain="11" number="1626">Üretim Monitörü Hatası</Title>
+    <Title domain="11" number="1627">Üretim Monitörü Zamanlayıcısı Sıfırlama</Title>
+    <Title domain="11" number="1628">Üretim Monitörü Zamanlayıcısı Sıfırlama</Title>
+    <Title domain="11" number="1629">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1630">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1631">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1632">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1633">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1634">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1635">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1636">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1637">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1638">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1639">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1640">Veritabanı Tablosu Oluşturuldu</Title>
+    <Title domain="11" number="1641">Veritabanı Tablosu Oluşturma Başarısız</Title>
+    <Title domain="11" number="1751">Gezgin Yapılandırma Hatası</Title>
+    <Title domain="11" number="1752">Gezgin Yapılandırma Hatası</Title>
+    <Title domain="11" number="1753">Gezgin Yapılandırma Hatası</Title>
+    <Title domain="11" number="1754">Gezgin Yapılandırma Hatası</Title>
+    <Title domain="11" number="1755">Gezgin hatası</Title>
+    <Title domain="11" number="1756">Gezgin Yapılandırma Uyarısı</Title>
+    <Title domain="11" number="1701">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1702">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1703">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1704">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1705">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1706">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1707">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1708">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1709">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1710">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1711">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1712">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1713">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1714">Hamlaç Servisleri Hatası</Title>
+    <Title domain="11" number="1715">Hamlaç Servisleri Uyarısı</Title>
+    <Title domain="11" number="1716">Hamlaç Servisleri Uyarısı</Title>
+    <Title domain="11" number="1717">Hamlaç Servisleri Uyarısı</Title>
+    <Title domain="11" number="1800">Geçersiz ayarlama parametresi</Title>
+    <Title domain="11" number="1801">Geçersiz Çizelge Numarası</Title>
+    <Title domain="11" number="1802">Desteklenmeyen SID dosyası sürümü</Title>
+    <Title domain="11" number="1803">Varsayılan Giriş/Çıkış Ünitesi Belirtilmedi</Title>
+    <Title domain="11" number="1804">Yapılandırma Verileri Bulunmadı</Title>
+    <Title domain="11" number="1805">EPROM Hatası</Title>
+    <Title domain="11" number="1806">RAM Hatası</Title>
+    <Title domain="11" number="1807">Harici RAM Hatası</Title>
+    <Title domain="11" number="1808">Güç Besleemsi Voltajı 5V Hatası</Title>
+    <Title domain="11" number="1809">Yüksek DC Voltajı Hatası</Title>
+    <Title domain="11" number="1810">Yüksek Sıcaklık Hatası</Title>
+    <Title domain="11" number="1811">Yüksek Primer Akım Hatası</Title>
+    <Title domain="11" number="1812">DC Voltajı Hatası</Title>
+    <Title domain="11" number="1813">DC Voltajı Hatası</Title>
+    <Title domain="11" number="1814">DC Voltajı Hatası</Title>
+    <Title domain="11" number="1815">Akım-servo / Tel hızı-servo Hatası</Title>
+    <Title domain="11" number="1816">İletişim Hatası</Title>
+    <Title domain="11" number="1818">İletişim Hatası</Title>
+    <Title domain="11" number="1819">Mesaj Kayıp</Title>
+    <Title domain="11" number="1821">MEK ile İrtibat Kaybedildi</Title>
+    <Title domain="11" number="1822">LUD ile İrtibat Kaybedildi</Title>
+    <Title domain="11" number="1823">Bataryayla Çalışan Hafıza Hatası</Title>
+    <Title domain="11" number="1824">Kabul Edilmeyen Ayarlar</Title>
+    <Title domain="11" number="1825">Uyumsuz Ayarlar</Title>
+    <Title domain="11" number="1826">Gönderme Arabelleğinde Taşma</Title>
+    <Title domain="11" number="1827">Alma Arabelleğinde Taşma</Title>
+    <Title domain="11" number="1829">Uyumsuz Kaynak Verileri Formatı</Title>
+    <Title domain="11" number="1830">Güvenlik Zamanlayıcısı Hatası</Title>
+    <Title domain="11" number="1832">Yığın Taşması</Title>
+    <Title domain="11" number="1833">Su Akışı Yok</Title>
+    <Title domain="11" number="1834">TIG Kartıyla İrtibat Kaybedildi</Title>
+    <Title domain="11" number="1850">Geçersiz Ayarlama Parametresi</Title>
+    <Title domain="11" number="1851">Geçersiz Çizelge Numarası</Title>
+    <Title domain="11" number="1852">Desteklenmeyen SID Dosyası</Title>
+    <Title domain="11" number="1853">Varsayılan Giriş/Çıkış Ünitesi Belirtilmedi</Title>
+    <Title domain="11" number="1854">Yapılandırma Verileri Bulunmadı</Title>
+    <Title domain="11" number="1855">Çizelge mevcut değil</Title>
+    <Title domain="11" number="1856">Program hafızası hatası (EPROM)</Title>
+    <Title domain="11" number="1857">Mikroişlemci RAM hatası</Title>
+    <Title domain="11" number="1858">Harici RAM hatası</Title>
+    <Title domain="11" number="1859">5V güç beslemesi düşük</Title>
+    <Title domain="11" number="1860">Ara DC voltajı limit dışı</Title>
+    <Title domain="11" number="1861">Yüksek sıcaklık</Title>
+    <Title domain="11" number="1862">Yüksek primer akım</Title>
+    <Title domain="11" number="1863">Düşük batarya voltajı veya güç beslemesi</Title>
+    <Title domain="11" number="1864">-15 V güç beslemesi</Title>
+    <Title domain="11" number="1865">+24 V güç beslemesi</Title>
+    <Title domain="11" number="1866">Akım-servo / kablo hızı-servo hatası</Title>
+    <Title domain="11" number="1867">İletişim hatası (uyarı)</Title>
+    <Title domain="11" number="1869">İletişim hatası</Title>
+    <Title domain="11" number="1870">Mesaj kayıp</Title>
+    <Title domain="11" number="1872">MEK ile irtibat kaybedildi</Title>
+    <Title domain="11" number="1873">İrtibat kaybeldi</Title>
+    <Title domain="11" number="1874">Bataryalı veri hafızası RAM’ında hafıza hatası</Title>
+    <Title domain="11" number="1875">RAM’da izin verilmeyen ayar verileri kayıtlı</Title>
+    <Title domain="11" number="1876">RAM’da uyumsuz ayar verileri kayıtlı</Title>
+    <Title domain="11" number="1877">Gönderme arabelleğinde taşma</Title>
+    <Title domain="11" number="1878">Alma arabelleğinde taşma</Title>
+    <Title domain="11" number="1880">Uyumsuz kaynak verileri formatı</Title>
+    <Title domain="11" number="1881">Program hatası</Title>
+    <Title domain="11" number="1883">Program verileri kaybedildi</Title>
+    <Title domain="11" number="1884">Su akışı yok</Title>
+    <Title domain="11" number="1885">TIG kartıyla irtibat kaybedildi</Title>
+    <Title domain="11" number="2400">Geçersiz ayarlama parametresi</Title>
+    <Title domain="11" number="2401">Çizelge numarası aralık dışı</Title>
+    <Title domain="11" number="2402">SID dosyası uyumlu değil</Title>
+    <Title domain="11" number="2403">Varsayılan Giriş/Çıkış ünitesi tanımlanmadı</Title>
+    <Title domain="11" number="2404">Yapılandırma verileri bulunmadı</Title>
+    <Title domain="11" number="2405">SID dosyası bozuk</Title>
+    <Title domain="11" number="2406">Geçersiz ayarlama parametresi</Title>
+    <Title domain="11" number="2407">Çizelge mevcut değil</Title>
+    <Title domain="11" number="2410">Program hafızası hatası (EPROM)</Title>
+    <Title domain="11" number="2411">Mikroişlemci RAM hatası</Title>
+    <Title domain="11" number="2412">Harici RAM hatası</Title>
+    <Title domain="11" number="2413">5V güç beslemesi düşük</Title>
+    <Title domain="11" number="2414">Ara DC voltajı limit dışı</Title>
+    <Title domain="11" number="2415">Yüksek sıcaklık</Title>
+    <Title domain="11" number="2416">Yüksek primer akım</Title>
+    <Title domain="11" number="2417">Düşük batarya voltajı veya güç beslemesi</Title>
+    <Title domain="11" number="2418">-15 V güç beslemesi</Title>
+    <Title domain="11" number="2419">+24 V güç beslemesi</Title>
+    <Title domain="11" number="2420">Akım-servo / kablo hızı-servo hatası</Title>
+    <Title domain="11" number="2421">İletişim hatası (uyarı)</Title>
+    <Title domain="11" number="2423">İletişim hatası</Title>
+    <Title domain="11" number="2424">Mesaj kayıp</Title>
+    <Title domain="11" number="2426">MEK ile irtibat kaybedildi</Title>
+    <Title domain="11" number="2427">İrtibat kaybeldi</Title>
+    <Title domain="11" number="2428">Bataryalı veri hafızası RAM’ında hafıza hatası</Title>
+    <Title domain="11" number="2429">RAM’da izin verilmeyen ayar verileri kayıtlı</Title>
+    <Title domain="11" number="2430">RAM’da uyumsuz ayar verileri kayıtlı</Title>
+    <Title domain="11" number="2431">Gönderme arabelleğinde taşma</Title>
+    <Title domain="11" number="2432">Alma arabelleğinde taşma</Title>
+    <Title domain="11" number="2434">Uyumsuz kaynak verileri formatı</Title>
+    <Title domain="11" number="2435">Program hatası</Title>
+    <Title domain="11" number="2436">Tel yok</Title>
+    <Title domain="11" number="2437">Program verileri kaybedildi</Title>
+    <Title domain="11" number="2438">Su akışı yok</Title>
+    <Title domain="11" number="2439">TIG kartıyla irtibat kaybedildi</Title>
+    <Title domain="11" number="2441">Gaz akışı yok</Title>
+    <Title domain="11" number="2500">Weld Data Monitor</Title>
+    <Title domain="11" number="2501">WDM Yapılandırma Hatası</Title>
+    <Title domain="11" number="2502">WDM Takma Ad IO Hatası</Title>
+    <Title domain="11" number="2503">WDM, WDM_SETTINGS’i okuyamadı</Title>
+    <Title domain="11" number="2504">WDM, WDM_SETTINGS’i okuyamadı</Title>
+    <Title domain="11" number="2505">WDM, WDM_STABILITY’i okuyamadı</Title>
+    <Title domain="11" number="2506">WDM, WDM_STABILITY’i okuyamadı</Title>
+    <Title domain="11" number="2507">WDM, WDM_SIGNATURE’ı okuyamadı</Title>
+    <Title domain="11" number="2508">WDM, WDM_SIGNATURE’ı okuyamadı</Title>
+    <Title domain="11" number="2509">WDM, WDM_TOLERANCE’ı okuyamadı</Title>
+    <Title domain="11" number="2510">WDM Öğrenme Sonuçları Kaydedildi</Title>
+    <Title domain="11" number="2511">WDM Öğrenme Tamamlandı</Title>
+    <Title domain="11" number="2512">WDM İmza Dosyası Erişilemez</Title>
+    <Title domain="11" number="2513">WDM İmza Dosyası Erişilemez</Title>
+    <Title domain="11" number="2514">WDM Sonuçları Dosyası Erişilemez</Title>
+    <Title domain="11" number="2515">WDM Veri Okuma Zaman Aşımı</Title>
+    <Title domain="11" number="2516">WDM Veri Sağlama Hatası</Title>
+    <Title domain="11" number="2517">WDM Bilinmeyen Hata</Title>
+    <Title domain="11" number="2518">WDM Bilinmeyen Hata</Title>
+    <Title domain="11" number="2519">WDM İmza Dosyası Çok Kısa</Title>
+    <Title domain="11" number="2520">WDM Dosya Erişim Hatası</Title>
+    <Title domain="11" number="2521">WDM Dosya Erişim Hatası</Title>
+    <Title domain="11" number="2522">WDM Dosya Erişim Hatası</Title>
+    <Title domain="11" number="2523">WDM Örnek Boyutu Hatası</Title>
+    <Title domain="11" number="2524">WDM Kaynak Sonu Hatası</Title>
+    <Title domain="11" number="2525">WDM Kaynak Başlatma Hatası</Title>
+    <Title domain="11" number="2526">WDM Öğrenme Başlatıldı</Title>
+    <Title domain="11" number="2527">WDM Metin Kaynak Hatası</Title>
+    <Title domain="11" number="2528">WDM Hafif İhlal</Title>
+    <Title domain="11" number="2529">WDM Önemli İhlal</Title>
+    <Title domain="11" number="2530">WDM Hatası</Title>
+    <Title domain="11" number="2531">WDM Tetikleme Hazır</Title>
+    <Title domain="11" number="2532">WDM Tetikleme Üyeliği Başarısız</Title>
+    <Title domain="11" number="2533">WDM Tetikleme IO Ayarları Başarısız</Title>
+    <Title domain="11" number="2534">WDM Örgüleme Frekansı Hatası</Title>
+    <Title domain="11" number="2535">WDM Örgüleme Frekansı Hatası</Title>
+    <Title domain="11" number="2536">WDM Örgüleme Değiştirme Hatası</Title>
+    <Title domain="11" number="2537">WDM Hızı Değiştirme Hatası</Title>
+    <Title domain="11" number="2538">WDM Dikiş Uzunluğu Değişti</Title>
+    <Title domain="11" number="2539">WDM Örnek Frekansı Hatası</Title>
+    <Title domain="11" number="2540">WDM Örnek Frekansı Hatası</Title>
+    <Title domain="11" number="2541">WDM Kaynak Verileri Değiştirme Hatası</Title>
+    <Title domain="11" number="2542">WDM Senkronizasyon Örnekleri</Title>
+    <Title domain="11" number="2543">WDM Senkronizasyon Örnekleri</Title>
+    <Title domain="11" number="2544">WDM Örnek Mesafesi Değişti</Title>
+</ExtractTitles>

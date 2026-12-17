@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="es" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Parámetro de ajuste no válido</Title>
+    <Description>Tarea:<arg format="%.16s" ordinal="1" /><p />Contexto: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> no es un parámetro de ajuste válido. <p /><p />MigRobTune permite los parámetros del 20 al 29 y del 31 al 41.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Número de programación no válido</Title>
+    <Description>Tarea:<arg format="%.16s" ordinal="1" /><p />Contexto: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> no es un número de programación válido. <p /><p />MigRobTune sólo permite las programaciones de 1 a 99.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>Archivo SID no admitido</Title>
+    <Description>Tarea:<arg format="%.16s" ordinal="1" /><p />Contexto: <arg format="%s" ordinal="2" /><p /><p />La versión del archivo SID no se admite.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>Unidad de E/S predeterminada no especificada</Title>
+    <Description>Tarea: <arg format="%s" ordinal="1" /><p /><p />Unidad de E/S predeterminada no especificada.<p />InstancePath: /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Atributo: use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Datos de configuración no encontrados</Title>
+    <Description>Tarea:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Atributo: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>La programación no existe</Title>
+    <Description>La programación <arg format="%s" ordinal="2" /> no existe en la fuente de alimentación <arg format="%s" ordinal="3" />, in <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Los resultados de soldadura no serán los esperados.</Consequences>
+    <Actions>Asegúrese de crear la programación antes de usarla en una instrucción de soldadura.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Error de memoria de programas (EPROM)</Title>
+    <Description>La memoria de programas está dañada en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Reinicie la máquina. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>Error de RAM de microprocesador</Title>
+    <Description>El microprocesador no puede escribir ni leer de la memoria interna de la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Reinicie la máquina. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Error de RAM externa</Title>
+    <Description>El microprocesador no puede escribir ni leer de la memoria externa de la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Reinicie la máquina. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>Tensión de alimentación de 5 V demasiado baja</Title>
+    <Description>La tensión de alimentación es demasiado baja en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>El proceso de soldadura actual se ha detenido y se impide la reanudación.</Consequences>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>Tensión de CC intermedia fuera de límites</Title>
+    <Description>La tensión es excesiva o insuficiente en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>La unidad de alimentación ha sido detenida y no puede ser iniciada.</Consequences>
+    <Causes>Una tensión excesiva puede deberse a alteraciones temporales graves de la fuente de alimentación o a una alimentación débil (alta inductancia del suministro o pérdida de una fase).</Causes>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Alta temperatura</Title>
+    <Description>El térmico de sobrecarga ha saltado en la unidad <arg format="%s" ordinal="1" /><p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>El proceso de soldadura actual se ha detenido y no puede ser reiniciado hasta el restablecimiento del corte.</Consequences>
+    <Actions>Compruebe que las entradas o salidas de aire no estén bloqueadas u obturadas con suciedad. Compruebe el ciclo de carga utilizado para asegurarse de que el equipo no se sobrecargue.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Tensión principal excesiva</Title>
+    <Description>La unidad de alimentación <arg format="%s" ordinal="1" /> consume demasiada intensidad de la alimentación de CC que la alimenta.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>La unidad de alimentación ha sido detenida y no puede ser iniciada.</Consequences>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Tensión insuficiente de la batería o la fuente de alimentación</Title>
+    <Description>Unidad: <arg format="%s" ordinal="1" /><p />Consulte la descripción que corresponde a la unidad interna: <arg format="%s" ordinal="3" /><p /><p />WDU: Tensión de batería baja de +3 V.<p />Tensión de batería demasiado baja en la unidad <arg format="%s" ordinal="1" />. Si la batería no es sustituida, se perderán todos los datos almacenados.<p /><p />PS: Alimentación de +15 V<p />La alimentación es excesiva o insuficiente en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>Alimentación de -15 V</Title>
+    <Description>La alimentación es excesiva o insuficiente en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>Alimentación de +24 V</Title>
+    <Description>La alimentación es excesiva o insuficiente en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Error de servo de intensidad / servo de velocidad de hilo</Title>
+    <Description>Unidad de E/S: <arg format="%s" ordinal="1" /><p />Código de error: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Error de comunicación (aviso)</Title>
+    <Description>La carga del bus CAN del sistema es excesiva temporalmente en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>La unidad de alimentación o alimentación de hilo ha perdido el contacto con la unidad de datos de soldadura.</Consequences>
+    <Actions>Compruebe que todos los equipos estén conectados correctamente. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  
+  <Message number="1869" eDefine="">
+    <Title>Error de comunicación</Title>
+    <Description>El bus CAN del sistema ha dejado temporalmente de funcionar debido a la existencia de una carga excesiva.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>El proceso de soldadura actual se detiene.</Consequences>
+    <Actions>Compruebe que todos los equipos estén conectados correctamente. Apague la fuente de alimentación para restablecer la unidad. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Mensajes perdidos</Title>
+    <Description>El microprocesador no es capaz de procesar los mensajes entrantes lo suficientemente rápido y se ha perdido información en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  
+  <Message number="1872" eDefine="">
+    <Title>Perdido el contacto con MEK</Title>
+    <Description>Unidad: <arg format="%s" ordinal="1" /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Contacto perdido</Title>
+    <Description>La unidad de datos de soldadura (WDU) ha perdido el contacto con la unidad de alimentación (PS) de la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>El proceso de soldadura actual se detiene.</Consequences>
+    <Actions>Compruebe los cables. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Error de memoria en RAM de memoria de datos alimentada por batería</Title>
+    <Description>La batería ha perdido tensión en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad. La unidad de datos de soldadura se restablece.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>Valores establecidos no permitidos en la RAM</Title>
+    <Description>Se han detectado valores no permitidos durante el arranque de la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Elimine todos los datos contenidos en la unidad de datos de soldadura.<p />Apague la alimentación principal para poner a cero la unidad. La unidad de soldadura se restablece.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>Valores establecidos incompatibles en la RAM</Title>
+    <Description>Se han especificado combinaciones no permitidas de datos de soldadura en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Desbordamiento de búfer de transmisión</Title>
+    <Description>La unidad de datos de soldadura no consigue transmitir información a las otras unidades con una velocidad suficiente en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Desbordamiento de búfer de recepción</Title>
+    <Description>La unidad de datos de soldadura no consigue procesar la información de las otras unidades con una velocidad suficiente.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad.</Actions>
+  </Message>
+  
+  <Message number="1880" eDefine="">
+    <Title>Formato de datos de soldadura no compatible</Title>
+    <Description>Unidad de E/S: <arg format="%s" ordinal="1" /><p />Código de error: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Error de programa</Title>
+    <Description>Algún problema ha impedido que el procesador realice sus tareas normales en el programa de la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>El programa se reinicia automáticamente. El proceso de soldadura actual se detendrá.</Consequences>
+    <Actions>Repase el manejo de los programas de soldadura durante la soldadura. Si el fallo se repite, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  
+  <Message number="1883" eDefine="">
+    <Title>Datos de programa perdidos</Title>
+    <Description>La ejecución de programas no funciona en la unidad <arg format="%s" ordinal="1" />.<p /><p />Código de fallo: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Apague la fuente de alimentación para restablecer la unidad. Si el fallo no desaparece, solicite la ayuda de un técnico de servicio.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>No hay flujo de agua</Title>
+    <Description>Unidad de E/S: <arg format="%s" ordinal="1" /><p />Código de error: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>Perdido el contacto con la tarjeta de TIG</Title>
+    <Description>Unidad de E/S: <arg format="%s" ordinal="1" /><p />Código de error: <arg format="%s" ordinal="2" /><p />Unidad interna: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

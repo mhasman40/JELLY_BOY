@@ -1,0 +1,290 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="zh" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblBullsEye
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblBullsEye 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Production Monitor 错误</Title>
+    <Description>配置错误。<p />Production Monitor 无法在 PROC 配置中找到：<p /><arg format="%s" ordinal="1" /><p />。</Description>
+    <Actions>检查 PROC 配置文件中的错误。</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Production Monitor 错误</Title>
+    <Description>配置错误。<p />Production Monitor 试图访问非法类型：PROC 配置中的 <p /><arg format="%s" ordinal="1" /><p />。</Description>
+    <Actions>检查 PROC 配置文件中的错误。</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Production Monitor 错误 </Title>
+    <Description>配置错误。<p />Production Monitor 在试图访问：PROC 配置中的 <p /><arg format="%s" ordinal="1" /><p /> 时出现未知错误。 </Description>
+    <Actions>检查 PROC 配置文件中的错误。 </Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Production Monitor 错误
+</Title>
+    <Description>文本资源错误。<p />Production Monitor 无法访问文本。<p />索引：  <arg format="%s" ordinal="1" /><p />文件：  <arg format="%s" ordinal="2" /></Description>
+    <Actions>向 ABB 报告。
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Production Monitor DB
+</Title>
+    <Description>在 WebWare 数据库中创建 tblCycRes 表。
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblCycRes
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblCycRes 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Production Monitor DB
+</Title>
+    <Description>在 WebWare 数据库中创建 tblSeamRes 表。
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblSeamRes
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblSeamRes 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Production Monitor DB
+</Title>
+    <Description>在 WebWare 数据库中创建 tblSeamEv 表。
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblSeamEv
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblSeamEv 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblCycleEv
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblCycleEv 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblGapEv
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblGapEv 表已成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Production Monitor 不匹配</Title>
+    <Description>任务 <arg format="%s" ordinal="2" /> 中 <arg format="%s" ordinal="1" /> 的部件信息已更改。 <p /></Description>
+    <Consequences>该部件储存的引用数据不再与部件程序链接。</Consequences>
+    <Actions>请删除引用文件以储存新数据。</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Production Monitor 错误</Title>
+    <Description>部件 <arg format="%s" ordinal="1" /> 的引用数据模块已加载。<p />试图卸载模块后重新加载。<p />任务名称： <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Production Monitor 错误</Title>
+    <Description>部件 <arg format="%s" ordinal="1" /> 的引用数据模块已加载。试图卸载已失败的模块。<p /> 任务名称： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>此异常情况会防碍 Production Monitor 正常工作，直到问题解决。</Consequences>
+    <Actions>从该任务中删除引用模块，然后从主机重新启动程序执行。</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Production Monitor 错误</Title>
+    <Description>部件 <arg format="%s" ordinal="1" /> 的引用数据模块不能卸载。<p />任务名称： <arg format="%s" ordinal="2" /></Description>
+    <Actions>从主机重新执行程序。</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Production Monitor 错误</Title>
+    <Description>不能从已存储的数据文件中读取部件的引用数据, <arg format="%s" ordinal="1" />.<p />任务名称: <arg format="%s" ordinal="2" /></Description>
+    <Causes>数据文件可能包含语法错误。</Causes>
+    <Actions>请删除引用数据文件以供新数据储存。</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>已保存 Production Monitor 数据</Title>
+    <Description>已成功保存 <arg format="%s" ordinal="1" /> 指定数据。<p /> 任务名称： <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Production Monitor 错误</Title>
+    <Description>保存部件 <arg format="%s" ordinal="1" /> 的引用数据文件时出现错误。<p />任务名称： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Production Monitor 无法执行监视活动。</Consequences>
+    <Actions>向 ABB 报告。</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Production Monitor 计时器重置</Title>
+    <Description>周期计时器已重置，以避免可能的溢出。<p /> ÈÎÎñÃû³Æ£º <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Production Monitor 计时器重置</Title>
+    <Description>电弧计时器已重置，以避免可能的溢出。<p />任务名称： <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblSmtc1D
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblSmtc1D 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblSmtcPart
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblSmtcPart 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblSmtcGroove
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblSmtcGroove 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblTchClean
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblTchClean 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblNavigSrchSp.
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblNavigSrchSp 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>创建 WebWare 表失败： tblNavigMeas1D.
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>检查 WebWare 服务器。
+</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>创建 DB 表
+</Title>
+    <Description>tblNavigMeas1D 表成功添加到 WebWare 数据库。
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>创建 DB 表失败
+</Title>
+    <Description>必须在自动模式下创建 WebWare  数据库表格。
+</Description>
+    <Consequences>Production Monitor 无法将数据载入数据库。
+</Consequences>
+    <Actions>切换到自动模式并重试。
+</Actions>
+  </Message>
+</Domain>

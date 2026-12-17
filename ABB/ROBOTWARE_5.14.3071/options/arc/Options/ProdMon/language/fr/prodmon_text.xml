@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="prodmon_text" Language="fr">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Ce module a été créé par programmation.</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Date de création</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Heure de création</Value>
+    <Comment>aucun</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Certaines soudures de cette pièce ne sont pas complètes ou ont été</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>signalées en raison d'une qualité médiocre. Marquez-les pour révision.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Pièce</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Nombre de joints attendus</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Longueur soudée</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Liste des joints problématiques</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Contrôle de production</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>soudures</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>sur</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>total</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

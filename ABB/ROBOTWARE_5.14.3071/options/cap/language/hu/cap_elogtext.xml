@@ -1,0 +1,386 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.1 $                                  -->
+<!--                                             -->
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>PRE processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült a PRE processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>PRE_START processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült a PRE_START processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>START processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült a START processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>MAIN processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült a MAIN processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>END_MAIN processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült az END_MAIN processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>POST1 processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült a POST1 processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>END_POST1 processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült az END_POST1 processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>POST2 processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült a POST2 processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>END_POST2 processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült az END_POST2 processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Mozgatás indítási időtúllépés</Title>
+    <Description>Taszk: <arg format="%.16s" ordinal="1" /><p />A processz indítása és a robot mozgatása közötti idő (<arg format="%s" ordinal="2" /> másodperc) túl hosszú.<p /></Description>
+    <Actions> Ellenőrizze a feldolgozó berendezést.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Az alkalmazási folyamat megszakadt</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Az alkalmazási folyamat nem fejeződött be megfelelően.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>A mozgatás utáni esetleges fázisok végrehajtása nem történt meg.</Consequences>
+    <Causes>1. Az alkalmazás-mozgatási utasítások szekvenciájában a logikai RAPID utasítások túl sok végrehajtási időt vesznek igénybe.<p />2. Az alkalmazás-mozgatási utasítások szekvenciájában az utolsó utasítás nem jelzi a szekvencia végét.<p />3. Processzhiba történt túl közel a processz végpontjához: nem történt meg a processz újraindítása.<p /></Causes>
+    <Actions>Távolítsa el a késedelmet okozó logikai utasításokat<p />vagy<p />ellenőrizze, hogy az alkalmazás utolsó mozgatási utasítása jelzi-e, hogy ez az utolsó.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Az „Optikai követés” vagy a „Weldguide” opció hiányzik.</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A „\Track” opcionális argumentum nem használható az „Optikai nyomon követés” vagy a „Hegesztésvezetés” opció nélkül.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Távolíts el a „\Track” opcionális argumentumot<p />vagy<p />Rendeljen olyan RobotWare kulcsot, amely a berendezéstől függően tartalmazza az „Optikai nyomon követés” vagy a „Hegesztésvezetés” opciót.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Hiányzik az Útvonal eltolása opció</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A „\Corr” kapcsoló nem használható az Útvonal eltolása opció nélkül.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Távolítsa el a „\Corr” kapcsolót<p />vagy<p />Rendeljen olyan RobotWare kulcsot, amely tartalmazza az „Útvonaleltolás” opciót.</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Nem biztonságos lebegő befejezés</Title>
+    <Description>A program végrehajtása folytatódott a következő RAPID utasításig, mielőtt az alkalmazás processze véget érne.</Description>
+    <Consequences>Ha processzhiba történik, az alkalmazás processze lebegve befejeződik, de a robot mozgása nem áll le.</Consequences>
+    <Causes>A zóna mérete és a lebegő befejezési utasítás fly_end távolság távolsága nem illeszkedik.</Causes>
+    <Actions>Növelje a fly_end távolságot vagy csökkentse a lebegő befejezést tartalmazó utasítás zónaméretét.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Processz adatpuffer megtelt</Title>
+    <Description>Taszk: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />A processz adatpuffere megtelt. A legutóbbi processzadat-készletet és a robtargetet felváltotta az aktív utasítás adatkészlete és robtargetje.</Description>
+    <Consequences>Egy processzadat-készlet és egy robtarget ki van hagyva. Ennek oka lehet az útvonal lerövidítései és nem megfelelő processzadatok.</Consequences>
+    <Causes>A RAPID program túl sok rövid folyamatos processzutasítást tartalmaz egymás után.</Causes>
+    <Actions>Vagy növelje meg a folyamatos processzutasítások hosszát,<p />vagy<p />csökkentse a processz sebességét.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Túl sok egyidejű lebegő hegesztés</Title>
+    <Description>Taszk: <arg format="%s" ordinal="1" /><p />Túl sok olyan rövid alkalmazásprocesszel rendelkező mozgatás van egymás után, amelynek lebegő indulása és leállása van, és amely nagy processzsebességgel van programozva.</Description>
+    <Consequences>Mivel a robotvezérlő erőforrásai nem elegendőek, a vezérlő hibaállapotba került.</Consequences>
+    <Causes>1. Túl nagy processzsebesség.<p />2. Túl rövid processzmozgatások lebegő indulással és leállással.</Causes>
+    <Actions>Ezt teheti:<p />1. Növelje a processzsebességet.<p />2. Távolítsa el a lebegő indulást és/vagy leállást.<p />3. Növelje a processzmozgatások hosszát.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Felügyeleti határérték</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Túllépte a felügyelendő jelek legnagyobb számát (max. 32) az egyik felügyeleti fázisban.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Távolítsa el a jeleket a felügyeletből a(z) <arg format="%s" ordinal="3" /> fázis esetében a 32-es határérték betartásához.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Ismeretlen felügyeleti lista</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A(z) <arg format="%.3s" ordinal="3" /> felügyeleti lista típusa ismeretlen.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>A felügyelet nincs beállítva vagy eltávolítva.</Consequences>
+    <Actions>Módosítsa a felügyeleti lista típusát.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Nincs aktív CAP processz</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Nincs aktív CAP processz az utasítás esetében.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>Ellenőrizze, hogy a(z) <arg format="%s" ordinal="3" /> használata a dokumentációnak megfelelően történik-e.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Processzindítás nem megengedett</Title>
+    <Description>Taszk: <arg format="%s" ordinal="1" /><p />nem lehet elindítani a processzt az aktuális utasításra<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Próbálja meg elindítani a processzt egy CAP utasításra, ahol a capdata.first_instr nem IGAZ értékre van állítva.</Causes>
+    <Actions>Vagy a capdata.first_instr legyen IGAZ értékre állítva,<p />  vagy<p />Helyezze át a programmutatót egy olyan CAP utasításra, ahol capdata.first_instr = TRUE,<p />  vagy<p />Helyezze át a programmutatót olyan utasításra, amely nem CAP utasítás.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Robotmozgatás blokkolva</Title>
+    <Description>Taszk: <arg format="%s" ordinal="1" /><p />Nem lehet elindítani a robot mozgatását.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>A "StopMove" RAPID utasítás már végre lett hajtva e mozgatási utasítás előtt.</Causes>
+    <Actions>A robot mozgatásának kioldásához végre kell hajtania a "StartMove" vagy a "StartMoveRetry" RAPID utasítást.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Érvénytelen ICap esemény</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A(z) <arg format="%.40s" ordinal="2" /> érvénytelen esemény az ICap utasítás esetében.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Használja a CAP referencia-kézikönyvben ismertetett egyik érvényes ICap eseményt.</Actions>
+  </Message>
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Nincs TRAP rutin a CAP_STOP esetében</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A CAP egy RAPID TRAP rutin definiálását igényli a CAP_STOP esemény esetében.<p />Erre a külső berendezés leállításához van szükség, amikor a RAPID végrehajtása leáll.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Egészítse ki a RAPID kódot egy TRAP rutinnal a CAP_STOP számára.</Actions>
+  </Message>
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Átlépés a processz befejezése nélkül</Title>
+    <Description>A robot elérte annak a távolságnak a végét, amelyet kértek tőle ahhoz, hogy aktív alkalmazási processz nélkül mozduljon el.</Description>
+    <Actions>Elhárítás:<p />Előfordulhat, hogy kezelnie kell a(z) <arg format="%s" ordinal="1" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>END_PRE processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült az END_PRE processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>START_POST1 processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült a START_POST1 processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>START_POST2 processzfelügyeleti fázis</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A felügyelet nem sikerült a START_POST2 processzfázis esetében.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a sikertelen jele(ke)t:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Elhárítás:<p />Lehet, hogy kezelnie kell a(z) <arg format="%.16s" ordinal="5" /> errno-t a hibakezelőben.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Végzetes processzhiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Végzetes processzhiba történt. Ellenőrizze a korábbi hibaüzeneteket, amelyekből bővebb tájékoztatást kaphat a hiba okáról.</Description>
+    <Actions>Kifejezetten ajánlott a rendszer újraindítása vagy a programmutató áthelyezése.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Érvénytelen lengetési alakzat</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Az alkalmazott lengetési alakzat érvénytelen:<p />[Nincs alakzat = 0, Cikkcakk alakzat = 1, V alak = 2, Háromszög alak = 3]<p /></Description>
+    <Actions>Javítsa ki az alakzat komponenst.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Érvénytelen lengetési hossz</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt lengetési hossz érvénytelen:<p />(0–1) [m]<p /></Description>
+    <Actions>Javítsa ki a komponens hosszát.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Érvénytelen lengetési ciklusidő</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt lengetési ciklusidő érvénytelen:<p />(0–100) [mp]<p /></Description>
+    <Actions>Javítsa ki a cycle_time komponenst.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Érvénytelen lengetési szélesség</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt lengetési szélesség érvénytelen:<p />(0–1) [m]<p /></Description>
+    <Actions>Javítsa ki a komponens szélességét.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Érvénytelen lengetési magasság</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt lengetési magasság érvénytelen:<p />(0–1) [m]<p /></Description>
+    <Actions>Javítsa ki a komponens magasságát.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Érvénytelen bal oldali lengetési késleltetés</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt dwell_left érvénytelen:<p />(0–1) [m]<p /></Description>
+    <Actions>Javítsa ki a dwell_left komponenst</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Érvénytelen középső lengetési késleltetés</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt dwell_center érvénytelen:<p />(0–1) [m]<p /></Description>
+    <Actions>Javítsa ki a dwell_center komponenst</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Érvénytelen jobb oldali lengetési késleltetés</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt dwell_center érvénytelen:<p />(0–1) [m]<p /></Description>
+    <Actions>Javítsa ki a dwell_right komponenst</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Érvénytelen lengetési torzítás</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt lengetési torzítás érvénytelen:<p />(-1–1) [m]<p /></Description>
+    <Actions>Javítsa ki a komponens torzítását.</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Érvénytelen lengetési irányszög</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt lengetési irányszög érvénytelen:<p />(-PI/2 – PI/2) [rad]<p /></Description>
+    <Actions>Javítsa ki a komponens dir értékét.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Érvénytelen lengetési dőlésszög</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt lengetési dőlésszög érvénytelen:<p />(-PI/2 – PI/2) [rad]<p /></Description>
+    <Actions>Javítsa ki a komponens tilt értékét.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Érvénytelen lengetési elfordulási szög</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A használt lengetési elfordulási szög érvénytelen:<p />(-PI/2 – PI/2) [rad]<p /></Description>
+    <Actions>Javítsa ki a komponens rot értékét.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Érvénytelen vízszintes lengetési eltolás</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A vízszintes lengetési eltolás érvénytelen:</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Érvénytelen függőleges lengetési eltolás</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A függőleges lengetési eltolás érvénytelen:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Érvénytelen bal oldali lengetési szinkronizálás</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A bal oldali lengetési szinkronizálási érték érvénytelen:<p />(0–100) [%]<p /></Description>
+    <Actions>Javítsa ki a ptrn_sync_left komponenst a capweavedata-ban.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Érvénytelen jobb oldali lengetési szinkronizálás</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />A jobb oldali lengetési szinkronizálási érték érvénytelen:<p />(0–100) [%]<p /></Description>
+    <Actions>Javítsa ki a ptrn_sync_right komponenst a capweavedata-ban.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>A lengetési torzítás nem megengedett</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Nem megengedett a torzítás használata a cikkcakktól (= 1) eltérő alakok esetében.<p /></Description>
+    <Actions>Javítsa ki a részegységek „bias” és/vagy „shape” értékét a capweavedata-ban.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>A lengetési torzítás túl nagy</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Nem megengedett olyan torzítás használata, amely nagyobb, mint a szélesség fele.<p /></Description>
+    <Actions>Javítsa ki a részegységek „bias” és/vagy „width” értékét a capweavedata-ban.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>A lengetési késleltetés túl nagy</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Nem megengedett olyan késleltetés használata, amely nagyobb, mint a hossza.<p />A fűrészfog emelkedése (amplitúdó/hossz) korlátozott.<p /></Description>
+    <Actions>Javítsa ki a részegységek „dwell_right/center/left” és/vagy „length” értékét a capweavedata-ban.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>A lengetési torzítás változása túl nagy</Title>
+    <Description>Feladat: <arg format="%f" ordinal="1" /><p />A lengetési torzítás változása nagyobb a megengedettnél.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Igazítsa ki a lengetés hangolásának késletetését a torzítás esetében és/vagy ellenőrizze, hogy a torzítás változása kisebb legyen, mint a maximum.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Lengetési szélesség hangolási hiba</Title>
+    <Description>Feladat: <arg format="%f" ordinal="1" /><p />A lengetési szélesség változása nagyobb a megengedettnél.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Igazítsa ki a lengetés hangolásának szélességét a torzítás esetében és/vagy ellenőrizze, hogy a szélesség változása kisebb legyen, mint a maximum.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Lengetési magasság hangolási hiba</Title>
+    <Description>Feladat: <arg format="%f" ordinal="1" /><p />A lengetési magasság változása nagyobb a megengedettnél.<p />Max. <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Igazítsa ki a lengetési magasság hangolásának növekedését és/vagy ellenőrizze, hogy a magasság változása kisebb legyen, mint a maximum.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Jel nincs definiálva</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A(z) <arg format="%16s" ordinal="3" /> jel nincs definiálva.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Definiálja a(z) <arg format="%16s" ordinal="3" /> jelet az eio.cfg fájlban.</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Nincs megadva jel</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Nincs megadva jel!<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Adjon meg egy DI jelet</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Belső hiba történt</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Ellenőrizze az „Internal” naplót.</Actions>
+  </Message>
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Nem megfelelő útvonalszint</Title>
+    <Description>Taszk: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Ez az utasítás nem megengedett ezen az útvonalszinten (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Állítsa 0-ra az útvonalszintet a RestoPath utasítással.</Actions>
+  </Message>
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0"><Title>Váltson fine-ról z0-ra</Title><Description>Taszk: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />"Fine" pont nem használható egy processzfolyamat közepén.<p />A zónaadatok "fine"-ról "z0'"-ra módosultak.</Description><Actions>Javítsa ki a RAPID utasítás zónaadatait.</Actions></Message>
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Varrat követési hiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Követési hiba.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a csukló definiálását.<p />Elhárítás: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Varratkövetés indítási hiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Követés indítási hiba.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a csukló definiálását a captrackdata-ban.<p />Elhárítás: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Követés max. útv. korrekció hiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Követés max. útv. korr. hiba.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Ellenőrizze a csukló definiálását és a max_corr értékét a captrackdata-ban.<p />Elhárítás: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Követés kommunikációs hiba</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Nincs kommunikáció az érzékelő és a vezérlő között.</Description>
+    <Actions>Ellenőrizze a hardvert</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Követési korrekció elveszett</Title>
+    <Description>Feladat: <arg format="%.16s" ordinal="1" /><p />Követés elveszett áramkimaradás miatt. <p /><p /><arg format="%.40s" ordinal="2" /><p /><p /></Description>
+    <Actions>Helyezze át a programmutatót a főrutinba vagy haladjon végig a CAP műveletsor többi lépését.</Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Nincs mérési eredmény az érzékelőnél</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Nincs elérhető mérési eredmény az érzékelőnél.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Az érzékelő még nem áll készen</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Az érzékelő még nem áll készen.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Általános hiba az érzékelő felől</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Általános érzékelő hiba.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Foglalt érzékelő</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Az érzékelő foglalt.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Ismeretlen parancs az érzékelő felé</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Az érzékelő számára ismeretlen parancs lett küldve.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Illegális változó vagy blokk szám az érzékelőben </Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />A változó vagy a blokk száma ismeretlen az érzékelő számára.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Külső riasztás az érzékelőtől</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Külső érzékelő riasztás történt.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Kamera riasztás az érzékelőtől</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Az érzékelő kamerája riasztást küldött.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Hőmérsékleti riasztás az érzékelőtől</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Az érzékelő hőmérséklete a megengedett tartományon kívül van.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Az érzékelőnek küldött érték tartományon kívül</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Az érzékelőnek küldött érték tartományon kívül van.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Kameraellenőrzés sikertelen</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Nem lehetett elvégezni az érzékelő kamera ellenőrzését.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Érzékelő kommunikációs időtúllépés</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Időtúllépés történt az érzékelővel való kommunikációs során.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Nyomkövető kalibrációs hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Érzékelő: <arg format="%s" ordinal="4" /><p />Nem lehetett elvégezni a nyomkövető érvényes kalibrálását.<p /></Description>
+    <Consequences>A(z) <arg format="%s" ordinal="4" /> érzékelő nincs kalibrálva, így nem lehet nyomkövetésre használni.</Consequences>
+    <Causes>Az érzékelő szerszám X, Y és Z irányában kapott átlagos kalibrálási pontosságok: <arg format="%s" ordinal="2" />. A kívántak: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Ellenőrizze, hogy a kalibrálási lemez nem mozdult-e el. Ellenőrizze az érzékelő beállításait. Az LTC elindításával indítsa el a kalibrálás manuális beállítását és egy új kalibrálást.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Nyomkövető ellenőrzési hiba</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Érzékelő: <arg format="%s" ordinal="4" /><p />Nem lehetett elvégezni a nyomkövető érvényes kalibrálását.<p /></Description>
+    <Consequences>A(z) <arg format="%s" ordinal="4" /> érzékelő nem felel meg a kalibrálási pontosságnak és ezért nem lesz megbízható a nyomkövetése.</Consequences>
+    <Causes>Az érzékelő szerszám X, Y és Z irányában kapott átlagos ellenőrzési pontosságok: <arg format="%s" ordinal="2" />. A kívántak: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Az LTC elindításával futtasson le egy manuális kalibrálást más mérési számokkal. Ha a probléma továbbra is fennáll, futtasson le új manuális kalibrálást az LTC-ből.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>A bal oldali átlapolt illesztés definíciója helytelen</Title>
+    <Description>Feladat: <arg format="%s" ordinal="1" /><p />Érzékelő: <arg format="%s" ordinal="4" /><p />A bal oldali illesztés definíciója (<arg format="%s" ordinal="3" /> szám) helytelen.<p /></Description>
+    <Consequences>Nem lehet elvégezni az érzékelő kalibrálását.</Consequences>
+    <Causes>A bal oldali átlapolt illesztésen lévő érzékelő szerszám Y irányában kapott mérési eredmény: <arg format="%s" ordinal="2" /> mm. Az értéknek pozitívnak kell lennie.</Causes>
+    <Actions>Ellenőrizze a bal oldali átlapolt illesztés definícióját (<arg format="%s" ordinal="3" />) az érzékelő (<arg format="%s" ordinal="4" />) Pc-interfészében. Vagy váltson át a jobb és a bal oldali átlapolt illesztés definíciója között.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Érzékelő kalibrálási adatai frissítve</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> esetében az érzékelő kalibrációs adatai (<arg format="%s" ordinal="3" /> és <arg format="%s" ordinal="4" />) frissítve vannak.<p />Feladat: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Ha RW Arc nélkül használja a CAP-t, újra kell futtatnia a <p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />RAPID utasítást, hogy a CAP az érzékelő frissített kalibrálási adatait használja.</Actions>
+  </Message>
+</Domain>

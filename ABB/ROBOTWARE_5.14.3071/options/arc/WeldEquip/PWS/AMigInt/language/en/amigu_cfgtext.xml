@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-se" cfgTextVersion="1.0">
+  <Text resourceID="amigi000">PROC</Text>
+  <Text resourceID="amigi001">AristoMigUser properties</Text>
+  <Text resourceID="amigi002">Task name</Text>
+  <Text resourceID="amigi003">Use default IO</Text>
+</Resources>

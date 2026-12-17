@@ -1,0 +1,390 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.1 $																	-->
+<!--																						 -->
+<Domain elogDomain="PROC" domainNo="11" lang="en" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Process Supervision Phase PRE</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Process Supervision Phase PRE_START</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase PRE_START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Process Supervision Phase START</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase START.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Process Supervision Phase MAIN</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Process Supervision Phase END_MAIN</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase END_MAIN.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Process Supervision Phase POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Process Supervision Phase END_POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase END_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Process Supervision Phase POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Process Supervision Phase END_POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase END_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Movement start timeout</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Time (<arg format="%s" ordinal="2" /> second(s)) between start of process and Robot movement is too long.<p /></Description>
+    <Actions> Check your process equipment.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Application process interrupted</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The application process was not terminated properly.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Eventual post-motion phases were not executed.</Consequences>
+    <Causes>1. Logical RAPID instructions in a sequence of application movement instructions consuming too much execution time.<p />2. The last instruction in the sequence of application movement instructions, that does not indicate the sequence end.<p />3. A process error occurred too close to the endpoint of the process: a process restart is not performed.<p /></Causes>
+    <Actions>Remove the logical instructions, that cause the delay,<p />or<p />check, that the last application movement instruction indicates, that it is the last one.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Option 'Optical Tracking' or 'Weldguide' is missing</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The optional argument '\Track' may not be used without the option 'Optical Tracking' or 'Weldguide'.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Remove the optional argument '\Track'<p />or<p />Order a RobotWare key that, depending on your equipment, contains the option 'Optical Tracking' or 'Weldguide'.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Option Path Offset is missing</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The switch '\Corr' may not be used without the option Path Offset.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Remove the switch '\Corr'<p />or<p />Order a RobotWare key, that contains the option 'Path Offset'.</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Unsafe flying end</Title>
+    <Description>Program execution has proceeded to the next RAPID instruction before the application process finished.</Description>
+    <Consequences>If a process error occurs, the application process will be stopped on the fly, but the robot movement will not be stopped.</Consequences>
+    <Causes>The zone size and the fly_end distance of the flying end instruction do not fit together.</Causes>
+    <Actions>Increase fly_end distance or decrease the zone size of the instruction with flying end.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Process data buffer full</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />The process data buffer is full. The latest process data set and robtarget has been replaced by the data set and robtarget of the active instruction.</Description>
+    <Consequences>A set of process data and a robtarget are skipped. This could result in path shortcuts and inadequate process data.</Consequences>
+    <Causes>The RAPID program contains too many short continuous process instructions in sequence.</Causes>
+    <Actions>Either increase the length of the continuous process instructions<p />or<p />reduce process speed.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Too many concurrent flying welds</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />There are too many short movements with application process in sequence, that have flying start and flying end and that are programmed with a high process speed.</Description>
+    <Consequences>Because the robot controller resources are not sufficient, the controller entered an error state.</Consequences>
+    <Causes>1. Too high process speed.<p />2. Too short process movements with flying start and end.</Causes>
+    <Actions>You can:<p />1. Decrease the process speed.<p />2. Remove the flying start and/or end.<p />3. Increase the length of the process movements.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Supervision limit</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The maximum number of signals to be supervised (max. 32) has been exceeded in one of the supervision phases.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Remove signals from supervision for phase <arg format="%s" ordinal="3" /> in order to meet the limit of 32.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Unknown supervision list</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The Supervision list type <arg format="%.3s" ordinal="3" /> is unknown.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Supervision is not set up or removed.</Consequences>
+    <Actions>Change the supervision list type.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>No active CAP process</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />There is no active CAP process for this instruction.<p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>Verify that <arg format="%s" ordinal="3" /> is used according to documentation.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Process start not allowed</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />It is not possible to start the process on the current instruction<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>You try to start the process on a CAP instruction, where the value for capdata.first_instr is not set to TRUE.</Causes>
+    <Actions>Either set the value for capdata.first_instr to TRUE<p />  or<p />Move the PP to a CAP instruction with capdata.first_instr = TRUE<p />  or<p />Move the PP to an instruction that is not a CAP instruction.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Robot movement is blocked</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />It is not possible to start the robot movement.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>The RAPID instruction 'StopMove' has been executed prior to this movement instruction.</Causes>
+    <Actions>You have to execute the RAPID instruction 'StartMove' or 'StartMoveRetry' to unblock the movement of the Robot.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Invalid ICap Event</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> is invalid as event for the instruction ICap.<p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Use one of the valid ICap events described in the reference manual for CAP.</Actions>
+  </Message>
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>No TRAP routine for CAP_STOP</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />CAP requires a RAPID TRAP routine to be defined for the event CAP_STOP.<p />This is necessary as to stop external equipment when RAPID execution stops.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Add a TRAP routine for CAP_STOP in your RAPID code.</Actions>
+  </Message>
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Skip without process finished</Title>
+    <Description>The robot has reached the end of the distance it was requested to move without active application process.</Description>
+    <Actions>Recovery:<p />You might want to handle errno <arg format="%s" ordinal="1" /> in your error handler</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Process Supervision Phase END_PRE</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase END_PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Process Supervision Phase START_POST1</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase START_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Process Supervision Phase START_POST2</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Supervision failed for process phase START_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check the signal(s) that failed:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Recovery:<p />You might want to handle errno <arg format="%.16s" ordinal="5" /> in your error handler</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Fatal process error</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />A fatal process error has been reported. Check previous error messages for more information about the reason of the error.</Description>
+    <Actions>A restart of the system or move of program pointer is highly recommended.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Invalid weave shape</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave shape used is invalid:<p />[No shape = 0, Zig-zag shape = 1, V-shape = 2, Triangular shape = 3]<p /></Description>
+    <Actions>Correct the shape component.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Invalid weave length</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave length used is invalid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Correct the component length.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Invalid weave cycle time</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave cycle time used is invalid:<p />(0 - 100) [s]<p /></Description>
+    <Actions>Correct the component cycle_time.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Invalid weave width</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave width used is invalid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Correct the component width.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Invalid weave height</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave height used is invalid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Correct the component height</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Invalid weave dwell left</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave dwell_left used is invalid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Correct the component dwell_left</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Invalid weave dwell center</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave dwell_center used is invalid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Correct the component dwell_center</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Invalid weave dwell right</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave dwell_right used is invalid:<p />(0 - 1) [m]<p /></Description>
+    <Actions>Correct the component dwell_right</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Invalid weave bias</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave bias used is invalid:<p />(-1 - 1) [m]<p /></Description>
+    <Actions>Correct the component bias</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Invalid weave direction angle</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave direction angle used is invalid:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Correct the component dir</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Invalid weave tilt angle</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave tilt angle used is invalid:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Correct the component tilt</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Invalid weave rotation angle</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave rotation angle used is invalid:<p />(-PI/2 - PI/2) [rad]<p /></Description>
+    <Actions>Correct the component rot</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Invalid horizontal weave offset</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The horizontal weave offset is invalid:</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Invalid vertical weave offset</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The vertical weave offset is invalid:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Invalid weave sync left</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave sync left value is invalid:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Correct the component ptrn_sync_left in capweavedata.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Invalid weave sync right</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />The weave sync right value is invalid:<p />(0 - 100) [%]<p /></Description>
+    <Actions>Correct the component ptrn_sync_right in capweavedata.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Weave bias not allowed</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />It is not allowed to use bias for shapes other than Zig-zag (=1).<p /></Description>
+    <Actions>Correct the components 'bias' and/or 'shape' in capweavedata.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Weave bias too big</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />It is not allowed to use a bias that is bigger than half the width.<p /></Description>
+    <Actions>Correct the components 'bias' and/or 'width' in capweavedata.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Weave dwell too big</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />It is not allowed to use a dwell that is bigger than the length.<p />The ramp slope (amplitude/length) is limited.<p /></Description>
+    <Actions>Correct the components 'dwell_right/center/left' and/or 'length' in capweavedata.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Weave bias change too big</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />The weave bias change is bigger than allowed.<p />Max <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Adjust weave tuning increment for bias, and/or check that the change of the bias is less than the maximum.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Weave width tuning error</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />The weave width change is bigger than allowed.<p />Max <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Adjust weave tuning increment for width, and/or check that the change of the width is less than the maximum.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Weave height tuning error</Title>
+    <Description>Task: <arg format="%f" ordinal="1" /><p />The weave height change is bigger than allowed.<p />Max <arg format="%s" ordinal="2" /> [m]<p /></Description>
+    <Actions>Adjust weave height tuning increment, and/or check that the change of the height is less than the maximum.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Signal not defined</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The signal <arg format="%16s" ordinal="3" /> is not defined.<p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Define the signal <arg format="%16s" ordinal="3" /> in eio.cfg</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>No Signal specified</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />No signal specified!<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Specify a DI signal</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>An internal error occurred</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Check the 'Internal' Log.</Actions>
+  </Message>
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Wrong path level</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />This instruction is not allowed on this path level (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Use RestoPath, to change to path level 0.</Actions>
+  </Message>
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Change from fine to z0</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />A 'fine' point is not allowed in the middle of a Process sequence.<p />The zone data was changed from 'fine' to 'z0'.</Description>
+    <Actions>Correct your RAPID instruction's zone data.</Actions>
+  </Message>
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Track error</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Track error.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check joint definition.<p />Recovery: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Track start error</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Track start error.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check joint definition in captrackdata.<p />Recovery: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Track max path corr error</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Track max path corr error.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Check joint definition and max_corr in captrackdata.<p />Recovery: <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Track communication error</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />No communication between sensor and controller.</Description>
+    <Actions>Check the hardware</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Track correction lost</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Track lost due to power fail. <p /><p /><arg format="%.40s" ordinal="2" /><p /><p /></Description>
+    <Actions>Move PP to main, or step through the rest of the CAP sequence.</Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>No Sensor Measurement</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />No sensor measurement available.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Sensor Not ready yet</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The sensor is not ready.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>General error from sensor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />General sensor error.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Sensor busy</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The sensor is busy.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Unknown command to sensor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Some for the sensor unknown command was sent.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Illegal variable or block number in sensor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The variable number or block number is unknown to the sensor.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>External alarm from sensor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />An external sensor alarm occurred.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Camera alarm from sensor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The sensor camera sent an alarm.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Temperature alarm from sensor</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The sensor temperature is out of admitted bounds.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>Value to sensor out of range</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />The value sent to the sensor is out of bounds.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Camera check failed</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />It was not possible to perform a sensor camera check.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Sensor communication time out</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Timeout occured in communication with the sensor.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Tracker calibration error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />It was not possible to perform a valid tracker calibration.<p /></Description>
+    <Consequences>The sensor <arg format="%s" ordinal="4" /> is not calibrated, thus should not be used for tracking.</Consequences>
+    <Causes>The average calibration precisions obtained in the x-, y-, z- directions of the sensor tool are: <arg format="%s" ordinal="2" />. The desired ones are: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Verify that the calibration plate has not been moved. Check the sensor settings. Start LTC to run a manual calibration setup followed by a new calibration.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Tracker verification error</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />It was not possible to perform a valid tracker calibration verification.<p /></Description>
+    <Consequences>The sensor <arg format="%s" ordinal="4" /> does not meet the calibration precision and will therefore be unreliable for tracking.</Consequences>
+    <Causes>The average verification precisions obtained in the x-, y-, z- directions of the sensor tool are: <arg format="%s" ordinal="2" />. The desired ones are: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Start LTC to run a manual verification with a different number of measurements. If problems persist, run a new manual calibration from LTC.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Left lap joint definition not correct</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p />Sensor: <arg format="%s" ordinal="4" /><p />The definition of the left joint (number <arg format="%s" ordinal="3" />) is not correct.<p /></Description>
+    <Consequences>It will not be possible to perform a sensor calibration.</Consequences>
+    <Causes>The measure obtained in the y-direction of the sensor tool on the left lap-joint is : <arg format="%s" ordinal="2" /> mm. The value should be positive.</Causes>
+    <Actions>Check the left-lap joint definition (<arg format="%s" ordinal="3" />) in the sensor's (<arg format="%s" ordinal="4" />)PC interface. Possibly switch between the right and left lap-joint definitions.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Sensor Calibration Data updated</Title>
+    <Description>The sensor calibration data for <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> and <arg format="%s" ordinal="4" />) are updated.<p />Task: <arg format="%s" ordinal="2" /></Description>
+    <Actions>If you use CAP without RW Arc, you have to rerun the RAPID instruction<p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />to make CAP use the updated sensor calibration data.</Actions>
+  </Message>
+</Domain>

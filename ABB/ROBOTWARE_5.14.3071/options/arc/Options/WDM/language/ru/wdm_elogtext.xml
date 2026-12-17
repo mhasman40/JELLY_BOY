@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="2500" max="2599">
+  <Message number="2500" eDefine="">
+    <Title>Weld Data Monitor</Title>
+    <Description>Конфигурирование <arg format="%s" ordinal="1" /> завершено</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>Ошибка конфигурации WDM</Title>
+    <Description>Конфигурирование <arg format="%s" ordinal="1" /> завершилось неудачей</Description>
+    <Consequences>Weld Data Monitor не будет функционировать</Consequences>
+    <Actions>Пожалуйста, проверьте правильность настроек PROC.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>Ошибка ввода-вывода альтернативного имени WDM</Title>
+    <Description>Сигналы, определенные в PROC, являются недействительными.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor не будет функционировать</Consequences>
+    <Actions>Пожалуйста, проверьте правильность настроек PROC.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM не удалось прочитать WDM_SETTINGS</Title>
+    <Description>Настройка диаграммы в разделе WDM_SETTINGS<p />PROC не может быть прочитана.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor не сохранит файлы диаграммы.</Consequences>
+    <Actions>Пожалуйста, проверьте правильность настроек PROC.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM не удалось прочитать WDM_SETTINGS</Title>
+    <Description>Настройка сигнала ввода-вывода в разделе WDM_SETTINGS<p />PROC не может быть прочитана.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor не будет функционировать</Consequences>
+    <Actions>Пожалуйста, проверьте правильность настроек PROC.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM не удалось прочитать WDM_STABILITY</Title>
+    <Description>Не удалось найти раздел WDM_STABILITY PROC.<p />Использованы стандартные значения.<p />Задачи: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM не удалось прочитать WDM_STABILITY</Title>
+    <Description>Раздел WDM_STABILITY PROC не может быть прочитан.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor может быть неработоспособен.</Consequences>
+    <Actions>Пожалуйста, проверьте правильность настроек PROC.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM не удалось прочитать WDM_SIGNATURE</Title>
+    <Description>Не удается найти раздел WDM_SIGNATURE или WDM_SIGNATURE_DATA PROC.<p />Использованы стандартные значения.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM не удалось прочитать WDM_SIGNATURE</Title>
+    <Description>Не удается прочитать раздел WDM_SIGNATURE или WDM_SIGNATURE_DATA PROC.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor может быть неработоспособен.</Consequences>
+    <Actions>Пожалуйста, проверьте правильность настроек PROC.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM не удалось прочитать WDM_TOLERANCE</Title>
+    <Description>Не удалось прочитать раздел WDM_TOLERANCE PROC.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor может быть неработоспособен.</Consequences>
+    <Actions>Пожалуйста, проверьте правильность настроек PROC.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>Результаты обучения WDM сохранены</Title>
+    <Description>Завершен цикл обучения для <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" /><p /> Циклы обучения <arg format="%s" ordinal="3" /> <arg format="%s" ordinal="4" /> завершены.<p />Объем выборки: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>Обучение WDM завершено</Title>
+    <Description>Обучение завершено для <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" /><p /> Циклы обучения <arg format="%s" ordinal="3" /> <arg format="%s" ordinal="4" /> завершены.<p />Объем выборки: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Мониторинг будет активирован при следующем заваривании данного шва.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>Файл подписи WDM недоступен</Title>
+    <Description>Не удается прочитать сохраненную подпись.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /><p />Файл мог остаться открытым другим приложением.</Description>
+    <Consequences>Weld Data Monitor не может оценить этот сварочный шов.</Consequences>
+    <Actions>Горячий пуск контроллера и запуск с ведущего провода могут решить проблему для следующего цикла обучения.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>Файл подписи WDM недоступен</Title>
+    <Description>Не удалось произвести запись в сохраненную подпись.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /><p />Файл мог остаться открытым другим приложением.</Description>
+    <Consequences>Weld Data Monitor не может оценить этот сварочный шов.</Consequences>
+    <Actions>Горячий пуск контроллера и запуск с ведущего провода могут решить проблему для следующего цикла обучения.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>Файл результатов WDM недоступен</Title>
+    <Description>Не удается прочитать результаты измерений.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /><p />Файл мог остаться открытым другим приложением.</Description>
+    <Consequences>Weld Data Monitor не может оценить этот сварочный шов.</Consequences>
+    <Actions>Горячий пуск контроллера и запуск с ведущего провода могут решить проблему для следующего цикла обучения.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Превышение времени ожидания чтения данных WDM</Title>
+    <Description>Не удается прочитать данные из бинарного файла за отведенный период времени.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /><p />Время ожидания: <arg format="%s" ordinal="3" /> секунд</Description>
+    <Consequences>Weld Data Monitor не может оценить этот сварочный шов.</Consequences>
+    <Actions>Удалите сохраненные файлы WDM и повторите процесс обучения.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Ошибка контрольной суммы WDM</Title>
+    <Description>Объем данных, считанных из бинарного файла, не соответствует ожидаемому.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor не может оценить этот сварочный шов.</Consequences>
+    <Actions>Удалите сохраненные файлы WDM и повторите процесс обучения.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Неизвестная ошибка WDM</Title>
+    <Description>Произошла неожиданная ошибка в WriteSigData.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor не может оценить этот сварочный шов.</Consequences>
+    <Actions>Пожалуйста, сообщите об этом представителю ABB в своем регионе.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Неизвестная ошибка WDM</Title>
+    <Description>Произошла неожиданная ошибка в EvalSigData.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor не может оценить этот сварочный шов.</Consequences>
+    <Actions>Пожалуйста, сообщите представителю ABB в своем регионе.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>Слишком короткий файл подписи WDM</Title>
+    <Description>Конец файла подписи был достигнут до прекращения сварки.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /><p />Текущий номер выборок: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Weld Data Monitor не может оценить этот сварочный шов.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Ошибка доступа к файлу WDM</Title>
+    <Description>Не удается открыть бинарный файл данных, описанный ниже.<p />Файл: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /><p />Файл мог остаться открытым другим приложением.</Description>
+    <Consequences>Weld Data Monitor не будет функционировать</Consequences>
+    <Actions>Горячий пуск контроллера и запуск с ведущего провода могут решить проблему для следующего цикла обучения. Удаление файла также может решить проблему.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Ошибка доступа к файлу WDM</Title>
+    <Description>Не удается закрыть бинарный файл данных.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor может быть неработоспособен.</Consequences>
+    <Actions>Горячий пуск контроллера и запуск с ведущего провода могут решить проблему для следующего цикла обучения. Удаление файла также может решить проблему.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Ошибка доступа к файлу WDM</Title>
+    <Description>Не удается изолировать бинарный файл данных, описанный ниже.<p />Файл: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor не будет функционировать</Consequences>
+    <Actions>Горячий пуск контроллера и запуск с ведущего провода могут решить проблему для следующего цикла обучения. Удаление файла также может решить проблему.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>Ошибка объема выборки WDM</Title>
+    <Description>Количество точек, сохраненных в последнем сварочном шве, не совпадает с числом, сохраненным в существующем файле подписи.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /><p />Измеренные выборки: <arg format="%s" ordinal="3" /><p />Выборки подписей: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Weld Data Monitor не сможет оценить данные этого шва.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>Ошибка конца сварки WDM</Title>
+    <Description>Произошла неопределенная ошибка в конце шва.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor может быть неработоспособен.</Consequences>
+    <Actions>Пожалуйста, обратитесь к представителю ABB в вашем регионе.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>Ошибка запуска сварки WDM</Title>
+    <Description>Произошла неопределенная ошибка в начале шва.<p />Задача: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor может быть неработоспособен.</Consequences>
+    <Actions>Пожалуйста, обратитесь к представителю ABB в вашем регионе.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>Обучение WDM началось</Title>
+    <Description>Не существует сохраненной подписи для <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />. Сейчас начнется обучение.<p />Требуются обучающие циклы: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>Ошибка текстового ресурса WDM</Title>
+    <Description>Ошибка текстового ресурса.<p />Weld Data Monitor не удается получить доступ к тексту.<p />Индекс: <arg format="%s" ordinal="1" /><p />Файл:  <arg format="%s" ordinal="2" /><p />Задача: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Пожалуйста, обратитесь к представителю ABB в вашем регионе.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Незначительное нарушение WDM</Title>
+    <Description>Произошло незначительное нарушение <arg format="%s" ordinal="1" /> в шве <arg format="%s" ordinal="2" />.<p /><p />Измеренное значение: <arg format="%s" ordinal="3" /><p />Максимальный предел: <arg format="%s" ordinal="4" /><p />Минимальный предел: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Значительное нарушение WDM</Title>
+    <Description>Произошло значительное нарушение <arg format="%s" ordinal="1" /> в шве <arg format="%s" ordinal="2" />.<p /><p />Измеренное значение: <arg format="%s" ordinal="3" /><p />Максимальный предел: <arg format="%s" ordinal="4" /><p />Минимальный предел: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>Ошибка WDM</Title>
+    <Description>Произошла неопределенная ошибка в Weld Data Monitor для задачи <arg format="%s" ordinal="1" /></Description>
+    <Actions>Пожалуйста, обратитесь к представителю ABB в вашем регионе.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>Триггер WDM готов</Title>
+    <Description>Weld Data Monitor готов сделать выборку данных для задачи <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>Подписка триггера WDM завершилась неудачей</Title>
+    <Description>Подписка триггера Weld Data Monitor для задачи <arg format="%s" ordinal="1" /> завершилась неудачей</Description>
+    <Consequences>Weld Data Monitor не будет функционировать</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>Настройка ввода-вывода триггера WDM завершилась неудачей</Title>
+    <Description>Подключения ввода-вывода триггера Weld Data Monitor для задачи <arg format="%s" ordinal="1" /> триггера завершились неудачей</Description>
+    <Consequences>Weld Data Monitor не будет функционировать</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>Ошибка частоты перемещения WDM</Title>
+    <Description>Слишком большая частота перемещения для <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM будет уменьшать частоту выборки пропорционально частоте перемещения.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>Ошибка частоты перемещения WDM</Title>
+    <Description>Слишком большая частота перемещения для <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Мониторинг не будет активирован.</Consequences>
+    <Actions>Чтобы включить Weld Data Monitoring, уменьшите частоту перемещения.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Ошибка смены перемещения WDM</Title>
+    <Description>Параметры перемещения изменились после обучения шву <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Мониторинг не будет активирован.</Consequences>
+    <Actions>Удалите сохраненную подпись и повторите обучение с новыми параметрами. Или восстановите старые параметры.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title> Ошибка изменения скорости WDM</Title>
+    <Description>Скорость перемещения сварки изменилась после обучения шву <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Мониторинг не будет активирован.</Consequences>
+    <Actions>Удалите сохраненную подпись и повторите обучение с новыми параметрами. Или восстановите старые параметры.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>Изменилась длина шва WDM</Title>
+    <Description>Длина шва изменилась после обучения шву <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Мониторинг не будет активирован.</Consequences>
+    <Actions>Если цели, определяющие шов, были изменены намеренно, удалите сохраненную подпись и повторите обучение с новыми целями.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>Ошибка частоты выборки WDM</Title>
+    <Description>Слишком большая частота выборки для <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM будет уменьшать частоту выборки пропорционально запрошенной частоте.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>Ошибка частоты выборки WDM</Title>
+    <Description>Слишком большая частота выборки для <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Мониторинг не будет активирован.</Consequences>
+    <Actions>Чтобы включить Weld Data Monitoring, уменьшите частоту выборки.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Ошибка изменения данных сварки WDM</Title>
+    <Description>Параметры сварки изменились после обучения шву <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Мониторинг не будет активирован.</Consequences>
+    <Actions>Удалите сохраненную подпись и повторите обучение с новыми параметрами. Или восстановите старые параметры.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>Синхронизация выборок WDM</Title>
+    <Description>Число сегментов сохраненных данных отстает от фактической выборки. Это обычное поведение, связанное с остановками выполнения.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>При переходе между сегментами отдельные выборки могут быть проигнорированы.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>Синхронизация выборок WDM</Title>
+    <Description>Число сегментов существующей выборки отстает от сохраненных данных. Это обычное поведение, связанное с остановками при выполнении.<p />Имя шва: <arg format="%s" ordinal="1" /><p />Задача: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>При переходе между сегментами отдельные выборки могут быть проигнорированы.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>Изменилась дистанция выборки WDM</Title>
+    <Description>Параметры перемещения или контрольная дистанция выборки изменились после окончания обучения шву <arg format="%s" ordinal="1" /> в задаче <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Мониторинг не будет активирован.</Consequences>
+    <Actions>Удалите сохраненную подпись и повторите обучение с новыми параметрами. Или восстановите старые параметры.</Actions>
+  </Message>
+</Domain>

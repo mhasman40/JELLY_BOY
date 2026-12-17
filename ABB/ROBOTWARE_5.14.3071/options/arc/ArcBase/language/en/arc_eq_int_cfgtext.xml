@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-se" cfgTextVersion="1.0">
+<Text resourceID="equip_1">PROC</Text>
+<Text resourceID="equip_2">Arc Equipment</Text>
+<Text resourceID="equip_3">Name</Text>
+<Text resourceID="equip_4">Welder Type</Text>
+<Text resourceID="equip_5">Loaded in robot</Text>
+<Text resourceID="equip_6">Use Arc Equipment Class</Text>
+<Text resourceID="equip_7">Use Arc Equipment Properties</Text>
+<Text resourceID="equip_8">Arc Equipment Class</Text>
+<Text resourceID="equip_9">Equipment Class File Name</Text>
+<Text resourceID="equip_10">Path</Text>
+</Resources>

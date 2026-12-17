@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Kontrola procesu - fáze PRE</Title>
+    <Title domain="11" number="2">Kontrola procesu - fáze PRE_START</Title>
+    <Title domain="11" number="3">Kontrola procesu - fáze START</Title>
+    <Title domain="11" number="4">Kontrola procesu - fáze MAIN</Title>
+    <Title domain="11" number="5">Kontrola procesu - fáze END_MAIN</Title>
+    <Title domain="11" number="6">Kontrola procesu - fáze POST1</Title>
+    <Title domain="11" number="7">Kontrola procesu - fáze END_POST1</Title>
+    <Title domain="11" number="8">Kontrola procesu - fáze POST2</Title>
+    <Title domain="11" number="9">Kontrola procesu - fáze END_POST2</Title>
+    <Title domain="11" number="12">Vypršení časového limitu pro zahájení pohybu</Title>
+    <Title domain="11" number="13">Proces aplikace byl přerušen</Title>
+    <Title domain="11" number="14">Chybí doplněk 'Optical Tracking' nebo 'Weldguide'.</Title>
+    <Title domain="11" number="15">Chybí volba Path Offset
+</Title>
+    <Title domain="11" number="16">Nebezpečný přeběhový konec</Title>
+    <Title domain="11" number="17">Vyrovnávací paměť dat procesu je plná</Title>
+    <Title domain="11" number="18">Příliš mnoho souběžných svarů s přeběhem</Title>
+    <Title domain="11" number="20">Limit monitorování</Title>
+    <Title domain="11" number="21">Neznámý seznam monitorování</Title>
+    <Title domain="11" number="25">Neexistuje aktivní proces CAP</Title>
+    <Title domain="11" number="26">Spuštění procesu není povoleno</Title>
+    <Title domain="11" number="27">Pohyb robota je blokován</Title>
+    <Title domain="11" number="30">Neplatná událost instrukce ICap
+</Title>
+    <Title domain="11" number="32">Neexistuje rutina TRAP pro signál CAP_STOP
+</Title>
+    <Title domain="11" number="34">Přeskočte, aniž dojde k ukončení procesu
+</Title>
+    <Title domain="11" number="40">Monitorování procesu - fáze END_PRE</Title>
+    <Title domain="11" number="41">Monitorování procesu - fáze START_POST1</Title>
+    <Title domain="11" number="42">Monitorování procesu - fáze START_POST2</Title>
+    <Title domain="11" number="100">Závažná chyba procesu</Title>
+    <Title domain="11" number="101">Neplatný tvar stehu (weave)</Title>
+    <Title domain="11" number="102">Neplatná délka stehu (weave)</Title>
+    <Title domain="11" number="103">Neplatná doba cyklu stehu (weave)</Title>
+    <Title domain="11" number="104">Neplatná šířka stehu (weave)</Title>
+    <Title domain="11" number="105">Neplatná výška stehu (weave)</Title>
+    <Title domain="11" number="106">Neplatná hodnota levého zadržení stehu (weave)</Title>
+    <Title domain="11" number="107">Neplatná hodnota středního zadržení stehu (weave)</Title>
+    <Title domain="11" number="108">Neplatná hodnota pravého zadržení stehu (weave)</Title>
+    <Title domain="11" number="109">Neplatná odchylka stehování (weave)</Title>
+    <Title domain="11" number="110">Neplatný úhel směru stehu (weave)</Title>
+    <Title domain="11" number="111">Neplatný úhel sklonu stehu (weave)</Title>
+    <Title domain="11" number="112">Neplatný úhel rotace stehu (weave)</Title>
+    <Title domain="11" number="113">Neplatný vodorovný posun stehu (weave)</Title>
+    <Title domain="11" number="114">Neplatný svislý posun stehu (weave)</Title>
+    <Title domain="11" number="115">Neplatná hodnota sync_left pro steh (weave)</Title>
+    <Title domain="11" number="116">Neplatná hodnota sync_right pro steh (weave)</Title>
+    <Title domain="11" number="117">Odchylka stehování není povolena</Title>
+    <Title domain="11" number="118">Odchylka stehování je příliš vysoká</Title>
+    <Title domain="11" number="119">Hodnota zadržení stehu je příliš vysoká</Title>
+    <Title domain="11" number="120">Změna odchylky stehování je příliš velká</Title>
+    <Title domain="11" number="121">Chyba ladění šířky stehu</Title>
+    <Title domain="11" number="122">Chyba ladění výšky stehu (weave)</Title>
+    <Title domain="11" number="130">Signál není definován
+</Title>
+    <Title domain="11" number="131">Není zadán žádný signál
+</Title>
+    <Title domain="11" number="132">Došlo k interní chybě
+</Title>
+    <Title domain="11" number="133">Chybná úroveň cesty</Title>
+    <Title domain="11" number="134">Změna hodnoty fine na z0</Title>
+    <Title domain="11" number="160">Chyba dráhy</Title>
+    <Title domain="11" number="161">Chybný začátek dráhy</Title>
+    <Title domain="11" number="162">Chyba sledování maximální korekce dráhy</Title>
+    <Title domain="11" number="163">Chyba dráhové komunikace</Title>
+    <Title domain="11" number="164">Ztráta korekce dráhy</Title>
+    <Title domain="11" number="165">Žádné naměřené údaje od snímače
+</Title>
+    <Title domain="11" number="166">Snímač dosud není připraven
+</Title>
+    <Title domain="11" number="167">Snímač hlásí obecnou chybu
+</Title>
+    <Title domain="11" number="168">Snímač je zaneprázdněn
+</Title>
+    <Title domain="11" number="169">Do snímače odeslán neznámý příkaz
+</Title>
+    <Title domain="11" number="170">Do snímače odeslána nepřípustná proměnná nebo číslo bloku
+</Title>
+    <Title domain="11" number="171">Snímač odeslal externí varovný signál
+</Title>
+    <Title domain="11" number="172">Varovný signál kamery ze snímače
+</Title>
+    <Title domain="11" number="173">Snímač odeslal varovný signál teploty
+</Title>
+    <Title domain="11" number="174">Hodnota snímače mimo rozsah.
+</Title>
+    <Title domain="11" number="175">Selhala kontrola kamery
+</Title>
+    <Title domain="11" number="176">Uplynul časový limit komunikace se snímačem
+</Title>
+    <Title domain="11" number="177">Chyba kalibrace sledovače</Title>
+    <Title domain="11" number="178">Chyba ověření sledovače</Title>
+    <Title domain="11" number="179">Nesprávná definice levého „kolenního“ kloubu</Title>
+    <Title domain="11" number="180">Kalibrační data snímače aktualizována</Title>
+</ExtractTitles>

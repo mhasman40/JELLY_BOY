@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1700" max="1717">
+  <Message number="1701" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice MechClean. IO <arg format="%s" ordinal="1" /> Hittades INTE.</Description>
+  </Message>
+  <Message number="1702" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice MechClean. Kontrollera PROC cfg-domän.</Description>
+  </Message>
+  <Message number="1703" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice MechClean. Svetsservice kunde inte hitta: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1704" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice MechClean. Svetsservice försökte komma åt en oglitig typ: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1705" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice MechClean. Svetsservice erhöll ett okänt fel vid försök att komma åt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-kconfigurationen.</Description>
+  </Message>
+  <Message number="1706" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice för Wirecut. Svetsservice kunde inte hitta: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1707" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice för Wirecut. Svetsservice försökte komma åt en oglitig typ: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1708" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice för Wirecut. Svetsservice erhöll ett okänt fel vid försök att komma åt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-kconfigurationen.</Description>
+  </Message>
+  <Message number="1709" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice för Wirecut. IO <arg format="%s" ordinal="1" /> Hittades INTE.</Description>
+  </Message>
+  <Message number="1710" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice MechClean. Kontrollera PROC cfg-domän.</Description>
+  </Message>
+  <Message number="1711" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice Spray. Kontrollera PROC cfg-domän.</Description>
+  </Message>
+  <Message number="1712" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice Spray. Svetsservice kunde inte hitta: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1713" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice Spray. Svetsservice försökte komma åt en oglitig typ: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> i PROC-konfigurationen.</Description>
+  </Message>
+  <Message number="1714" eDefine="">
+    <Title>Svetsservicefel</Title>
+    <Description>Konfigurationsfel i svetsservice Spray. Svetsservice erhöll ett okänt fel vid försök att komma åt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> i PROC-kconfigurationen.</Description>
+  </Message>
+  <Message number="1715" eDefine="">
+    <Title>Svetsservicevarning
+</Title>
+    <Description>Svetsservice Spray har okonfigurerad IO.
+</Description>
+  </Message>
+  <Message number="1716" eDefine="">
+    <Title>Svetsservicevarning
+</Title>
+    <Description>Svetsservice Wirecut har okonfigurerad IO.
+</Description>
+  </Message>
+  <Message number="1717" eDefine="">
+    <Title>Svetsservicevarning
+</Title>
+    <Description>Svetsservice MechClean har okonfigurerad IO.
+</Description>
+  </Message>
+</Domain>

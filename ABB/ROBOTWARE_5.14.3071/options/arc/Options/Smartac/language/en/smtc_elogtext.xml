@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="en" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac Configuration Error</Title>
+    <Description>Signal names supplied in PROC cannot be found in EIO.</Description>
+    <Actions>Please check the PROC config and EIO config.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac Configuration Error</Title>
+    <Description>An error occurred while attempting to establish connections to I/O.</Description>
+    <Actions>Please check the PROC config and EIO config.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac Configuration Error</Title>
+    <Description>SmarTac was unable to find: <p /><arg format="%s" ordinal="1" /><p />in PROC configuration.</Description>
+    <Causes>A PROC configuration file was loaded with errors.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac Configuration Error</Title>
+    <Description>SmarTac tried to access an illegal type: <p /><arg format="%s" ordinal="1" /><p />in PROC configuration.</Description>
+    <Causes>A PROC configuration file was loaded with errors.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac Configuration Error</Title>
+    <Description>SmarTac experienced an unknown error trying to access:<p /><arg format="%s" ordinal="1" /><p />in PROC configuration.</Description>
+    <Causes>A PROC configuration file was loaded with errors.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac Result</Title>
+    <Description>Search Result:  <arg format="%s" ordinal="1" /><p /><p />Search Type:  Search 1D<p />Search Name: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac Search Override</Title>
+    <Description>Optional limit exceeded on Search_1D!<p /><p />Search Name: <arg format="%s" ordinal="1" /><p />The magnitude of the offset = <arg format="%s" ordinal="2" /><p />The preset limit = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac Search Override</Title>
+    <Description>Default search result selected after failed search.<p />Manual override selected.<p /><p />Search Type:  Search 1D<p />Search Name:  <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac Result</Title>
+    <Description>Part detected.<p /><p />Search Type: Part Search</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac Search Override</Title>
+    <Description>Default search result selected.<p />No part found during part search.<p /><p />Manual override 'TRUE' selected.<p /><p />Search Type:  Part Search</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac Search Override</Title>
+    <Description>Default search result selected.<p />No part found during part search.<p /><p />Manual override 'FALSE' selected.<p /><p />Search Type:  Part Search</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac Result</Title>
+    <Description>Location Result:  <arg format="%s" ordinal="1" /><p />Width Result:  <arg format="%s" ordinal="2" /><p /><p />Search Type:  Groove<p />Search Name:  <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac Search Override</Title>
+    <Description>Default search result was selected after a failed Groove Search.<p />Manual override selected.<p /><p />Search Type:  Groove<p />Search Name:  <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac Text Error</Title>
+    <Description>SmarTac could not access text.<p />Index given: <arg format="%s" ordinal="1" /><p />Text Table: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac will not be able to display messages correctly.</Consequences>
+    <Actions>Report to ABB.</Actions>
+  </Message>
+</Domain>

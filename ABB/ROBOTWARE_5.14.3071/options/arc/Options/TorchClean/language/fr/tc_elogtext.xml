@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fr" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1700" max="1717">
+  <Message number="1701" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration MechClean dans Torch Services. E/S <arg format="%s" ordinal="1" /> introuvables.</Description>
+  </Message>
+  <Message number="1702" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration MechClean dans Torch Services. Vérifiez le domaine de configuration PROC.</Description>
+  </Message>
+  <Message number="1703" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration MechClean dans Torch Services. Torch Services n'a pas pu trouver <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1704" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration MechClean dans Torch Services. Torch Services a tenté d'accéder à un type illégal (<arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" />) dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1705" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration MechClean dans Torch Services. Torch Services a rencontré une erreur inconnue en tentant d'accéder à <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1706" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration Wirecut dans Torch Services. Torch Services n'a pas pu trouver <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1707" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration Wirecut dans Torch Services. Torch Services a tenté d'accéder à un type illégal (<arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" />) dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1708" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration Wirecut dans Torch Services. Torch Services a rencontré une erreur inconnue en tentant d'accéder à <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1709" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration Wirecut dans Torch Services. E/S <arg format="%s" ordinal="1" /> introuvables.</Description>
+  </Message>
+  <Message number="1710" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration MechClean dans Torch Services. Vérifiez le domaine de configuration PROC.</Description>
+  </Message>
+  <Message number="1711" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration Spray dans Torch Services. Vérifiez le domaine de configuration PROC.</Description>
+  </Message>
+  <Message number="1712" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration Spray dans Torch Services. Torch Services n'a pas pu trouver <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1713" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration Spray dans Torch Services. Torch Services a tenté d'accéder à un type illégal (<arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" />) dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1714" eDefine="">
+    <Title>Erreur de Torch Services</Title>
+    <Description>Erreur de configuration Spray dans Torch Services. Torch Services a rencontré une erreur inconnue en tentant d'accéder à <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> dans la configuration PROC.</Description>
+  </Message>
+  <Message number="1715" eDefine="">
+    <Title>Avertissement Torch Services
+</Title>
+    <Description>Torch Services Spray a annulé la configuration des E/S.
+</Description>
+  </Message>
+  <Message number="1716" eDefine="">
+    <Title>Avertissement Torch Services
+</Title>
+    <Description>Torch Services Wirecut a annulé la configuration des E/S.
+</Description>
+  </Message>
+  <Message number="1717" eDefine="">
+    <Title>Avertissement Torch Services
+</Title>
+    <Description>Torch Services MechClean a annulé la configuration des E/S.
+</Description>
+  </Message>
+</Domain>

@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="it" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Creazione tabella DB non riuscita
+</Title>
+    <Description>Impossibile creare tabella WebWare: tblBullsEye
+</Description>
+    <Consequences>Production Monitor non sarà in grado di registrati i dati nel database.
+</Consequences>
+    <Actions>Verificare il server WebWare.
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblBullsEye, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Errore Production Monitor</Title>
+    <Description>Errore di configurazione.<p />Production Monitor non è stato in grado di trovare:<p /><arg format="%s" ordinal="1" /><p />nella configurazione PROC.</Description>
+    <Actions>Verificare gli errori nel file di configurazione PROC.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Errore Production Monitor</Title>
+    <Description>Errore di configurazione.<p />Production Monitor ha tentato di accedere a un tipo non valido:<p /><arg format="%s" ordinal="1" /><p />nella configurazione PROC.</Description>
+    <Actions>Verificare gli errori nel file di configurazione PROC.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Errore Production Monitor
+</Title>
+    <Description>Errore di configurazione.<p /> Production Monitor ha riscontrato un errore sconosciuto nel tentativo di accedere a: <p /><arg format="%s" ordinal="1" /><p /> nella configurazione PROC.
+</Description>
+    <Actions>Verificare gli errori nel file di configurazione PROC.
+</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Errore Production Monitor
+</Title>
+    <Description>Errore risorsa di testo.<p /> Production Monitor non ha potuto accedere al testo.<p /> Indice: <arg format="%s" ordinal="1" /><p /> File: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Segnalare ad ABB.
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>DB Production Monitor
+</Title>
+    <Description>Creazione della tabella tblCycRes nel database WebWare...
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblCycRes </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblCycRes, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>DB Production Monitor
+</Title>
+    <Description>Creazione della tabella tblSeamRes nel database WebWare...
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblSeamRes </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblSeamRes, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>DB Production Monitor
+</Title>
+    <Description>Creazione della tabella tblSeamEv nel database WebWare...
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblSeamEv </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblSeamEv, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblCycleEv </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblCycleEv, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblGapEv </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblGapEv, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Mancata corrispondenza in Production Monitor</Title>
+    <Description>Le informazioni sulla parte per, <arg format="%s" ordinal="1" />, sono cambiate nel task, <arg format="%s" ordinal="2" />. <p /></Description>
+    <Consequences>I dati di riferimento memorizzati per questa parte non possono più essere collegati al programma della parte.</Consequences>
+    <Actions>Eliminare il file dei dati di riferimento per memorizzare nuovi dati.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Errore Production Monitor</Title>
+    <Description>Il modulo dei dati di riferimento per la parte, <arg format="%s" ordinal="1" />, è già caricato.<p />Verrà eseguito un tentativo di scaricare il modulo e di ricaricarlo.<p />Nome task: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Errore Production Monitor</Title>
+    <Description>Il modulo dei dati di riferimento per la parte, <arg format="%s" ordinal="1" />, è già caricato. Tentativo di scaricare il modulo non riuscito. <p />Nome task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Questa è una condizione anomala che impedirà a Production Monitor di funzionare correttamente finché il problema non viene risolto.</Consequences>
+    <Actions>Eliminare il modulo di riferimento da questo task e riavviare l'esecuzione del programma da Main.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Errore Production Monitor</Title>
+    <Description>Impossibile caricare il modulo dei dati di riferimento per la parte, <arg format="%s" ordinal="1" />.<p />Nome task: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Riavviare l'esecuzione del programma da Main.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Errore Production Monitor</Title>
+    <Description>Impossibile leggere i dati di riferimento per la parte, <arg format="%s" ordinal="1" />, dal file dei dati di riferimento.<p />Nome task: <arg format="%s" ordinal="2" /></Description>
+    <Causes>Il file di dati potrebbe contenere errori di sintassi.</Causes>
+    <Actions>Eliminare il file dei dati di riferimento per consentire la memorizzazione di nuovi dati.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Dati Monitor salvati</Title>
+    <Description>Dati nominali salvati correttamente per, <arg format="%s" ordinal="1" />. <p />Nome task: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Errore Production Monitor</Title>
+    <Description>Errore durante il salvataggio del file dei dati di riferimento per la parte, <arg format="%s" ordinal="1" />. <p />Nome task: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Production Monitor non sarà in grado di eseguire le attività di monitoraggio.</Consequences>
+    <Actions>Segnalare ad ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Reset timer Production Monitor</Title>
+    <Description>È stato eseguito il reset del timer di ciclo per prevenire un possibile overflow. <p />Nome task: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Reset timer Production Monitor</Title>
+    <Description>È stato eseguito il reset del timer dell'arco per prevenire un possibile overflow.<p />Nome task: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblSmtc1D </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblSmtc1D, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblSmtcPart </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblSmtcPart, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblSmtcGroove </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblSmtcGroove, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblTchClean </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblTchClean, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblNavigSrchSp. </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblNavigSrchSp, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Impossibile creare tabella WebWare: tblNavigMeas1D. </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Verificare il server WebWare. </Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Tabella DB creata
+</Title>
+    <Description>La tabella, tblNavigMeas1D, è stata aggiunta correttamente al database WebWare.
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Creazione tabella DB non riuscita </Title>
+    <Description>Le tabelle del database WebWare devono essere create in modalità automatica. </Description>
+    <Consequences>Production Monitor non sarà in grado di registrare i dati nel database. </Consequences>
+    <Actions>Passare in modalità automatica e riprovare. </Actions>
+  </Message>
+</Domain>

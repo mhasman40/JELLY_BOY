@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="cs" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>Neplatný parametr vylaďování</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> není platný parametr vylaďování.<p /><p />Funkce Arcitune povoluje pouze parametry 20 až 29 a 31 až 41.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Neplatné číslo plánu</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> není platné číslo plánu.<p /><p />Funkce Arcitune povoluje pouze čísla plánů 1 až 99.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>Nepodporovaná verze souboru SID</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p />Verze souboru SID není podporována.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Není určena výchozí V/V jednotka</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p /><p />Není určena výchozí V/V jednotka<p />InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Atribut: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Konfigurační data nebyla nalezena</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Atribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>Chyba EPROM</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>Chyba RAM</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Chyba externí RAM</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Chyba napájecího napětí 5 V</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Chyba vysokého ss. napětí</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Chyba vysoké teploty</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Chyba vysokého primárního proudu</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>Chyba ss. napětí</Title>
+    <Description>WDU: 3 V (baterie)<p />PS: +15 V=<p /><p />V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>Chyba ss. napětí</Title>
+    <Description>PS: -15 VC<p /><p />V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>Chyba ss. napětí</Title>
+    <Description>PS: +15 VB<p /><p />V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Chyba serva proudu / serva posuvu drátu</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Chyba komunikace</Title>
+    <Description>Varování interní sběrnice.<p /><p />V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Chyba komunikace</Title>
+    <Description>Interní sběrnice je vypnutá.<p /><p />V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Zpráva byla ztracena</Title>
+    <Description>Na interní sběrnici byla ztracena zpráva.<p /><p />V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Byl ztracen kontakt s jednotkou MEK</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Byl ztracen kontakt s jednotkou LUD</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Chyba paměti zálohované baterií</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Nepřijaté nastavení</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Nekompatibilní nastavení</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Přetečení v přenosové vyrovnávací paměti</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Přetečení v přijímací vyrovnávací paměti</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Nekompatibilní formát dat svaru</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Chyba hlídacího obvodu</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Přeplnění zásobníku</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Žádný průtok vody</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Byl ztracen kontakt s kartou TIG</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

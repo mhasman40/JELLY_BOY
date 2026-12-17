@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="pt" elogTextVersion="1.0" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Erro de configuração do navegador
+</Title>
+    <Description>Erro de configuração do navegador. E/S <arg format="%s" ordinal="1" /> NÃO encontrada.
+</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Erro de configuração do navegador
+</Title>
+    <Description>Erro de configuração do navegador. O navegador não conseguiu encontrar: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> na configuração PROC.
+</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Erro de configuração do navegador
+</Title>
+    <Description>Erro de configuração do navegador. O navegador tentou acessar um tipo ilegal: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> na configuração PROC.
+</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Erro de configuração do navegador
+</Title>
+    <Description>Erro de configuração do navegador. O navegador passou por erro desconhecido ao tentar acessar: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> na configuração PROC.
+</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Erro do navegador
+</Title>
+    <Description>Não foi possível localizar a esfera chamada <arg format="%s" ordinal="1" />.
+</Description>
+    <Causes>O ponto nominal não tem precisão suficiente.<p />O raio de pesquisa é muito pequeno.
+</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Aviso de configuração do navegador
+</Title>
+    <Description>O navegador não possui E/S configurada.
+</Description>
+  </Message>
+</Domain>

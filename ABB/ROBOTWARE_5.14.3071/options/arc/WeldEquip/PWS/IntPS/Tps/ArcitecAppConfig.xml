@@ -1,0 +1,330 @@
+<ArcitecAppConfig>
+
+  <!-- MigRob 500 type  -->
+  <PowerSource
+    powerSourceCode="17"
+    productCode="2">
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_ALL" >
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    	<Key>26</Key>
+    	<Key>27a</Key>
+    	<Key>27b</Key>
+    	<Key>28</Key>
+    	<Key>29</Key>
+    	<Key>32</Key>
+    	<Key>33</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    	<Key>37</Key>
+    	<Key>36</Key>
+    	<Key>38</Key>
+    	<Key>22</Key>
+    	<Key>23a</Key>
+    	<Key>23b</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>24</Key>
+    	<Key>25</Key>
+    	<Key>31</Key>
+    	<Key>42</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_PROCESS" >
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_CRATERFILL" >
+    	<Key>22</Key>
+    	<Key>23a</Key>
+    	<Key>23b</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>24</Key>
+    	<Key>25</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_PULSE" >
+    	<Key>32</Key>
+    	<Key>33</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    	<Key>37</Key>
+    	<Key>36</Key>
+    	<Key>38</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>31</Key>
+    </ViewGroup>
+
+    <AdvancedUI
+      Creepstart="true"
+      Hotstart="true" />
+
+    <Tuning>
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    </Tuning>
+
+  </PowerSource>
+
+  <!-- Arcitec IRC5 type-->
+  <PowerSource
+    powerSourceCode="20"
+    productCode="1">
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_ALL" >
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    	<Key>26</Key>
+    	<Key>27a</Key>
+    	<Key>27b</Key>
+    	<Key>28</Key>
+    	<Key>29</Key>
+    	<Key>32</Key>
+    	<Key>33</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    	<Key>37</Key>
+    	<Key>36</Key>
+    	<Key>38</Key>
+    	<Key>22</Key>
+    	<Key>23a</Key>
+    	<Key>23b</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>24</Key>
+    	<Key>25</Key>
+    	<Key>31</Key>
+    </ViewGroup>
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_PROCESS" >
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    </ViewGroup>
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_CRATERFILL" >
+    	<Key>22</Key>
+    	<Key>23a</Key>
+    	<Key>23b</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>24</Key>
+    	<Key>25</Key>
+    </ViewGroup>
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_PULSE" >
+    	<Key>32</Key>
+    	<Key>33</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    	<Key>37</Key>
+    	<Key>36</Key>
+    	<Key>38</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>31</Key>
+    </ViewGroup>
+    <AdvancedUI
+      Creepstart="true"
+      Hotstart="true" />
+    <Tuning>
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    </Tuning>
+  </PowerSource>
+
+  <!-- Mig 5000i -->
+  <PowerSource
+    powerSourceCode="17"
+    productCode="4">
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_ALL" >
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    	<Key>26</Key>
+    	<Key>27a</Key>
+    	<Key>27b</Key>
+    	<Key>28</Key>
+    	<Key>29</Key>
+    	<Key>32</Key>
+    	<Key>33</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    	<Key>37</Key>
+    	<Key>36</Key>
+    	<Key>38</Key>
+    	<Key>22</Key>
+    	<Key>23a</Key>
+    	<Key>23b</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>24</Key>
+    	<Key>25</Key>
+    	<Key>31</Key>
+    	<Key>42</Key>
+    	<Key>43</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_PROCESS" >
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_CRATERFILL" >
+    	<Key>22</Key>
+    	<Key>23a</Key>
+    	<Key>23b</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>24</Key>
+    	<Key>25</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_PULSE" >
+    	<Key>32</Key>
+    	<Key>33</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    	<Key>37</Key>
+    	<Key>36</Key>
+    	<Key>38</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>31</Key>
+    </ViewGroup>
+
+    <AdvancedUI
+      Creepstart="true"
+      Hotstart="true" />
+
+    <Tuning>
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    </Tuning>
+
+  </PowerSource>
+  
+  <!-- Mig 4000i -->
+  <PowerSource
+    powerSourceCode="11"
+    productCode="4">
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_ALL" >
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    	<Key>26</Key>
+    	<Key>27a</Key>
+    	<Key>27b</Key>
+    	<Key>28</Key>
+    	<Key>29</Key>
+    	<Key>32</Key>
+    	<Key>33</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    	<Key>37</Key>
+    	<Key>36</Key>
+    	<Key>38</Key>
+    	<Key>22</Key>
+    	<Key>23a</Key>
+    	<Key>23b</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>24</Key>
+    	<Key>25</Key>
+    	<Key>31</Key>
+    	<Key>42</Key>
+    	<Key>43</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_PROCESS" >
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_CRATERFILL" >
+    	<Key>22</Key>
+    	<Key>23a</Key>
+    	<Key>23b</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>24</Key>
+    	<Key>25</Key>
+    </ViewGroup>
+
+    <ViewGroup name="ARCITEC_TXT_VIEW_GROUP_PULSE" >
+    	<Key>32</Key>
+    	<Key>33</Key>
+    	<Key>34</Key>
+    	<Key>35</Key>
+    	<Key>37</Key>
+    	<Key>36</Key>
+    	<Key>38</Key>
+    	<Key>39</Key>
+    	<Key>40</Key>
+    	<Key>41</Key>
+    	<Key>31</Key>
+    </ViewGroup>
+
+    <AdvancedUI
+      Creepstart="true"
+      Hotstart="true" />
+
+    <Tuning>
+    	<Key>21</Key>
+    	<Key>20a</Key>
+    	<Key>20a2</Key>
+    	<Key>20b</Key>
+    	<Key>20b2</Key>
+    </Tuning>
+
+  </PowerSource>
+
+</ArcitecAppConfig>

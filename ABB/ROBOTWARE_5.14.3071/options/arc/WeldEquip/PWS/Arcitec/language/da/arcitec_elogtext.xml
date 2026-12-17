@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="da" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>Ulovlig indstillingsparameter</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> er ikke en gyldig indstillingsparameter.<p /><p />Arcitune tillader kun parametrene 20 til 29 og 31 til 41.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Ulovligt skemanummer</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> er ikke et gyldigt skemanummer.<p /><p />Arcitune tillader kun skemaerne 1 til 99.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>SID-filversionen understøttes ikke</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p />Kontekst: <arg format="%s" ordinal="2" /><p /><p />SID-filversionen understøttes ikke.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Standard-I/O-enheden er ikke angivet</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p /><p />Der er ikke angivet nogen standard-I/O-enhed<p />InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribut: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Konfigurationsdata blev ikke fundet</Title>
+    <Description>Opgave:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROM-fejl</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAM-fejl</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Ekstern RAM-fejl</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Fejl ved 5 V-fødespændingen</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Høj jævnstrømsspændingsfejl</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Høj temperaturfejl</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Høj primærstrømfejl</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>Jævnstrømsspændingsfejl</Title>
+    <Description>WDU: 3 V (batteri)<p />PS: +15 VC<p /><p />I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>Jævnstrømsspændingsfejl</Title>
+    <Description>PS: -15 VC<p /><p />I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>Jævnstrømsspændingsfejl</Title>
+    <Description>PS: +15 VB<p /><p />I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Forkert servostrømstyrke/servotrådhastighed</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Kommunikationsfejl</Title>
+    <Description>Intern busadvarsel.<p /><p />I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Kommunikationsfejl</Title>
+    <Description>Intern bus er slukket.<p /><p />I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Meddelelse er gået tabt</Title>
+    <Description>En meddelelse er gået tabt på den interne bus.<p /><p />I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Forbindelsen til MEK er blevet afbrudt</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Forbindelsen til LUD er blevet afbrudt</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Fejl ved batteridrevet hukommelse</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Uaccepterede indstillinger</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Inkompatible indstillinger</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Overløb i senderbuffer</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Overløb i modtagerbuffer</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Inkompatibelt svejsedataformat</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Watchdog-fejl</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Stakoverløb</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Ingen vandstrøm</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Forbindelsen til TIG-kortet er blevet afbrudt</Title>
+    <Description>I/O-enhed: <arg format="%s" ordinal="1" /><p />Fejlkode: <arg format="%s" ordinal="2" /><p />Intern enhed: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

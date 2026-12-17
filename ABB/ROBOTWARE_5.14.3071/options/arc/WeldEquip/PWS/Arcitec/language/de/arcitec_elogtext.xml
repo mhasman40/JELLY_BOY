@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="de" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>Unzulässiger Abstimmungsparameter</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ist kein gültiger Änderungsparameter.<p /><p />Arcitune erlaubt nur Parameter von 20 bis 29 und 31 bis 41.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Unzulässige Parameternummer</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ist keine gültige Parameternummer.<p /><p />Arcitune erlaubt nur Parameter von 1 bis 99.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>Nicht unterstützte SID-Dateiversion</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p />Die SID-Dateiversion wird nicht unterstützt.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Keine Standard-E/A-Einheit angegeben</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><p />Keine Standard-E/A-Einheit angegeben<p />Instanzpfad: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribut: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Keine Konfigurationsdaten gefunden</Title>
+    <Description>Task: <arg format="%.16s" ordinal="1" /><p /><p />Instanzpfad: <arg format="%s" ordinal="2" /><p />Attribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROM-Fehler</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAM-Fehler</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Externer RAM-Fehler</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Fehler: Versorgungsspannung 5 V</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Fehler: Zu hohe Gleichspannung</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Fehler: Zu hohe Temperatur</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Fehler: Zu hoher Primärstrom</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>Gleichspannungsfehler</Title>
+    <Description>WDU: 3 V (Batterie)<p />PS: +15 VC<p /><p />E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>Gleichspannungsfehler</Title>
+    <Description>PS: -15 VC<p /><p />E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>Gleichspannungsfehler</Title>
+    <Description>PS: +15 VB<p /><p />E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Strom-Servo / Fehler Servo Drahtgeschwindigkeit</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Kommunikationsfehler</Title>
+    <Description>Warnung interner Bus<p /><p />E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Kommunikationsfehler</Title>
+    <Description>Interner Bus deaktiviert.<p /><p />E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Meldungsverlust</Title>
+    <Description>Eine Meldung im internen Bus ging verloren.<p /><p />E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Kein Kontakt mit MEK</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Kein Kontakt mit LUD</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Fehler im batteriegesteuerten Speicher</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Nicht zulässige Einstellungen</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Inkompatible Einstellungen</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Überlauf im Übertragungspuffer</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Überlauf im Empfangspuffer</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Inkompatibles Schweißdatenformat</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Überwachungsfehler</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Stapelüberlauf</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Kein Wasserfluss</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Kein Kontakt mit TIG-Karte</Title>
+    <Description>E/A-Einheit: <arg format="%s" ordinal="1" /><p />Fehlercode: <arg format="%s" ordinal="2" /><p />Interne Einheit: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

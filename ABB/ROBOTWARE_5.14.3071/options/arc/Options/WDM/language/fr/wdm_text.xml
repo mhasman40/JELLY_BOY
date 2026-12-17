@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="wdm_text" Language="fr">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>WDM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Contrôleur de données de soudure</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Tension</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>V </Value>
+    <Comment>voltage unit</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>tension</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Courant</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>A </Value>
+    <Comment>current unit</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>courant</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Auxiliaire</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>auxiliaire</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Aux_1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Aux_2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>mineur</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Mineur</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>majeur</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Majeur</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Signature</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>signature</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>stabilité</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Stabilité</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>qualité</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Qualité</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Planéité</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>planéité</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Apprentissage</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>cycles appris</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Cycles appris</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>tolérance</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Tolérance</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>La configuration de WDM a démarré</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>La configuration de WDM est terminée</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>premier signal auxiliaire</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>deuxième signal auxiliaire</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Le Contrôleur de données de soudure a détecté une tension</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Le Contrôleur de données de soudure a détecté un courant</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Le Contrôleur de données de soudure a détecté un auxiliaire 1 </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Le Contrôleur de données de soudure a détecté un auxiliaire 2 </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>infraction dans</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>dans la tâche</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Valeur mesurée</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Limite minimale</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Limite maximale</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

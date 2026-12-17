@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="smtc_text" Language="pl">
+  <Text Name="10">
+    <Value>Niedostepne</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Symulowane wykrycie czesci.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Symulowane niewykrycie czesci.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Czesc wykryta</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Czesc niewykryta</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>        Aktywacja narzedzia SmarTac zakonczona niepowodzeniem.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>SPRÓBUJ PONOWNIE:  Próbuje aktywowac i wyszukac</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>        ponownie.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>POWRÓT: Kontynuuje dzialanie programu z</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>        domyslnym wynikiem wyszukiwania.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>PRZERWIJ:  Wysyla blad do procedury wywolujacej</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Wybierz dzialanie:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>        Wykryty z dysza i drutem.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>        Nie znaleziono czesci.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>SPRÓBUJ PONOWNIE:  Próbuje wyszukac ponownie z</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>        punktem koncowym przesunietym o 50%</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>        Czesc wykryta na poczatku wyszukiwania.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>        punktem poczatkowym przesunietym o 50%</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>        Nie znaleziono wyzlobienia.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>        Wyszukiwanie wyzlobienia zakonczone niepowodzeniem.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>SPRÓBUJ PONOWNIE:  Próbuje wyszukac ponownie.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Wynik wyszukiwana poza specyfikacjami.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Przesuniecie = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Rozmiar przesuniecia = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Wstepnie ustawiony limit = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK:  Kontynuuje wykonywanie programu.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>WYKRYJ: Kontynuuje dzialanie programu z</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>        z wartoscia wykrywania PRAWDA.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>ODRZUC: Kontynuuje dzialanie programu z</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>        z wartoscia wykrywania FALSZ.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>SPRÓBUJ PONOWNIE</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>WYKRYJ</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>ODRZUC</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>PRZERWIJ</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>POWRÓT</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

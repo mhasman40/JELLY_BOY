@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="cs" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblBullsEye
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblBullsEye byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Chyba monitoru výroby</Title>
+    <Description>Chyba konfigurace.<p />Monitor výroby nenalezl objekt<p /><arg format="%s" ordinal="1" /><p />v konfiguraci procesu.</Description>
+    <Actions>Najděte chyby v souboru s konfigurací procesu.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Chyba monitoru výroby</Title>
+    <Description>Chyba konfigurace.<p />Monitor výroby se pokusil o přístup k neplatnému typu<p /><arg format="%s" ordinal="1" /><p />v konfiguraci procesu.</Description>
+    <Actions>Najděte chyby v souboru s konfigurací procesu.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Chyba monitoru výroby
+</Title>
+    <Description>Chyba konfigurace.<p />V monitoru výroby došlo k neznámé chybě při pokusu o přístup k objektu<p /><arg format="%s" ordinal="1" /><p />v konfiguraci procesu.
+</Description>
+    <Actions>Najděte chyby v souboru s konfigurací procesu.
+</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Chyba monitoru výroby
+</Title>
+    <Description>Chyba textového prostředku.<p />Monitor výroby nemá přístup k textu.<p />Index:  <arg format="%s" ordinal="1" /><p />Soubor:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Ohlaste problém společnosti ABB.
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Databáze monitoru výroby
+</Title>
+    <Description>Vytváření tabulky tblCycRes v databázi WebWare...
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblCycRes
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblCycRes byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Databáze monitoru výroby
+</Title>
+    <Description>Vytváření tabulky tblSeamRes v databázi WebWare...
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblSeamRes
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblSeamRes byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Databáze monitoru výroby
+</Title>
+    <Description>Vytváření tabulky tblSeamEv v databázi WebWare...
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblSeamEv
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblSeamEv byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblCycleEv
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblCycleEv byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblGapEv
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblGapEv byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Nesoulad údajů v monitoru výroby</Title>
+    <Description>Došlo ke změně informací o části <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" />. <p /></Description>
+    <Consequences>Referenční data uložená pro tuto část již nelze propojit s programem části.</Consequences>
+    <Actions>Odstraňte referenční soubor, aby bylo možné uložit nová data.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Chyba monitoru výroby</Title>
+    <Description>Modul referenčních dat pro část <arg format="%s" ordinal="1" /> je již načten.<p />Proběhne pokus o uvolnění modulu a jeho opětovné načtení.<p />Název úlohy: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Chyba monitoru výroby</Title>
+    <Description>Modul referenčních dat pro část <arg format="%s" ordinal="1" /> je již načten. Pokus o uvolnění modulu selhal. <p />Název úlohy: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Toto je nestandardní stav, který znemožňuje správnou funkci monitoru výroby do doby, než bude problém vyřešen.</Consequences>
+    <Actions>Odstraňte z této úlohy referenční modul a restartujte provádění programu od rutiny main.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Chyba monitoru výroby</Title>
+    <Description>Nepodařilo se uvolnit modul referenčních dat pro část <arg format="%s" ordinal="1" />.<p />Název úlohy: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Restartujte provádění programu od rutiny main.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Chyba monitoru výroby</Title>
+    <Description>Nepodařilo se načíst referenční data pro část <arg format="%s" ordinal="1" /> z uloženého datového souboru.<p />Název úlohy: <arg format="%s" ordinal="2" /></Description>
+    <Causes>Datový soubor může obsahovat syntaktické chyby.</Causes>
+    <Actions>Odstraňte soubor referenčních dat, aby bylo možné uložit nová data.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Data monitoru byla uložena</Title>
+    <Description>Byla úspěšně uložena nominální data pro část <arg format="%s" ordinal="1" />. <p />Název úlohy: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Chyba monitoru výroby</Title>
+    <Description>Došlo k chybě při ukládání souboru referenčních dat pro část <arg format="%s" ordinal="1" />. <p />Název úlohy: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor výroby nebude moci provádět monitorovací činnosti.</Consequences>
+    <Actions>Ohlašte problém společnosti ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Vynulování časovače monitoru výroby</Title>
+    <Description>Časovač cyklu byl vynulován, aby nedošlo k případnému přetečení. <p />Název úlohy: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Vynulování časovače monitoru výroby</Title>
+    <Description>Časovač oblouku byl vynulován, aby nedošlo k případnému přetečení.<p />Název úlohy: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblSmtc1D
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblSmtc1D byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblSmtcPart
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblSmtcPart byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblSmtcGroove
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblSmtcGroove byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblTchClean
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblTchClean byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblNavigSrchSp.
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblNavigSrchSp byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Vytvoření tabulky WebWare se nezdařilo: tblNavigMeas1D.
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Zkontrolujte server WebWare.
+</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Databázová tabulka vytvořena
+</Title>
+    <Description>Tabulka tblNavigMeas1D byla úspěšně přidána do databáze WebWare.
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Description>Tabulky databáze WebWare musí být vytvořeny v automatickém režimu.
+</Description>
+    <Consequences>Monitor výroby nebude moci ukládat data protokolu do databáze.
+</Consequences>
+    <Actions>Přepněte do automatického režimu a operaci opakujte.
+</Actions>
+  </Message>
+</Domain>

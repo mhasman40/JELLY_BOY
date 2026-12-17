@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="jeah" cfgRulesVersion="1.3">
+<!--=========================-->
+<!--===    ARC_SENSOR     ===-->
+<!--=========================-->
+<Type cfgName="ARC_SENSOR_CLASS" resourceID="sens90" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="stdI03" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="use_arc_sensor_int" resourceID="sens92" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="use_sensor_prop" resourceID="sens91" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_SENSOR_PROP" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  <Parameter cfgName="connected_to_robot" resourceID="sens102" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+</Type>
+<!--=========================-->
+<!--===  ARC_SENSOR_PROP  ===-->
+<!--=========================-->
+<Type cfgName="ARC_SENSOR_PROP" resourceID="sens100" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="stdI03" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="manufacturer" resourceID="sens101" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="track_system" resourceID="sens110" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="1" minVal="0" initVal="0"/>
+  <Parameter cfgName="device" resourceID="sens120" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="ptrn_sync_threshold" resourceID="sens130" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="0"/>
+  <Parameter cfgName="max_blind" resourceID="sens140" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="30"/>
+  <Parameter cfgName="max_corr" resourceID="sens150" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="20"/>
+  <Parameter cfgName="adapt_start_delay" resourceID="sens160" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="0"/>
+  <Parameter cfgName="max_inc_corr" resourceID="sens170" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="100" minVal="0" initVal="3"/>
+  <Parameter cfgName="logfile" resourceID="sens171" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="sensor_freq" resourceID="sens172" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="20" minVal="5" initVal="5"/>
+  <Parameter cfgName="ipol_servo_delay" resourceID="sens173" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="300" minVal="5" initVal="74"/>
+  <Parameter cfgName="ipol_corr_gain" resourceID="sens174" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="1" minVal="0" initVal="0"/>
+  <Parameter cfgName="servo_sens_factor" resourceID="sens175" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="1" minVal="0" initVal="0"/>
+  <Parameter cfgName="corr_filter" resourceID="sens176" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="10" minVal="0" initVal="1"/>
+  <Parameter cfgName="ipol_corr_filter" resourceID="sens177" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="10" minVal="0" initVal="1"/>
+  <Parameter cfgName="servo_corr_filter" resourceID="sens178" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="10" minVal="0" initVal="1"/>
+  <Parameter cfgName="err_ramp_in" resourceID="sens179" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="10" minVal="0" initVal="1"/>
+  <Parameter cfgName="err_ramp_out" resourceID="sens210" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="10" minVal="0" initVal="1"/>
+  <Parameter cfgName="cb_angle" resourceID="sens211" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="90" minVal="0" initVal="0"/>
+  <Parameter cfgName="calib_var_name" resourceID="sens212" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="scal_pose"/>
+  <Parameter cfgName="calib_var_offs_name" resourceID="sens213" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="scal_pos"/>
+  <Parameter cfgName="warn_max_corr" resourceID="sens214" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+  <Parameter cfgName="WgTrack" resourceID="sens180" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="stdI113">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WgLeftSync" resourceID="sens190" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="stdI113">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="WgRightSync" resourceID="sens200" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="stdI113">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+</Type>
+</Domain>

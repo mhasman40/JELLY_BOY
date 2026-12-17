@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="zh" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>焊接数据监视器</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />配置完成</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM 配置错误</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />配置失败</Description>
+    <Consequences>焊接数据监视器将无法使用。</Consequences>
+    <Actions>请查看 PROC 设置以便更正。</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDM 假信号 IO 错误</Title>
+    <Description>PROC 中定义的信号无效。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器将不可用。</Consequences>
+    <Actions>请查看 PROC 设置以便更正。</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM 读取 WDM_SETTINGS 失败</Title>
+    <Description>
+      <p />无法读取 PROC 中 WDM_SETTINGS 部分的‘图表’设置。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器未保存制图文件。</Consequences>
+    <Actions>请查看 PROC 设置以便更正。</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM 读取 WDM_SETTINGS 失败</Title>
+    <Description>
+      <p />无法读取 PROC 中 WDM_SETTINGS 部分的 IO 信号设置。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器将不可用。</Consequences>
+    <Actions>请查看 PROC 设置以便更正。</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM 读取 WDM_STABILITY 失败</Title>
+    <Description>未找到 PROC 的 WDM_STABILITY 部分。<p />已应用默认值。<p />任务： <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM 读取 WDM_STABILITY 失败</Title>
+    <Description>无法读取 PROC 的 WDM_STABILITY 部分。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器可能无法使用。</Consequences>
+    <Actions>请查看 PROC 设置以便更正。</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM 读取 WDM_SIGNATURE 失败</Title>
+    <Description>未找到 PROC 的 WDM_SIGNATURE 或 WDM_SIGNATURE_DATA 部分。<p />已应用默认值。<p />任务： <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM 读取 WDM_SIGNATURE 失败</Title>
+    <Description>无法读取 PROC 的 WDM_SIGNATURE 或 WDM_SIGNATURE_DATA 部分。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器可能无法使用。</Consequences>
+    <Actions>请查看 PROC 设置以便更正。</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM 读取 WDM_TOLERANCE 失败</Title>
+    <Description>无法读取 PROC 的 WDM_TOLERANCE 部分。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器可能无法使用。</Consequences>
+    <Actions>请查看 PROC 设置以便更正。</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>已储存 WDM 学习结果</Title>
+    <Description>任务 <arg format="%s" ordinal="2" />中 <arg format="%s" ordinal="1" /> 的学习交互已完成。<p /><arg format="%s" ordinal="4" /> 学习周期的 <arg format="%s" ordinal="3" /> 已完成。<p />样本大小： <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM 学习完成</Title>
+    <Description>学习已经完成，以便完成 <arg format="%s" ordinal="4" /> 学习周期的任务 <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" /> 中的 <arg format="%s" ordinal="1" /> 。<p />样本大小： <arg format="%s" ordinal="5" /></Description>
+    <Consequences>下次焊接该焊缝时监视器便会启动。</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>无法获取 WDM 签名文件</Title>
+    <Description>无法读取储存的签名。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /><p />文件可能已被其它应用程序打开。</Description>
+    <Consequences>焊接数据监视器无法评估该焊缝。</Consequences>
+    <Actions>从主程序热启动控制器可解决下一个学习周期的问题。</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>无法获取 WDM 签名文件</Title>
+    <Description>无法写入储存的签名。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /><p />文件可能已被其它应用程序打开。</Description>
+    <Consequences>焊接数据监视器无法评估该焊缝。</Consequences>
+    <Actions>从主程序热启动控制器可解决下一个学习周期的问题。</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>无法获取 WDM 结果文件</Title>
+    <Description>无法读取测量结果。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /><p />文件可能已被其它应用程序打开。</Description>
+    <Consequences>焊接数据监视器无法评估该焊缝。</Consequences>
+    <Actions>从主程序热启动控制器可解决下一个学习周期的问题。</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>WDM 数据读取时间超时</Title>
+    <Description>无法在适当时间内从二进制文件读取数据。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /><p />超时： <arg format="%s" ordinal="3" /> 秒</Description>
+    <Consequences>焊接数据监视器无法评估该焊缝。</Consequences>
+    <Actions>删除储存的 WDM 文件并重新学习。</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>WDM 数据校验和错误</Title>
+    <Description>从二进制文件读取的数据与预期大小不匹配。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>焊接数据监视器无法评估该焊缝。</Consequences>
+    <Actions>删除储存的 WDM 文件并重新学习。</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>WDM 未知错误</Title>
+    <Description>WriteSigData 中出现意外错误。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>焊接数据监视器无法评估该焊缝。</Consequences>
+    <Actions>请向您的 ABB 代表报告。</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>WDM 未知错误</Title>
+    <Description>EvalSigData 中出现意外错误。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>焊接数据监视器无法评估该焊缝。</Consequences>
+    <Actions>请向您的 ABB 代表报告。</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM 签名文件太短</Title>
+    <Description>焊接停止之前已到达签名文件末尾。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /><p />当前样本数： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>焊接数据监视器无法评估该焊缝。</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDM 文件访问错误</Title>
+    <Description>无法打开下述二进制数据文件。<p />文件： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /><p />文件可能已被其它应用程序打开。</Description>
+    <Consequences>焊接数据监视器将无法使用。</Consequences>
+    <Actions>从主程序热启动控制器可解决下一个学习周期的问题。删除文件也可能解决问题。</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDM 文件访问错误</Title>
+    <Description>无法关闭二进制文件。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器可能无法使用。</Consequences>
+    <Actions>从主程序热启动控制器可解决下一个学习周期的问题。删除文件也可能解决问题。</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDM 文件访问错误</Title>
+    <Description>无法密封下述二进制数据文件。<p />文件： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>焊接数据监视器将无法使用。</Consequences>
+    <Actions>从主程序热启动控制器可解决下一个学习周期的问题。删除文件也可能解决问题。</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM 样本大小错误</Title>
+    <Description>上一焊缝储存的点数与现有签名文件储存的点数不匹配。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /><p />已测量的样本： <arg format="%s" ordinal="3" /><p />签名样本： <arg format="%s" ordinal="4" /></Description>
+    <Consequences>焊接数据监视器将无法从该焊缝中评估数据。</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM 焊接结束错误</Title>
+    <Description>焊缝末端出现不明错误。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器可能无法使用。</Consequences>
+    <Actions>请联系您的 ABB 代表。</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM 焊接启动错误</Title>
+    <Description>焊缝始端出现不明错误。<p />任务： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>焊接数据监视器可能无法使用。</Consequences>
+    <Actions>请联系您的 ABB 代表。</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM 学习开始</Title>
+    <Description>任务 <arg format="%s" ordinal="2" />中的 <arg format="%s" ordinal="1" /> 先前未储存任何签名。学习即将开始。<p />要求的学习周期： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM 文本资源错误</Title>
+    <Description>文本资源错误。<p />焊接数据监视器无法访问文本。<p />索引：  <arg format="%s" ordinal="1" /><p />文件：  <arg format="%s" ordinal="2" /><p />任务： <arg format="%s" ordinal="3" /></Description>
+    <Actions>请联系您的 ABB 代表。</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDM 小错误</Title>
+    <Description>焊缝 <arg format="%s" ordinal="2" />中出现小的 <arg format="%s" ordinal="1" /> 错误。<p /><p />测量值： <arg format="%s" ordinal="3" /><p />最大限制： <arg format="%s" ordinal="4" /><p />最小限制： <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WDM 大错误</Title>
+    <Description>焊缝 <arg format="%s" ordinal="2" />中出现大的 <arg format="%s" ordinal="1" /> 错误。<p /><p />测量值： <arg format="%s" ordinal="3" /><p />最大限制： <arg format="%s" ordinal="4" /><p />最小限制： <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM 错误</Title>
+    <Description>任务 <arg format="%s" ordinal="1" />的焊接数据监视器中出现不明错误</Description>
+    <Actions>请联系您的 ABB 代表。</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM 触发器就绪</Title>
+    <Description>焊接数据监视器准备好对任务 <arg format="%s" ordinal="1" />进行数据抽样</Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM 触发器订购失败</Title>
+    <Description>任务 <arg format="%s" ordinal="1" />的焊接数据监视器触发器订购失败</Description>
+    <Consequences>焊接数据监视器将无法使用。</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM 触发器 IO 设置失败</Title>
+    <Description>任务 <arg format="%s" ordinal="1" />的焊接数据监视器触发器 IO 连接失败</Description>
+    <Consequences>焊接数据监视器将无法使用。</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM 摆动频率错误</Title>
+    <Description>任务 <arg format="%s" ordinal="2" />中的 <arg format="%s" ordinal="1" /> 摆动频率过快。 </Description>
+    <Consequences>WDM 将会使抽样率减少到小部分的摆动频率。</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM 摆动频率错误</Title>
+    <Description>任务 <arg format="%s" ordinal="2" />中的 <arg format="%s" ordinal="1" /> 摆动频率过快。 </Description>
+    <Consequences>不会进行监测。</Consequences>
+    <Actions>请减少摆动频率以启用焊接数据监视器。</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM 摆动变化错误</Title>
+    <Description>自从学习了任务 <arg format="%s" ordinal="2" />中的焊缝 <arg format="%s" ordinal="1" /> ，摆动参数便改变。</Description>
+    <Consequences>不会进行监测。</Consequences>
+    <Actions>请删除已储存的签名并重新学习新的参数。  或者恢复旧参数。</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM 速度变化错误</Title>
+    <Description>自从学习了任务 <arg format="%s" ordinal="2" />中的焊缝 <arg format="%s" ordinal="1" /> ，焊接行程速度便改变。</Description>
+    <Consequences>不会进行监测。</Consequences>
+    <Actions>请删除已储存的签名并重新学习新的参数。  或者恢复旧参数。</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM 焊缝长度更改</Title>
+    <Description>自从学习了任务 <arg format="%s" ordinal="2" />中的焊缝 <arg format="%s" ordinal="1" /> ，焊缝长度便改变。 </Description>
+    <Consequences>不会进行监测。</Consequences>
+    <Actions>如果定义焊缝的目标被蓄意修改，请删除已储存的签名并重新学习新目标。</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM 样本频率错误</Title>
+    <Description>任务 <arg format="%s" ordinal="2" />中的 <arg format="%s" ordinal="1" /> 样本频率过快。</Description>
+    <Consequences>WDM 将会使抽样率减少到小部分的请求频率。</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM 样本频率错误</Title>
+    <Description>任务 <arg format="%s" ordinal="2" />中的 <arg format="%s" ordinal="1" /> 样本频率过快。</Description>
+    <Consequences>不会进行监测。</Consequences>
+    <Actions>请减少样本频率以启用焊接数据监视器。</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM 焊接数据变化错误</Title>
+    <Description>自从学习了任务 <arg format="%s" ordinal="2" />中的焊缝 <arg format="%s" ordinal="1" /> ，焊接参数便改变。</Description>
+    <Consequences>不会进行监测。</Consequences>
+    <Actions>请删除已储存的签名并重新学习新的参数。  或者恢复旧参数。</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM 同步样本</Title>
+    <Description>存储数据的区段数量滞后于实际样本。  这属于伴随执行停止的正常行为。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>区段之间的传送过程中可能会忽略一些样本。</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM 同步样本</Title>
+    <Description>实际样本的区段数量滞后于存储数据。  这是伴随执行停止的正常行为。<p />焊缝名称： <arg format="%s" ordinal="1" /><p />任务： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>区段之间的传送过程中可能会忽略一些样本。</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM 样本距离更改</Title>
+    <Description>自从学习了任务 <arg format="%s" ordinal="2" />中的焊缝 <arg format="%s" ordinal="1" /> ，摆动参数或非摆动样本距离已改变。</Description>
+    <Consequences>不会进行监测。</Consequences>
+    <Actions>请删除已储存的签名并重新学习新的参数。  或者恢复旧参数。</Actions>
+  </Message>
+</Domain>

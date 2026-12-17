@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ro" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1600" max="1699">
+  <Message number="1601" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblBullsEye</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblBullsEye a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>Eroare de configurare.<p />Monitorul de producţie nu a putut găsi:<p /><arg format="%s" ordinal="1" /><p />în configuraţia PROC.</Description>
+    <Actions>Căutaţi eventualele erori în fişierul de configurare PROC.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>Eroare de configurare.<p />Monitorul de producţie a încercat să acceseze un tip ilegal:<p /><arg format="%s" ordinal="1" /><p />în configuraţia PROC.</Description>
+    <Actions>Căutaţi eventualele erori în fişierul de configurare PROC.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>Eroare de configurare.<p />Monitorul de producţie a întâlnit o eroare necunoscută încercând să acceseze:<p /><arg format="%s" ordinal="1" /><p />în configuraţia PROC.</Description>
+    <Actions>Căutaţi eventualele erori în fişierul de configurare PROC.</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>Eroare resursă text.<p />Monitorul de producţie nu a putut accesa textul.<p />Index:  <arg format="%s" ordinal="1" /><p />Fişier:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Semnalaţi către ABB.</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Bază de date monitor producţie</Title>
+    <Description>Se creează tabelul tblCycRes în baza de date WebWare...</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblCycRes</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblCycRes a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Bază de date monitor producţie</Title>
+    <Description>Se creează tabelul tblSeamRes în baza de date WebWare...</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblSeamRes</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblSeamRes a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Bază de date monitor producţie</Title>
+    <Description>Se creează tabelul tblSeamEv în baza de date WebWare...</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblSeamEv</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblSeamEv a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblCycleEv</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblCycleEv a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblGapEv</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblGapEv a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Neconcordanţă monitor de producţie</Title>
+    <Description>Informaţiile pentru <arg format="%s" ordinal="1" /> au fost modificate în sarcina <arg format="%s" ordinal="2" />.<p /></Description>
+    <Consequences>Datele de referinţă memorate pentru această piesă nu mai pot legate de programul piesei.</Consequences>
+    <Actions>Vă rugăm ştergeţi fişierul de referinţă pentru a memora noile date.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>Modulul de date de referinţă pentru piesa <arg format="%s" ordinal="1" /> este deja încărcat.<p />Se va încerca descărcarea şi după aceea reîncărcarea modulului.<p />Nume sarcină: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>Modulul cu date de referinţă pentru piesa <arg format="%s" ordinal="1" /> este deja încărcat.  O încercare de descărcare a modulului a eşuat.  <p />Nume sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Aceasta este o condiţie anormală, care va împiedica monitorul de producţie să funcţioneze corect până la rezolvarea problemei.</Consequences>
+    <Actions>Ştergeţi modulul de referinţă din această sarcină şi reîncepeţi executarea programului din rutina principală.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>Modulul cu date de referinţă pentru piesa <arg format="%s" ordinal="1" /> nu a putut fi descărcat.<p />Nume sarcină: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Reporniţi executarea programului din rutina principală.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>Datele de referinţă pentru piesa <arg format="%s" ordinal="1" /> nu au putut fi citite din fişierul de date memorat.<p />Nume sarcină:  <arg format="%s" ordinal="2" /></Description>
+    <Causes>Fişierul de date poate conţine erori de sintaxă.</Causes>
+    <Actions>Vă rugăm ştergeţi fișierul cu date de referinţă pentru a permite memorarea de noi date.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Date monitor salvate</Title>
+    <Description>Datele nominale au fost salvate cu succes pentru <arg format="%s" ordinal="1" />.<p />Nume sarcină: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Eroare monitor producţie</Title>
+    <Description>S-a produs o eroare la salvarea fişierului cu date de referinţă pentru piesa <arg format="%s" ordinal="1" />.<p />Nume sarcină:  <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitorul de producţie nu va putea efectua activităţile de monitorizare.</Consequences>
+    <Actions>Semnalaţi către ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Resetare timp monitor de producţie</Title>
+    <Description>Cronometrul de ciclu a fost resetat pentru prevenirea unei posibile depăşiri.  <p />Nume sarcină:  <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Resetare timp monitor de producţie</Title>
+    <Description>Cronometrul de arc a fost resetat pentru prevenirea unei posibile depăşiri. <p />Nume sarcină:  <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+    <Message number="1629" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblSmtc1D</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblSmtc1D a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblSmtcPart</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblSmtcPart a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblSmtcGroove</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblSmtcGroove a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+    <Message number="1635" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblTchClean</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblTchClean a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+    <Message number="1637" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblNavigSrchSp.</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblNavigSrchSp a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Creare tabel bază de date eşuată</Title>
+    <Description>Imposibil de creat tabelul WebWare: tblNavigMeas1D.</Description>
+    <Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences>
+    <Actions>Verificaţi serverul WebWare.</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Tabel bază de date creat</Title>
+    <Description>Tabelul tblNavigMeas1D a fost adăugat cu succes în baza de date WebWare.</Description>
+  </Message>
+  <Message number="1641" eDefine=""><Title>Creare tabel bază de date eşuată</Title><Description>Tabelele bazei de date WebWare trebuie create în modul automat.</Description><Consequences>Monitorul de producţie nu va putea înregistra date în baza de date.</Consequences><Actions>Comutaţi pe modul automat şi încercaţi din nou.</Actions></Message>
+</Domain>

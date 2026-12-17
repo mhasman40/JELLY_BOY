@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="pt_br">
+  <Text Name="10">
+    <Value>Não disponível</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Simulação de detecção de peça.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Simulação de detecção de falta de peça.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Peça detectada</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Nenhuma peça detectada</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> Falha ao ativar SmarTac.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>REPETIR: Tenta ativar e pesquisar</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> novamente.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>RETORNAR: Continua o programa com</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> resultado de pesquisa padrão.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ABORTAR: Envia erro para a rotina de chamada</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Selecionar ação:</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Detectado com cup and wire.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Peça não encontrada.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>REPETIR: Tenta pesquisar novamente com</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> o ponto de fim movido em 50%</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Peça detectada no início da pesquisa.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> o ponto de partida se moveu 50%</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Ranhura não encontrada.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Falha ao pesquisar ranhura.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>REPETIR: Tenta pesquisar novamente.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>O resultado da pesquisa está fora das especificações.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Desvio =</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>A magnitude do desvio =</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>O limite predefinido =</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK: Continua executando o programa.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>DETECTAR: Continua o programa com</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> detecção VERDADEIRA.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>REJEITAR: Continua o programa com</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> detecção FALSA.</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>REPETIR</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>DETECTAR</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>REJEITAR</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>ABORTAR</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>RETORNAR</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>nenhum</Comment>
+  </Text>
+</Resource>

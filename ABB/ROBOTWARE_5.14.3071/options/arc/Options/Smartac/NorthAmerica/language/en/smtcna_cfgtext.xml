@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+  <Text resourceID="stna10">Process</Text>
+  <Text resourceID="stna80">SmarTac - Standard Signals</Text>
+  <Text resourceID="stna90">Name</Text>
+  <Text resourceID="stna100">Detection Input</Text>
+  <Text resourceID="stna110">Reference Set Output</Text>
+  <Text resourceID="stna120">Wire Select Output</Text>
+  <Text resourceID="stna130">Sensor On Output</Text>
+</Resources>

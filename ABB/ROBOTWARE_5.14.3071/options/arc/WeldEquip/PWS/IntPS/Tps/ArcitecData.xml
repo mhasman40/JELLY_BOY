@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ArcitecData>
+  <SidFormat
+  	version="1.06"
+  	byteOrder="BigEndian"  	
+  	instanceSize="53" >
+  	<SidAttribute key="1" attributeId="1" resourceId="1" valueResourceIdPrefix="ABB_" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="45" rule="" instance="" enabled="true" />
+  	<SidAttribute key="2" attributeId="2" resourceId="2" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="46" rule="" instance="" enabled="true" />
+  	<SidAttribute key="3" attributeId="3" resourceId="3" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="47" rule="" instance="" enabled="true" />
+  	<SidAttribute key="4" attributeId="4" resourceId="4" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="48" rule="" instance="" enabled="true" />
+
+  	<SidAttribute key="6" attributeId="6" resourceId="6" dataType="byte" unit="" signalType="Discrete" mask="0x04" shift="2" resolution="" offset="1" position="51" rule="" instance="" enabled="true" />
+  	<SidAttribute key="7" attributeId="7" resourceId="7" dataType="byte" unit="" signalType="Discrete" mask="0x08" shift="3" resolution="" offset="1" position="51" rule="" instance="" enabled="true" />
+  	<SidAttribute key="5a" attributeId="5" resourceId="" dataType="byte" unit="" signalType="Discrete" mask="0x01" shift="" resolution="" offset="1" position="51" rule="" instance="" enabled="false" />
+  	<SidAttribute key="5" attributeId="5" resourceId="5" dataType="byte" unit="" signalType="Discrete" mask="0x02" shift="1" resolution="" offset="2" position="51" rule="fill_on" instance="" enabled="true" />
+
+  	<SidAttribute key="8" attributeId="8" resourceId="8" dataType="byte" unit="" signalType="Discrete" mask="0x01" shift="" resolution="" offset="1" position="49" rule="" instance="" enabled="true" />
+
+  	<SidAttribute key="21" attributeId="21" resourceId="21" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="2" rule="" instance="" enabled="true" />
+  	<SidAttribute key="20a" attributeId="20" resourceId="20A" dataType="uint" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="0" rule="short_OR_spray_arc" instance="" enabled="true" />
+  	<SidAttribute key="20b" attributeId="20" resourceId="20B" dataType="uint" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="0" rule="pulsed_arc" instance="" enabled="true" />
+
+  	<SidAttribute key="26" attributeId="26" resourceId="26" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="12" rule="hot_on" instance="" enabled="true" />
+  	<SidAttribute key="27a" attributeId="27" resourceId="27A" dataType="uint" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="14" rule="hot_on_AND_short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="27b" attributeId="27" resourceId="27B" dataType="uint" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="14" rule="hot_on_AND_pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="28" attributeId="28" resourceId="28" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="17" rule="hot_on" instance="" enabled="true" />
+
+  	<SidAttribute key="29" attributeId="29" resourceId="29" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="23" rule="short_OR_spray_arc" instance="" enabled="true" />
+  	<SidAttribute key="30" attributeId="30" resourceId="30" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="1" offset="" position="25" rule="short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />
+
+  	<SidAttribute key="32" attributeId="32" resourceId="32" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="4" offset="" position="23" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="33" attributeId="33" resourceId="33" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="25" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="34" attributeId="34" resourceId="34" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="4" offset="" position="27" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="35" attributeId="35" resourceId="35" dataType="byte" unit="Hz" signalType="Continous" mask="" shift="" resolution="2" offset="" position="29" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="37" attributeId="37" resourceId="37" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="1" offset="" position="33" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="36" attributeId="36" resourceId="36" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="31" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+	<SidAttribute key="38" attributeId="38" resourceId="38" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="35" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+
+  	<SidAttribute key="22" attributeId="22" resourceId="22" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="4" rule="fill_on" instance="" enabled="true" />
+  	<SidAttribute key="23a" attributeId="23" resourceId="23A" dataType="byte" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="7" rule="fill_on_AND_arc_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="23b" attributeId="23" resourceId="23B" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="7" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="39" attributeId="39" resourceId="39" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="4" offset="" position="39" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="40" attributeId="40" resourceId="40" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="4" offset="" position="41" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="41" attributeId="41" resourceId="41" dataType="byte" unit="Hz" signalType="Continous" mask="" shift="" resolution="2" offset="" position="43" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="24" attributeId="24" resourceId="24" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="9" rule="fill_on" instance="" enabled="true" />
+
+  	<SidAttribute key="25" attributeId="25" resourceId="25" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.01" offset="" position="11" rule="" instance="" enabled="true" />
+
+  	<SidAttribute key="31" attributeId="31" resourceId="31" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="27" rule="short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />
+
+    <SidAttributeRuleSymbol name="short_arc" key="1" value="1" />
+  	<SidAttributeRuleSymbol name="pulsed_arc" key="1" value="2" />
+  	<SidAttributeRuleSymbol name="spray_arc" key="1" value="3" />
+    <SidAttributeRuleSymbol name="hot_on" key="7" value="2" />
+    <SidAttributeRuleSymbol name="fill_on" key="5a" value="2" />
+    <SidAttributeRuleSymbol name="arc_fill" key="5" value="2" />
+    <SidAttributeRuleSymbol name="pulse_fill" key="5" value="3" />
+    <SidAttributeRuleSymbol name="syn_off" key="8" value="1" />
+
+  	<SidAttributeRule name="short_OR_spray_arc" expression="{short_arc} OR {spray_arc}" />
+  	<SidAttributeRule name="short_OR_spray_arc_AND_syn_off" expression="({short_arc} OR {spray_arc}) AND {syn_off}" />
+  	<SidAttributeRule name="pulsed_arc" expression="{pulsed_arc}" />
+  	<SidAttributeRule name="pulsed_arc_AND_syn_off" expression="{pulsed_arc} AND {syn_off}" />
+  	<SidAttributeRule name="hot_on_AND_short_OR_spray_arc" expression="{hot_on} AND ({short_arc} OR {spray_arc})" />
+  	<SidAttributeRule name="hot_on_AND_short_OR_spray_arc_AND_syn_off" expression="{hot_on} AND ({short_arc} OR {spray_arc}) AND {syn_off}" />
+  	<SidAttributeRule name="hot_on_AND_pulsed_arc" expression="{hot_on} AND {pulsed_arc}" />
+  	<SidAttributeRule name="hot_on_AND_pulsed_arc_AND_syn_off" expression="{hot_on} AND {pulsed_arc} AND {syn_off}" />
+  	<SidAttributeRule name="hot_on" expression="{hot_on}" />
+  	<SidAttributeRule name="fill_on" expression="{fill_on}" />
+  	<SidAttributeRule name="fill_on_AND_arc_fill" expression="{fill_on} AND {arc_fill}" />
+  	<SidAttributeRule name="fill_on_AND_arc_fill_AND_syn_off" expression="{fill_on} AND {arc_fill} AND {syn_off}" />
+  	<SidAttributeRule name="fill_on_AND_pulse_fill" expression="{fill_on} AND {pulse_fill}" />
+  	<SidAttributeRule name="fill_on_AND_pulse_fill_AND_syn_off" expression="{fill_on} AND {pulse_fill} AND {syn_off}" />
+  </SidFormat>
+  <SidFormat
+  	version="1.10"
+  	byteOrder="LittleEndian"
+  	instanceSize="59" >
+  	<SidAttribute key="1" attributeId="1" resourceId="1" valueResourceIdPrefix="ABB_" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="51" rule="" instance="" enabled="true" />
+  	<SidAttribute key="2" attributeId="2" resourceId="2" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="52" rule="" instance="" enabled="true" />
+  	<SidAttribute key="3" attributeId="3" resourceId="3" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="53" rule="" instance="" enabled="true" />
+  	<SidAttribute key="4" attributeId="4" resourceId="4" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="54" rule="" instance="" enabled="true" />
+
+  	<SidAttribute key="6" attributeId="6" resourceId="6" dataType="byte" unit="" signalType="Discrete" mask="0x04" shift="2" resolution="" offset="1" position="58" rule="" instance="0" enabled="true" />
+  	<SidAttribute key="7" attributeId="7" resourceId="7" dataType="byte" unit="" signalType="Discrete" mask="0x08" shift="3" resolution="" offset="1" position="58" rule="" instance="0" enabled="true" />
+  	<SidAttribute key="5a" attributeId="5" resourceId="" dataType="byte" unit="" signalType="Discrete" mask="0x01" shift="" resolution="" offset="1" position="58" rule="" instance="0" enabled="false" />
+  	<SidAttribute key="5" attributeId="5" resourceId="5" dataType="byte" unit="" signalType="Discrete" mask="0x02" shift="1" resolution="" offset="2" position="58" rule="fill_on" instance="0" enabled="true" />
+
+  	<SidAttribute key="6" attributeId="6" resourceId="6" dataType="byte" unit="" signalType="Discrete" mask="0x04" shift="2" resolution="" offset="1" position="58" rule="" instance="1" enabled="true" />
+  	<SidAttribute key="7" attributeId="7" resourceId="7" dataType="byte" unit="" signalType="Discrete" mask="0x08" shift="3" resolution="" offset="1" position="58" rule="" instance="1" enabled="true" />
+  	<SidAttribute key="5a" attributeId="5" resourceId="" dataType="byte" unit="" signalType="Discrete" mask="0x01" shift="" resolution="" offset="1" position="58" rule="" instance="2" enabled="false" />
+  	<SidAttribute key="5" attributeId="5" resourceId="5" dataType="byte" unit="" signalType="Discrete" mask="0x02" shift="1" resolution="" offset="2" position="58" rule="fill_on" instance="2" enabled="true" />
+
+  	<SidAttribute key="8" attributeId="8" resourceId="8" dataType="byte" unit="" signalType="Discrete" mask="0x01" shift="" resolution="" offset="1" position="56" rule="" instance="" enabled="true" />
+
+  	<SidAttribute key="21" attributeId="21" resourceId="21" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="2" rule="" instance="" enabled="true" />
+  	<SidAttribute key="20a" attributeId="20" resourceId="20A" dataType="uint" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="0" rule="short_OR_spray_arc" instance="" enabled="true" />
+  	<SidAttribute key="20b" attributeId="20" resourceId="20B" dataType="uint" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="0" rule="pulsed_arc" instance="" enabled="true" />
+
+  	<SidAttribute key="26" attributeId="26" resourceId="26" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="12" rule="hot_on" instance="" enabled="true" />
+  	<SidAttribute key="27a" attributeId="27" resourceId="27A" dataType="uint" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="14" rule="hot_on_AND_short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="27b" attributeId="27" resourceId="27B" dataType="uint" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="14" rule="hot_on_AND_pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="28" attributeId="28" resourceId="28" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="16" rule="hot_on" instance="" enabled="true" />
+
+  	<SidAttribute key="29" attributeId="29" resourceId="29" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="22" rule="short_OR_spray_arc" instance="" enabled="true" />
+  	<SidAttribute key="30" attributeId="30" resourceId="30" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="1" offset="" position="24" rule="short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />
+
+  	<SidAttribute key="32" attributeId="32" resourceId="32" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="4" offset="" position="22" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="33" attributeId="33" resourceId="33" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="24" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="34" attributeId="34" resourceId="34" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="26" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="35" attributeId="35" resourceId="35" dataType="byte" unit="Hz" signalType="Continous" mask="" shift="" resolution="2" offset="" position="28" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="37" attributeId="37" resourceId="37" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="1" offset="" position="32" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="36" attributeId="36" resourceId="36" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="30" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+	<SidAttribute key="38" attributeId="38" resourceId="38" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="34" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+
+  	<SidAttribute key="22" attributeId="22" resourceId="22" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="4" rule="fill_on" instance="" enabled="true" />
+  	<SidAttribute key="23a" attributeId="23" resourceId="23A" dataType="byte" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="6" rule="fill_on_AND_arc_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="23b" attributeId="23" resourceId="23B" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="6" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="39" attributeId="39" resourceId="39" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="4" offset="" position="38" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="40" attributeId="40" resourceId="40" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="40" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="41" attributeId="41" resourceId="41" dataType="byte" unit="Hz" signalType="Continous" mask="" shift="" resolution="2" offset="" position="42" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="24" attributeId="24" resourceId="24" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="8" rule="fill_on" instance="" enabled="true" />
+
+  	<SidAttribute key="25" attributeId="25" resourceId="25" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.01" offset="" position="10" rule="" instance="0" enabled="true" />
+  	<SidAttribute key="25" attributeId="25" resourceId="25" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.01" offset="" position="10" rule="" instance="2" enabled="true" />
+
+  	<SidAttribute key="31" attributeId="31" resourceId="31" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="26" rule="short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />  	
+
+  	<SidAttribute key="42a" attributeId="42" resourceId="42" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="10" offset="" position="28" rule="short_OR_spray_arc" instance="1" enabled="true" />
+  	<SidAttribute key="42b" attributeId="42" resourceId="42" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="10" offset="" position="44" rule="pulsed_arc" instance="1" enabled="true" />
+  	<SidAttribute key="42a" attributeId="42" resourceId="42" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="10" offset="" position="28" rule="short_OR_spray_arc" instance="2" enabled="true" />
+    <SidAttribute key="42b" attributeId="42" resourceId="42" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="10" offset="" position="44" rule="pulsed_arc" instance="2" enabled="true" />
+    
+   	<SidAttribute key="43a" attributeId="43" resourceId="43" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="30" rule="short_OR_spray_arc" instance="0" enabled="false" />
+  	<SidAttribute key="43b" attributeId="43" resourceId="43" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="46" rule="pulsed_arc" instance="0" enabled="false" />
+  	<SidAttribute key="43a" attributeId="43" resourceId="43" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="30" rule="short_OR_spray_arc" instance="1" enabled="false" />
+  	<SidAttribute key="43b" attributeId="43" resourceId="43" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="46" rule="pulsed_arc" instance="1" enabled="false" />
+
+    <SidAttributeRuleSymbol name="short_arc" key="1" value="1" />
+  	<SidAttributeRuleSymbol name="pulsed_arc" key="1" value="2" />
+  	<SidAttributeRuleSymbol name="spray_arc" key="1" value="3" />
+    <SidAttributeRuleSymbol name="hot_on" key="7" value="2" />
+    <SidAttributeRuleSymbol name="fill_on" key="5a" value="2" />
+    <SidAttributeRuleSymbol name="arc_fill" key="5" value="2" />
+    <SidAttributeRuleSymbol name="pulse_fill" key="5" value="3" />
+    <SidAttributeRuleSymbol name="syn_off" key="8" value="1" />
+
+  	<SidAttributeRule name="short_OR_spray_arc" expression="{short_arc} OR {spray_arc}" />
+  	<SidAttributeRule name="short_OR_spray_arc_AND_syn_off" expression="({short_arc} OR {spray_arc}) AND {syn_off}" />
+  	<SidAttributeRule name="pulsed_arc" expression="{pulsed_arc}" />
+  	<SidAttributeRule name="pulsed_arc_AND_syn_off" expression="{pulsed_arc} AND {syn_off}" />
+  	<SidAttributeRule name="hot_on_AND_short_OR_spray_arc" expression="{hot_on} AND ({short_arc} OR {spray_arc})" />
+  	<SidAttributeRule name="hot_on_AND_short_OR_spray_arc_AND_syn_off" expression="{hot_on} AND ({short_arc} OR {spray_arc}) AND {syn_off}" />
+  	<SidAttributeRule name="hot_on_AND_pulsed_arc" expression="{hot_on} AND {pulsed_arc}" />
+  	<SidAttributeRule name="hot_on_AND_pulsed_arc_AND_syn_off" expression="{hot_on} AND {pulsed_arc} AND {syn_off}" />
+  	<SidAttributeRule name="hot_on" expression="{hot_on}" />
+  	<SidAttributeRule name="fill_on" expression="{fill_on}" />
+  	<SidAttributeRule name="fill_on_AND_arc_fill" expression="{fill_on} AND {arc_fill}" />
+  	<SidAttributeRule name="fill_on_AND_arc_fill_AND_syn_off" expression="{fill_on} AND {arc_fill} AND {syn_off}" />
+  	<SidAttributeRule name="fill_on_AND_pulse_fill" expression="{fill_on} AND {pulse_fill}" />
+  	<SidAttributeRule name="fill_on_AND_pulse_fill_AND_syn_off" expression="{fill_on} AND {pulse_fill} AND {syn_off}" />
+  </SidFormat>
+  <SidFormat
+  	version="1.20"
+  	byteOrder="LittleEndian"
+  	instanceSize="104" >
+  	<SidAttribute key="1" attributeId="1" resourceId="1" valueResourceIdPrefix="ESAB_" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="51" rule="" instance="" enabled="true" />
+  	<SidAttribute key="2" attributeId="2" resourceId="2" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="52" rule="" instance="" enabled="true" />
+  	<SidAttribute key="3" attributeId="3" resourceId="3" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="53" rule="" instance="" enabled="true" />
+  	<SidAttribute key="4" attributeId="4" resourceId="4" dataType="byte" unit="" signalType="Discrete" mask="" shift="" resolution="" offset="" position="54" rule="" instance="" enabled="true" />
+
+  	<SidAttribute key="6" attributeId="6" resourceId="6" dataType="byte" unit="" signalType="Discrete" mask="0x04" shift="2" resolution="" offset="1" position="58" rule="" instance="0" enabled="true" />
+  	<SidAttribute key="7" attributeId="7" resourceId="7" dataType="byte" unit="" signalType="Discrete" mask="0x08" shift="3" resolution="" offset="1" position="58" rule="" instance="0" enabled="true" />
+  	<SidAttribute key="5a" attributeId="5" resourceId="" dataType="byte" unit="" signalType="Discrete" mask="0x01" shift="" resolution="" offset="1" position="58" rule="" instance="0" enabled="false" />
+  	<SidAttribute key="5" attributeId="5" resourceId="5" dataType="byte" unit="" signalType="Discrete" mask="0x02" shift="1" resolution="" offset="2" position="58" rule="fill_on" instance="0" enabled="true" />
+
+  	<SidAttribute key="6" attributeId="6" resourceId="6" dataType="byte" unit="" signalType="Discrete" mask="0x04" shift="2" resolution="" offset="1" position="58" rule="" instance="1" enabled="true" />
+  	<SidAttribute key="7" attributeId="7" resourceId="7" dataType="byte" unit="" signalType="Discrete" mask="0x08" shift="3" resolution="" offset="1" position="58" rule="" instance="1" enabled="true" />
+  	<SidAttribute key="5a" attributeId="5" resourceId="" dataType="byte" unit="" signalType="Discrete" mask="0x01" shift="" resolution="" offset="1" position="58" rule="" instance="2" enabled="false" />
+  	<SidAttribute key="5" attributeId="5" resourceId="5" dataType="byte" unit="" signalType="Discrete" mask="0x02" shift="1" resolution="" offset="2" position="58" rule="fill_on" instance="2" enabled="true" />
+
+  	<SidAttribute key="8" attributeId="8" resourceId="8" dataType="byte" unit="" signalType="Discrete" mask="0x01" shift="" resolution="" offset="1" position="56" rule="" instance="" enabled="true" />
+
+  	<SidAttribute key="21" attributeId="21" resourceId="21" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="2" rule="" instance="" enabled="true" />
+  	<SidAttribute key="20a" attributeId="20" resourceId="20A" dataType="uint" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="0" rule="short_OR_spray_arc" instance="" enabled="true" />
+  	<SidAttribute key="20b" attributeId="20" resourceId="20B" dataType="uint" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="0" rule="pulsed_arc" instance="" enabled="true" />
+
+  	<SidAttribute key="26" attributeId="26" resourceId="26" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="12" rule="hot_on" instance="" enabled="true" />
+  	<SidAttribute key="27a" attributeId="27" resourceId="27A" dataType="uint" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="14" rule="hot_on_AND_short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="27b" attributeId="27" resourceId="27B" dataType="uint" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="14" rule="hot_on_AND_pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="28" attributeId="28" resourceId="28" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="16" rule="hot_on" instance="" enabled="true" />
+
+  	<SidAttribute key="29" attributeId="29" resourceId="29" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="22" rule="short_OR_spray_arc" instance="" enabled="true" />
+  	<SidAttribute key="30" attributeId="30" resourceId="30" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="1" offset="" position="24" rule="short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />
+
+  	<SidAttribute key="32" attributeId="32" resourceId="32" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="4" offset="" position="22" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="33" attributeId="33" resourceId="33" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="24" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="34" attributeId="34" resourceId="34" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="26" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="35" attributeId="35" resourceId="35" dataType="byte" unit="Hz" signalType="Continous" mask="" shift="" resolution="2" offset="" position="28" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="37" attributeId="37" resourceId="37" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="1" offset="" position="32" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="36" attributeId="36" resourceId="36" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="30" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+	<SidAttribute key="38" attributeId="38" resourceId="38" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="34" rule="pulsed_arc_AND_syn_off" instance="" enabled="true" />
+
+  	<SidAttribute key="22" attributeId="22" resourceId="22" dataType="uint" unit="m/min" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="4" rule="fill_on" instance="" enabled="true" />
+  	<SidAttribute key="23a" attributeId="23" resourceId="23A" dataType="byte" unit="V" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="6" rule="fill_on_AND_arc_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="23b" attributeId="23" resourceId="23B" dataType="byte" unit="-" signalType="Continous" mask="" shift="" resolution="0.25" offset="" position="6" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="39" attributeId="39" resourceId="39" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="4" offset="" position="38" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="40" attributeId="40" resourceId="40" dataType="byte" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="40" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="41" attributeId="41" resourceId="41" dataType="byte" unit="Hz" signalType="Continous" mask="" shift="" resolution="2" offset="" position="42" rule="fill_on_AND_pulse_fill_AND_syn_off" instance="" enabled="true" />
+  	<SidAttribute key="24" attributeId="24" resourceId="24" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.1" offset="" position="8" rule="fill_on" instance="" enabled="true" />
+
+  	<SidAttribute key="25" attributeId="25" resourceId="25" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.01" offset="" position="10" rule="" instance="0" enabled="true" />
+  	<SidAttribute key="25" attributeId="25" resourceId="25" dataType="byte" unit="s" signalType="Continous" mask="" shift="" resolution="0.01" offset="" position="10" rule="" instance="2" enabled="true" />
+
+  	<SidAttribute key="31" attributeId="31" resourceId="31" dataType="byte" unit="%" signalType="Continous" mask="" shift="" resolution="1" offset="" position="26" rule="short_OR_spray_arc_AND_syn_off" instance="" enabled="true" />
+
+  	<SidAttribute key="43a" attributeId="43" resourceId="43" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="32" rule="short_OR_spray_arc" instance="0" enabled="true" />
+  	<SidAttribute key="43b" attributeId="43" resourceId="43" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="48" rule="pulsed_arc" instance="0" enabled="true" />
+  	<SidAttribute key="43a" attributeId="43" resourceId="43" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="32" rule="short_OR_spray_arc" instance="1" enabled="true" />
+  	<SidAttribute key="43b" attributeId="43" resourceId="43" dataType="uint" unit="A" signalType="Continous" mask="" shift="" resolution="1" offset="" position="48" rule="pulsed_arc" instance="1" enabled="true" />
+
+  	<SidAttribute key="42a" attributeId="42" resourceId="42" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="10" offset="" position="28" rule="short_OR_spray_arc" instance="1" enabled="true" />
+  	<SidAttribute key="42b" attributeId="42" resourceId="42" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="10" offset="" position="44" rule="pulsed_arc" instance="1" enabled="true" />
+  	<SidAttribute key="42a" attributeId="42" resourceId="42" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="10" offset="" position="28" rule="short_OR_spray_arc" instance="2" enabled="true" />
+    <SidAttribute key="42b" attributeId="42" resourceId="42" dataType="byte" unit="ms" signalType="Continous" mask="" shift="" resolution="10" offset="" position="44" rule="pulsed_arc" instance="2" enabled="true" />
+
+    <SidAttributeRuleSymbol name="short_arc" key="1" value="1" />
+  	<SidAttributeRuleSymbol name="pulsed_arc" key="1" value="2" />
+  	<SidAttributeRuleSymbol name="spray_arc" key="1" value="3" />
+    <SidAttributeRuleSymbol name="hot_on" key="7" value="2" />
+    <SidAttributeRuleSymbol name="fill_on" key="5a" value="2" />
+    <SidAttributeRuleSymbol name="arc_fill" key="5" value="2" />
+    <SidAttributeRuleSymbol name="pulse_fill" key="5" value="3" />
+    <SidAttributeRuleSymbol name="syn_off" key="8" value="1" />
+
+  	<SidAttributeRule name="short_OR_spray_arc" expression="{short_arc} OR {spray_arc}" />
+  	<SidAttributeRule name="short_OR_spray_arc_AND_syn_off" expression="({short_arc} OR {spray_arc}) AND {syn_off}" />
+  	<SidAttributeRule name="pulsed_arc" expression="{pulsed_arc}" />
+  	<SidAttributeRule name="pulsed_arc_AND_syn_off" expression="{pulsed_arc} AND {syn_off}" />
+  	<SidAttributeRule name="hot_on_AND_short_OR_spray_arc" expression="{hot_on} AND ({short_arc} OR {spray_arc})" />
+  	<SidAttributeRule name="hot_on_AND_short_OR_spray_arc_AND_syn_off" expression="{hot_on} AND ({short_arc} OR {spray_arc}) AND {syn_off}" />
+  	<SidAttributeRule name="hot_on_AND_pulsed_arc" expression="{hot_on} AND {pulsed_arc}" />
+  	<SidAttributeRule name="hot_on_AND_pulsed_arc_AND_syn_off" expression="{hot_on} AND {pulsed_arc} AND {syn_off}" />
+  	<SidAttributeRule name="hot_on" expression="{hot_on}" />
+  	<SidAttributeRule name="fill_on" expression="{fill_on}" />
+  	<SidAttributeRule name="fill_on_AND_arc_fill" expression="{fill_on} AND {arc_fill}" />
+  	<SidAttributeRule name="fill_on_AND_arc_fill_AND_syn_off" expression="{fill_on} AND {arc_fill} AND {syn_off}" />
+  	<SidAttributeRule name="fill_on_AND_pulse_fill" expression="{fill_on} AND {pulse_fill}" />
+  	<SidAttributeRule name="fill_on_AND_pulse_fill_AND_syn_off" expression="{fill_on} AND {pulse_fill} AND {syn_off}" />
+  </SidFormat>
+  <PowerSource
+    powerSourceCode="17"
+    productCode="2"
+    name="MigRob 500"
+    method="3"
+    material="15"
+    gas="27"
+    wireSize="14"
+    userMaterial="4"
+    userGas="4"
+    userWireSize="4"
+    sidFormat="1.10">
+    <Attribute key="1000" attributeId="1000" resolution="1" unit="" signalType="Discrete" physicalType="byte" classID="102" instanceID="0" attributeID="2" rule="" tuning="false" />
+    <Attribute key="1" attributeId="1" valueResourceIdPrefix="ABB_" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="2" attributeId="2" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="3" attributeId="3" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="4" attributeId="4" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+
+    <Attribute key="6" attributeId="6" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="1" />
+    <Attribute key="7" attributeId="7" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="1" />
+    <Attribute key="5" attributeId="5" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="2" />
+    <Attribute key="8" attributeId="8" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="21" attributeId="21" resolution="0.1"  unit="m/min" signalType="Continous" physicalType="uint" rule="" tuning="true" />
+    <Attribute key="20a" attributeId="20" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="short_arc_OR_spray_arc_AND_syn_off" tuning="true" />
+    <Attribute key="20a2" attributeId="20" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="short_arc_OR_spray_arc_AND_syn_on" tuning="true" />
+    <Attribute key="20b" attributeId="20" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="pulsed_arc_AND_syn_off" tuning="true" />
+    <Attribute key="20b2" attributeId="20" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="pulsed_arc_AND_syn_on" tuning="true" />
+
+    <Attribute key="26" attributeId="26" resolution="0.1" unit="m/min" signalType="Continous" physicalType="uint" rule="hot_on" tuning="false" />
+    <Attribute key="27a" attributeId="27" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="hot_on_AND_syn_off_AND_short_OR_spray_arc" tuning="false" />
+    <Attribute key="27b" attributeId="27" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="hot_on_AND_syn_off_AND_pulsed_arc" tuning="false" />
+    <Attribute key="28" attributeId="28" resolution="0.1" unit="s" signalType="Continous" physicalType="byte" rule="hot_on" tuning="false" />
+
+    <Attribute key="29" attributeId="29" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="" tuning="true" />
+    <Attribute key="30" attributeId="30" resolution="1" unit="-" signalType="Continous" physicalType="byte" rule="syn_off" tuning="false" />
+    <Attribute key="32" attributeId="32" resolution="4" unit="A" signalType="Continous" physicalType="uint" rule="syn_off" tuning="true" />     <!-- LRC: byte -->
+    <Attribute key="33" attributeId="33" resolution="0.1" unit="ms" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="34" attributeId="34" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="syn_off" tuning="true" />     <!-- LRC: 4, byte -->
+    <Attribute key="35" attributeId="35" resolution="2" unit="Hz" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="37" attributeId="37" resolution="1" unit="-" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="36" attributeId="36" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="38" attributeId="38" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+
+    <Attribute key="22" attributeId="22" resolution="0.1" unit="m/min" signalType="Continous" physicalType="uint" rule="arc_fill_OR_pulse_fill" tuning="false" />
+    <Attribute key="23a" attributeId="23" resolution="0.25" unit="V" signalType="Continous" physicalType="byte" rule="arc_fill_AND_syn_off" tuning="false" />
+    <Attribute key="23b" attributeId="23" resolution="0.25" unit="-" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="39" attributeId="39" resolution="4" unit="A" signalType="Continous" physicalType="uint" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="40" attributeId="40" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="pulse_fill_AND_syn_off" tuning="false" />    <!-- LRC: 4, byte -->
+    <Attribute key="41" attributeId="41" resolution="2" unit="Hz" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="24" attributeId="24" resolution="0.1" unit="s" signalType="Continous" physicalType="byte" rule="arc_fill_OR_pulse_fill" tuning="false" />
+
+    <Attribute key="25" attributeId="25" resolution="0.01" unit="s" signalType="Continous" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="31" attributeId="31" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="false" />
+
+    <Attribute key="43" attributeId="43" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="" tuning="false" enabled="false" />
+    <Attribute key="42" attributeId="42" resolution="10" unit="ms" signalType="Continous" physicalType="byte" rule="" tuning="true" />
+
+    <AttributeRuleItem name="short_arc" key="1" value="1" />
+  	<AttributeRuleItem name="pulsed_arc" key="1" value="2" />
+  	<AttributeRuleItem name="spray_arc" key="1" value="3" />
+    <AttributeRuleItem name="syn_off" key="8" value="1" />
+    <AttributeRuleItem name="syn_on" key="8" value="2" />
+    <AttributeRuleItem name="hot_on" key="7" value="2" />
+    <AttributeRuleItem name="arc_fill" key="5" value="2" />
+    <AttributeRuleItem name="pulse_fill" key="5" value="3" />
+
+    <AttributeRule name="short_OR_spray_arc" expression="{short_arc} OR {spray_arc}" />
+    <AttributeRule name="pulsed_arc" expression="{pulsed_arc}" />
+    <AttributeRule name="short_arc_OR_spray_arc_AND_syn_on" expression="({short_arc} OR {spray_arc}) AND {syn_on}" />
+    <AttributeRule name="pulsed_arc_AND_syn_on" expression="{pulsed_arc} AND {syn_on}" />
+    <AttributeRule name="short_arc_OR_spray_arc_AND_syn_off" expression="({short_arc} OR {spray_arc}) AND {syn_off}" />
+    <AttributeRule name="pulsed_arc_AND_syn_off" expression="{pulsed_arc} AND {syn_off}" />
+  	<AttributeRule name="arc_fill_OR_pulse_fill" expression="{arc_fill} OR {pulse_fill}" />
+  	<AttributeRule name="arc_fill_AND_syn_off" expression="{arc_fill} AND {syn_off}" />
+    <AttributeRule name="pulse_fill_AND_syn_off" expression="{pulse_fill} AND {syn_off}" />
+    <AttributeRule name="hot_on" expression="{hot_on}" />
+    <AttributeRule name="hot_on_AND_syn_off_AND_short_OR_spray_arc" expression="{hot_on} AND {syn_off} AND ({short_arc} OR {spray_arc})" />
+    <AttributeRule name="hot_on_AND_syn_off_AND_pulsed_arc" expression="{hot_on} AND {syn_off} AND {pulsed_arc}" />
+    <AttributeRule name="syn_off" expression="{syn_off}" />
+  </PowerSource>
+  <PowerSource
+    powerSourceCode="20"
+    productCode="1"
+    name="Arcitec IRC5"
+    method="3"
+    material="12"
+    gas="18"
+    wireSize="13"
+    userMaterial="4"
+    userGas="4"
+    userWireSize="4"
+    sidFormat="1.06">
+    <Attribute key="1" attributeId="1" valueResourceIdPrefix="ABB_" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="2" attributeId="2" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="3" attributeId="3" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="4" attributeId="4" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+
+    <Attribute key="6" attributeId="6" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="7" attributeId="7" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="5" attributeId="5" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="8" attributeId="8" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="21" attributeId="21" resolution="0.1"  unit="m/min" signalType="Continous" physicalType="uint" rule="" tuning="true" />
+    <Attribute key="20a" attributeId="20" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="short_arc_OR_spray_arc_AND_syn_off" tuning="true" />
+    <Attribute key="20a2" attributeId="20" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="short_arc_OR_spray_arc_AND_syn_on" tuning="true" />
+    <Attribute key="20b" attributeId="20" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="pulsed_arc_AND_syn_off" tuning="true" />
+    <Attribute key="20b2" attributeId="20" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="pulsed_arc_AND_syn_on" tuning="true" />
+
+    <Attribute key="26" attributeId="26" resolution="0.1" unit="m/min" signalType="Continous" physicalType="uint" rule="hot_on" tuning="false" />
+    <Attribute key="27a" attributeId="27" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="hot_on_AND_syn_off_AND_short_OR_spray_arc" tuning="false" />
+    <Attribute key="27b" attributeId="27" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="hot_on_AND_syn_off_AND_pulsed_arc" tuning="false" />
+    <Attribute key="28" attributeId="28" resolution="0.1" unit="s" signalType="Continous" physicalType="byte" rule="hot_on" tuning="false" />
+
+    <Attribute key="29" attributeId="29" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="" tuning="true" />
+    <Attribute key="30" attributeId="30" resolution="1" unit="-" signalType="Continous" physicalType="byte" rule="syn_off" tuning="false" />
+    <Attribute key="32" attributeId="32" resolution="4" unit="A" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />     <!-- LRC: byte -->
+    <Attribute key="33" attributeId="33" resolution="0.1" unit="ms" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="34" attributeId="34" resolution="4" unit="A" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />     <!-- LRC: 4, byte -->
+    <Attribute key="35" attributeId="35" resolution="2" unit="Hz" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="37" attributeId="37" resolution="1" unit="-" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="36" attributeId="36" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="38" attributeId="38" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+
+    <Attribute key="22" attributeId="22" resolution="0.1" unit="m/min" signalType="Continous" physicalType="uint" rule="arc_fill_OR_pulse_fill" tuning="false" />
+    <Attribute key="23a" attributeId="23" resolution="0.25" unit="V" signalType="Continous" physicalType="byte" rule="arc_fill_AND_syn_off" tuning="false" />
+    <Attribute key="23b" attributeId="23" resolution="0.25" unit="-" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="39" attributeId="39" resolution="4" unit="A" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="40" attributeId="40" resolution="4" unit="A" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />    <!-- LRC: 4, byte -->
+    <Attribute key="41" attributeId="41" resolution="2" unit="Hz" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="24" attributeId="24" resolution="0.1" unit="s" signalType="Continous" physicalType="byte" rule="arc_fill_OR_pulse_fill" tuning="false" />
+
+    <Attribute key="25" attributeId="25" resolution="0.01" unit="s" signalType="Continous" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="31" attributeId="31" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="false" />
+
+    <AttributeRuleItem name="short_arc" key="1" value="1" />
+  	<AttributeRuleItem name="pulsed_arc" key="1" value="2" />
+  	<AttributeRuleItem name="spray_arc" key="1" value="3" />
+    <AttributeRuleItem name="syn_off" key="8" value="1" />
+    <AttributeRuleItem name="syn_on" key="8" value="2" />
+    <AttributeRuleItem name="hot_on" key="7" value="2" />
+    <AttributeRuleItem name="arc_fill" key="5" value="2" />
+    <AttributeRuleItem name="pulse_fill" key="5" value="3" />
+
+    <AttributeRule name="short_OR_spray_arc" expression="{short_arc} OR {spray_arc}" />
+    <AttributeRule name="pulsed_arc" expression="{pulsed_arc}" />
+    <AttributeRule name="short_arc_OR_spray_arc_AND_syn_on" expression="({short_arc} OR {spray_arc}) AND {syn_on}" />
+    <AttributeRule name="pulsed_arc_AND_syn_on" expression="{pulsed_arc} AND {syn_on}" />
+    <AttributeRule name="short_arc_OR_spray_arc_AND_syn_off" expression="({short_arc} OR {spray_arc}) AND {syn_off}" />
+    <AttributeRule name="pulsed_arc_AND_syn_off" expression="{pulsed_arc} AND {syn_off}" />
+  	<AttributeRule name="arc_fill_OR_pulse_fill" expression="{arc_fill} OR {pulse_fill}" />
+  	<AttributeRule name="arc_fill_AND_syn_off" expression="{arc_fill} AND {syn_off}" />
+    <AttributeRule name="pulse_fill_AND_syn_off" expression="{pulse_fill} AND {syn_off}" />
+    <AttributeRule name="hot_on" expression="{hot_on}" />
+    <AttributeRule name="hot_on_AND_syn_off_AND_short_OR_spray_arc" expression="{hot_on} AND {syn_off} AND ({short_arc} OR {spray_arc})" />
+    <AttributeRule name="hot_on_AND_syn_off_AND_pulsed_arc" expression="{hot_on} AND {syn_off} AND {pulsed_arc}" />
+    <AttributeRule name="syn_off" expression="{syn_off}" />
+  </PowerSource>
+  <PowerSource
+    powerSourceCode="17"
+    productCode="4"
+    name="Aristo™ Mig 5000i"
+    method="2"
+    material="15"
+    gas="29"
+    wireSize="14"
+    userMaterial="4"
+    userGas="4"
+    userWireSize="4"
+    sidFormat="1.20">
+    <Attribute key="1000" attributeId="1000" resolution="1" unit="" signalType="Discrete" physicalType="byte" classID="102" instanceID="0" attributeID="2" rule="" tuning="false" />
+    <Attribute key="1" attributeId="1" valueResourceIdPrefix="ESAB_" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="2" attributeId="2" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="3" attributeId="3" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="4" attributeId="4" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+
+    <Attribute key="6" attributeId="6" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="1" />
+    <Attribute key="7" attributeId="7" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="1" />
+    <Attribute key="5" attributeId="5" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="2" />
+    <Attribute key="8" attributeId="8" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="21" attributeId="21" resolution="0.1"  unit="m/min" signalType="Continous" physicalType="uint" rule="" tuning="true" />
+    <Attribute key="20a" attributeId="20" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="short_arc_OR_spray_arc_AND_syn_off" tuning="true" />
+    <Attribute key="20a2" attributeId="20" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="short_arc_OR_spray_arc_AND_syn_on" tuning="true" />
+    <Attribute key="20b" attributeId="20" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="pulsed_arc_AND_syn_off" tuning="true" />
+    <Attribute key="20b2" attributeId="20" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="pulsed_arc_AND_syn_on" tuning="true" />
+
+    <Attribute key="26" attributeId="26" resolution="0.1" unit="m/min" signalType="Continous" physicalType="uint" rule="hot_on" tuning="false" />
+    <Attribute key="27a" attributeId="27" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="hot_on_AND_syn_off_AND_short_OR_spray_arc" tuning="false" />
+    <Attribute key="27b" attributeId="27" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="hot_on_AND_syn_off_AND_pulsed_arc" tuning="false" />
+    <Attribute key="28" attributeId="28" resolution="0.1" unit="s" signalType="Continous" physicalType="byte" rule="hot_on" tuning="false" />
+
+    <Attribute key="29" attributeId="29" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="" tuning="true" />
+    <Attribute key="30" attributeId="30" resolution="1" unit="-" signalType="Continous" physicalType="byte" rule="syn_off" tuning="false" />
+    <Attribute key="32" attributeId="32" resolution="4" unit="A" signalType="Continous" physicalType="uint" rule="syn_off" tuning="true" />     <!-- LRC: byte -->
+    <Attribute key="33" attributeId="33" resolution="0.1" unit="ms" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="34" attributeId="34" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="syn_off" tuning="true" />     <!-- LRC: 4, byte -->
+    <Attribute key="35" attributeId="35" resolution="2" unit="Hz" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="37" attributeId="37" resolution="1" unit="-" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="36" attributeId="36" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="38" attributeId="38" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+
+    <Attribute key="22" attributeId="22" resolution="0.1" unit="m/min" signalType="Continous" physicalType="uint" rule="arc_fill_OR_pulse_fill" tuning="false" />
+    <Attribute key="23a" attributeId="23" resolution="0.25" unit="V" signalType="Continous" physicalType="byte" rule="arc_fill_AND_syn_off" tuning="false" />
+    <Attribute key="23b" attributeId="23" resolution="0.25" unit="-" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="39" attributeId="39" resolution="4" unit="A" signalType="Continous" physicalType="uint" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="40" attributeId="40" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="pulse_fill_AND_syn_off" tuning="false" />    <!-- LRC: 4, byte -->
+    <Attribute key="41" attributeId="41" resolution="2" unit="Hz" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="24" attributeId="24" resolution="0.1" unit="s" signalType="Continous" physicalType="byte" rule="arc_fill_OR_pulse_fill" tuning="false" />
+
+    <Attribute key="25" attributeId="25" resolution="0.01" unit="s" signalType="Continous" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="31" attributeId="31" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="false" />
+
+    <Attribute key="43" attributeId="43" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="" tuning="false" enabled="true" />
+    <Attribute key="42" attributeId="42" resolution="10" unit="ms" signalType="Continous" physicalType="byte" rule="" tuning="true" />
+
+    <AttributeRuleItem name="short_arc" key="1" value="1" />
+  	<AttributeRuleItem name="pulsed_arc" key="1" value="2" />
+  	<AttributeRuleItem name="spray_arc" key="1" value="3" />
+    <AttributeRuleItem name="syn_off" key="8" value="1" />
+    <AttributeRuleItem name="syn_on" key="8" value="2" />
+    <AttributeRuleItem name="hot_on" key="7" value="2" />
+    <AttributeRuleItem name="arc_fill" key="5" value="2" />
+    <AttributeRuleItem name="pulse_fill" key="5" value="3" />
+
+    <AttributeRule name="short_OR_spray_arc" expression="{short_arc} OR {spray_arc}" />
+    <AttributeRule name="pulsed_arc" expression="{pulsed_arc}" />
+    <AttributeRule name="short_arc_OR_spray_arc_AND_syn_on" expression="({short_arc} OR {spray_arc}) AND {syn_on}" />
+    <AttributeRule name="pulsed_arc_AND_syn_on" expression="{pulsed_arc} AND {syn_on}" />
+    <AttributeRule name="short_arc_OR_spray_arc_AND_syn_off" expression="({short_arc} OR {spray_arc}) AND {syn_off}" />
+    <AttributeRule name="pulsed_arc_AND_syn_off" expression="{pulsed_arc} AND {syn_off}" />
+  	<AttributeRule name="arc_fill_OR_pulse_fill" expression="{arc_fill} OR {pulse_fill}" />
+  	<AttributeRule name="arc_fill_AND_syn_off" expression="{arc_fill} AND {syn_off}" />
+    <AttributeRule name="pulse_fill_AND_syn_off" expression="{pulse_fill} AND {syn_off}" />
+    <AttributeRule name="hot_on" expression="{hot_on}" />
+    <AttributeRule name="hot_on_AND_syn_off_AND_short_OR_spray_arc" expression="{hot_on} AND {syn_off} AND ({short_arc} OR {spray_arc})" />
+    <AttributeRule name="hot_on_AND_syn_off_AND_pulsed_arc" expression="{hot_on} AND {syn_off} AND {pulsed_arc}" />
+    <AttributeRule name="syn_off" expression="{syn_off}" />
+  </PowerSource>
+  <PowerSource
+    powerSourceCode="11"
+    productCode="4"
+    name="Aristo™ Mig 4000i"
+    method="2"
+    material="15"
+    gas="29"
+    wireSize="14"
+    userMaterial="4"
+    userGas="4"
+    userWireSize="4"
+    sidFormat="1.20">
+    <Attribute key="1000" attributeId="1000" resolution="1" unit="" signalType="Discrete" physicalType="byte" classID="102" instanceID="0" attributeID="2" rule="" tuning="false" />
+    <Attribute key="1" attributeId="1" valueResourceIdPrefix="ESAB_" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="2" attributeId="2" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="3" attributeId="3" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="4" attributeId="4" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+
+    <Attribute key="6" attributeId="6" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="1" />
+    <Attribute key="7" attributeId="7" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="1" />
+    <Attribute key="5" attributeId="5" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" singletonIndex="2" />
+    <Attribute key="8" attributeId="8" resolution="1" unit="" signalType="Discrete" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="21" attributeId="21" resolution="0.1"  unit="m/min" signalType="Continous" physicalType="uint" rule="" tuning="true" />
+    <Attribute key="20a" attributeId="20" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="short_arc_OR_spray_arc_AND_syn_off" tuning="true" />
+    <Attribute key="20a2" attributeId="20" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="short_arc_OR_spray_arc_AND_syn_on" tuning="true" />
+    <Attribute key="20b" attributeId="20" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="pulsed_arc_AND_syn_off" tuning="true" />
+    <Attribute key="20b2" attributeId="20" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="pulsed_arc_AND_syn_on" tuning="true" />
+
+    <Attribute key="26" attributeId="26" resolution="0.1" unit="m/min" signalType="Continous" physicalType="uint" rule="hot_on" tuning="false" />
+    <Attribute key="27a" attributeId="27" resolution="0.25" unit="V" signalType="Continous" physicalType="int" rule="hot_on_AND_syn_off_AND_short_OR_spray_arc" tuning="false" />
+    <Attribute key="27b" attributeId="27" resolution="0.25" unit="-" signalType="Continous" physicalType="int" rule="hot_on_AND_syn_off_AND_pulsed_arc" tuning="false" />
+    <Attribute key="28" attributeId="28" resolution="0.1" unit="s" signalType="Continous" physicalType="byte" rule="hot_on" tuning="false" />
+
+    <Attribute key="29" attributeId="29" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="" tuning="true" />
+    <Attribute key="30" attributeId="30" resolution="1" unit="-" signalType="Continous" physicalType="byte" rule="syn_off" tuning="false" />
+    <Attribute key="32" attributeId="32" resolution="4" unit="A" signalType="Continous" physicalType="uint" rule="syn_off" tuning="true" />     <!-- LRC: byte -->
+    <Attribute key="33" attributeId="33" resolution="0.1" unit="ms" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="34" attributeId="34" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="syn_off" tuning="true" />     <!-- LRC: 4, byte -->
+    <Attribute key="35" attributeId="35" resolution="2" unit="Hz" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="37" attributeId="37" resolution="1" unit="-" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="36" attributeId="36" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+    <Attribute key="38" attributeId="38" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="true" />
+
+    <Attribute key="22" attributeId="22" resolution="0.1" unit="m/min" signalType="Continous" physicalType="uint" rule="arc_fill_OR_pulse_fill" tuning="false" />
+    <Attribute key="23a" attributeId="23" resolution="0.25" unit="V" signalType="Continous" physicalType="byte" rule="arc_fill_AND_syn_off" tuning="false" />
+    <Attribute key="23b" attributeId="23" resolution="0.25" unit="-" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="39" attributeId="39" resolution="4" unit="A" signalType="Continous" physicalType="uint" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="40" attributeId="40" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="pulse_fill_AND_syn_off" tuning="false" />    <!-- LRC: 4, byte -->
+    <Attribute key="41" attributeId="41" resolution="2" unit="Hz" signalType="Continous" physicalType="byte" rule="pulse_fill_AND_syn_off" tuning="false" />
+    <Attribute key="24" attributeId="24" resolution="0.1" unit="s" signalType="Continous" physicalType="byte" rule="arc_fill_OR_pulse_fill" tuning="false" />
+
+    <Attribute key="25" attributeId="25" resolution="0.01" unit="s" signalType="Continous" physicalType="byte" rule="" tuning="false" />
+    <Attribute key="31" attributeId="31" resolution="1" unit="%" signalType="Continous" physicalType="byte" rule="syn_off" tuning="false" />
+
+    <Attribute key="43" attributeId="43" resolution="1" unit="A" signalType="Continous" physicalType="uint" rule="" tuning="false" enabled="true" />
+    <Attribute key="42" attributeId="42" resolution="10" unit="ms" signalType="Continous" physicalType="byte" rule="" tuning="true" />
+
+    <AttributeRuleItem name="short_arc" key="1" value="1" />
+  	<AttributeRuleItem name="pulsed_arc" key="1" value="2" />
+  	<AttributeRuleItem name="spray_arc" key="1" value="3" />
+    <AttributeRuleItem name="syn_off" key="8" value="1" />
+    <AttributeRuleItem name="syn_on" key="8" value="2" />
+    <AttributeRuleItem name="hot_on" key="7" value="2" />
+    <AttributeRuleItem name="arc_fill" key="5" value="2" />
+    <AttributeRuleItem name="pulse_fill" key="5" value="3" />
+
+    <AttributeRule name="short_OR_spray_arc" expression="{short_arc} OR {spray_arc}" />
+    <AttributeRule name="pulsed_arc" expression="{pulsed_arc}" />
+    <AttributeRule name="short_arc_OR_spray_arc_AND_syn_on" expression="({short_arc} OR {spray_arc}) AND {syn_on}" />
+    <AttributeRule name="pulsed_arc_AND_syn_on" expression="{pulsed_arc} AND {syn_on}" />
+    <AttributeRule name="short_arc_OR_spray_arc_AND_syn_off" expression="({short_arc} OR {spray_arc}) AND {syn_off}" />
+    <AttributeRule name="pulsed_arc_AND_syn_off" expression="{pulsed_arc} AND {syn_off}" />
+  	<AttributeRule name="arc_fill_OR_pulse_fill" expression="{arc_fill} OR {pulse_fill}" />
+  	<AttributeRule name="arc_fill_AND_syn_off" expression="{arc_fill} AND {syn_off}" />
+    <AttributeRule name="pulse_fill_AND_syn_off" expression="{pulse_fill} AND {syn_off}" />
+    <AttributeRule name="hot_on" expression="{hot_on}" />
+    <AttributeRule name="hot_on_AND_syn_off_AND_short_OR_spray_arc" expression="{hot_on} AND {syn_off} AND ({short_arc} OR {spray_arc})" />
+    <AttributeRule name="hot_on_AND_syn_off_AND_pulsed_arc" expression="{hot_on} AND {syn_off} AND {pulsed_arc}" />
+    <AttributeRule name="syn_off" expression="{syn_off}" />
+  </PowerSource>
+</ArcitecData>

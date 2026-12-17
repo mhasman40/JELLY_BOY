@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-us" cfgTextVersion="1.0">
+<Text resourceID="tswc1">Process</Text>
+<Text resourceID="tswc2">Torch services wirecut properties</Text>
+<Text resourceID="tswc3">Name</Text>
+<Text resourceID="tswc4">Shear width</Text>
+<Text resourceID="tswc5">Shear direction</Text>
+<Text resourceID="tswc6">X in ordered wobj</Text>
+<Text resourceID="tswc7">Y in ordered wobj</Text>
+<Text resourceID="tswc8">Z in ordered wobj</Text>
+<Text resourceID="tswc9">Wirefeed pulses</Text>
+<Text resourceID="tswc10">Cut DO</Text>
+<Text resourceID="tswc11">Cutter open DI</Text>
+<Text resourceID="tswc12">Use ordered value for external axis one</Text>
+<Text resourceID="tswc13">Use ordered value for external axis two</Text>
+<Text resourceID="tswc14">Use ordered value for external axis three</Text>
+<Text resourceID="tswc15">Use ordered value for external axis four</Text>
+<Text resourceID="tswc16">Use ordered value for external axis five</Text>
+<Text resourceID="tswc17">Use ordered value for external axis six</Text>
+</Resources>

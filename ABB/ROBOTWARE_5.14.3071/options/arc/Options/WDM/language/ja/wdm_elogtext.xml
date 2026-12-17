@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ja" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>溶接データモニター</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />に対する設定が完了しました。</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM構成エラー</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />に対する設定に失敗しました。</Description>
+    <Consequences>溶接データモニターは操作できません。</Consequences>
+    <Actions>PROC設定を確認して訂正してください。</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDMエイリアスIOエラー</Title>
+    <Description>PROCで定義されている信号は無効です。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターは操作できません。</Consequences>
+    <Actions>PROC設定を確認して訂正してください。</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDMでWDM_SETTINGSの読み込みに失敗しました</Title>
+    <Description>PROCのWDM_SETTINGS設定にあるチャートを<p />読み込めませんでした。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターはチャート作成ファイルを保存できません。</Consequences>
+    <Actions>PROC設定を確認して訂正してください。</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDMでWDM_SETTINGSの読み込みに失敗しました</Title>
+    <Description>PROCのWDM_SETTINGS設定にあるIO信号を<p />読み込めませんでした。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターは操作できません。</Consequences>
+    <Actions>PROC設定を確認して訂正してください。</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDMでWDM_STABILITYの読み込みに失敗しました</Title>
+    <Description>PROCのWDM_STABILITYセクションが見つかりませんでした。<p />デフォルト値が適用されています。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDMでWDM_STABILITYの読み込みに失敗しました</Title>
+    <Description>PROCのWDM_STABILITYセクションを読み込めませんでした。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターを操作できない可能性があります。</Consequences>
+    <Actions>PROC設定を確認して訂正してください。</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDMでWDM_SIGNATUREの読み込みに失敗しました</Title>
+    <Description>PROCのWDM_SIGNATUREセクションまたはWDM_SIGNATURE_DATAセクションが見つかりませんでした。<p />デフォルト値が適用されています。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDMでWDM_SIGNATUREの読み込みに失敗しました</Title>
+    <Description>PROCのWDM_SIGNATUREセクションまたはWDM_SIGNATURE_DATAセクションを読み込めませんでした。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターを操作できない可能性があります。</Consequences>
+    <Actions>PROC設定を確認して訂正してください。</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDMでWDM_TOLERANCEの読み込みに失敗しました</Title>
+    <Description>PROCのWDM_TOLERANCEセクションを読み込めませんでした。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターを操作できない可能性があります。</Consequences>
+    <Actions>PROC設定を確認して訂正してください。</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM 学習結果保存</Title>
+    <Description>学習サイクルが <arg format="%s" ordinal="1" /> に対して完了し、これはタスク <arg format="%s" ordinal="2" />にあり、<p />完了した学習サイクルである <arg format="%s" ordinal="4" /> 中<p /><arg format="%s" ordinal="3" /> です。<p />サンプルサイズ: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM学習を完了しました</Title>
+    <Description>タスク <arg format="%s" ordinal="2" />にある <arg format="%s" ordinal="1" /> に対する学習は完了しました。<p /><arg format="%s" ordinal="4" /> の <arg format="%s" ordinal="3" /> での学習サイクルは完了しました。<p />サンプルサイズ： <arg format="%s" ordinal="5" /></Description>
+    <Consequences>モニタリングは、次に同じシームが溶接される際にアクティブになります。</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>WDMシグネチャファイルがアクセス不可です</Title>
+    <Description>格納されているシグネチャを読み込めませんでした。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /><p />別のアプリケーションによってファイルが開いたままになっている可能性があります。</Description>
+    <Consequences>溶接データモニターはこの溶接シームを評価できません。</Consequences>
+    <Actions>コントローラのウォームスタートとメインからの起動を実行することで、次の学習サイクルで問題を解決できる場合があります。</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>WDMシグネチャファイルがアクセス不可です</Title>
+    <Description>格納されているシグネチャを書き込めませんでした。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /><p />別のアプリケーションによってファイルが開いたままになっている可能性があります。</Description>
+    <Consequences>溶接データモニターはこの溶接シームを評価できません。</Consequences>
+    <Actions>コントローラのウォームスタートとメインからの起動を実行することで、次の学習サイクルで問題を解決できる場合があります。</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>WDM結果ファイルがアクセス不可です</Title>
+    <Description>測定結果を読み込めませんでした。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /><p />別のアプリケーションによってファイルが開いたままになっている可能性があります。</Description>
+    <Consequences>溶接データモニターはこの溶接シームを評価できません。</Consequences>
+    <Actions>コントローラのウォームスタートとメインからの起動を実行することで、次の学習サイクルで問題を解決できる場合があります。</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>WDMデータ読み込みのタイムアウト</Title>
+    <Description>適切な時間内に、バイナリファイルからデータを読み込めませんでした。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /><p />タイムアウト： <arg format="%s" ordinal="3" /> 秒</Description>
+    <Consequences>溶接データモニターはこの溶接シームを評価できません。</Consequences>
+    <Actions>格納されているWDMファイルを削除して再学習してください。</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>WDMデータのチェックサムエラー</Title>
+    <Description>バイナリファイルから読み込んだデータが予期したサイズと一致しませんでした。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>溶接データモニターはこの溶接シームを評価できません。</Consequences>
+    <Actions>格納されているWDMファイルを削除して再学習してください。</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>WDMの未知のエラー</Title>
+    <Description>WRITESIGDATAで予期しないエラーが発生しました。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>溶接データモニターはこの溶接シームを評価できません。</Consequences>
+    <Actions>ABB担当者までご報告ください。</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>WDMの未知のエラー</Title>
+    <Description>EVALSIGDATAで予期しないエラーが発生しました。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>溶接データモニターはこの溶接シームを評価できません。</Consequences>
+    <Actions>ABB担当者までご報告ください。</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDMシグネチャファイルが短すぎます</Title>
+    <Description>溶接が停止する前にシグネチャファイルの最後に達しました。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /><p />サンプルのカレント番号： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>溶接データモニターはこの溶接シームを評価できません。</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDMファイルアクセスエラー</Title>
+    <Description>次に示すバイナリデータファイルを開くことができませんでした。<p />ファイル： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /><p />別のアプリケーションによってファイルが開いたままになっている可能性があります。</Description>
+    <Consequences>溶接データモニターは操作できません。</Consequences>
+    <Actions>コントローラのウォームスタートとメインからの起動を実行することで、次の学習サイクルで問題を解決できる場合があります。ファイルを削除することで解決することもあります。</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDMファイルアクセスエラー</Title>
+    <Description>バイナリデータファイルを閉じることができませんでした。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターを操作できない可能性があります。</Consequences>
+    <Actions>コントローラのウォームスタートとメインからの起動を実行することで、次の学習サイクルで問題を解決できる場合があります。ファイルを削除することで解決することもあります。</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDMファイルアクセスエラー</Title>
+    <Description>次に示すバイナリデータファイルを閉じることができませんでした。<p />ファイル： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>溶接データモニターは操作できません。</Consequences>
+    <Actions>コントローラのウォームスタートとメインからの起動を実行することで、次の学習サイクルで問題を解決できる場合があります。ファイルを削除することで解決することもあります。</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDMサンプルサイズのエラー</Title>
+    <Description>最後の溶接シームに格納されているポイント数が、既存のシグネチャファイルに格納されている数と一致しません。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /><p />測定されたサンプル： <arg format="%s" ordinal="3" /><p />シグネチャサンプル： <arg format="%s" ordinal="4" /></Description>
+    <Consequences>溶接データモニターはこのシームからのデータを評価できません。</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM溶接終了エラー</Title>
+    <Description>シームの最後で未知のエラーが発生しました。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターを操作できない可能性があります。</Consequences>
+    <Actions>ABB担当者までご報告ください。</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM溶接開始エラー</Title>
+    <Description>シームの開始で未知のエラーが発生しました。<p />タスク： <arg format="%s" ordinal="1" /></Description>
+    <Consequences>溶接データモニターを操作できない可能性があります。</Consequences>
+    <Actions>ABB担当者までご報告ください。</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM学習を開始しました</Title>
+    <Description>まだ格納されていないシグネチャが、タスク <arg format="%s" ordinal="2" />内の <arg format="%s" ordinal="1" /> に存在します。学習は今すぐ開始されます。<p />必要な学習サイクル： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDMテキストリソースエラー</Title>
+    <Description>テキストリソースのエラーです。<p />溶接データはテキストにアクセスできませんでした。<p />インデックス：  <arg format="%s" ordinal="1" /><p />ファイル：  <arg format="%s" ordinal="2" /><p />タスク：  <arg format="%s" ordinal="3" /></Description>
+    <Actions>ABB担当者までご報告ください。</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDMで小さな違反が発生しました</Title>
+    <Description>深刻ではない <arg format="%s" ordinal="1" /> 違反がシーム <arg format="%s" ordinal="2" />で発生しました。<p /><p />測定値： <arg format="%s" ordinal="3" /><p />最大限度： <arg format="%s" ordinal="4" /><p />
+最低限度： <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WDMで重大な違反が発生しました</Title>
+    <Description>重大な <arg format="%s" ordinal="1" /> 違反がシーム <arg format="%s" ordinal="2" />で発生しました。<p /><p />測定値： <arg format="%s" ordinal="3" /><p />最大限度： <arg format="%s" ordinal="4" /><p />最低限度： <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDMエラー</Title>
+    <Description>溶接データモニター内、またはタスク <arg format="%s" ordinal="1" />に対して、未知のエラーが発生しました。</Description>
+    <Actions>ABB担当者までご報告ください。</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDMトリガーの準備完了</Title>
+    <Description>溶接データモニターがタスク <arg format="%s" ordinal="1" />に対してデータをサンプリングする準備ができました。</Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDMトリガーの予約に失敗しました</Title>
+    <Description>溶接データモニターがタスク <arg format="%s" ordinal="1" />に対する予約に失敗しました。</Description>
+    <Consequences>溶接データモニターは操作できません。</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDMトリガーのI/Oセットアップに失敗しました</Title>
+    <Description>溶接データモニターがタスク <arg format="%s" ordinal="1" />に対するI/O接続に失敗しました。</Description>
+    <Consequences>溶接データモニターは操作できません。</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDMウィービング頻度エラー</Title>
+    <Description>ウィービング頻度が、タスク <arg format="%s" ordinal="2" />内の <arg format="%s" ordinal="1" /> に対して速すぎます。 </Description>
+    <Consequences>WDMは、ウィービング頻度の一部に対してサンプリングレートを減少させます。</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDMウィービング頻度エラー</Title>
+    <Description>ウィービング頻度が、タスク <arg format="%s" ordinal="2" />内の <arg format="%s" ordinal="1" /> に対して速すぎます。 </Description>
+    <Consequences>モニタリングは実行されません。</Consequences>
+    <Actions>溶接データモニタリングを可能にするにはウィービング頻度を下げてください。</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDMウィービング変更エラー</Title>
+    <Description>タスク <arg format="%s" ordinal="2" />内のシーム <arg format="%s" ordinal="1" /> 以降、ウィーブパラメータが変更されています。</Description>
+    <Consequences>モニタリングは実行されません。</Consequences>
+    <Actions>格納されているシグネチャを削除し、新しいパラメータで再学習してください。または、古いパラメータを元に戻してください。</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM速度変更エラー</Title>
+    <Description>タスク <arg format="%s" ordinal="2" />内のシーム <arg format="%s" ordinal="1" /> の学習以降、溶接移動速度が変更されています。</Description>
+    <Consequences>モニタリングは実行されません。</Consequences>
+    <Actions>格納されているシグネチャを削除し、新しいパラメータで再学習してください。または、古いパラメータを元に戻してください。</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDMシームの長さを変更しました</Title>
+    <Description>タスク <arg format="%s" ordinal="2" />内のシーム <arg format="%s" ordinal="1" /> の学習以降、溶接シームの長さが変更されています。 </Description>
+    <Consequences>モニタリングは実行されません。</Consequences>
+    <Actions>シームを定義しているターゲットが内部で変更されている場合は、格納されているシグネチャを削除してから新しいターゲットで再学習してください。</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDMサンプル頻度エラー</Title>
+    <Description>サンプル頻度が、タスク <arg format="%s" ordinal="2" />内の <arg format="%s" ordinal="1" /> に対して速すぎます。</Description>
+    <Consequences>WDMは、要求された頻度の一部に対してサンプリングレートを減少させます。</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDMサンプル頻度エラー</Title>
+    <Description>サンプル頻度が、タスク <arg format="%s" ordinal="2" />内の <arg format="%s" ordinal="1" /> に対して速すぎます。</Description>
+    <Consequences>モニタリングは実行されません。</Consequences>
+    <Actions>溶接データモニタリングを可能にするにはサンプリング頻度を下げてください。</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM溶接データ変更エラー</Title>
+    <Description>タスク <arg format="%s" ordinal="2" />内のシーム <arg format="%s" ordinal="1" /> 以降、溶接パラメータが変更されています。</Description>
+    <Consequences>モニタリングは実行されません。</Consequences>
+    <Actions>格納されているシグネチャを削除し、新しいパラメータで再学習してください。または、古いパラメータを元に戻してください。</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDMの同期化サンプル</Title>
+    <Description>格納されたデータのセグメント番号が実際のサンプルより遅れています。これは、実行停止に伴う通常の動作です。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>サンプルによっては、セグメント間を移行する間に無視されている可能性もあります。</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDMの同期化サンプル</Title>
+    <Description>実際のサンプルのセグメント番号が格納されたデータより遅れています。これは、実行停止に伴う通常の動作です。<p />シーム名： <arg format="%s" ordinal="1" /><p />タスク： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>サンプルによっては、セグメント間を移行する間に無視されている可能性もあります。</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDMサンプル間隔を変更しました</Title>
+    <Description>学習がタスク <arg format="%s" ordinal="2" />内のシーム <arg format="%s" ordinal="1" /> に対して完了して以降、ウィーブパラメータが変更されているか、非ウィーブサンプルの間隔が変更されています。</Description>
+    <Consequences>モニタリングは実行されません。</Consequences>
+    <Actions>格納されているシグネチャを削除し、新しいパラメータで再学習してください。または、古いパラメータを元に戻してください。</Actions>
+  </Message>
+</Domain>

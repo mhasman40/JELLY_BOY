@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="navig_text" Language="pl">
+  <Text Name="100">
+    <Value>Robot znajduje sie</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="101">
+    <Value>mm powyzej punktu: </Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="102">
+    <Value>Czy przesunac do punktu?</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="103">
+    <Value>Wyszukaj sfere</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="104">
+    <Value>Powierzchnia zostala przesunieta</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="105">
+    <Value>Brak nazwy punktu ToPoint</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="106">
+    <Value>Robot znajduje sie nad punktem: </Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="108">
+    <Value>Zmierz wynik powierzchni</Value>
+    <Comment>
+    </Comment>
+  </Text>
+  <Text Name="109">
+    <Value>w porównaniu do jego wartosci nominalnej.</Value>
+    <Comment>
+    </Comment>
+  </Text>
+</Resource>

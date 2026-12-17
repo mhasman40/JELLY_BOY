@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="equip_1" cfgRulesVersion="1.3">
+<!--========================-->
+<!--=== ARC_EQUIP_CLASS  ===-->
+<!--========================-->
+<Type cfgName="ARC_EQUIP_CLASS" resourceID="equip_2" addRemoveInstances="false" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="equip_3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="welder_type" resourceID="equip_4" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="loaded_in_robot" resourceID="equip_5" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="use_arc_equip_int" resourceID="equip_6" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="use_arc_equip_prop" resourceID="equip_7" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+</Type>
+<!--========================-->
+<!--=== ARC_EQUIP_INT    ===-->
+<!--========================-->
+<Type cfgName="ARC_EQUIP_INT" resourceID="equip_8" addRemoveInstances="false" instanceVisibility="showWriteEnabled">
+  <Parameter cfgName="name" resourceID="equip_3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="arc_eq_class" resourceID="equip_9" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="path" resourceID="equip_10" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+</Type>
+</Domain>

@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblBullsEye
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblBullsEye lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Produktionsövervakningsfel</Title>
+    <Description>Konfigurationsfel.<p />Produktionsövervakningen kunde inte hitta:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Actions>Kontrollera om PROC-konfigurationen innehåller fel.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Produktionsövervakningsfel</Title>
+    <Description>Konfigurationsfel.<p />Produktionsövervakningen försökte komma åt en ogiltig typ:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Actions>Kontrollera om PROC-konfigurationen innehåller fel.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Produktionsövervakningsfel
+</Title>
+    <Description>Konfigurationsfel.<p />Produktionsövervakningen stötte på ett okänt fel vid försök att komma åt:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.
+</Description>
+    <Actions>Kontrollera om PROC-konfigurationen innehåller fel.
+</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Produktionsövervakningsfel
+</Title>
+    <Description>Textresursfel.<p />Produktionsövervakningen kunde inte komma åt text.<p />Index:  <arg format="%s" ordinal="1" /><p />Fil:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Rapportera till ABB.
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Produktionsövervakningsdatabas
+</Title>
+    <Description>Skapar tblCycRes-tabell i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblCycRes
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblCycRes lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Produktionsövervakningsdatabas
+</Title>
+    <Description>Skapar tblSeamRes-tabell i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblSeamRes
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblSeamRes lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Produktionsövervakningsdatabas
+</Title>
+    <Description>Skapar tblSeamEv-tabell i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblSeamEv
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblSeamEv lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblCycleEv
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblCycleEv lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblGapEv
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblGapEv lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Produktionsövervakning, överensstämmelsefel</Title>
+    <Description>Delinformationen för <arg format="%s" ordinal="1" /> har ändrats i task <arg format="%s" ordinal="2" />. <p /></Description>
+    <Consequences>De referensdata som har lagrats för denna artikel kan inte längre länkas till artikelprogrammet</Consequences>
+    <Actions>Radera referensfilen så att nya data kan lagras.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Produktionsövervakningsfel</Title>
+    <Description>Referensdatamodulen för artikel <arg format="%s" ordinal="1" /> har redan lästs in.<p />Modulen kommer att försöka läsas ut och sedan läsas in igen.<p />Tasknamn: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Produktionsövervakningsfel</Title>
+    <Description>Referensdatamodulen för artikel <arg format="%s" ordinal="1" />  har redan lästs in. Det gick inte att läsa ut modulen. <p />Tasknamn: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Detta är ett onormalt villkor som förhindrar produktionsövervakningen från att arbeta korrekt till felet är åtgärdat.</Consequences>
+    <Actions>Radera referensmodulen från denna task och starta om programkörningen från huvuddatorn.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Produktionsövervakningsfel</Title>
+    <Description>Referensdatamodulen för artikel <arg format="%s" ordinal="1" /> kunde inte läsas ut.<p />Tasknamn: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Starta om programkörningen från huvuddatorn.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Produktionsövervakningsfel</Title>
+    <Description>Referensdata för artikel <arg format="%s" ordinal="1" /> kunde inte läsas från den lagrade datafilen.<p />Tasknamn: <arg format="%s" ordinal="2" /></Description>
+    <Causes>Datafilen kan innehålla syntaxfel.</Causes>
+    <Actions>Radera referensdatafilen så att det går att lagra nya data.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Övervakningsdata sparade</Title>
+    <Description>Nominelladata sparades för <arg format="%s" ordinal="1" />. <p />Tasknamn: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Produktionsövervakningsfel</Title>
+    <Description>Ett fel uppstod när referensdatafil sparades för artikel <arg format="%s" ordinal="1" />. <p />Tasknamn: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna övervaka aktiviteter.</Consequences>
+    <Actions>Rapportera till ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Timer för produktionsövervakning återställd</Title>
+    <Description>Cykeltimern har åteställts så att eventuellt dataspill förhindras. <p />Tasknamn: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Timer för produktionsövervakning återställd</Title>
+    <Description>Bågtimern har återställts så att eventuellt dataspill förhindras.<p />Tasknamn: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblSmtc1D
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblSmtc1D lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblSmtcPart
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblSmtcPart lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblSmtcGroove
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblSmtcGroove lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblTchClean
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblTchClean lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblNavigSrchSp.
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblNavigSrchSp lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>Kunde inte skapa WebWare-tabell: tblNavigMeas1D.
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Kontrollera WebWare-servern.
+</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>DB-tabell skapad
+</Title>
+    <Description>Tabellen tblNavigMeas1D lades till i WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Skapande av DB-tabell misslyckades
+</Title>
+    <Description>WebWare-databastabeller måste skapas i automatiskt läge.
+</Description>
+    <Consequences>Produktionsövervakningen kommer inte att kunna logga data till databasen.
+</Consequences>
+    <Actions>Växla till automatiskt läge och försök igen
+</Actions>
+  </Message>
+</Domain>

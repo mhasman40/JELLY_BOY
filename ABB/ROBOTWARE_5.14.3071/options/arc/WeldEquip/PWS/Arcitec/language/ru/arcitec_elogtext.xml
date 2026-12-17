@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="1800" max="1849">
+  <Message number="1800" eDefine="">
+    <Title>Недопустимый параметр точной настройки</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p />Контекст: <arg format="%s" ordinal="2" /> не является допустимым параметром точной настройки. <p /><p /><arg format="%s" ordinal="3" /> Arcitune допускает только параметры 20–29 и 31–41.<p /><p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Недопустимый номер схемы</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p />Контекст: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> не является допустимым номером схемы. Arcitune допускает значения 1–99.<p /><p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>Неподдерживаемая версия файла SID</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p />Контекст: <arg format="%s" ordinal="2" /><p /><p />Версия файла SID не поддерживается.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Не определен блок ввода-вывода по умолчанию</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p /><p />Не определен блок ввода-вывода по умолчанию. <p />InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Параметр: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Не найдены данные конфигурации</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Параметр: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>Ошибка EPROM</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>Ошибка ОЗУ</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Ошибка внешнего ОЗУ</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Ошибка источника питания напряжением 5 В</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Ошибка высокого напряжения постоянного тока</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Ошибка высокой температуры</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Ошибка высокого первичного тока</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>Ошибка напряжения постоянного тока</Title>
+    <Description>WDU: 3 В (батарея)<p />PS: +15 VC<p /><p />Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>Ошибка напряжения постоянного тока</Title>
+    <Description>PS: −15 VC<p /><p />Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>Ошибка напряжения постоянного тока</Title>
+    <Description>PS: +15 VB<p /><p />Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Ошибка тока (серво)/скорости подачи проволоки (серво)</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Ошибка передачи данных</Title>
+    <Description>Предупреждение внутренней шины.<p /><p />Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Ошибка передачи данных</Title>
+    <Description>Внутренняя шина отключена.<p /><p />Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Сообщение потеряно</Title>
+    <Description>Сообщение потеряно во внутренней шине.<p /><p />Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Потеряна связь с MEK</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Потеряна связь с LUD</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Ошибка памяти с батарейным питанием</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Настройки не приняты</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Несовместимые настройки</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Переполнение в передающем буфере</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Переполнение в приемном буфере</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Несовместимый формат данных сварки</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Ошибка сторожевой схемы</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Переполнение стека</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Отсутствует подача воды</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Потеряна связь с платой TIG</Title>
+    <Description>Блок ввода-вывода: <arg format="%s" ordinal="1" /><p />Код ошибки: <arg format="%s" ordinal="2" /><p />Внутренний блок: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

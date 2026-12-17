@@ -1,0 +1,390 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-cfg-rules" cfgName="PROC" resourceID="ARC1" cfgRulesVersion="1.3">
+<!--========================-->
+<!--=== ARC SYSTEM       ===-->
+<!--========================-->
+<Type cfgName="ARC_SYSTEM" resourceID="ARC2" addRemoveInstances="false" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modReadOnly" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="use_arc_sys_prop" resourceID="ARC4" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_SYSTEM_PROP" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  <Parameter cfgName="use_arc_err_hndl" resourceID="ARC5" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_ERR_HNDL" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  <Parameter cfgName="ind_rob_prop_on" resourceID="ARC45" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" helpID="HLP_ARC_001" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+</Type>
+<!--========================-->
+<!--=== ARC_UNITS        ===-->
+<!--========================-->
+<Type cfgName="ARC_UNITS" resourceID="ARC80" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC81" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="arc_length_units" resourceID="ARC82" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC_MM">mm</CfgValue>
+      <CfgValue resourceID="ARC_INCH">inch</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="arc_velocity_units" resourceID="ARC83" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC_MMPS">mm_s</CfgValue>
+      <CfgValue resourceID="ARC_MPM">m_min</CfgValue>
+      <CfgValue resourceID="ARC_IPM">ipm</CfgValue>
+      <CfgValue resourceID="ARC_CMPM">cm_min</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="arc_feed_units" resourceID="ARC84" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" helpID="HLP_ARC_001" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC_MMPS">mm_s</CfgValue>
+      <CfgValue resourceID="ARC_MPM">m_min</CfgValue>
+      <CfgValue resourceID="ARC_IPM">ipm</CfgValue>
+    </ListValue>
+  </Parameter>
+</Type>
+<!--========================-->
+<!--=== ARC_SYSTEM_PROP  ===-->
+<!--========================-->
+<Type cfgName="ARC_SYSTEM_PROP" resourceID="ARC6" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="units" resourceID="ARC7" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_UNITS" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  <Parameter cfgName="use_arc_ui_masking" resourceID="ARC8" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_UI_MASKING" parameterCfgName="name" userEdit="false"/>
+      <DisplayFilter parameterCfgName="ind_rob_prop_on" operand="valEqual" operandCfgValue="1" />
+  </Parameter>
+  <Parameter cfgName="restart_on" resourceID="ARC9" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="restart_dist" resourceID="ARC10" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="50" minVal="0" initVal="0"/>
+  <Parameter cfgName="no_of_retries" resourceID="ARC11" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="3" minVal="0" initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC70">0</CfgValue>
+      <CfgValue resourceID="ARC71">1</CfgValue>
+      <CfgValue resourceID="ARC72">2</CfgValue>
+      <CfgValue resourceID="ARC73">3</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="scrape_on" resourceID="ARC12" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="scrape_opt_on" resourceID="ARC13" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="scrape_width" resourceID="ARC14" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10" minVal="0.1" initVal="5"/>
+  <Parameter cfgName="scrape_dir" resourceID="ARC15" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="90" minVal="0" initVal="0"/>
+  <Parameter cfgName="scrape_cy_time" resourceID="ARC16" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10" minVal="0" initVal="0.5"/>
+  <Parameter cfgName="ign_mov_delay_on" resourceID="ARC17" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="MotionTimeout" resourceID="ARC20" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="5" minVal="0" initVal="1"/>
+  <Parameter cfgName="weavesync_on" resourceID="ARC19" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+</Type>
+<!--========================-->
+<!--=== ARC_ROB_PROP     ===-->
+<!--========================-->
+<Type cfgName="ARC_ROB_PROP" resourceID="ARC44" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="units" resourceID="ARC7" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_UNITS" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  <Parameter cfgName="use_arc_ui_masking" resourceID="ARC8" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_UI_MASKING" parameterCfgName="name" userEdit="false"/>
+      <DisplayFilter parameterCfgName="ind_rob_prop_on" operand="valEqual" operandCfgValue="1" />
+  </Parameter>
+  <Parameter cfgName="restart_on" resourceID="ARC9" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="restart_dist" resourceID="ARC10" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="50" minVal="0" initVal="0"/>
+  <Parameter cfgName="no_of_retries" resourceID="ARC11" userInput="cfgDefaultOk" parameterType="typeInteger" modifyOptions="modRestartWarm" maxVal="3" minVal="0" initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC70">0</CfgValue>
+      <CfgValue resourceID="ARC71">1</CfgValue>
+      <CfgValue resourceID="ARC72">2</CfgValue>
+      <CfgValue resourceID="ARC73">3</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="scrape_on" resourceID="ARC12" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="scrape_opt_on" resourceID="ARC13" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="scrape_width" resourceID="ARC14" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10" minVal="0.1" initVal="5"/>
+  <Parameter cfgName="scrape_dir" resourceID="ARC15" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="90" minVal="0" initVal="0"/>
+  <Parameter cfgName="scrape_cy_time" resourceID="ARC16" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="10" minVal="0.1" initVal="0.5"/>
+  <Parameter cfgName="ign_mov_delay_on" resourceID="ARC17" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="MotionTimeout" resourceID="ARC20" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="5" minVal="0" initVal="1"/>
+  <Parameter cfgName="weavesync_on" resourceID="ARC19" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+</Type>
+<!--========================-->
+<!--=== ARC_ERR_HNDL     ===-->
+<!--========================-->
+<Type cfgName="ARC_ERR_HNDL" resourceID="ARC21" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="use_arc_recovery_menu" resourceID="ARC22" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_RECOVERY_MENU" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  <!--
+  <Parameter cfgName="use_arc_io_interface" resourceID="ARC190" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <LookupParameterValue domainCfgName="PROC" typeCfgName="ARC_ERR_HNDL_IO" parameterCfgName="name" userEdit="false"/>
+  </Parameter>
+  -->
+  <Parameter cfgName="Enabled" resourceID="ARC23" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="DefAction" resourceID="ARC24" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="4" minVal="0" initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC59">0</CfgValue>
+      <CfgValue resourceID="ARC60">1</CfgValue>
+      <CfgValue resourceID="ARC61">2</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="DefResumeType" resourceID="ARC25" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="5" minVal="0" initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC64">0</CfgValue>
+      <CfgValue resourceID="ARC65">1</CfgValue>
+      <CfgValue resourceID="ARC66">2</CfgValue>
+      <CfgValue resourceID="ARC67">3</CfgValue>
+      <CfgValue resourceID="ARC68">4</CfgValue>
+      <CfgValue resourceID="ARC69">5</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="MoveOutDist" resourceID="ARC26" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="50" minVal="0" initVal="10"/>
+  <Parameter cfgName="PathRecSpeed" resourceID="ARC27" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="3000" minVal="0" initVal="800"/>
+  <Parameter cfgName="PathToolOffs" resourceID="ARC28" userInput="cfgDefaultOk" parameterType="typeFloat" modifyOptions="modRestartWarm" maxVal="3000" minVal="0" initVal="10"/>
+</Type>
+<!--================================-->
+<!--=== ARC_RECOVERY_IO_INTERFACE ==-->
+<!--================================-->
+<Type cfgName="ARC_ERR_HNDL_IO" resourceID="ARC100" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="T_ROB1">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC200">T_ROB1</CfgValue>
+      <CfgValue resourceID="ARC210">T_ROB2</CfgValue>
+      <CfgValue resourceID="ARC220">T_ROB3</CfgValue>
+      <CfgValue resourceID="ARC230">T_ROB4</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="goWER_Dialog" resourceID="ARC110" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC99">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="doWER_Dialog" resourceID="ARC120" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC99">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="doWER_EscapeOK" resourceID="ARC130" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC99">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="diWER_Ack" resourceID="ARC140" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC99">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="DI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="giWER_Response" resourceID="ARC150" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC99">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GI" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="goWER_ErrType" resourceID="ARC160" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC99">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+  <Parameter cfgName="goWER_ErrNum" resourceID="ARC170" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC99">NO_SIGNAL</CfgValue>
+    </ListValue>
+    <LookupParameterValue domainCfgName="EIO" typeCfgName="EIO_SIGNAL" parameterCfgName="Name" userEdit="false">
+      <!-- Filter out Safety and internal signals -->
+      <ParamValueFilterGroup condition="valAnd">
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="safety" operand="valNotEqual" />
+        <ConditionFilter parameterCfgName="Category" operandCfgValue="internal" operand="valNotEqual" />
+          <ConditionFilterGroup condition="valOr">
+            <ConditionFilter parameterCfgName="SignalType" operandCfgValue="GO" operand="valEqual" />
+          </ConditionFilterGroup>
+        </ParamValueFilterGroup>
+    </LookupParameterValue>
+  </Parameter>
+</Type>
+<!--================================-->
+<!--=== ARC_ERR_HNDL_PROP				  ==-->
+<!--================================-->
+<Type cfgName="ARC_ERR_HNDL_PROP" resourceID="ARC231" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" ">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC200">T_ROB1</CfgValue>
+      <CfgValue resourceID="ARC210">T_ROB2</CfgValue>
+      <CfgValue resourceID="ARC220">T_ROB3</CfgValue>
+      <CfgValue resourceID="ARC230">T_ROB4</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="Userproc_pre" resourceID="ARC232" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="Userproc_post" resourceID="ARC233" userInput="cfgDefaultOk" parameterType="typeStringRAPID" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+</Type>
+<!--========================-->
+<!--=== ARC_RECOVERY_MENU ==-->
+<!--========================-->
+<Type cfgName="ARC_RECOVERY_MENU" resourceID="ARC29" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="HideResumeAtErr" resourceID="ARC30" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="HideSkipFwd" resourceID="ARC31" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="HideSkipSeam" resourceID="ARC32" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="HideSkipPart" resourceID="ARC33" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+  <Parameter cfgName="HideAbort" resourceID="ARC34" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0">
+    <ListValue userEdit="false">
+      <CfgValue resourceID="ARC75">1</CfgValue>
+      <CfgValue resourceID="ARC76">0</CfgValue>
+    </ListValue>
+  </Parameter>
+</Type>
+<!--========================-->
+<!--=== ARC_UI_MASKING   ===-->
+<!--========================-->
+<!--<Type cfgName="ARC_UI_MASKING" resourceID="ARC35_" addRemoveInstances="true" instanceVisibility="showAll">-->
+<Type cfgName="ARC_UI_MASKING" resourceID="HIDE" addRemoveInstances="true" instanceVisibility="showAll">
+  <Parameter cfgName="name" resourceID="ARC3" userInput="cfgDefaultOk" parameterType="typeStringNormal" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal=" "/>
+  <Parameter cfgName="heat_as_time" resourceID="ARC36" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+  <Parameter cfgName="uses_sched" resourceID="ARC37" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+  <Parameter cfgName="uses_voltage" resourceID="ARC38" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+  <Parameter cfgName="uses_current" resourceID="ARC39" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+  <Parameter cfgName="uses_wirefeed" resourceID="ARC40" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+  <Parameter cfgName="uses_twinwire" resourceID="ARC41" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+  <Parameter cfgName="uses_tuning" resourceID="ARC42" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+  <Parameter cfgName="override_on" resourceID="ARC43" userInput="cfgDefaultOk" parameterType="typeBoolean" modifyOptions="modRestartWarm" maxVal=" " minVal=" " initVal="0"/>
+</Type> 
+</Domain>
+
+
+
+
+
+

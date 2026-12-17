@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fi" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1700" max="1717">
+  <Message number="1701" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden MechClean-kokoonpanovirhe. IO:ta <arg format="%s" ordinal="1" /> EI löydy.</Description>
+  </Message>
+  <Message number="1702" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden MechClean-kokoonpanovirhe. Tarkista PROC-kokoonpanon toimialue.</Description>
+  </Message>
+  <Message number="1703" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden MechClean-kokoonpanovirhe. Liekkipalvelut eivät löydä kohdetta: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1704" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden MechClean-kokoonpanovirhe. Liekkipalvelut yrittivät käyttää virheellistä tyyppiä: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1705" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden MechClean-kokoonpanovirhe. Liekkipalvelut kohtasivat tuntemattoman virheen yritettäessä käyttää kohdetta: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1706" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden Wirecut-kokoonpanovirhe. Liekkipalvelut eivät löydä kohdetta: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1707" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden Wirecut-kokoonpanovirhe. Liekkipalvelut yrittivät käyttää virheellistä tyyppiä: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1708" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden Wirecut-kokoonpanovirhe. Liekkipalvelut kohtasivat tuntemattoman virheen yritettäessä käyttää kohdetta: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1709" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden Wirecut-kokoonpanovirhe. IO:ta <arg format="%s" ordinal="1" /> EI löydy.</Description>
+  </Message>
+  <Message number="1710" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden MechClean-kokoonpanovirhe. Tarkista PROC-kokoonpanon toimialue.</Description>
+  </Message>
+  <Message number="1711" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden Spray-kokoonpanovirhe. Tarkista PROC-kokoonpanon toimialue.</Description>
+  </Message>
+  <Message number="1712" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden Spray-kokoonpanovirhe. Liekkipalvelut eivät löydä kohdetta: <arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1713" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden Spray-kokoonpanovirhe. Liekkipalvelut yrittivät käyttää virheellistä tyyppiä: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1714" eDefine="">
+    <Title>Liekkipalveluiden virhe</Title>
+    <Description>Liekkipalveluiden Spray-kokoonpanovirhe. Liekkipalvelut kohtasivat tuntemattoman virheen yritettäessä käyttää kohdetta: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> (PROC-kokoonpanossa).</Description>
+  </Message>
+  <Message number="1715" eDefine="">
+    <Title>Liekkipalveluiden varoitus
+</Title>
+    <Description>Liekkipalveluiden Spray-toiminnolla on määrittämätön IO.
+</Description>
+  </Message>
+  <Message number="1716" eDefine="">
+    <Title>Liekkipalveluiden varoitus
+</Title>
+    <Description>Liekkipalveluiden Wirecut-toiminnolla on määrittämätön IO.
+</Description>
+  </Message>
+  <Message number="1717" eDefine="">
+    <Title>Liekkipalveluiden varoitus
+</Title>
+    <Description>Liekkipalveluiden MechClean-toiminnolla on määrittämätön IO.
+</Description>
+  </Message>
+</Domain>

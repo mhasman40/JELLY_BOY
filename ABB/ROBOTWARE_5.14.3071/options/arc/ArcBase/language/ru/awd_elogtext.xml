@@ -1,0 +1,425 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages  -->
+<!-- $Revision: 1.7 $                            -->
+<!--                                             -->
+<!--  Arc:         (400-599)                     -->
+<!--  BullsEye:    (1500-1549)                   -->
+<!--  Smartac:     (1550-1599)                   -->
+<!--  ProdMon:     (1600-1699)                   -->
+<!--  TorchClean:  (1700-1749)                   -->
+<!--  Navigator:   (1750-1799)                   -->
+<!--  Arcitec:     (1800-1849)                   -->
+<!--  MigRob:      (1850-1899)                   -->
+<!--  AristoMig:   (2400-2449)                   -->
+<!--  WeldGuide:   (2450-2499)                   -->
+<!--  WDM:         (2500-2599)                   -->
+<!--                                             -->
+<!--  Booking list:                              -->
+<!--  Y:\Projects\syspool\sys\classlib\errtxt    -->
+<!--  proc_edef.h                                -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="401" max="508">
+  <Message number="401" eDefine="SYS_ERR_AWD_GAS_SUPERVISION">
+    <Title>Контроль газа</Title>
+    <Description>Задача:<arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />В начале сварки не был активирован сигнал контроля газа.<p /></Description>
+    <Actions>Проверьте газовое оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="402" eDefine="SYS_ERR_AWD_WATER_SUPERVISION">
+    <Title>Контроль воды</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />В начале сварки не был активирован сигнал контроля воды.<p /></Description>
+    <Actions>Проверьте оборудование охлаждения воды.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="403" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Контроль дуги</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />В начале сварки не был активирован сигнал контроля дугового зажигания.<p /></Description>
+    <Actions>Проверьте источник питания.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="404" eDefine="SYS_ERR_AWD_VOLTAGE_SUPERVISION">
+    <Title>Контроль напряжения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />В начале сварки не был активирован сигнал контроля напряжения.<p /></Description>
+    <Actions>Проверьте источник питания.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.<p /><p /></Actions>
+  </Message>
+  <Message number="405" eDefine="SYS_ERR_AWD_CURRENT_SUPERVISION">
+    <Title>Контроль тока</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />В начале сварки не был активирован сигнал контроля тока.<p /></Description>
+    <Actions>Проверьте источник питания.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.<p /><p /></Actions>
+  </Message>
+  <Message number="406" eDefine="SYS_ERR_AWD_WIREFEED_SUPERVISION">
+    <Title>Контроль подачи проволоки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />В начале сварки не был активирован сигнал контроля механизма подачи сварочной проволоки.<p /></Description>
+    <Actions>Проверьте блок подачи сварочной проволоки.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="407" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Контроль залипания проволоки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Сигнал контроля залипания проволоки выдан при начале сварки.<p /></Description>
+    <Actions>Проверьте, не залипла ли проволока на объекте.<p />Решение. Рассмотрите возможность обработки ошибки номер <arg format="%s" ordinal="3" /> в обработчике ошибок.<p /><p /></Actions>
+  </Message>
+  <Message number="408" eDefine="SYS_ERR_AWD_ARC_IGNITION">
+    <Title>Отказ дугового зажигания</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />В начале сварки произошел отказ системы дугового зажигания.<p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="409" eDefine="SYS_ERR_AWD_SCHED_STROBE_UNDEF">
+    <Title>Не определен строб схемы</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Не определен строб схемы сварки.<p /></Description>
+    <Actions>Определение начальных характеристик строба схемы.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.<p /><p /></Actions>
+  </Message>
+  <Message number="410" eDefine="SYS_ERR_AWD_SCHED_BUSY">
+    <Title>Ошибка при передаче схемы</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Не удалось передать схему сварки.<p /></Description>
+    <Causes>Порт передачи схемы был занят предыдущим сеансом передачи данных.</Causes>
+    <Actions>Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="411" eDefine="SYS_ERR_AWD_PROC_STOPPED">
+    <Title>Процесс остановлен</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Процесс остановлен цифровым входом «остановка процесса».<p /><p /></Description>
+    <Actions>Проверьте сигнал <arg format="%s" ordinal="3" />.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="4" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="412" eDefine="SYS_ERR_AWD_ARC_FILL_IGNITION">
+    <Title>Отказ дугового зажигания заварки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Отказ дугового зажигания заварки.<p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="413" eDefine="SYS_ERR_AWD_TORCH_SUPERVISION">
+    <Title>Контроль горелки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля горелки. <p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="414" eDefine="SYS_ERR_AWD_ARC_SUPERVISION">
+    <Title>Контроль сварки</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />В начале сварки не был активирован сигнал контроля зажигания сварки.<p /></Description>
+    <Actions>Проверьте источник питания.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="415" eDefine="SYS_ERR_AWD_WELD_OFF_ARCOK">
+    <Title>Время ожидания контроля Weld Off</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="2" /><p /> Сигнал ArcEst в конце сварки не был сброшен в течение заданного времени. (<arg format="%s" ordinal="3" /> с) </Description>
+    <Actions>Проверьте сварочное оборудование и (или) измените время ожидания Weld Off<p />в свойствах дугового оборудования.</Actions>
+  </Message>
+  <Message number="416" eDefine="SYS_ERR_AWD_WELD_OFF_WELDOK">
+    <Title>Время ожидания контроля Weld Off</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /> Сигнал WeldOK в конце сварки не был сброшен в течение заданного времени. <p />(<arg format="%s" ordinal="3" /> с)</Description>
+    <Actions>Проверьте сварочное оборудование и (или) измените время ожидания Weld Off<p />в свойствах дугового оборудования.</Actions>
+  </Message>
+  <Message number="421" eDefine="SYS_ERR_AWD_TIME_GAS_SUP">
+    <Title>Контроль газа</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля газа.<p />Наименование шва: <arg format="%s" ordinal="3" /> Время после начала сварки: <arg format="%s" ordinal="4" /> мин.<p /></Description>
+    <Actions>Проверьте газовое оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="422" eDefine="SYS_ERR_AWD_TIME_WATER_SUP">
+    <Title>Контроль воды</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля воды.<p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Проверьте оборудование охлаждения воды.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="423" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Контроль дуги</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля дуги.<p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="424" eDefine="SYS_ERR_AWD_TIME_VOLTAGE_SUP">
+    <Title>Контроль напряжения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля напряжения.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="425" eDefine="SYS_ERR_AWD_TIME_CURRENT_SUP">
+    <Title>Контроль тока</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля тока.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="426" eDefine="SYS_ERR_AWD_TIME_WIREFEED_SUP">
+    <Title>Контроль подачи проволоки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля подачи сварочной проволоки.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Проверьте блок подачи сварочной проволоки.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="427" eDefine="SYS_ERR_AWD_TIME_PROC_STOPPED">
+    <Title>Процесс остановлен</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Процесс остановлен цифровым входом «остановка процесса».<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" /><p /></Description>
+    <Actions>Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="428" eDefine="SYS_ERR_AWD_TIME_TORCH_SUP">
+    <Title>Контроль горелки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля горелки.<p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="429" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Отказ дугового зажигания</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="430" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Отказ дугового зажигания заварки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Отказ дугового зажигания во время заварки кратера.<p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="431" eDefine="SYS_ERR_AWD_TIME_ARC_SUP">
+    <Title>Контроль сварки</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля сварки.<p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Проверьте сварочное оборудование.<p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="432" eDefine="SYS_ERR_AWD_TIME_IGNITION_SUP">
+    <Title>Отказ дугового зажигания</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+    <Actions>Проверьте сварочное оборудование. Сигнал WeldOK. <p />Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="5" /> в обработчике ошибок.<p /><p /></Actions>
+  </Message>
+  <Message number="433" eDefine="SYS_ERR_AWD_TIME_FILL_IGNITION_SUP">
+    <Title>Отказ дугового зажигания заварки</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p /> Отказ дугового зажигания с сигналом WeldOk во время заварки кратера.<p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /><p /></Description>
+  </Message>
+  <Message number="435" eDefine="SYS_ERR_AWD_USER_SIG1_ERROR">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень специального сигнала USERIO1.<p /><p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Решение. Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="436" eDefine="SYS_ERR_AWD_USER_SIG2_ERROR">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень специального сигнала USERIO2.<p /><p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Решение. Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="437" eDefine="SYS_ERR_AWD_USER_SIG3_ERROR">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень специального сигнала USERIO3.<p /><p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Решение. Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="438" eDefine="SYS_ERR_AWD_USER_SIG4_ERROR">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень специального сигнала USERIO4.<p /><p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Решение. Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="439" eDefine="SYS_ERR_AWD_USER_SIG5_ERROR">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень специального сигнала USERIO5.<p /><p />Наименование шва: <arg format="%s" ordinal="3" />.<p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /></Description>
+    <Actions>Решение. Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.<p /></Actions>
+  </Message>
+  <Message number="440" eDefine="SYS_ERR_AWD_USER_SIG1_INFO">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><p />Во время сварки снизился уровень специального сигнала <arg format="%s" ordinal="2" />, заданного значением USERIO1.<p /></Description>
+  </Message>
+  <Message number="441" eDefine="SYS_ERR_AWD_USER_SIG2_INFO">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><p />Во время сварки снизился уровень специального сигнала <arg format="%s" ordinal="2" />, заданного значением USERIO2.<p /></Description>
+  </Message>
+  <Message number="442" eDefine="SYS_ERR_AWD_USER_SIG3_INFO">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><p />Во время сварки снизился уровень специального сигнала <arg format="%s" ordinal="2" />, заданного значением USERIO3.<p /></Description>
+  </Message>
+  <Message number="443" eDefine="SYS_ERR_AWD_USER_SIG4_INFO">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><p />Во время сварки снизился уровень специального сигнала <arg format="%s" ordinal="2" />, заданного значением USERIO4.<p /></Description>
+  </Message>
+  <Message number="444" eDefine="SYS_ERR_AWD_USER_SIG5_INFO">
+    <Title>Контроль специального сигнала</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><p />Во время сварки снизился уровень специального сигнала <arg format="%s" ordinal="2" />, заданного значением USERIO5.<p /></Description>
+  </Message>
+  <Message number="445" eDefine="SYS_ERR_AWD_GAS_SUP_INFO">
+    <Title>Контроль газа</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля газа.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="446" eDefine="SYS_ERR_AWD_WATER_SUP_INFO">
+    <Title>Контроль воды</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля воды.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="447" eDefine="SYS_ERR_AWD_ARC_SUP_INFO">
+    <Title>Контроль дуги</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля дуги.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="448" eDefine="SYS_ERR_AWD_VOLTAGE_SUP_INFO">
+    <Title>Контроль напряжения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля напряжения.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="449" eDefine="SYS_ERR_AWD_CURRENT_SUP_INFO">
+    <Title>Контроль тока</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля тока.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="450" eDefine="SYS_ERR_AWD_WIREFEED_SUP_INFO">
+    <Title>Контроль подачи проволоки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля подачи сварочной проволоки.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="451" eDefine="SYS_ERR_AWD_TORCH_SUP_INFO">
+    <Title>Контроль горелки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Во время сварки снизился уровень сигнала контроля горелки.<p />Наименование шва: <arg format="%s" ordinal="3" /><p />Время после начала сварки: <arg format="%s" ordinal="4" />.<p /><p /></Description>
+  </Message>
+  <Message number="460" eDefine="SYS_ERR_AWD_WER_1">
+    <Title>Weld Error Recovery</Title>
+    <Description>Параметры PROC загружены <arg format="%s" ordinal="1" /><p />Настройка Weld Error Recovery завершена.</Description>
+  </Message>
+  <Message number="461" eDefine="SYS_ERR_AWD_WER_2">
+    <Title>Weld Error Recovery</Title>
+    <Description>Не удается загрузить параметры PROC для Weld Error Recovery в задаче <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="462" eDefine="SYS_ERR_AWD_WER_3">
+    <Title>Weld Error Recovery</Title>
+    <Description>Робот <arg format="%s" ordinal="1" /> переместился из ошибочного участка.<p />Робот предпримет попытку возврата к ошибочному участку.</Description>
+  </Message>
+  <Message number="463" eDefine="SYS_ERR_AWD_EQ_CLASS_1">
+    <Title>Сбой Weld Error Recovery</Title>
+    <Description>Некорректное применение Weld Error Recovery.<p />Специальная служебная программа должна вернуть робота в положение 50 мм от точки прерывания.</Description>
+    <Actions>Перепрограммируйте служебную программу.</Actions>
+  </Message>
+  <Message number="464" eDefine="SYS_ERR_AWD_EQ_CLASS_2">
+    <Title>Ошибка EquipmentClass</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Указанный EquipmentClass <arg format="%s" ordinal="3" /> не может быть загружен.</Description>
+  </Message>
+  <Message number="465" eDefine="SYS_ERR_AWD_EQ_CLASS_3">
+    <Title>Ошибка EquipmentClass</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Указанный EquipmentClass <arg format="%s" ordinal="3" /> не может быть найден по пути:<p /><arg format="%s" ordinal="4" /><p /></Description>
+  </Message>
+  <Message number="466" eDefine="SYS_ERR_AWD_INSTALL_1">
+    <Title>Установка RW Arc </Title>
+    <Description>Система сварки <arg format="%s" ordinal="3" /> (из <arg format="%s" ordinal="4" /> установленных) запущена в задаче <arg format="%s" ordinal="1" /><p /> Active EquipmentClass <arg format="%s" ordinal="5" /><p />Состояние — ОК</Description>
+  </Message>
+  <Message number="467" eDefine="SYS_ERR_AWD_INSTALL_2">
+    <Title>Установка RW Arc </Title>
+    <Description>Не удалось деактивировать и выгрузить EquipmentClass <arg format="%s" ordinal="5" />.</Description>
+  </Message>
+  <Message number="468" eDefine="SYS_ERR_AWD_INSTALL_3">
+    <Title>Установка RW Arc </Title>
+    <Description>Система сварки <arg format="%s" ordinal="3" /> деактивирована в задаче <arg format="%s" ordinal="1" /><p />Состояние — ОК.</Description>
+  </Message>
+  <Message number="469" eDefine="SYS_ERR_AWD_INSTALL_4">
+    <Title>Установка RW Arc </Title>
+    <Description>Не удалось загрузить и инициализировать EquipmentClass <arg format="%s" ordinal="3" />.</Description>
+  </Message>
+  <Message number="470" eDefine="SYS_ERR_AWD_CONFIG_1">
+    <Title>Ошибка параметра конфигурации</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Не удается найти параметр конфигурации PROC <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p /> в базе данных конфигурации. </Description>
+    <Actions>Проверьте параметры установки домена PROC. </Actions>
+  </Message>
+  <Message number="471" eDefine="SYS_ERR_AWD_UNDEF_SIG">
+    <Title>Ошибка неопределенного сигнала</Title>
+    <Description>
+      <arg format="%s" ordinal="1" />
+      <p />Не удается определить сигнал сбоя, возникший на этапе <arg format="%s" ordinal="3" /> сварки.</Description>
+  </Message>
+  <Message number="472" eDefine="SYS_ERR_AWD_CONFIG_2">
+    <Title>Ошибка параметра конфигурации</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Параметр конфигурации PROC <arg format="%s" ordinal="4" /><arg format="%s" ordinal="3" /><p />является обязательным. </Description>
+    <Actions>Проверьте параметры установки домена PROC. </Actions>
+  </Message>
+  <Message number="473" eDefine="SYS_ERR_AWD_FRON_1">
+    <Title>Ошибка сварочного оборудования</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p /> Ошибка: <arg format="%s" ordinal="3" /><p />(формат: ErrorCode ErrorText)<p /></Description>
+    <Actions>Проверьте источник питания.</Actions>
+  </Message>
+  <Message number="474" eDefine="SYS_ERR_AWD_SIGNAL_1">
+    <Title>Ошибка сигнала RW Arc EIO</Title>
+    <Description>Отсутствует связь с сигналом <arg format="%s" ordinal="3" /> блока <arg format="%s" ordinal="4" />. </Description>
+    <Consequences>Сварка невозможна без установления связи с этим блоком EIO. </Consequences>
+    <Actions>Проверьте связь с блоком EIO.</Actions>
+  </Message>
+  <Message number="475" eDefine="SYS_ERR_AWD_CAL_1">
+    <Title>Отсутствие переменной калибровки</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />В меню Arc Sensor Properties не определена переменная калибровки.<p />Используются данные калибровки, определенные по умолчанию. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Данные калибровки необходимы для оптимальной работы датчика.</Consequences>
+  </Message>
+  <Message number="476" eDefine="SYS_ERR_AWD_CAL_2">
+    <Title>Ошибка переменной калибровки</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Не удается найти указанную в параметрах Arc Sensor переменную калибровки <arg format="%s" ordinal="3" /> ни в одном из подключенных блоков RAPID.<p />Используются данные калибровки, определенные по умолчанию. <arg format="%s" ordinal="3" />=<arg format="%s" ordinal="4" /></Description>
+    <Consequences>Данные калибровки необходимы для оптимальной работы датчика.</Consequences>
+    <Actions>Проверьте имя переменной в параметрах Arc Sensor и убедитесь, что загружена программа Sensor Calibration (калибровка датчика). </Actions>
+  </Message>
+  <Message number="477" eDefine="SYS_ERR_AWD_CAL_3">
+    <Title>Несовпадение имен устройства</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Имена устройства <arg format="%s" ordinal="3" /> в настройках меню Arc Sensor Properties и Communication не совпадают.</Description>
+    <Consequences>В настройках меню Arc Sensor Properties и Communication должно быть указано одно и то же имя устройства. Это необходимо для корректной работы датчика. </Consequences>
+  </Message>
+  <Message number="478" eDefine="">
+    <Title>Остановка процесса по ошибке WDM Stability</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>RW Arc остановил процесс сварки из-за нарушения стабильности Weld Data Monitor.<p /><p /></Consequences>
+    <Actions>Подробности см. в журнале ошибок Weld Data Monitor.</Actions>
+  </Message>
+  <Message number="479" eDefine="">
+    <Title>Остановка процесса по ошибке WDM Signature</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /></Description>
+    <Consequences>RW Arc остановил процесс сварки из-за нарушения подписи Weld Data Monitor.<p /></Consequences>
+    <Actions>Подробности см. в журнале ошибок Weld Data Monitor.</Actions>
+  </Message>
+  <Message number="480" eDefine="">
+    <Title>Задача дуговой сварки занята</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Произошел серьезный сбой файловой системы.</Description>
+    <Actions>Для устранения сбоя необходим горячий перезапуск контроллера.</Actions>
+  </Message>
+  <Message number="481" eDefine="">
+    <Title>Превышение количества попыток в системе</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />На данном системном уровне было достигнуто максимальное число попыток. <p />System Misc, NoOfRetry=<arg format="%s" ordinal="3" /><p /></Description>
+    <Actions>Во избежание превышения увеличьте значение параметра.</Actions>
+  </Message>
+  <Message number="482" eDefine="">
+    <Title>Обновлены данные калибровки датчика</Title>
+    <Description>Были обновлены данные калибровки датчика в задаче: <arg format="%s" ordinal="3" /><p />Активные данные калибровки: <arg format="%s" ordinal="4" />=<arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="490" eDefine="">
+    <Title>Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Входной сигнал отвода остался активным. Внешнее устройство должно сбросить сигнал. <p />Заблокирован интерфейс ввода-вывода Weld Error Recovery. Необходимо направить ответ для FlexPendant.</Description>
+  </Message>
+  <Message number="491" eDefine="">
+    <Title>Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Неверный ответ <arg format="%s" ordinal="3" /> для сигнала agiWER_Response.<p />Допустимый диапазон: (<arg format="%s" ordinal="4" />Запрос был изменен на Abort. <p /></Description>
+  </Message>
+  <Message number="492" eDefine="">
+    <Title>Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Расширение Escape недоступно. Запрос был изменен на MoveOut.</Description>
+  </Message>
+  <Message number="493" eDefine="">
+    <Title>Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Система ожидает снижения уровня сигнала на входе diWERAck.</Description>
+  </Message>
+  <Message number="494" eDefine="">
+    <Title>Ошибка ввода-вывода Weld Error Recovery</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Переданное значение сигнала giWER_Response (<arg format="%s" ordinal="3" />) находится за пределами допустимого диапазона. (<arg format="%s" ordinal="4" />)<p />Запрос был изменен на: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="495" eDefine="">
+    <Title>Интерфейс ввода-вывода Weld Error Recovery</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><p />Интерфейс ввода-вывода Weld Error Recovery успешно настроен для <arg format="%s" ordinal="3" /><p />и готов к использованию.<p /></Description>
+  </Message>
+  <Message number="500" eDefine="SYS_ERR_AWD_TRACK_ERROR">
+    <Title>Ошибка отслеживания</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Контроллер робота запрашивает значение «blindcount» (данные отслеживания) для коррекции данных датчика, но не получает ответа.</Description>
+    <Actions>Проверьте настройки датчика и данные отслеживания. Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="501" eDefine="SYS_ERR_AWD_TRACKSTA_ERROR">
+    <Title>Ошибка при старте отслеживания</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Во время выполнения текущей команды ArcX с датчика не получено верных данных коррекции.</Description>
+    <Actions>Проверьте настройки датчика и данные отслеживания. Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="502" eDefine="SYS_ERR_AWD_TRACK_CORR_ERROR">
+    <Title>Ошибка коррекции отслеживания </Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Слишком большое значение коррекции.</Description>
+    <Actions>1. Убедитесь, что определения шва в программе отражают фактические характеристики швов. 2. Увеличьте значение max_corr в данных trackdata. Решение. Возможно, понадобится обработка ошибки <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="503" eDefine="">
+    <Title>Указаны недопустимые данные arcflydata</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Значение параметра <arg format="%s" ordinal="3" /> в данных arcflydata: <arg format="%s" ordinal="4" /><p /></Description>
+    <Consequences>Доставка <arg format="%s" ordinal="5" /> не будет работать корректно с таким значением.</Consequences>
+    <Actions>Увеличьте значение <arg format="%s" ordinal="3" /> в данных arcflydata, сделав его больше нуля.</Actions>
+  </Message>
+  <Message number="504" eDefine="">
+    <Title>Недопустимое сочетание данных flydata</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Доставка <arg format="%s" ordinal="3" /> невозможна с точкой упора.</Description>
+    <Consequences>Доставка <arg format="%s" ordinal="3" /> не будет произведена.</Consequences>
+    <Actions>Измените на огибаемую точку контурного перемещения в команде ArcX<arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="505" eDefine="">
+    <Title>Указана недопустимая огибаемая точка контурного перемещения.</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Огибаемая точка контурного перемещения используется в команде сварки <arg format="%s" ordinal="3" /> без необязательных данных arcflydata в команде.</Description>
+    <Consequences>Огибаемая точка контурного перемещения будет преобразована в точку упора.</Consequences>
+    <Actions>Добавьте необязательный аргумент arcflydata в команду ArcX<arg format="%s" ordinal="3" />, если требуется доставка <arg format="%s" ordinal="3" />.</Actions>
+  </Message>
+  <Message number="506" eDefine="">
+    <Title>Недопустимое сочетание данных arcflydata</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Параметр arcflydata <arg format="%s" ordinal="3" /> имеет значение, которое больше, чем значение параметра <arg format="%s" ordinal="4" />. </Description>
+    <Consequences>Значение <arg format="%s" ordinal="3" /> будет снижено до значения <arg format="%s" ordinal="4" />.</Consequences>
+    <Actions>Снизьте значение параметра <arg format="%s" ordinal="3" /> так, чтобы оно было ниже или равно значению параметра <arg format="%s" ordinal="4" />.<p /></Actions>
+  </Message>
+  <Message number="507" eDefine="">
+    <Title>Ошибка сигнала RW Arc EIO</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Значение аргумента <arg format="%s" ordinal="4" /> для сигнала <arg format="%s" ordinal="3" /> находится ниже его минимального логического значения (<arg format="%s" ordinal="5" />)<p /></Description>
+    <Consequences>Значение сигнала <arg format="%s" ordinal="3" /> будет снижено до минимального значения <arg format="%s" ordinal="5" />.</Consequences>
+    <Actions>Проверьте значения компонентов <arg format="%s" ordinal="3" /> в данных seamdata и welddata. Измените значение или минимальный логический параметр для сигнала <arg format="%s" ordinal="3" />, чтобы избежать данного сообщения. </Actions>
+  </Message>
+  <Message number="508" eDefine="SYS_ERR_AWD_WIRESTICK_SUPERVISION">
+    <Title>Контроль залипания проволоки</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p /><p />Сигнал контроля залипания проволоки выдан в конце сварки.</Description>
+    <Actions>Проверьте, не залипла ли проволока на объекте.<p />Решение. Рассмотрите возможность обработки ошибки номер <arg format="%s" ordinal="3" /> в обработчике ошибок.</Actions>
+  </Message>
+</Domain>

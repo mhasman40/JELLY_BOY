@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fi" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblBullsEye</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblBullsEye-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Kokoonpanovirhe.<p />Production Monitor ei löydä kohdetta<p /><arg format="%s" ordinal="1" /><p />PROC-kokoonpanosta.</Description>
+    <Actions>Tarkista, onko PROC-kokoonpanotiedostossa virheitä.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Kokoonpanovirhe.<p />Production Monitor yritti käyttää virheellistä tyyppiä<p /><arg format="%s" ordinal="1" /><p />(PROC-kokoonpanossa).</Description>
+    <Actions>Tarkista, onko PROC-kokoonpanotiedostossa virheitä.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Kokoonpanovirhe.<p />Production Monitor kohtasi tuntemattoman virheen yritettäessä käyttää kohdetta<p /><arg format="%s" ordinal="1" /><p />(PROC-kokoonpanossa).</Description>
+    <Actions>Tarkista, onko PROC-kokoonpanotiedostossa virheitä.</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Tekstiresurssin virhe.<p />Production Monitor ei pysty käyttämään tekstiä.<p />Indeksi:  <arg format="%s" ordinal="1" /><p />Tiedosto:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Ilmoita ABB:lle.</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Production Monitor -tietokanta</Title>
+    <Description>Luodaan tblCycRes-taulua WebWare-tietokantaan...</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblCycRes</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblCycRes-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Production Monitor -tietokanta</Title>
+    <Description>Luodaan tblSeamRes-taulua WebWare-tietokantaan...</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblSeamRes</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblSeamRes-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Production Monitor -tietokanta</Title>
+    <Description>Luodaan tblSeamEv-taulua WebWare-tietokantaan...</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblSeamEv</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblSeamEv-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblCycleEv</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblCycleEv-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblGapEv</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblGapEv-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Production Monitor -ristiriita</Title>
+    <Description>Kohteen <arg format="%s" ordinal="1" /> työtiedot ovat muuttuneet tehtävässä <arg format="%s" ordinal="2" />. <p /></Description>
+    <Consequences>Työn tallennettuja viitetietoja ei voi enää linkittää työohjelmaan.</Consequences>
+    <Actions>Poista viitetiedosto, jotta voit tallentaa uusia tietoja.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Työn <arg format="%s" ordinal="1" /> viitetietomoduuli on jo ladattu.<p />Moduuli yritetään purkaa ja ladata sitten uudelleen.<p />Tehtävän nimi: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Työn <arg format="%s" ordinal="1" /> viitemoduulitiedot on jo ladattu. Moduulin purkamisyritys epäonnistui. <p />Tehtävän nimi: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Tila on epänormaali. Se estää Production Monitoria toimimasta oikein, kunnes ongelma on korjattu.</Consequences>
+    <Actions>Poista viitemoduuli tästä tehtävästä ja käynnistä ohjelman suoritus uudelleen päärutiinista.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Työn <arg format="%s" ordinal="1" /> viitetietomoduulia ei voi purkaa.<p />Tehtävän nimi: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Käynnistä ohjelman suoritus uudelleen päärutiinista.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Työn <arg format="%s" ordinal="1" /> viitetietoja ei voi lukea tallennetusta datatiedostosta.<p />Tehtävän nimi: <arg format="%s" ordinal="2" /></Description>
+    <Causes>Datatiedostossa voi olla syntaksivirheitä.</Causes>
+    <Actions>Poista viitetiedosto, jotta uudet tiedot voidaan tallentaa.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Production Monitor -tiedot on tallennettu</Title>
+    <Description>Kohteen <arg format="%s" ordinal="1" /> nimellistietojen tallentaminen onnistui. <p />Tehtävän nimi: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Production Monitor -virhe</Title>
+    <Description>Virhe tallennettaessa työn <arg format="%s" ordinal="1" /> viitedatatiedostoa. <p />Tehtävän nimi: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Production Monitor ei pysty suorittamaan tarkkailua.</Consequences>
+    <Actions>Ilmoita ABB:lle.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Production Monitor -ajastimen nollaus</Title>
+    <Description>Kiertoajastin on nollattu mahdollisen ylivuodon estämiseksi. <p />Tehtävän nimi: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Production Monitor -ajastimen nollaus</Title>
+    <Description>Kaaren ajastin on nollattu mahdollisen ylivuodon estämiseksi.<p />Tehtävän nimi: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblSmtc1D</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblSmtc1D-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblSmtcPart</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblSmtcPart-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblSmtcGroove</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblSmtcGroove-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblTchClean</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblTchClean-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblNavigSrchSp.</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblNavigSrchSp-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-taulukon luominen epäonnistui: tblNavigMeas1D.</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Tarkista WebWare-palvelin.</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Tietokantataulu luotu</Title>
+    <Description>tblNavigMeas1D-taulun lisääminen WebWare-tietokantaan onnistui.</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Tietokantataulun luominen epäonnistui</Title>
+    <Description>WebWare-tietokantataulukot täytyy luoda automaattisessa tilassa.</Description>
+    <Consequences>Production Monitor ei pysty kirjaamaan tietoja tietokantaan.</Consequences>
+    <Actions>Siirry automaattiseen tilaan ja yritä uudelleen.</Actions>
+  </Message>
+</Domain>

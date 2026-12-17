@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">PRE processzfelügyeleti fázis</Title>
+    <Title domain="11" number="2">PRE_START processzfelügyeleti fázis</Title>
+    <Title domain="11" number="3">START processzfelügyeleti fázis</Title>
+    <Title domain="11" number="4">MAIN processzfelügyeleti fázis</Title>
+    <Title domain="11" number="5">END_MAIN processzfelügyeleti fázis</Title>
+    <Title domain="11" number="6">POST1 processzfelügyeleti fázis</Title>
+    <Title domain="11" number="7">END_POST1 processzfelügyeleti fázis</Title>
+    <Title domain="11" number="8">POST2 processzfelügyeleti fázis</Title>
+    <Title domain="11" number="9">END_POST2 processzfelügyeleti fázis</Title>
+    <Title domain="11" number="12">Mozgatás indítási időtúllépés</Title>
+    <Title domain="11" number="13">Az alkalmazási folyamat megszakadt</Title>
+    <Title domain="11" number="14">Az „Optikai követés” vagy a „Weldguide” opció hiányzik.</Title>
+    <Title domain="11" number="15">Hiányzik az Útvonal eltolása opció</Title>
+    <Title domain="11" number="16">Nem biztonságos lebegő befejezés</Title>
+    <Title domain="11" number="17">Processz adatpuffer megtelt</Title>
+    <Title domain="11" number="18">Túl sok egyidejű lebegő hegesztés</Title>
+    <Title domain="11" number="20">Felügyeleti határérték</Title>
+    <Title domain="11" number="21">Ismeretlen felügyeleti lista</Title>
+    <Title domain="11" number="25">Nincs aktív CAP processz</Title>
+    <Title domain="11" number="26">Processzindítás nem megengedett</Title>
+    <Title domain="11" number="27">Robotmozgatás blokkolva</Title>
+    <Title domain="11" number="30">Érvénytelen ICap esemény</Title>
+    <Title domain="11" number="32">Nincs TRAP rutin a CAP_STOP esetében</Title>
+    <Title domain="11" number="34">Átlépés a processz befejezése nélkül</Title>
+    <Title domain="11" number="40">END_PRE processzfelügyeleti fázis</Title>
+    <Title domain="11" number="41">START_POST1 processzfelügyeleti fázis</Title>
+    <Title domain="11" number="42">START_POST2 processzfelügyeleti fázis</Title>
+    <Title domain="11" number="100">Végzetes processzhiba</Title>
+    <Title domain="11" number="101">Érvénytelen lengetési alakzat</Title>
+    <Title domain="11" number="102">Érvénytelen lengetési hossz</Title>
+    <Title domain="11" number="103">Érvénytelen lengetési ciklusidő</Title>
+    <Title domain="11" number="104">Érvénytelen lengetési szélesség</Title>
+    <Title domain="11" number="105">Érvénytelen lengetési magasság</Title>
+    <Title domain="11" number="106">Érvénytelen bal oldali lengetési késleltetés</Title>
+    <Title domain="11" number="107">Érvénytelen középső lengetési késleltetés</Title>
+    <Title domain="11" number="108">Érvénytelen jobb oldali lengetési késleltetés</Title>
+    <Title domain="11" number="109">Érvénytelen lengetési torzítás</Title>
+    <Title domain="11" number="110">Érvénytelen lengetési irányszög</Title>
+    <Title domain="11" number="111">Érvénytelen lengetési dőlésszög</Title>
+    <Title domain="11" number="112">Érvénytelen lengetési elfordulási szög</Title>
+    <Title domain="11" number="113">Érvénytelen vízszintes lengetési eltolás</Title>
+    <Title domain="11" number="114">Érvénytelen függőleges lengetési eltolás</Title>
+    <Title domain="11" number="115">Érvénytelen bal oldali lengetési szinkronizálás</Title>
+    <Title domain="11" number="116">Érvénytelen jobb oldali lengetési szinkronizálás</Title>
+    <Title domain="11" number="117">A lengetési torzítás nem megengedett</Title>
+    <Title domain="11" number="118">A lengetési torzítás túl nagy</Title>
+    <Title domain="11" number="119">A lengetési késleltetés túl nagy</Title>
+    <Title domain="11" number="120">A lengetési torzítás változása túl nagy</Title>
+    <Title domain="11" number="121">Lengetési szélesség hangolási hiba</Title>
+    <Title domain="11" number="122">Lengetési magasság hangolási hiba</Title>
+    <Title domain="11" number="130">Jel nincs definiálva</Title>
+    <Title domain="11" number="131">Nincs megadva jel</Title>
+    <Title domain="11" number="132">Belső hiba történt</Title>
+    <Title domain="11" number="133">Nem megfelelő útvonalszint</Title>
+    <Title domain="11" number="134">Váltson fine-ról z0-ra</Title>
+    <Title domain="11" number="160">Varrat követési hiba</Title>
+    <Title domain="11" number="161">Varratkövetés indítási hiba</Title>
+    <Title domain="11" number="162">Követés max. útv. korrekció hiba</Title>
+    <Title domain="11" number="163">Követés kommunikációs hiba</Title>
+    <Title domain="11" number="164">Követési korrekció elveszett</Title>
+    <Title domain="11" number="165">Nincs mérési eredmény az érzékelőnél</Title>
+    <Title domain="11" number="166">Az érzékelő még nem áll készen</Title>
+    <Title domain="11" number="167">Általános hiba az érzékelő felől</Title>
+    <Title domain="11" number="168">Foglalt érzékelő</Title>
+    <Title domain="11" number="169">Ismeretlen parancs az érzékelő felé</Title>
+    <Title domain="11" number="170">Illegális változó vagy blokk szám az érzékelőben </Title>
+    <Title domain="11" number="171">Külső riasztás az érzékelőtől</Title>
+    <Title domain="11" number="172">Kamera riasztás az érzékelőtől</Title>
+    <Title domain="11" number="173">Hőmérsékleti riasztás az érzékelőtől</Title>
+    <Title domain="11" number="174">Az érzékelőnek küldött érték tartományon kívül</Title>
+    <Title domain="11" number="175">Kameraellenőrzés sikertelen</Title>
+    <Title domain="11" number="176">Érzékelő kommunikációs időtúllépés</Title>
+    <Title domain="11" number="177">Nyomkövető kalibrációs hiba</Title>
+    <Title domain="11" number="178">Nyomkövető ellenőrzési hiba</Title>
+    <Title domain="11" number="179">A bal oldali átlapolt illesztés definíciója helytelen</Title>
+    <Title domain="11" number="180">Érzékelő kalibrálási adatai frissítve</Title>
+</ExtractTitles>

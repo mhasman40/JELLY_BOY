@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Nadzór nad procesem — faza PRE</Title>
+    <Title domain="11" number="2">Nadzór nad procesem — faza PRE_START</Title>
+    <Title domain="11" number="3">Nadzór nad procesem — faza START</Title>
+    <Title domain="11" number="4">Nadzór nad procesem — faza MAIN</Title>
+    <Title domain="11" number="5">Nadzór nad procesem — faza END_MAIN</Title>
+    <Title domain="11" number="6">Nadzór nad procesem — faza POST1</Title>
+    <Title domain="11" number="7">Nadzór nad procesem — faza END_POST1</Title>
+    <Title domain="11" number="8">Nadzór nad procesem — faza POST2</Title>
+    <Title domain="11" number="9">Nadzór nad procesem — faza END_POST2</Title>
+    <Title domain="11" number="12">Przekroczenie czasu rozpoczęcia ruchu</Title>
+    <Title domain="11" number="13">Proces aplikacji został przerwany</Title>
+    <Title domain="11" number="14">Brak opcji 'Optical Tracking' lub 'Weldguide'</Title>
+    <Title domain="11" number="15">Brak opcji 'Path Offset'</Title>
+    <Title domain="11" number="16">Niebezpieczeństwo — wolna końcówka</Title>
+    <Title domain="11" number="17">Zapełniony bufor danych procesowych</Title>
+    <Title domain="11" number="18">Zbyt wiele jednoczesnych spawań „w biegu”</Title>
+    <Title domain="11" number="20">Ograniczenie nadzoru</Title>
+    <Title domain="11" number="21">Nieznana lista nadzoru</Title>
+    <Title domain="11" number="25">Brak aktywnego procesu CAP</Title>
+    <Title domain="11" number="26">Niedozwolone rozpoczęcie procesu</Title>
+    <Title domain="11" number="27">Zablokowany ruch robota</Title>
+    <Title domain="11" number="30">Niepoprawne zdarzenie ICap</Title>
+    <Title domain="11" number="32">Brak procedury TRAP dla zdarzenia CAP_STOP</Title>
+    <Title domain="11" number="34">Pomiń bez kończenia procesu</Title>
+    <Title domain="11" number="40">Nadzór nad procesem — faza END_PRE</Title>
+    <Title domain="11" number="41">Nadzór nad procesem — faza START_POST1</Title>
+    <Title domain="11" number="42">Nadzór nad procesem — faza START_POST2</Title>
+    <Title domain="11" number="100">Krytyczny błąd przetwarzania</Title>
+    <Title domain="11" number="101">Niepoprawny kształt splotu</Title>
+    <Title domain="11" number="102">Niepoprawna długość splotu</Title>
+    <Title domain="11" number="103">Niepoprawny czas cyklu splotu</Title>
+    <Title domain="11" number="104">Niepoprawna szerokość splotu</Title>
+    <Title domain="11" number="105">Niepoprawna wysokość splotu</Title>
+    <Title domain="11" number="106">Niepoprawne przełączenie w lewo splotu</Title>
+    <Title domain="11" number="107">Niepoprawne przełączenie na środek splotu</Title>
+    <Title domain="11" number="108">Niepoprawne przełączenie w prawo splotu</Title>
+    <Title domain="11" number="109">Niepoprawne napięcie podkładu splotu</Title>
+    <Title domain="11" number="110">Niepoprawny kąt kierunku splotu</Title>
+    <Title domain="11" number="111">Niepoprawny kąt pochylenia splotu</Title>
+    <Title domain="11" number="112">Niepoprawny kąt obrotu splotu</Title>
+    <Title domain="11" number="113">Niepoprawne poziome przesunięcie splotu</Title>
+    <Title domain="11" number="114">Niepoprawne pionowe przesunięcie splotu</Title>
+    <Title domain="11" number="115">Niepoprawna synchronizacja splotu do lewej</Title>
+    <Title domain="11" number="116">Niepoprawna synchronizacja splotu do prawej</Title>
+    <Title domain="11" number="117">Przesunięcie splotu jest niedozwolone</Title>
+    <Title domain="11" number="118">Przesunięcie splotu jest zbyt duże</Title>
+    <Title domain="11" number="119">Przełączenie splotu jest zbyt duże</Title>
+    <Title domain="11" number="120">Zmiana przesunięcia splotu jest zbyt duża</Title>
+    <Title domain="11" number="121">Błąd regulacji szerokości splotu</Title>
+    <Title domain="11" number="122">Błąd regulacji wysokości splotu</Title>
+    <Title domain="11" number="130">Nie zdefiniowano sygnału</Title>
+    <Title domain="11" number="131">Nie określono sygnału</Title>
+    <Title domain="11" number="132">Wystąpił błąd wewnętrzny</Title>
+    <Title domain="11" number="133">Nieprawidłowy poziom ścieżki</Title>
+    <Title domain="11" number="134">Zmiana z „fine” na „z0”</Title>
+    <Title domain="11" number="160">Błąd toru</Title>
+    <Title domain="11" number="161">Błąd na początku toru</Title>
+    <Title domain="11" number="162">Błąd korekty maksymalnej ścieżki toru</Title>
+    <Title domain="11" number="163">Błąd komunikacji toru</Title>
+    <Title domain="11" number="164">Utracono korektę toru</Title>
+    <Title domain="11" number="165">Brak pomiarów czujnika</Title>
+    <Title domain="11" number="166">Czujnik nie jest jeszcze gotowy</Title>
+    <Title domain="11" number="167">Ogólny błąd czujnika</Title>
+    <Title domain="11" number="168">Czujnik zajęty</Title>
+    <Title domain="11" number="169">Nieznane polecenie do czujnika.</Title>
+    <Title domain="11" number="170">Niedozwolony numer zmiennej lub bloku w czujniku</Title>
+    <Title domain="11" number="171">Zewnętrzny alarm z czujnika</Title>
+    <Title domain="11" number="172">Alarm kamery czujnika</Title>
+    <Title domain="11" number="173">Alarm dot. temperatury z czujnika</Title>
+    <Title domain="11" number="174">Wartość do czujnika poza zakresem</Title>
+    <Title domain="11" number="175">Test kamery nie powiódł się</Title>
+    <Title domain="11" number="176">Przekroczenie czasu komunikacji z czujnikiem</Title>
+    <Title domain="11" number="177">Błąd kalibracji funkcji śledzenia.</Title>
+    <Title domain="11" number="178">Błąd sprawdzania śledzenia.</Title>
+    <Title domain="11" number="179">Definicja lewego połączenia zakładkowego nie jest poprawna</Title>
+    <Title domain="11" number="180">Zaktualizowano dane kalibracji czujnika</Title>
+</ExtractTitles>

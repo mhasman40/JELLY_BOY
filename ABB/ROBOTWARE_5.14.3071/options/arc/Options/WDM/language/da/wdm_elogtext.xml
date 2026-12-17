@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="da" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Weld Data Monitor</Title>
+    <Description>Konfigurationen er komplet for <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM-konfigurationsfejl</Title>
+    <Description>Konfigurationen mislykkedes for <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil ikke være funktionsdygtig.</Consequences>
+    <Actions>Gennemse PROC-indstillingerne for at rette fejlen.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>IO-fejl for WDM-alias</Title>
+    <Description>De signaler, der er defineret i PROC, er ugyldige.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil ikke være funktionsdygtig.</Consequences>
+    <Actions>Gennemse PROC-indstillingerne for at rette fejlen.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM kunne ikke læse WDM_SETTINGS</Title>
+    <Description>Indstillingen "chart" i afsnittet WDM_SETTINGS<p />for PROC kunne ikke læses.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kan ikke gemme kortlægningsfiler.</Consequences>
+    <Actions>Gennemse PROC-indstillingerne for at rette fejlen.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM kunne ikke læse WDM_SETTINGS</Title>
+    <Description>Indstillingen for IO-signal i afsnittet WDM_SETTINGS<p />for PROC kunne ikke læses.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil ikke være funktionsdygtig.</Consequences>
+    <Actions>Gennemse PROC-indstillingerne for at rette fejlen.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM kunne ikke læse WDM_STABILITY</Title>
+    <Description>Afsnittet WDM_STABILITY i PROC blev ikke fundet.<p />Der er anvendt standardværdier.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM kunne ikke læse WDM_STABILITY</Title>
+    <Description>Afsnittet WDM_STABILITY for PROC kunne ikke læses.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil muligvis ikke være funktionsdygtig.</Consequences>
+    <Actions>Gennemse PROC-indstillingerne for at rette fejlen.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM kunne ikke læse WDM_SIGNATURE</Title>
+    <Description>Afsnittet WDM_SIGNATURE eller WDM_SIGNATURE_DATA for PROC blev ikke fundet.<p />Der er anvendt standardværdier.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM kunne ikke læse WDM_SIGNATURE</Title>
+    <Description>Afsnittet WDM_SIGNATURE eller WDM_SIGNATURE_DATA for PROC kunne ikke læses.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil muligvis ikke være funktionsdygtig.</Consequences>
+    <Actions>Gennemse PROC-indstillingerne for at rette fejlen.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM kunne ikke læse WDM_TOLERANCE</Title>
+    <Description>Afsnittet WDM_TOLERANCE for PROC kunne ikke læses.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil muligvis ikke være funktionsdygtig.</Consequences>
+    <Actions>Gennemse PROC-indstillingerne for at rette fejlen.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM-indlæringsresultater gemt</Title>
+    <Description>En indlæringscyklus er afsluttet for <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" />, og <arg format="%s" ordinal="4" /> indlæringscyklusser er fuldført.<p />Prøvestørrelse: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM-indlæring fuldført</Title>
+    <Description>Indlæringen er fuldført for <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" /><p /><arg format="%s" ordinal="3" />, og <arg format="%s" ordinal="4" /> indlæringscyklusser er fuldført.<p />Prøvestørrelse: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Overvågningen vil være aktiv, næste gang denne søm svejses.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>WDM-signaturfil utilgængelig</Title>
+    <Description>Den gemte signatur kunne ikke læses.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /><p />Filen er måske ikke lukket i et andet program.</Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere denne svejsesøm.</Consequences>
+    <Actions>Varmstart af styresystemet og start fra hovedrutinen kan muligvis løse problemet for den næste indlæringscyklus.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>WDM-signaturfil utilgængelig</Title>
+    <Description>Der kunne ikke skrives til den gemte signatur.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /><p />Filen er måske ikke lukket i et andet program.</Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere denne svejsesøm.</Consequences>
+    <Actions>Varmstart af styresystemet og start fra hovedrutinen kan muligvis løse problemet for den næste indlæringscyklus.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>WDM-resultatfil utilgængelig</Title>
+    <Description>De målte resultater kunne ikke læses.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /><p />Filen er måske ikke lukket i et andet program.</Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere denne svejsesøm.</Consequences>
+    <Actions>Varmstart af styresystemet og start fra hovedrutinen kan muligvis løse problemet for den næste indlæringscyklus.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>Timeout for WDM-dataaflæsning</Title>
+    <Description>Data kunne ikke læses fra den binære fil inden for et rimeligt tidsrum.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /><p />Timeout: <arg format="%s" ordinal="3" /> sekunder</Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere denne svejsesøm.</Consequences>
+    <Actions>Slet de gemte WDM-filer, og gentag indlæringen.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>Checksumfejl for WDM-data</Title>
+    <Description>Data læst fra den binære fil passede ikke til den forventede størrelse.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere denne svejsesøm.</Consequences>
+    <Actions>Slet de gemte WDM-filer, og gentag indlæringen.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>Ukendt WDM-fejl</Title>
+    <Description>Der opstod en uventet fejl i WriteSigData.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere denne svejsesøm.</Consequences>
+    <Actions>Rapporter til din ABB-repræsentant.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>Ukendt WDM-fejl</Title>
+    <Description>Der opstod en uventet fejl i EvalSigData.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere denne svejsesøm.</Consequences>
+    <Actions>Rapporter til din ABB-repræsentant.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM-signaturfil for kort</Title>
+    <Description>Slutningen af signaturfilen blev nået, før svejsningen standsede.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /><p />Aktuelt antal prøver: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere denne svejsesøm.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>Fejl under WDM-filåbning</Title>
+    <Description>Den binære datafil, der er beskrevet herunder, kunne ikke åbnes.<p />Fil: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /><p />Filen er måske ikke lukket i et andet program.</Description>
+    <Consequences>Weld Data Monitor vil ikke være funktionsdygtig.</Consequences>
+    <Actions>Varmstart af styresystemet og start fra hovedrutinen kan muligvis løse problemet for den næste indlæringscyklus. Sletning af filen kan muligvis også løse problemet.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>Fejl under WDM-filåbning</Title>
+    <Description>En binær datafil kunne ikke lukkes.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil muligvis ikke være funktionsdygtig.</Consequences>
+    <Actions>Varmstart af styresystemet og start fra hovedrutinen kan muligvis løse problemet for den næste indlæringscyklus. Sletning af filen kan muligvis også løse problemet.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>Fejl under WDM-filåbning</Title>
+    <Description>Den binære datafil, der er beskrevet herunder, kunne ikke lukkes.<p />Fil: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor vil ikke være funktionsdygtig.</Consequences>
+    <Actions>Varmstart af styresystemet og start fra hovedrutinen kan muligvis løse problemet for den næste indlæringscyklus. Sletning af filen kan muligvis også løse problemet.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM-prøvestørrelsesfejl</Title>
+    <Description>Det antal punkter, der er gemt i den sidste svejsesøm, passer ikke til det antal, der er gemt i den eksisterende signaturfil.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /><p />Målte prøver: <arg format="%s" ordinal="3" /><p />Signaturprøver: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Weld Data Monitor kan ikke evaluere dataene fra denne svejsesøm.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM-svejseafslutningsfejl</Title>
+    <Description>Der opstod en uspecificeret fejl i slutningen af svejsesømmen.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil muligvis ikke være funktionsdygtig.</Consequences>
+    <Actions>Kontakt ABB-repræsentanten.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM-svejsestartfejl</Title>
+    <Description>Der opstod en uspecificeret fejl i starten af svejsesømmen.<p />Opgave: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil muligvis ikke være funktionsdygtig.</Consequences>
+    <Actions>Kontakt ABB-repræsentanten.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM-indlæring startet</Title>
+    <Description>Der findes ingen tidligere gemt signatur for <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />. Indlæringen begynder nu.<p />Nødvendige indlæringscyklusser: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM-tekstressourcefejl</Title>
+    <Description>Tekstressourcefejl.<p />Weld Data Monitor kunne ikke åbne teksten.<p />Indeks: <arg format="%s" ordinal="1" /><p />Fil: <arg format="%s" ordinal="2" /><p />Opgave: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Kontakt ABB-repræsentanten.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>Mindre WDM-problem</Title>
+    <Description>Der er opstået et mindre <arg format="%s" ordinal="1" /> problem i svejsesømmen <arg format="%s" ordinal="2" />. <p /><p />Målt værdi: <arg format="%s" ordinal="3" /><p />Maksimumsgrænse: <arg format="%s" ordinal="4" /><p />Minimumsgrænse: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>Større WDM-problem</Title>
+    <Description>Der er opstået et større <arg format="%s" ordinal="1" /> problem i svejsesømmen <arg format="%s" ordinal="2" />. <p /><p />Målt værdi: <arg format="%s" ordinal="3" /><p />Maksimumsgrænse: <arg format="%s" ordinal="4" /><p />Minimumsgrænse: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM-fejl</Title>
+    <Description>Der er opstået en uspecificeret fejl i Weld Data Monitor for opgaven <arg format="%s" ordinal="1" /></Description>
+    <Actions>Kontakt ABB-repræsentanten.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM-udløser klar</Title>
+    <Description>Weld Data Monitor er klar til at tage prøver af data for opgaven <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>Fejl ved WDM-udløserens abonnementer</Title>
+    <Description>Weld Data Monitor Trigger-abonnementer mislykkedes for opgaven <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil ikke være funktionsdygtig.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM Triggers IO-opsætning mislykkedes</Title>
+    <Description>Weld Data Monitor Triggers IO-forbindelser mislykkedes for opgaven <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor vil ikke være funktionsdygtig.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM-frekvensfejl</Title>
+    <Description>Frekvensen er for hurtig til <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>WDM nedsætter prøveudtagningshastigheden til en brøkdel af frekvensen.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM-frekvensfejl</Title>
+    <Description>Frekvensen er for hurtig til <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Der bliver ikke udført overvågning.</Consequences>
+    <Actions>Nedsæt frekvensen, så svejsedataovervågning kan aktiveres.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>Fejl ved ændring af WDM-sidebevægelse</Title>
+    <Description>Parametrene for sidebevægelse er blevet ændret siden indlæringen af svejsesømmen <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Der bliver ikke udført overvågning.</Consequences>
+    <Actions>Fjern den gemte signatur, og indlær med nye parametre for sidebevægelse.  Eller geninstaller gamle parametre.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>Fejl ved ændring af WDM-hastighed</Title>
+    <Description>Hastigheden for svejsebevægelsen er blevet ændret siden indlæringen af svejsesømmen <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Der bliver ikke udført overvågning.</Consequences>
+    <Actions>Fjern den gemte signatur, og indlær med nye parametre for sidebevægelse.  Eller geninstaller gamle parametre.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM-svejsesømmens længde er ændret</Title>
+    <Description>Længden på svejsesømmen er blevet ændret siden indlæringen af svejsesømmen <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Der bliver ikke udført overvågning.</Consequences>
+    <Actions>Hvis de destinationer, som definerer svejsesømmen, blev ændret med vilje, skal den gemte signatur fjernes, og indlæringen skal udføres igen med de nye destinationer.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM-prøvefrekvensfejl</Title>
+    <Description>Prøvefrekvensen er for hurtig til <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM nedsætter prøveudtagningshastigheden til en brøkdel af den anmodede frekvens.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM-prøvefrekvensfejl</Title>
+    <Description>Prøvefrekvensen er for hurtig til <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Der bliver ikke udført overvågning.</Consequences>
+    <Actions>Nedsæt prøvefrekvensen, så svejsedataovervågning kan aktiveres.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>Fejl ved ændring af WDM-svejsedata</Title>
+    <Description>Svejseparametrene er blevet ændret siden indlæringen af svejsesømmen <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Der bliver ikke udført overvågning.</Consequences>
+    <Actions>Fjern den gemte signatur, og indlær med nye parametre.  Eller geninstaller gamle parametre.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM-synkroniseringsprøver</Title>
+    <Description>Segmentnummeret på de gemte data mangler den faktiske prøve.  Det er normal funktionalitet i forbindelse med driftstop.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Nogle prøver kan være ignoreret under overgangen mellem segmenter.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM-synkroniseringsprøver</Title>
+    <Description>Segmentnummeret på den faktiske prøve mangler de gemte data.  Det er normal funktionalitet i forbindelse med driftstop.<p />Svejsesømmens navn: <arg format="%s" ordinal="1" /><p />Opgave: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Nogle prøver kan være ignoreret under overgangen mellem segmenter.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM-prøveafstanden er ændret</Title>
+    <Description>Parametrene for sidebevægelse eller prøveafstanden for ingen sidebevægelse er blevet ændret siden indlæringen af svejsesømmen <arg format="%s" ordinal="1" /> i opgaven <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Der bliver ikke udført overvågning.</Consequences>
+    <Actions>Fjern den gemte signatur, og indlær med nye parametre.  Eller geninstaller gamle parametre.</Actions>
+  </Message>
+</Domain>

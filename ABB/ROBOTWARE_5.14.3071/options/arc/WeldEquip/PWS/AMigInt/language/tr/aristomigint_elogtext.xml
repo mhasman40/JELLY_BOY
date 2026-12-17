@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="tr" elogTextVersion="1.0" min="2400" max="2441">
+  <Message number="2400" eDefine="">
+    <Title>Geçersiz ayarlama parametresi</Title>
+    <Description>İşlem:<arg format="%.16s" ordinal="1" /><p />Bağlam: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> geçerli bir ayarlama parametresi değil. <p /></Description>
+  </Message>
+  <Message number="2401" eDefine="">
+    <Title>Çizelge numarası aralık dışı</Title>
+    <Description>İşlem:<arg format="%.16s" ordinal="1" /><p />Bağlam: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> geçerli bir çizelge numarası değil. <p /><p />Aralıktaki geçerli çizelge numaraları: <arg format="%s" ordinal="4" /> - <arg format="%s" ordinal="5" />.<p /></Description>
+  </Message>
+  <Message number="2402" eDefine="">
+    <Title>SID dosyası uyumlu değil</Title>
+    <Description>İşlem:<arg format="%.16s" ordinal="1" /><p />Bağlam: <arg format="%s" ordinal="2" /><p /><p />SID dosyası sürümü uyumlu değil.<p /></Description>
+    <Consequences>SID dosyası, güç kaynağı hafızasına yüklenmedi.</Consequences>
+    <Causes>SID dosyası farklı bir güç kaynağı tipinden yüklendi veya SID dosyası bozuk.</Causes>
+    <Actions>Dosya FTP programıyla aktarıldıysa. FTP programının bu ISD dosyası için ikili aktarım modu kullandığından emin misiniz?<p /><p />Mümkünse, SID dosyasını kaynağından yeniden oluşturmaya çalışın.</Actions>
+  </Message>
+  <Message number="2403" eDefine="">
+    <Title>Varsayılan Giriş/Çıkış ünitesi tanımlanmadı</Title>
+    <Description>İşlem: <arg format="%s" ordinal="1" /><p /><p />Varsayılan Giriş/Çıkış ünitesi, yapılandırmada tanımlanmadı.<p />Örnek Yolu: /PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p />Öznitelik: use_default_io</Description>
+  </Message>
+  <Message number="2404" eDefine="">
+    <Title>Yapılandırma verileri bulunmadı</Title>
+    <Description>İşlem:<arg format="%.16s" ordinal="1" /><p /><p />Örnek Yolu: <arg format="%s" ordinal="2" /><p />Öznitelik: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2405" eDefine="">
+    <Title>SID dosyası bozuk</Title>
+    <Description>İşlem:<arg format="%.16s" ordinal="1" /><p />Bağlam: <arg format="%s" ordinal="2" /><p /><p />SID dosyası doğru biçimde değil veya dosya boyutu yanlış.<p /></Description>
+    <Consequences>Dosyadan tüm veriler kurtarılmadı.</Consequences>
+    <Actions>Güç kaynağıdaki çizelgeleri doğrulayın. Tüm veriler geri kurarılamayabilir.</Actions>
+  </Message>
+  <Message number="2406" eDefine="">
+    <Title>Geçersiz ayarlama parametresi</Title>
+    <Description>İşlem:<arg format="%.16s" ordinal="1" /><p />Bağlam: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> geçerli bir ayarlama parametresi değil <arg format="%s" ordinal="4" />. <p /></Description>
+  </Message>
+  <Message number="2407" eDefine="">
+    <Title>Çizelge mevcut değil</Title>
+    <Description>Çizelge <arg format="%s" ordinal="2" />, <arg format="%.16s" ordinal="1" />’daki güç kaynağında <arg format="%s" ordinal="3" /> mevcut değil.<p /></Description>
+    <Consequences>Kaynak sonuçları beklenen şekilde olmayacak.</Consequences>
+    <Actions>Kaynak talimatında kullanmadan önce çizelgenin oluşturulduğundan emin olun.</Actions>
+  </Message>
+  <Message number="2410" eDefine="">
+    <Title>Program hafızası hatası (EPROM)</Title>
+    <Description>Program hafızası, <arg format="%s" ordinal="1" /> ünitesinde hasarlı.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Makineyi yeniden başlatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2411" eDefine="">
+    <Title>Mikroişlemci RAM hatası</Title>
+    <Description>Mikroişlemci, <arg format="%s" ordinal="1" /> ünitesindeki dahili hafızayı yazdıramıyor/okuyamıyor.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Makineyi yeniden başlatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2412" eDefine="">
+    <Title>Harici RAM hatası</Title>
+    <Description>Mikroişlemci, <arg format="%s" ordinal="1" /> ünitesindeki harici hafızayı yazdıramıyor/okuyamıyor.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Makineyi yeniden başlatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2413" eDefine="">
+    <Title>5V güç beslemesi düşük</Title>
+    <Description>Güç beslemesi voltajı, <arg format="%s" ordinal="1" /> ünitesinde çok düşük.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Mevcut kaynak işlemi durduruldu ve başlatılması önlendi.</Consequences>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2414" eDefine="">
+    <Title>Ara DC voltajı limit dışı</Title>
+    <Description>Voltaj, <arg format="%s" ordinal="1" /> ünitesinde çok yüksek veya çok düşük.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Güç ünitesi durduruldu ve başlatılamıyor.</Consequences>
+    <Causes>Çok yüksek voltaj, şebeke güç beslemesindeki şiddetli geçici akımlardan veya zayıf güç beslemesinden (beslemede yüksek endüktans veya faz kaçırmadan) olabilir.</Causes>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2415" eDefine="">
+    <Title>Yüksek sıcaklık</Title>
+    <Description>Termal aşırı yük kesme, <arg format="%s" ordinal="1" /> ünitesinde devreye girdi.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Mevcut kaynak işlemi durduruldu ve kesme işlemi sıfırlanana kadar yeniden başlatılamaz.</Consequences>
+    <Actions>Soğutma havası giriş ve çıkışlarının kirle tıkalı olup olmadığını kontrol edin. Ekipmanın aşırı yüklenmediğinden emin olmak için kullanılan görev çevrimini kontrol edin.</Actions>
+  </Message>
+  <Message number="2416" eDefine="">
+    <Title>Yüksek primer akım</Title>
+    <Description>Güç ünitesi <arg format="%s" ordinal="1" />, besleme sağlayan DC voltajından çok fazla akım alıyor.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Güç ünitesi durduruldu ve başlatılamıyor.</Consequences>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2417" eDefine="">
+    <Title>Düşük batarya voltajı veya güç beslemesi</Title>
+    <Description>Ünite: <arg format="%s" ordinal="1" /><p />Dahili üniteyle ilgili açıklamaya bakın: <arg format="%s" ordinal="3" /><p /><p />WDU: Düşük batarya voltajı +3 V<p />Batarya voltajı, <arg format="%s" ordinal="1" /> ünitesinde çok düşük. Batarya değiştirilmezse, tüm kayıtlı veriler kaybedilecek.<p /><p />PS: +15 V güç beslemesi<p />Güç kaynağı, <arg format="%s" ordinal="1" /> ünitesinde çok yüksek veya çok düşük.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2418" eDefine="">
+    <Title>-15 V güç beslemesi</Title>
+    <Description>Güç beslemesi, <arg format="%s" ordinal="1" /> ünitesinde çok yüksek veya çok düşük.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2419" eDefine="">
+    <Title>+24 V güç beslemesi</Title>
+    <Description>Güç beslemesi, <arg format="%s" ordinal="1" /> ünitesinde çok yüksek veya çok düşük.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2420" eDefine="">
+    <Title>Akım-servo / kablo hızı-servo hatası</Title>
+    <Description>Giriş/Çıkış ünitesi: <arg format="%s" ordinal="1" /><p />Hata kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2421" eDefine="">
+    <Title>İletişim hatası (uyarı)</Title>
+    <Description>Sistemin CAN veriyolundaki yük, <arg format="%s" ordinal="1" /> ünitesinde yük geçici olarak çok yüksek.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Güç ünitesi/tel besleme ünitesi, kaynak verileri ünitesiyle irtibatı kaybetti.</Consequences>
+    <Actions>Tüm ekipmanın doğru bağlandığını kontrol edin. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2423" eDefine="">
+    <Title>İletişim hatası</Title>
+    <Description>Yük çok yüksek olduğundan sistemin CAN veriyolu geçici olarak durdu.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Mevcut kaynak işlemi durdu.</Consequences>
+    <Actions>Tüm ekipmanın doğru bağlandığını kontrol edin. Üniteyi sıfırlamak için ana güç beslemesini kapatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2424" eDefine="">
+    <Title>Mesaj kayıp</Title>
+    <Description>Mikroişlemci, gelen mesajları yeterince hızlı işleyemiyor ve <arg format="%s" ordinal="1" /> ünitesinde bilgi kaybedildi.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2426" eDefine="">
+    <Title>MEK ile irtibat kaybedildi</Title>
+    <Description>Ünite: <arg format="%s" ordinal="1" /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2427" eDefine="">
+    <Title>İrtibat kaybeldi</Title>
+    <Description>Kaynak verileri ünitesi (WDU), <arg format="%s" ordinal="1" /> ünitesindeki güç kaynağı (PS) ile irtibatı kaybetti.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Mevcut kaynak işlemi durdu.</Consequences>
+    <Actions>Kabloları kontrol edin. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2428" eDefine="">
+    <Title>Bataryalı veri hafızası RAM’ında hafıza hatası</Title>
+    <Description>Batarya, <arg format="%s" ordinal="1" /> ünitesinde voltaj kaybetti.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın. Kaynak verileri ünitesi sıfırlanır.</Actions>
+  </Message>
+  <Message number="2429" eDefine="">
+    <Title>RAM’da izin verilmeyen ayar verileri kayıtlı</Title>
+    <Description>Açılışta <arg format="%s" ordinal="1" /> ünitesinde izin verilmeyen değerler belirlendi. <p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Kaynak verileri ünitesindeki tüm verileri silin.<p />Üniteyi sıfırlamak için elektrik beslemesini kapatın. Kaynak ünitesi sıfırlanır.</Actions>
+  </Message>
+  <Message number="2430" eDefine="">
+    <Title>RAM’da uyumsuz ayar verileri kayıtlı</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> ünitesinde izin verilmeyen kaynak verileri kombinasyonları belirlendi. <p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2431" eDefine="">
+    <Title>Gönderme arabelleğinde taşma</Title>
+    <Description>Kaynak verileri ünitesi, <arg format="%s" ordinal="1" /> ünitesindeki diğer ünitelere yeterince hızlı veri gönderemiyor.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın.</Actions>
+  </Message>
+  <Message number="2432" eDefine="">
+    <Title>Alma arabelleğinde taşma</Title>
+    <Description>Kaynak verileri ünitesi, diğer ünitelerden gelen verileri yeterince hızlı işleyemiyor.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın.</Actions>
+  </Message>
+  <Message number="2434" eDefine="">
+    <Title>Uyumsuz kaynak verileri formatı</Title>
+    <Description>Giriş/Çıkış ünitesi: <arg format="%s" ordinal="1" /><p />Hata kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2435" eDefine="">
+    <Title>Program hatası</Title>
+    <Description>İşlemcinin, <arg format="%s" ordinal="1" /> ünitesindeki programdaki normal görevlerini yerine getirmesini birşey engelledi.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Program otomatik olarak yeniden başlar. Mevcut kaynak işlemi durdurulur.</Consequences>
+    <Actions>Kaynak işlemi sırasında kaynak programlarının işleyişini gözden geçirin. Arıza tekrarlanırsa, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2436" eDefine="">
+    <Title>Tel yok</Title>
+    <Description>Giriş/Çıkış ünitesi: <arg format="%s" ordinal="1" /><p />Hata kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2437" eDefine="">
+    <Title>Program verileri kaybedildi</Title>
+    <Description>Program yürütme, <arg format="%s" ordinal="1" /> ünitesinde çalışmıyor.<p /><p />Arıza kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Üniteyi sıfırlamak için ana güç beslemesini kapatın. Arıza devam ederse, servis teknisyeni isteyin.</Actions>
+  </Message>
+  <Message number="2438" eDefine="">
+    <Title>Su akışı yok</Title>
+    <Description>Giriş/Çıkış ünitesi: <arg format="%s" ordinal="1" /><p />Hata kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2439" eDefine="">
+    <Title>TIG kartıyla irtibat kaybedildi</Title>
+    <Description>Giriş/Çıkış ünitesi: <arg format="%s" ordinal="1" /><p />Hata kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2441" eDefine="">
+    <Title>Gaz akışı yok</Title>
+    <Description>Giriş/Çıkış ünitesi: <arg format="%s" ordinal="1" /><p />Hata kodu: <arg format="%s" ordinal="2" /><p />Dahili ünite:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+</Domain>

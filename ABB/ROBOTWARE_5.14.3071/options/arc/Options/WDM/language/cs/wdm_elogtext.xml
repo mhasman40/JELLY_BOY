@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="cs" elogTextVersion="1.0" min="2500" max="2544">
+  <Message number="2500" eDefine="">
+    <Title>Monitor dat svařování</Title>
+    <Description>Konfigurace pro <arg format="%s" ordinal="1" /> je dokončena</Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM - Chyba při konfiguraci</Title>
+    <Description>Konfigurace pro <arg format="%s" ordinal="1" /> selhala</Description>
+    <Consequences>Monitor dat svařování nebude funkční.</Consequences>
+    <Actions>Zkontrolujte prosím, zda jsou správná nastavení PROC.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title> WDM - Chyba V/V aliasu</Title>
+    <Description>Signály definované v PROC jsou neplatné.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování nebude funkční.</Consequences>
+    <Actions>Zkontrolujte, zda jsou správná nastavení PROC.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM - Nepodařilo se načíst WDM_SETTINGS</Title>
+    <Description>Nastavení 'chart' v části WDM_SETTINGS <p />v PROC nelze načíst.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování neukládá soubory pro diagram.</Consequences>
+    <Actions>Zkontrolujte prosím, zda jsou správná nastavení PROC.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM - Nepodařilo se načíst WDM_SETTINGS</Title>
+    <Description>Nastavení signálu V/V v části WDM_SETTINGS <p />v PROC nelze načíst.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování nebude funkční.</Consequences>
+    <Actions>Zkontrolujte prosím, zda jsou správná nastavení PROC.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM - Nepodařilo se načíst WDM_STABILITY</Title>
+    <Description>Část WDM_STABILITY v PROC nebyla nalezena.<p />Byly použity výchozí hodnoty.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM - Nepodařilo se načíst WDM_STABILITY</Title>
+    <Description>Část WDM_STABILITY v PROC nelze načíst.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování možná nebude funkční.</Consequences>
+    <Actions>Zkontrolujte prosím, zda jsou správná nastavení PROC.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM - Nepodařilo se načíst WDM_SIGNATURE</Title>
+    <Description>Část WDM_SIGNATURE nebo WDM_SIGNATURE_DATA v PROC nelze nalézt.<p />Byly použity výchozí hodnoty.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM - Nepodařilo se načíst WDM_SIGNATURE</Title>
+    <Description>Část WDM_SIGNATURE nebo WDM_SIGNATURE_DATA v PROC nelze načíst.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování možná nebude funkční.</Consequences>
+    <Actions>Zkontrolujte prosím, zda jsou správná nastavení PROC.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM - Nepodařilo se načíst WDM_TOLERANCE</Title>
+    <Description>Část WDM_TOLERANCE v PROC nelze načíst.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování možná není funkční.</Consequences>
+    <Actions>Zkontrolujte prosím, zda jsou správná nastavení PROC.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM - Výsledky učení byly uloženy</Title>
+    <Description>Učební cyklus skončil pro <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" /><p /> Bylo dokončeno <arg format="%s" ordinal="3" /> z <arg format="%s" ordinal="4" /> učebních cyklů.<p />Velikost vzorku: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM - Učení bylo dokončeno</Title>
+    <Description>Učení je dokončeno pro <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" /><p />Bylo dokončeno <arg format="%s" ordinal="3" /> z <arg format="%s" ordinal="4" /> učebních cyklů.<p />Velikost vzorku: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Při příštím svařování tohoto svaru bude monitorování aktivní.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>WDM - Podpisový soubor nepřístupný</Title>
+    <Description>Nelze načíst uložený podpis.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /><p />Jiná aplikace patrně ponechala soubor otevřený.</Description>
+    <Consequences>Monitor dat svařování nemůže vyhodnotit tento svar.</Consequences>
+    <Actions>Teplý start řadiče a spuštění z rutiny Main může pro příští cyklus učení problém vyřešit.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>WDM - Podpisový soubor nepřístupný</Title>
+    <Description>Do uloženého podpisu nelze zapisovat.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /><p />Jiná aplikace patrně ponechala soubor otevřený.</Description>
+    <Consequences>Monitor dat svařování nemůže vyhodnotit tento svar.</Consequences>
+    <Actions>Teplý start řadiče a spuštění z rutiny Main může pro příští cyklus učení problém vyřešit.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>WDM - Soubor s výsledky nepřístupný</Title>
+    <Description>Nelze načíst naměřené výsledky.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /><p />Jiná aplikace patrně ponechala soubor otevřený.</Description>
+    <Consequences>Monitor dat svařování nemůže vyhodnotit tento svar.</Consequences>
+    <Actions>Teplý start řadiče a spuštění z rutiny Main může pro příští cyklus učení problém vyřešit.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>WDM - Vypršení časového limitu čtení dat</Title>
+    <Description>V přiměřené době nelze načíst data z binárního souboru.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /><p />Vypršení časového limitu: <arg format="%s" ordinal="3" /> s</Description>
+    <Consequences>Monitor dat svařování nemůže vyhodnotit tento svar.</Consequences>
+    <Actions>Odstraňte uložené soubory WDM a opakujte učení.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>WDM - Chyba kontrolního součtu dat</Title>
+    <Description>Data načtená z binárního souboru neodpovídají očekávané velikosti.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor dat svařování nemůže vyhodnotit tento svar.</Consequences>
+    <Actions>Odstraňte uložené soubory WDM a opakujte učení.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>WDM - Neznámá chyba</Title>
+    <Description>V instrukci WriteSigData došlo k neočekávané chybě.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor dat svařování nemůže vyhodnotit tento svar.</Consequences>
+    <Actions>Nahlaste tento problém zástupci společnosti ABB.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>WDM - Neznámá chyba</Title>
+    <Description>V instrukci EvalSigData došlo k neočekávané chybě.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor dat svařování nemůže vyhodnotit tento svar.</Consequences>
+    <Actions>Nahlaste tento problém zástupci společnosti ABB.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM - Podpisový soubor je příliš krátký</Title>
+    <Description>Před zastavením svařování bylo dosaženo konce podpisového souboru.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /><p />Aktuální počet vzorků: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Monitor dat svařování nemůže vyhodnotit tento svar.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDM - Chyba při přístupu k souboru</Title>
+    <Description>Nelze otevřít níže uvedený soubor binárních dat.<p />Soubor: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /><p />Jiná aplikace patrně ponechala soubor otevřený.</Description>
+    <Consequences>Monitor dat svařování nebude funkční.</Consequences>
+    <Actions>Teplý start řadiče a spuštění z rutiny Main může pro příští cyklus učení problém vyřešit. Problém lze vyřešit odstraněním souboru.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDM - Chyba při přístupu k souboru</Title>
+    <Description>Nelze zavřít soubor binárních dat.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování možná nebude funkční.</Consequences>
+    <Actions>Teplý start řadiče a spuštění z rutiny Main může pro příští cyklus učení problém vyřešit. Problém lze vyřešit odstraněním souboru.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDM - Chyba při přístupu k souboru</Title>
+    <Description>Nelze zajistit níže uvedený soubor binárních dat.<p />Soubor: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Monitor dat svařování nebude funkční.</Consequences>
+    <Actions>Teplý start řadiče a spuštění z rutiny Main může pro příští cyklus učení problém vyřešit. Problém lze vyřešit odstraněním souboru.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM - Chyba velikosti vzorku </Title>
+    <Description>Počet bodů uložených v posledním svaru neodpovídá počtu bodů ve stávajícím podpisovém souboru.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /><p />Měřené vzorky: <arg format="%s" ordinal="3" /><p />Vzorky podpisu: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Monitor dat svařování nebude schopen vyhodnotit data z tohoto svaru.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM - Chyba konce svařování</Title>
+    <Description>Na konci svaru se vyskytla nespecifikovaná chyba.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování možná nebude funkční.</Consequences>
+    <Actions>Obraťte se na zástupce společnosti ABB.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM - Chyba začátku svařování</Title>
+    <Description>Na začátku svaru došlo k nespecifikované chybě.<p />Úloha: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování možná nebude funkční.</Consequences>
+    <Actions>Obraťte se na zástupce společnosti ABB.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM - Učení spuštěno</Title>
+    <Description>Pro <arg format="%s" ordinal="1" /> neexistuje v úloze <arg format="%s" ordinal="2" />žádný dříve uložený podpis. Učení začne nyní.<p />Vyžadované učební cykly: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM - Chyba textového prostředku</Title>
+    <Description>Chyba textového prostředku.<p />Monitor dat svařování nemá přístup k textu.<p />Index: <arg format="%s" ordinal="1" /><p />Soubor: <arg format="%s" ordinal="2" /><p />Úloha:  <arg format="%s" ordinal="3" /></Description>
+    <Actions>Obraťte se na zástupce společnosti ABB.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDM - Drobné porušení</Title>
+    <Description>Došlo k drobnému <arg format="%s" ordinal="1" /> porušení svaru <arg format="%s" ordinal="2" />. <p /><p />Naměřená hodnota: <arg format="%s" ordinal="3" /><p />Horní limit: <arg format="%s" ordinal="4" /><p />Dolní limit: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WDM - Velké porušení</Title>
+    <Description>Došlo k velkému <arg format="%s" ordinal="1" /> porušení svaru <arg format="%s" ordinal="2" />. <p /><p />Naměřená hodnota: <arg format="%s" ordinal="3" /><p />Horní limit: <arg format="%s" ordinal="4" /><p />Dolní limit: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM - Chyba</Title>
+    <Description>V monitoru dat svařování se vyskytla nespecifikovaná chyba pro úlohu <arg format="%s" ordinal="1" /></Description>
+    <Actions>Obraťte se na zástupce společnosti ABB.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM - Spouštěč připraven</Title>
+    <Description>Monitor dat svařování je připraven vzorkovat data pro úlohu <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM - Selhalo přihlášení k odběru spouštěče</Title>
+    <Description>U monitoru dat svařování selhalo přihlášení k odběru spouštěče pro úlohu <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování nebude funkční.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM - Selhalo nastavení V/V spouštěče</Title>
+    <Description>U monitoru dat svařování selhala propojení V/V pro úlohu <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Monitor dat svařování nebude funkční.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM - Chyba frekvence stehování</Title>
+    <Description>Frekvence stehování je příliš vysoká pro <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>WDM sníží četnost vzorkování na zlomek frekvence stehování.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM - Chyba frekvence stehování</Title>
+    <Description>Frekvence stehování je příliš vysoká pro <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" />. </Description>
+    <Consequences>Nebude prováděno monitorování.</Consequences>
+    <Actions>Umožněte monitorování dat svařování snížením frekvence stehování.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM - Chyba změny stehování</Title>
+    <Description>Parametry stehování se od doby učení se svaru <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" /> změnily.</Description>
+    <Consequences>Nebude prováděno monitorování.</Consequences>
+    <Actions>Odstraňte uložený podpis a opakujte učení s novými parametry.  Můžete také obnovit staré parametry.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM - Chyba změny rychlosti</Title>
+    <Description>Rychlost svařování se od doby učení se svaru <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" /> změnila.</Description>
+    <Consequences>Nebude prováděno monitorování.</Consequences>
+    <Actions>Odstraňte uložený podpis a opakujte učení s novými parametry.  Můžete také obnovit staré parametry.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM - Změnila se délka svaru</Title>
+    <Description>Délka svaru se od doby učení se svaru <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" /> změnila. </Description>
+    <Consequences>Nebude prováděno monitorování.</Consequences>
+    <Actions>Pokud byly cíle definující svar záměrně změněny, odstraňte uložené podpisy a opakujte učení s novými cíly.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM - Chyba frekvence vzorku</Title>
+    <Description>Frekvence vzorkování je příliš vysoká pro <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>WDM sníží četnost vzorkování na zlomek požadované frekvence.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM - Chyba frekvence vzorku</Title>
+    <Description>Frekvence vzorkování je příliš vysoká pro <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" />.</Description>
+    <Consequences>Nebude prováděno monitorování.</Consequences>
+    <Actions>Umožněte monitorování dat svařování snížením frekvence vzorkování.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM - Chyba změny dat welddata</Title>
+    <Description>Parametry svařování se od doby učení se svaru <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" /> změnily.</Description>
+    <Consequences>Nebude prováděno monitorování.</Consequences>
+    <Actions>Odstraňte uložený podpis a opakujte učení s novými parametry.  Můžete také obnovit staré parametry.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM - Synchronizace vzorků</Title>
+    <Description>Číslo segmentu uložených dat zaostává za skutečným vzorkem.  Jedná se o normální chování spojené se zastavením provádění.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Některé vzorky byly pravděpodobně při přechodu mezi segmenty ignorovány.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM - Synchronizace vzorků</Title>
+    <Description>Číslo segmentu skutečného vzorku zaostává za uloženými daty.  Jedná se o normální chování spojené se zastavením provádění.<p />Název svaru: <arg format="%s" ordinal="1" /><p />Úloha: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Některé vzorky byly pravděpodobně při přechodu mezi segmenty ignorovány.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM - Změnila se vzdálenost vzorků</Title>
+    <Description>Parametry stehování nebo vzdálenost vzorku bez stehování se od dokončení učení pro svar <arg format="%s" ordinal="1" /> v úloze <arg format="%s" ordinal="2" /> změnily.</Description>
+    <Consequences>Nebude prováděno monitorování.</Consequences>
+    <Actions>Odstraňte uložený podpis a opakujte učení s novými parametry.  Můžete také obnovit staré parametry.</Actions>
+  </Message>
+</Domain>

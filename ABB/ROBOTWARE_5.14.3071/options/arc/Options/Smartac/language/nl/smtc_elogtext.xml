@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="nl" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac configuratiefout</Title>
+    <Description>De signaalnamen uit PROC kunnen niet in EIO gevonden worden.</Description>
+    <Actions>A.u.b. de PROC config en EIO config controleren.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac configuratiefout</Title>
+    <Description>Tijdens het maken van verbindingen met de I/O heeft er zich een fout voorgedaan.</Description>
+    <Actions>A.u.b. de PROC config en EIO config controleren.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac configuratiefout</Title>
+    <Description>SmarTac kan:<p /><arg format="%s" ordinal="1" /><p />niet in de PROC-configuratie vinden.</Description>
+    <Causes>Er werd een PROC-configuratie met foute inhoud geladen.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac configuratiefout</Title>
+    <Description>SmarTac heeft getracht het ongeldige type:<p /><arg format="%s" ordinal="1" /><p />in de PROC-configuratie op te vragen.</Description>
+    <Causes>Er werd een PROC-configuratie met foute inhoud geladen.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac configuratiefout</Title>
+    <Description>SmarTac heeft bij het opvragen van:<p /><arg format="%s" ordinal="1" /><p /> in de PROC-configuratie een onbekende fout ervaren.</Description>
+    <Causes>Er werd een PROC-configuratie met foute inhoud geladen.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac resultaat</Title>
+    <Description>Zoekresultaat: <arg format="%s" ordinal="1" /><p /><p />Zoektype: Zoek 1D<p />Zoeknaam: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac zoekkortsluiting</Title>
+    <Description>Optionele grens overschreden bij Search_1D!<p /><p />Zoek naam: <arg format="%s" ordinal="1" /><p />Grootte van de afwijking = <arg format="%s" ordinal="2" /><p />Vooropgestelde grens = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac zoekkortsluiting</Title>
+    <Description>Standaard zoekresultaat geselecteerd na een mislukte zoekmissie.<p />Manuele kortsluiting.<p /><p />Zoektype: Zoek 1D<p />Zoeknaam: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac resultaat</Title>
+    <Description>Werkstuk gevonden<p /><p />Zoektype: Werkstuk zoeken </Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac zoekkortsluiting</Title>
+    <Description>Standaard zoekresultaat geselecteerd.<p />Geen werkstuk gevonden tijdens werktuig zoekmissie.<p /><p />Manuele kortsluiting 'TRUE' geselecteerd <p /><p />Zoektype: Werkstuk zoeken </Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac zoekkortsluiting</Title>
+    <Description>Standaard zoekresultaat geselecteerd.<p />Geen werktuig gevonden tijdens werktuigzoekmissie<p /><p />Manuele kortsluiting 'FALSE' geselecteerd.<p /><p />Zoektype: Werkstuk zoeken </Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac resultaat</Title>
+    <Description>Locatieresultaat: <arg format="%s" ordinal="1" /><p />Resultaat breedte: <arg format="%s" ordinal="2" /><p /><p />Zoektype: Groef<p />Zoeknaam: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac zoekkortsluiting</Title>
+    <Description>Standaard zoekresultaat geselecteerd na een mislukte groef-zoekopdracht.<p />Manuele kortsluiting.<p /><p />Zoektype: Groef<p />Zoeknaam: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac tekstfout</Title>
+    <Description>SmarTac kon de tekst niet ophalen.<p />Index is: <arg format="%s" ordinal="1" /><p />Teksttabel: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac zal de meldingen niet correct kunnen weergeven.</Consequences>
+    <Actions>Geef het probleem door aan ABB.</Actions>
+  </Message>
+</Domain>

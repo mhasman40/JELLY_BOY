@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-se" cfgTextVersion="1.0">
+<Text resourceID="arcStndIO_1">PROC</Text>
+<Text resourceID="arcStndIO_2">Name</Text>
+<Text resourceID="arcStndIO_3">NO_SIGNAL</Text>
+<Text resourceID="arcStndIO_4">Arc Equipment Standard IO</Text>
+<Text resourceID="arcStndIO_5">StopProc</Text>
+<Text resourceID="arcStndIO_6">ProcessStopped</Text>
+<Text resourceID="arcStndIO_7">ManFeedInput</Text>
+<Text resourceID="arcStndIO_8">WeldInhib</Text>
+<Text resourceID="arcStndIO_9">WeaveInhib</Text>
+<Text resourceID="arcStndIO_10">TrackInhib</Text>
+<Text resourceID="arcStndIO_11">GunOk</Text>
+<Text resourceID="arcStndIO_12">SupervGun</Text>
+<Text resourceID="arcStndIO_13">AWError</Text>
+</Resources>

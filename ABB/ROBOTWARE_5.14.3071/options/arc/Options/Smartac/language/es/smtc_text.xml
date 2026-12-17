@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="es">
+  <Text Name="10">
+    <Value>No disponible</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Detección simulada de pieza.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Detección simulada de ausencia de pieza.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Pieza detectada</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Ninguna pieza detectada</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> Fallo de activación de SmarTac.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>REINTENTAR: Intenta activar y buscar</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> de nuevo.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>VOLVER: Continúa el programa con</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> el resultado de búsqueda predeterminado.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ANULAR: Envía un error a la rutina que realiza la llamada</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Seleccionar acción:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Detectado con capuchón y alambre.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Pieza no encontrada.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>REINTENTAR: Intenta repetir la búsqueda con</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> el punto final movido un 50%</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Pieza detectada en inicio de búsqueda.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> el punto inicial movido un 50%</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Acanaladura no encontrada.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Fallo de búsqueda de acanaladura.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>REINTENTAR: Intenta repetir la búsqueda.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>El resultado de búsqueda está fuera de especificaciones.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Offset =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>La magnitud del offset es =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Límite preestablecido =</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>ACEPTAR: Prosigue la ejecución del programa.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>DETECTAR: Continúa el programa con</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> detección TRUE.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>RECHAZAR: Continúa el programa con</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> detección FALSE.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>REINTENTAR</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>DETECTAR</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>RECHAZAR</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>ANULAR</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>ACEPTAR </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>VOLVER</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

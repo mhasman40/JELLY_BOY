@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="es" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblBullsEye
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblBullsEye fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Error de monitor de producción</Title>
+    <Description>Error de configuración.<p />El monitor de producción no pudo encontrar:<p /><arg format="%s" ordinal="1" /><p />en la configuración de PROC.</Description>
+    <Actions>Compruebe el archivo de configuración de PROC para consultar posibles errores.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Error de monitor de producción</Title>
+    <Description>Error de configuración.<p />El monitor de producción intentó utilizar un tipo no válido:<p /><arg format="%s" ordinal="1" /><p />en la configuración de PROC.</Description>
+    <Actions>Compruebe el archivo de configuración de PROC para consultar posibles errores.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Error de Monitor de producción
+</Title>
+    <Description>Error de configuración.<p />El Monitor de producción detectó un error desconocido al intentar utilizar:<p /><arg format="%s" ordinal="1" /><p />en la configuración de PROC.
+</Description>
+    <Actions>Compruebe el archivo de configuración de PROC para detectar posibles errores.
+</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Error de Monitor de producción
+</Title>
+    <Description>Error de recurso de texto.<p />El Monitor de producción no pudo utilizar el texto.<p />Índice:  <arg format="%s" ordinal="1" /><p />File:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Informe del problema a ABB.
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Base de datos de Monitor de producción
+</Title>
+    <Description>Creando la tabla tblCycRes en la base de datos de WebWare...
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblCycRes
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblCycRes fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Base de datos de Monitor de producción
+</Title>
+    <Description>Creando la tabla tblSeamRes en la base de datos de WebWare...
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblSeamRes
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblSeamRes fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Base de datos de Monitor de producción
+</Title>
+    <Description>Creando la tabla tblSeamEv en la base de datos de WebWare...
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblSeamEv
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblSeamEv fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblCycleEv
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblCycleEv fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblGapEv
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblGapEv fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Error de coincidencia de monitor de producción</Title>
+    <Description>La información de pieza de <arg format="%s" ordinal="1" /> ha cambiado en la tarea <arg format="%s" ordinal="2" />. <p /></Description>
+    <Consequences>Los datos de referencia almacenados para esta pieza ya no pueden ser vinculados al programa de la pieza.</Consequences>
+    <Actions>Elimine el archivo de referencia para almacenar nuevos datos.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Error de monitor de producción</Title>
+    <Description>El módulo de datos de referencia de la pieza <arg format="%s" ordinal="1" /> ya está cargado.<p />Se intentará descargar el módulo y volverlo a cargar.<p />Nombre de tarea: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Error de monitor de producción</Title>
+    <Description>El módulo de datos de referencia de la pieza <arg format="%s" ordinal="1" /> ya está cargado. El intento de descargar el módulo ha fallado. <p />Nombre de tarea: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Ésta es una situación anormal que impedirá al monitor de producción funcionar correctamente hasta que el problema haya sido resuelto.</Consequences>
+    <Actions>Elimine el módulo de referencia de esta tarea y reanude la ejecución del programa desde main.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Error de monitor de producción</Title>
+    <Description>El módulo de datos de referencia de la pieza <arg format="%s" ordinal="1" /> no pudo ser descargado.<p />Nombre de tarea: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Reinicie la ejecución del programa desde main.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Error de monitor de producción</Title>
+    <Description>Imposible leer los datos de referencia de la pieza <arg format="%s" ordinal="1" /> del archivo de datos almacenado.<p />Nombre de tarea: <arg format="%s" ordinal="2" /></Description>
+    <Causes>Es posible que el archivo de datos contenga errores de sintaxis.</Causes>
+    <Actions>Elimine el archivo de datos de referencia para permitir el almacenamiento de los nuevos datos.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Datos de monitor guardados</Title>
+    <Description>Se han guardado correctamente los datos nominales de <arg format="%s" ordinal="1" />. <p />Nombre de tarea: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Error de monitor de producción</Title>
+    <Description>Se ha producido un error al guardar el archivo de datos de referencia de la pieza <arg format="%s" ordinal="1" />. <p />Nombre de tarea: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>El monitor de producción no podrá realizar las actividades de monitorización.</Consequences>
+    <Actions>Informe del problema a ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Temporizador de monitor de producción puesto a cero</Title>
+    <Description>El temporizador de ciclos ha sido puesto a cero para evitar un posible desbordamiento. <p />Nombre de tarea: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Temporizador de monitor de producción puesto a cero</Title>
+    <Description>El temporizador de arcos ha sido puesto a cero para evitar un posible desbordamiento.<p />Nombre de tarea: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblSmtc1D
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblSmtc1D fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblSmtcPart
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblSmtcPart fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblSmtcGroove
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblSmtcGroove fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblTchClean
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblTchClean fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblNavigSrchSp.
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblNavigSrchSp fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Imposible crear la tabla de WebWare: tblNavigMeas1D.
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Compruebe el servidor de WebWare.
+</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Tabla de base de datos creada
+</Title>
+    <Description>La tabla tblNavigMeas1D fue añadida correctamente a la base de datos de WebWare.
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Fallo de creación de tabla de base de datos
+</Title>
+    <Description>Las tablas de la base de datos de WebWare deben crearse en el modo Automático.
+</Description>
+    <Consequences>El Monitor de producción no podrá registrar datos en la base de datos.
+</Consequences>
+    <Actions>Cambie al modo Automático y vuelva a intentarlo.
+</Actions>
+  </Message>
+</Domain>

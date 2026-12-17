@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="401">Kontrola plynu</Title>
+    <Title domain="11" number="402">Kontrola vody</Title>
+    <Title domain="11" number="403">Kontrola zapálení oblouku</Title>
+    <Title domain="11" number="404">Kontrola napětí</Title>
+    <Title domain="11" number="405">Kontrola proudu</Title>
+    <Title domain="11" number="406">Kontrola podávání svařovacího drátu</Title>
+    <Title domain="11" number="407">Monitorování zachycení elektrody</Title>
+    <Title domain="11" number="408">Selhal zážeh oblouku</Title>
+    <Title domain="11" number="409">Snímací impuls není definován</Title>
+    <Title domain="11" number="410">Chyba přenosu plánu (Schedule)</Title>
+    <Title domain="11" number="411">Proces byl zastaven</Title>
+    <Title domain="11" number="412">Selhal zážeh obloukového vyplňování</Title>
+    <Title domain="11" number="413">Kontrola hořáku</Title>
+    <Title domain="11" number="414">Kontrola svařování </Title>
+    <Title domain="11" number="415">Vypršela prodleva monitorování Weld Off</Title>
+    <Title domain="11" number="416">Vypršela prodleva monitorování Weld Off</Title>
+    <Title domain="11" number="421">Kontrola plynu</Title>
+    <Title domain="11" number="422">Kontrola vody</Title>
+    <Title domain="11" number="423">Kontrola oblouku</Title>
+    <Title domain="11" number="424">Kontrola napětí</Title>
+    <Title domain="11" number="425">Kontrola proudu</Title>
+    <Title domain="11" number="426">Kontrola podávání svařovacího drátu</Title>
+    <Title domain="11" number="427">Proces byl zastaven</Title>
+    <Title domain="11" number="428">Kontrola hořáku</Title>
+    <Title domain="11" number="429">Chyba zapálení oblouku</Title>
+    <Title domain="11" number="430">Selhal zážeh obloukového vyplňování</Title>
+    <Title domain="11" number="431">Kontrola svařování </Title>
+    <Title domain="11" number="432">Chyba zapálení oblouku</Title>
+    <Title domain="11" number="433">Selhal zážeh obloukového vyplňování
+</Title>
+    <Title domain="11" number="435">Kontrola uživatelem definovaného signálu</Title>
+    <Title domain="11" number="436">Kontrola uživatelem definovaného signálu</Title>
+    <Title domain="11" number="437">Kontrola uživatelem definovaného signálu</Title>
+    <Title domain="11" number="438">Kontrola  uživatelem definovaného signálu</Title>
+    <Title domain="11" number="439">Kontrola  uživatelem definovaného signálu</Title>
+    <Title domain="11" number="440">Kontrola  uživatelem definovaného signálu</Title>
+    <Title domain="11" number="441">Kontrola  uživatelem definovaného signálu</Title>
+    <Title domain="11" number="442">Kontrola  uživatelem definovaného signálu</Title>
+    <Title domain="11" number="443">Kontrola  uživatelem definovaného signálu</Title>
+    <Title domain="11" number="444">Kontrola  uživatelem definovaného signálu</Title>
+    <Title domain="11" number="445">Kontrola  plynu</Title>
+    <Title domain="11" number="446">Kontrola  vody</Title>
+    <Title domain="11" number="447">Kontrola  oblouku</Title>
+    <Title domain="11" number="448">Kontrola  napětí</Title>
+    <Title domain="11" number="449">Kontrola  proudu</Title>
+    <Title domain="11" number="450">Kontrola podávání svařovacího drátu</Title>
+    <Title domain="11" number="451">Kontrola hořáku</Title>
+    <Title domain="11" number="460">Zotavení z chyby svařování</Title>
+    <Title domain="11" number="461">Zotavení z chyby svařování</Title>
+    <Title domain="11" number="462">Zotavení z chyby svařování</Title>
+    <Title domain="11" number="463">Zotavení z chyby svařování selhalo</Title>
+    <Title domain="11" number="464">Chyba EquipmentClass</Title>
+    <Title domain="11" number="465">Chyba  EquipmentClass</Title>
+    <Title domain="11" number="466">Instalace produktu RW Arc</Title>
+    <Title domain="11" number="467">Instalace produktu RW Arc</Title>
+    <Title domain="11" number="468">Instalace produktu RW Arc</Title>
+    <Title domain="11" number="469">Instalace produktu RW Arc</Title>
+    <Title domain="11" number="470">Chyba konfiguračního parametru</Title>
+    <Title domain="11" number="471">Neznámá  chyba signálu</Title>
+    <Title domain="11" number="472">Chyba konfiguračního parametru
+</Title>
+    <Title domain="11" number="473">Chyba svařovacího zařízení</Title>
+    <Title domain="11" number="474">Chyba EIO signálu RW Arc
+</Title>
+    <Title domain="11" number="475">Chybí kalibrační proměnná</Title>
+    <Title domain="11" number="476">Chyba kalibrační proměnné</Title>
+    <Title domain="11" number="477">Nesouhlasí název zařízení</Title>
+    <Title domain="11" number="478">Proces zastaven kvůli chybě stability WDM</Title>
+    <Title domain="11" number="479">Proces zastaven kvůli chybě podpisu WDM</Title>
+    <Title domain="11" number="480">Úloha obloukového svařování je zaneprázdněna</Title>
+    <Title domain="11" number="481">Byl překročen počet opakovaných pokusů systému</Title>
+    <Title domain="11" number="482">Kalibrační data snímače aktualizována</Title>
+    <Title domain="11" number="490">Chyba V/V při zotavení z chyby svařování</Title>
+    <Title domain="11" number="491">Chyba V/V při zotavení z chyby svařování</Title>
+    <Title domain="11" number="492">Chyba V/V při zotavení z chyby svařování</Title>
+    <Title domain="11" number="493">Chyba V/V při zotavení z chyby svařování</Title>
+    <Title domain="11" number="494">Chyba V/V při zotavení z chyby svařování</Title>
+    <Title domain="11" number="495">V/V rozhraní pro zotavení z chyby svařování</Title>
+    <Title domain="11" number="500">Chyba dráhy</Title>
+    <Title domain="11" number="501">Chybný začátek dráhy</Title>
+    <Title domain="11" number="502">Chyba korekce dráhy</Title>
+    <Title domain="11" number="503">Byl zadán neplatný argument arcflydata</Title>
+    <Title domain="11" number="504">Neplatná kombinace dat flydata</Title>
+    <Title domain="11" number="505">Zadán neplatný bod zóny</Title>
+    <Title domain="11" number="506">Neplatná kombinace dat arcflydata</Title>
+    <Title domain="11" number="507">Chyba EIO signálu RW Arc</Title>
+    <Title domain="11" number="508">Monitorování zachycení elektrody</Title>
+    <Title domain="11" number="1501">BullsEye – chyba textu</Title>
+    <Title domain="11" number="1502">BullsEye – zastaralá zpráva</Title>
+    <Title domain="11" number="1503">Chyba BullsEye</Title>
+    <Title domain="11" number="1504">Chyba BullsEye</Title>
+    <Title domain="11" number="1505">Chyba BullsEye</Title>
+    <Title domain="11" number="1506">Data BullsEye načtena</Title>
+    <Title domain="11" number="1507">Chyba BullsEye</Title>
+    <Title domain="11" number="1508">Chyba BullsEye</Title>
+    <Title domain="11" number="1509">Chyba BullsEye</Title>
+    <Title domain="11" number="1510">Chyba BullsEye</Title>
+    <Title domain="11" number="1511">Data BullsEye byla uložena</Title>
+    <Title domain="11" number="1512">Chyba BullsEye</Title>
+    <Title domain="11" number="1513">BullsEye – nástroj inicializován</Title>
+    <Title domain="11" number="1514">BullsEye – nástroj přidán</Title>
+    <Title domain="11" number="1515">BullsEye – nástroj odebrán</Title>
+    <Title domain="11" number="1516">BullsEye – V/V chyba</Title>
+    <Title domain="11" number="1517">Chyba modulu BullsEye</Title>
+    <Title domain="11" number="1518">BullsEye – V/V chyba</Title>
+    <Title domain="11" number="1519">BullsEye – funkce RangeCheck selhala</Title>
+    <Title domain="11" number="1520">BullsEye – funkce RangeCheck selhala</Title>
+    <Title domain="11" number="1521">BullsEye – funkce RangeCheck selhala</Title>
+    <Title domain="11" number="1522">BullsEye – funkce RangeCheck selhala</Title>
+    <Title domain="11" number="1523">BullsEye – chyba čtení rámce základny</Title>
+    <Title domain="11" number="1524">BullsEye – bod TCP rozšířen</Title>
+    <Title domain="11" number="1525">BullsEye – nastavení dokončeno</Title>
+    <Title domain="11" number="1526">BullsEye – nastavení selhalo</Title>
+    <Title domain="11" number="1527">Chyba modulu BullsEye</Title>
+    <Title domain="11" number="1528">BullsEye – paprsek přesunut</Title>
+    <Title domain="11" number="1529">BullsEye – bod TCP aktualizován</Title>
+    <Title domain="11" number="1530">Chyba modulu BullsEye</Title>
+    <Title domain="11" number="1531">Chyba modulu BullsEye</Title>
+    <Title domain="11" number="1532">Chyba modulu BullsEye</Title>
+    <Title domain="11" number="1533">Chyba modulu BullsEye</Title>
+    <Title domain="11" number="1534">BullsEye – hodnota Den1 bodu TCP aktualizována</Title>
+    <Title domain="11" number="1535">BullsEye – hodnota Den1 bodu TCP aktualizována</Title>
+    <Title domain="11" number="1536">BullsEye – nový bod TCP odmítnut</Title>
+    <Title domain="11" number="1537">BullsEye – bod TCP aktualizován</Title>
+    <Title domain="11" number="1538">BullsEye – ladění zapnuto</Title>
+    <Title domain="11" number="1539">BullsEye – ladění vypnuto</Title>
+    <Title domain="11" number="1540">Chyba modulu BullsEye</Title>
+    <Title domain="11" number="1541">BullsEye – bod TCP OK</Title>
+    <Title domain="11" number="1551">Chyba konfigurace SmarTac</Title>
+    <Title domain="11" number="1552">Chyba konfigurace SmarTac</Title>
+    <Title domain="11" number="1553">Chyba konfigurace SmarTac</Title>
+    <Title domain="11" number="1554">Chyba konfigurace SmarTac</Title>
+    <Title domain="11" number="1555">Chyba konfigurace SmarTac</Title>
+    <Title domain="11" number="1556">SmarTac - výsledek</Title>
+    <Title domain="11" number="1557">SmarTac - přepsání hledání</Title>
+    <Title domain="11" number="1558">SmarTac - přepsání hledání</Title>
+    <Title domain="11" number="1559">SmarTac - výsledek</Title>
+    <Title domain="11" number="1560">SmarTac - přepsání hledání</Title>
+    <Title domain="11" number="1561">SmarTac - přepsání hledání</Title>
+    <Title domain="11" number="1562">SmarTac - výsledek</Title>
+    <Title domain="11" number="1563">SmarTac - přepsání hledání</Title>
+    <Title domain="11" number="1564">SmarTac - textová chyba</Title>
+    <Title domain="11" number="1601">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1602">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1603">Chyba monitoru výroby</Title>
+    <Title domain="11" number="1604">Chyba monitoru výroby</Title>
+    <Title domain="11" number="1605">Chyba monitoru výroby
+</Title>
+    <Title domain="11" number="1606">Chyba monitoru výroby
+</Title>
+    <Title domain="11" number="1607">Databáze monitoru výroby
+</Title>
+    <Title domain="11" number="1608">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1609">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1610">Databáze monitoru výroby
+</Title>
+    <Title domain="11" number="1611">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1612">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1613">Databáze monitoru výroby
+</Title>
+    <Title domain="11" number="1614">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1615">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1616">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1617">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1618">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1619">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1620">Nesoulad údajů v monitoru výroby</Title>
+    <Title domain="11" number="1621">Chyba monitoru výroby</Title>
+    <Title domain="11" number="1622">Chyba monitoru výroby</Title>
+    <Title domain="11" number="1623">Chyba monitoru výroby</Title>
+    <Title domain="11" number="1624">Chyba monitoru výroby</Title>
+    <Title domain="11" number="1625">Data monitoru byla uložena</Title>
+    <Title domain="11" number="1626">Chyba monitoru výroby</Title>
+    <Title domain="11" number="1627">Vynulování časovače monitoru výroby</Title>
+    <Title domain="11" number="1628">Vynulování časovače monitoru výroby</Title>
+    <Title domain="11" number="1629">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1630">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1631">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1632">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1633">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1634">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1635">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1636">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1637">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1638">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1639">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1640">Databázová tabulka vytvořena
+</Title>
+    <Title domain="11" number="1641">Nezdařilo se vytvoření databázové tabulky
+</Title>
+    <Title domain="11" number="1751">Chyba konfigurace navigátora </Title>
+    <Title domain="11" number="1752">Chyba konfigurace navigátora
+</Title>
+    <Title domain="11" number="1753">Chyba konfigurace navigátora
+</Title>
+    <Title domain="11" number="1754">Chyba konfigurace navigátora
+</Title>
+    <Title domain="11" number="1755">Chyba navigátora
+</Title>
+    <Title domain="11" number="1756">Varování konfigurace navigátora </Title>
+    <Title domain="11" number="1701">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1702">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1703">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1704">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1705">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1706">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1707">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1708">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1709">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1710">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1711">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1712">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1713">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1714">Chyba služeb hořáku</Title>
+    <Title domain="11" number="1715">Varování služeb hořáku </Title>
+    <Title domain="11" number="1716">Varování služeb hořáku </Title>
+    <Title domain="11" number="1717">Varování služeb hořáku </Title>
+    <Title domain="11" number="1800">Neplatný parametr vylaďování</Title>
+    <Title domain="11" number="1801">Neplatné číslo plánu</Title>
+    <Title domain="11" number="1802">Nepodporovaná verze souboru SID</Title>
+    <Title domain="11" number="1803">Není určena výchozí V/V jednotka</Title>
+    <Title domain="11" number="1804">Konfigurační data nebyla nalezena</Title>
+    <Title domain="11" number="1805">Chyba EPROM</Title>
+    <Title domain="11" number="1806">Chyba RAM</Title>
+    <Title domain="11" number="1807">Chyba externí RAM</Title>
+    <Title domain="11" number="1808">Chyba napájecího napětí 5 V</Title>
+    <Title domain="11" number="1809">Chyba vysokého ss. napětí</Title>
+    <Title domain="11" number="1810">Chyba vysoké teploty</Title>
+    <Title domain="11" number="1811">Chyba vysokého primárního proudu</Title>
+    <Title domain="11" number="1812">Chyba ss. napětí</Title>
+    <Title domain="11" number="1813">Chyba ss. napětí</Title>
+    <Title domain="11" number="1814">Chyba ss. napětí</Title>
+    <Title domain="11" number="1815">Chyba serva proudu / serva posuvu drátu</Title>
+    <Title domain="11" number="1816">Chyba komunikace</Title>
+    <Title domain="11" number="1818">Chyba komunikace</Title>
+    <Title domain="11" number="1819">Zpráva byla ztracena</Title>
+    <Title domain="11" number="1821">Byl ztracen kontakt s jednotkou MEK</Title>
+    <Title domain="11" number="1822">Byl ztracen kontakt s jednotkou LUD</Title>
+    <Title domain="11" number="1823">Chyba paměti zálohované baterií</Title>
+    <Title domain="11" number="1824">Nepřijaté nastavení</Title>
+    <Title domain="11" number="1825">Nekompatibilní nastavení</Title>
+    <Title domain="11" number="1826">Přetečení v přenosové vyrovnávací paměti</Title>
+    <Title domain="11" number="1827">Přetečení v přijímací vyrovnávací paměti</Title>
+    <Title domain="11" number="1829">Nekompatibilní formát dat svaru</Title>
+    <Title domain="11" number="1830">Chyba hlídacího obvodu</Title>
+    <Title domain="11" number="1832">Přeplnění zásobníku</Title>
+    <Title domain="11" number="1833">Žádný průtok vody</Title>
+    <Title domain="11" number="1834">Byl ztracen kontakt s kartou TIG</Title>
+    <Title domain="11" number="1850">Neplatný parametr vylaďování</Title>
+    <Title domain="11" number="1851">Neplatné číslo plánu</Title>
+    <Title domain="11" number="1852">Nepodporovaný soubor SID</Title>
+    <Title domain="11" number="1853">Není určena výchozí V/V jednotka</Title>
+    <Title domain="11" number="1854">Konfigurační data nebyla nalezena</Title>
+    <Title domain="11" number="1855">Plán neexistuje</Title>
+    <Title domain="11" number="1856">Chyba paměti programu (EPROM)</Title>
+    <Title domain="11" number="1857">Chyba paměti RAM mikroprocesoru</Title>
+    <Title domain="11" number="1858">Chyba externí RAM</Title>
+    <Title domain="11" number="1859">Nízké napájecí napětí 5 V</Title>
+    <Title domain="11" number="1860">Střední ss. napětí je mimo rozsah</Title>
+    <Title domain="11" number="1861">Vysoká teplota</Title>
+    <Title domain="11" number="1862">Vysoký primární proud</Title>
+    <Title domain="11" number="1863">Nízké napětí baterie nebo zdroje napájení</Title>
+    <Title domain="11" number="1864">Napájecí napětí -15 V</Title>
+    <Title domain="11" number="1865">Napájecí napětí +24 V</Title>
+    <Title domain="11" number="1866">Chyba serva proudu / serva posuvu drátu</Title>
+    <Title domain="11" number="1867">Chyba komunikace (varování)</Title>
+    <Title domain="11" number="1869">Chyba komunikace</Title>
+    <Title domain="11" number="1870">Zprávy byly ztraceny</Title>
+    <Title domain="11" number="1872">Byl ztracen kontakt s jednotkou MEK</Title>
+    <Title domain="11" number="1873">Jednotky ztratily kontakt</Title>
+    <Title domain="11" number="1874">Chyba baterií zálohované datové paměti RAM</Title>
+    <Title domain="11" number="1875">V paměti RAM jsou uložené nepovolené nastavené hodnoty</Title>
+    <Title domain="11" number="1876">V paměti RAM jsou uložené nekompatibilní nastavené hodnoty</Title>
+    <Title domain="11" number="1877">Přetečení odesílací vyrovnávací paměti</Title>
+    <Title domain="11" number="1878">Přetečení přijímací vyrovnávací paměti</Title>
+    <Title domain="11" number="1880">Nekompatibilní formát dat svaru</Title>
+    <Title domain="11" number="1881">Chyba programu</Title>
+    <Title domain="11" number="1883">Ztracena data programu</Title>
+    <Title domain="11" number="1884">Žádný průtok vody</Title>
+    <Title domain="11" number="1885">Byl ztracen kontakt s kartou TIG</Title>
+    <Title domain="11" number="2400">Neplatný parametr vylaďování</Title>
+    <Title domain="11" number="2401">Číslo plánu je mimo rozsah</Title>
+    <Title domain="11" number="2402">Nekompatibilní soubor SID</Title>
+    <Title domain="11" number="2403">Není definována výchozí V/V jednotka</Title>
+    <Title domain="11" number="2404">Konfigurační data nebyla nalezena</Title>
+    <Title domain="11" number="2405">Poškozený soubor SID</Title>
+    <Title domain="11" number="2406">Neplatný parametr vylaďování</Title>
+    <Title domain="11" number="2407">Plán neexistuje</Title>
+    <Title domain="11" number="2410">Chyba paměti programu (EPROM)</Title>
+    <Title domain="11" number="2411">Chyba paměti RAM mikroprocesoru</Title>
+    <Title domain="11" number="2412">Chyba externí RAM</Title>
+    <Title domain="11" number="2413">Nízké napájecí napětí 5 V</Title>
+    <Title domain="11" number="2414">Střední ss. napětí je mimo rozsah</Title>
+    <Title domain="11" number="2415">Vysoká teplota</Title>
+    <Title domain="11" number="2416">Vysoký primární proud</Title>
+    <Title domain="11" number="2417">Nízké napětí baterie nebo zdroje napájení</Title>
+    <Title domain="11" number="2418">Napájecí napětí -15 V</Title>
+    <Title domain="11" number="2419">Napájecí napětí +24 V</Title>
+    <Title domain="11" number="2420">Chyba serva proudu / serva posuvu drátu</Title>
+    <Title domain="11" number="2421">Chyba komunikace (varování)</Title>
+    <Title domain="11" number="2423">Chyba komunikace</Title>
+    <Title domain="11" number="2424">Zprávy byly ztraceny</Title>
+    <Title domain="11" number="2426">Byl ztracen kontakt s jednotkou MEK</Title>
+    <Title domain="11" number="2427">Jednotky ztratily kontakt</Title>
+    <Title domain="11" number="2428">Chyba baterií zálohované datové paměti RAM</Title>
+    <Title domain="11" number="2429">Nepovolené nastavené hodnoty uložené v paměti RAM</Title>
+    <Title domain="11" number="2430">Nekompatibilní nastavené hodnoty uložené v paměti RAM</Title>
+    <Title domain="11" number="2431">Přetečení odesílací vyrovnávací paměti</Title>
+    <Title domain="11" number="2432">Přetečení přijímací vyrovnávací paměti</Title>
+    <Title domain="11" number="2434">Nekompatibilní formát dat svaru</Title>
+    <Title domain="11" number="2435">Chyba programu</Title>
+    <Title domain="11" number="2436">Žádná elektroda</Title>
+    <Title domain="11" number="2437">Ztracena data programu</Title>
+    <Title domain="11" number="2438">Žádný průtok vody</Title>
+    <Title domain="11" number="2439">Bylo ztraceno spojení s kartou TIG</Title>
+    <Title domain="11" number="2441">Žádný průtok plynu</Title>
+    <Title domain="11" number="2500">Monitor dat svařování</Title>
+    <Title domain="11" number="2501">WDM - Chyba při konfiguraci</Title>
+    <Title domain="11" number="2502"> WDM - Chyba V/V aliasu</Title>
+    <Title domain="11" number="2503">WDM - Nepodařilo se načíst WDM_SETTINGS</Title>
+    <Title domain="11" number="2504">WDM - Nepodařilo se načíst WDM_SETTINGS</Title>
+    <Title domain="11" number="2505">WDM - Nepodařilo se načíst WDM_STABILITY</Title>
+    <Title domain="11" number="2506">WDM - Nepodařilo se načíst WDM_STABILITY</Title>
+    <Title domain="11" number="2507">WDM - Nepodařilo se načíst WDM_SIGNATURE</Title>
+    <Title domain="11" number="2508">WDM - Nepodařilo se načíst WDM_SIGNATURE</Title>
+    <Title domain="11" number="2509">WDM - Nepodařilo se načíst WDM_TOLERANCE</Title>
+    <Title domain="11" number="2510">WDM - Výsledky učení byly uloženy</Title>
+    <Title domain="11" number="2511">WDM - Učení bylo dokončeno</Title>
+    <Title domain="11" number="2512">WDM - Podpisový soubor nepřístupný</Title>
+    <Title domain="11" number="2513">WDM - Podpisový soubor nepřístupný</Title>
+    <Title domain="11" number="2514">WDM - Soubor s výsledky nepřístupný</Title>
+    <Title domain="11" number="2515">WDM - Vypršení časového limitu čtení dat</Title>
+    <Title domain="11" number="2516">WDM - Chyba kontrolního součtu dat</Title>
+    <Title domain="11" number="2517">WDM - Neznámá chyba</Title>
+    <Title domain="11" number="2518">WDM - Neznámá chyba</Title>
+    <Title domain="11" number="2519">WDM - Podpisový soubor je příliš krátký</Title>
+    <Title domain="11" number="2520">WDM - Chyba při přístupu k souboru</Title>
+    <Title domain="11" number="2521">WDM - Chyba při přístupu k souboru</Title>
+    <Title domain="11" number="2522">WDM - Chyba při přístupu k souboru</Title>
+    <Title domain="11" number="2523">WDM - Chyba velikosti vzorku </Title>
+    <Title domain="11" number="2524">WDM - Chyba konce svařování</Title>
+    <Title domain="11" number="2525">WDM - Chyba začátku svařování</Title>
+    <Title domain="11" number="2526">WDM - Učení spuštěno</Title>
+    <Title domain="11" number="2527">WDM - Chyba textového prostředku</Title>
+    <Title domain="11" number="2528">WDM - Drobné porušení</Title>
+    <Title domain="11" number="2529">WDM - Velké porušení</Title>
+    <Title domain="11" number="2530">WDM - Chyba</Title>
+    <Title domain="11" number="2531">WDM - Spouštěč připraven</Title>
+    <Title domain="11" number="2532">WDM - Selhalo přihlášení k odběru spouštěče</Title>
+    <Title domain="11" number="2533">WDM - Selhalo nastavení V/V spouštěče</Title>
+    <Title domain="11" number="2534">WDM - Chyba frekvence stehování</Title>
+    <Title domain="11" number="2535">WDM - Chyba frekvence stehování</Title>
+    <Title domain="11" number="2536">WDM - Chyba změny stehování</Title>
+    <Title domain="11" number="2537">WDM - Chyba změny rychlosti</Title>
+    <Title domain="11" number="2538">WDM - Změnila se délka svaru</Title>
+    <Title domain="11" number="2539">WDM - Chyba frekvence vzorku</Title>
+    <Title domain="11" number="2540">WDM - Chyba frekvence vzorku</Title>
+    <Title domain="11" number="2541">WDM - Chyba změny dat welddata</Title>
+    <Title domain="11" number="2542">WDM - Synchronizace vzorků</Title>
+    <Title domain="11" number="2543">WDM - Synchronizace vzorků</Title>
+    <Title domain="11" number="2544">WDM - Změnila se vzdálenost vzorků</Title>
+</ExtractTitles>

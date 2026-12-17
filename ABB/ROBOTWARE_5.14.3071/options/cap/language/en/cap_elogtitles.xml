@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Process Supervision Phase PRE</Title>
+    <Title domain="11" number="2">Process Supervision Phase PRE_START</Title>
+    <Title domain="11" number="3">Process Supervision Phase START</Title>
+    <Title domain="11" number="4">Process Supervision Phase MAIN</Title>
+    <Title domain="11" number="5">Process Supervision Phase END_MAIN</Title>
+    <Title domain="11" number="6">Process Supervision Phase POST1</Title>
+    <Title domain="11" number="7">Process Supervision Phase END_POST1</Title>
+    <Title domain="11" number="8">Process Supervision Phase POST2</Title>
+    <Title domain="11" number="9">Process Supervision Phase END_POST2</Title>
+    <Title domain="11" number="12">Movement start timeout</Title>
+    <Title domain="11" number="13">Application process interrupted</Title>
+    <Title domain="11" number="14">Option 'Optical Tracking' or 'Weldguide' is missing</Title>
+    <Title domain="11" number="15">Option Path Offset is missing</Title>
+    <Title domain="11" number="16">Unsafe flying end</Title>
+    <Title domain="11" number="17">Process data buffer full</Title>
+    <Title domain="11" number="18">Too many concurrent flying welds</Title>
+    <Title domain="11" number="20">Supervision limit</Title>
+    <Title domain="11" number="21">Unknown supervision list</Title>
+    <Title domain="11" number="25">No active CAP process</Title>
+    <Title domain="11" number="26">Process start not allowed</Title>
+    <Title domain="11" number="27">Robot movement is blocked</Title>
+    <Title domain="11" number="30">Invalid ICap Event</Title>
+    <Title domain="11" number="32">No TRAP routine for CAP_STOP</Title>
+    <Title domain="11" number="34">Skip without process finished</Title>
+    <Title domain="11" number="40">Process Supervision Phase END_PRE</Title>
+    <Title domain="11" number="41">Process Supervision Phase START_POST1</Title>
+    <Title domain="11" number="42">Process Supervision Phase START_POST2</Title>
+    <Title domain="11" number="100">Fatal process error</Title>
+    <Title domain="11" number="101">Invalid weave shape</Title>
+    <Title domain="11" number="102">Invalid weave length</Title>
+    <Title domain="11" number="103">Invalid weave cycle time</Title>
+    <Title domain="11" number="104">Invalid weave width</Title>
+    <Title domain="11" number="105">Invalid weave height</Title>
+    <Title domain="11" number="106">Invalid weave dwell left</Title>
+    <Title domain="11" number="107">Invalid weave dwell center</Title>
+    <Title domain="11" number="108">Invalid weave dwell right</Title>
+    <Title domain="11" number="109">Invalid weave bias</Title>
+    <Title domain="11" number="110">Invalid weave direction angle</Title>
+    <Title domain="11" number="111">Invalid weave tilt angle</Title>
+    <Title domain="11" number="112">Invalid weave rotation angle</Title>
+    <Title domain="11" number="113">Invalid horizontal weave offset</Title>
+    <Title domain="11" number="114">Invalid vertical weave offset</Title>
+    <Title domain="11" number="115">Invalid weave sync left</Title>
+    <Title domain="11" number="116">Invalid weave sync right</Title>
+    <Title domain="11" number="117">Weave bias not allowed</Title>
+    <Title domain="11" number="118">Weave bias too big</Title>
+    <Title domain="11" number="119">Weave dwell too big</Title>
+    <Title domain="11" number="120">Weave bias change too big</Title>
+    <Title domain="11" number="121">Weave width tuning error</Title>
+    <Title domain="11" number="122">Weave height tuning error</Title>
+    <Title domain="11" number="130">Signal not defined</Title>
+    <Title domain="11" number="131">No Signal specified</Title>
+    <Title domain="11" number="132">An internal error occurred</Title>
+    <Title domain="11" number="133">Wrong path level</Title>
+    <Title domain="11" number="134">Change from fine to z0</Title>
+    <Title domain="11" number="160">Track error</Title>
+    <Title domain="11" number="161">Track start error</Title>
+    <Title domain="11" number="162">Track max path corr error</Title>
+    <Title domain="11" number="163">Track communication error</Title>
+    <Title domain="11" number="164">Track correction lost</Title>
+    <Title domain="11" number="165">No Sensor Measurement</Title>
+    <Title domain="11" number="166">Sensor Not ready yet</Title>
+    <Title domain="11" number="167">General error from sensor</Title>
+    <Title domain="11" number="168">Sensor busy</Title>
+    <Title domain="11" number="169">Unknown command to sensor</Title>
+    <Title domain="11" number="170">Illegal variable or block number in sensor</Title>
+    <Title domain="11" number="171">External alarm from sensor</Title>
+    <Title domain="11" number="172">Camera alarm from sensor</Title>
+    <Title domain="11" number="173">Temperature alarm from sensor</Title>
+    <Title domain="11" number="174">Value to sensor out of range</Title>
+    <Title domain="11" number="175">Camera check failed</Title>
+    <Title domain="11" number="176">Sensor communication time out</Title>
+    <Title domain="11" number="177">Tracker calibration error</Title>
+    <Title domain="11" number="178">Tracker verification error</Title>
+    <Title domain="11" number="179">Left lap joint definition not correct</Title>
+    <Title domain="11" number="180">Sensor Calibration Data updated</Title>
+</ExtractTitles>

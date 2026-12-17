@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="2400" max="2441">
+  <Message number="2400" eDefine="">
+    <Title>Érvénytelen hangolási paraméter</Title>
+    <Description>Taszk:<arg format="%.16s" ordinal="1" /><p />Kontextus: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nem érvényes hangolási paraméter. <p /></Description>
+  </Message>
+  <Message number="2401" eDefine="">
+    <Title>A hegesztési programszám tartományon kívül van</Title>
+    <Description>Feladat:<arg format="%.16s" ordinal="1" /><p />Kontextus: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nem érvényes hegesztési programszám. <p /><p />Az érvényes programszámok a következő tartományban vannak: <arg format="%s" ordinal="4" /> – <arg format="%s" ordinal="5" />.<p /></Description>
+  </Message>
+  <Message number="2402" eDefine="">
+    <Title>A SID fájl nem kompatibilis</Title>
+    <Description>Taszk:<arg format="%.16s" ordinal="1" /><p />Kontextus: <arg format="%s" ordinal="2" /><p /><p />A SID fájl verziója nem kompatibilis.<p /></Description>
+    <Consequences>A SID fájl nem töltődött be az áramforrás memóriájába.</Consequences>
+    <Causes>A SID fájlt egy másik típusú áramforrásról mentették vagy a SID fájl megsérült.</Causes>
+    <Actions>Ha a fájlt FTP programmal továbbították. Biztos benne, hogy az FTP program bináris adatátviteli módot használ a SID fájl esetében?<p /><p />Ha lehet, próbálja meg nulláról létrehozni a SID fájlt.</Actions>
+  </Message>
+  <Message number="2403" eDefine="">
+    <Title>Nincs megadva alapértelmezett I/O egység</Title>
+    <Description>Taszk: <arg format="%s" ordinal="1" /><p /><p />A konfigurációban nincs megadva alapértelmezett I/O egység.<p />InstancePath: /PROC/ARISTOMIG_INT_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribútum: use_default_io</Description>
+  </Message>
+  <Message number="2404" eDefine="">
+    <Title>Nem találhatók konfigurációs adatok</Title>
+    <Description>Taszk:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Jellemző: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2405" eDefine="">
+    <Title>A SID fájl sérült</Title>
+    <Description>Taszk:<arg format="%.16s" ordinal="1" /><p />Kontextus: <arg format="%s" ordinal="2" /><p /><p />A SID fájl formátuma vagy mérete nem megfelelő.<p /></Description>
+    <Consequences>Nem történt meg az összes adat beolvasása a fájlból.</Consequences>
+    <Actions>Ellenőrizze a programokat az áramforrásban. Lehet, hogy nem állítható helyre az összes adat.</Actions>
+  </Message>
+  <Message number="2406" eDefine="">
+    <Title>Érvénytelen hangolási paraméter</Title>
+    <Description>Taszk:<arg format="%.16s" ordinal="1" /><p />Kontextus: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> nem érvényes hangolási paraméter a(z) <arg format="%s" ordinal="4" /> példányban. <p /></Description>
+  </Message>
+  <Message number="2407" eDefine="">
+    <Title>A programszám nem létezik</Title>
+    <Description>A(z) <arg format="%s" ordinal="2" /> programszám nem létezik a(z) <arg format="%s" ordinal="3" /> áramforrásban a(z) <arg format="%.16s" ordinal="1" /> alatt.<p /></Description>
+    <Consequences>A hegesztési eredmények eltérnek a várhatóktól.</Consequences>
+    <Actions>Mielőtt hegesztési utasításban használna egy programszámot, ellenőrizze, hogy létre van-e hozva.</Actions>
+  </Message>
+  <Message number="2410" eDefine="">
+    <Title>Program memória hiba (EPROM)</Title>
+    <Description>A program memória megsérült a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Indítsa újra a gépet. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2411" eDefine="">
+    <Title>Mikroprocesszor RAM hiba</Title>
+    <Description>A mikroprocesszor nem tud nyomtatni a belső memóriára vagy olvasni onnan a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Indítsa újra a gépet. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2412" eDefine="">
+    <Title>Külső RAM hiba</Title>
+    <Description>A mikroprocesszor nem tud nyomtatni a külső memóriára vagy olvasni onnan a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Indítsa újra a gépet. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2413" eDefine="">
+    <Title>Az 5V áramellátás alacsony</Title>
+    <Description>Az áramellátás feszültsége túl alacsony a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Az aktuális hegesztési folyamat leáll és az elindítás nem lehetséges.</Consequences>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2414" eDefine="">
+    <Title>A köztes DC feszültség a határértéken kívül van</Title>
+    <Description>A feszültség túl nagy vagy túl kicsi a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Az áramellátó egység leállt és nem lehet elindítani.</Consequences>
+    <Causes>A túl magas feszültség oka lehet a hálózati áramellátáson előforduló súlyos tranziens áram vagy a gyenge áramellátás (az áramellátás magas induktív ellenállása vagy egy hiányzó fázis).</Causes>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2415" eDefine="">
+    <Title>Magas hőmérséklet</Title>
+    <Description>A termikus túlterhelés megszakítója átkapcsolt a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Az aktuális hegesztési folyamat leállt, és nem indítható el, amíg vissza nem állítják a megszakítót.</Consequences>
+    <Actions>Ellenőrizze, hogy a hűtőlevegő bemenete nem záródott vagy tömődött-e el. Ellenőrizze az éppen használt terhelési ciklust, hogy nincs-e túlterhelve a berendezés.</Actions>
+  </Message>
+  <Message number="2416" eDefine="">
+    <Title>Magas primer áramerősség</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> áramellátó egység túl sok áramot vesz el az áramellátását biztosító egyenfeszültségtől.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Az áramellátó egység leállt és nem lehet elindítani.</Consequences>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2417" eDefine="">
+    <Title>Alacsony DC (Akkumulátor) vagy AC (táp) feszültség</Title>
+    <Description>Egység: <arg format="%s" ordinal="1" /><p />Lásd a belső egységnek megfelelő leírást: <arg format="%s" ordinal="3" /><p /><p />Hegesztési adatfeldolgozó egység (WDU): Alacsony egyenfeszültség +3 V<p />Az akkumulátor feszültsége túl alacsony a(z) <arg format="%s" ordinal="1" /> egységben. Ha nem cserélik ki az akkumulátort, az összes tárolt adat elvész.<p /><p />Áramellátó egység: +15 V áramellátás<p />Az áramellátás túl nagy vagy túl kicsi a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2418" eDefine="">
+    <Title>-15 V-os tápegység</Title>
+    <Description>Az áramellátás túl nagy vagy túl kicsi a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2419" eDefine="">
+    <Title>+24 V-os tápegység</Title>
+    <Description>Az áramellátás túl nagy vagy túl kicsi a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2420" eDefine="">
+    <Title>Áramszervó / huzal sebességszervó hiba</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2421" eDefine="">
+    <Title>Kommunikációs hiba (figyelmeztetés)</Title>
+    <Description>A rendszer CAN sínjének (busz) terhelése ideiglenesen túl nagy a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Az áramellátó egység / huzal adagoló egység elveszítette a kapcsolatot a hegesztés adatfeldolgozó egységével.</Consequences>
+    <Actions>Ellenőrizze, hogy az összes berendezés megfelelően van-e csatlakoztatva. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2423" eDefine="">
+    <Title>Kommunikációs hiba</Title>
+    <Description>A rendszer CAN sínjének működése ideiglenesen leállt, mert túl nagy a terhelés.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Az aktuális hegesztési folyamat leáll.</Consequences>
+    <Actions>Ellenőrizze, hogy az összes berendezés megfelelően van-e csatlakoztatva. Az egység visszaállításához kapcsolja ki a hálózati áramellátást. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2424" eDefine="">
+    <Title>Üzenetek vesztek el</Title>
+    <Description>A mikroprocesszor nem tudja kellő gyorsasággal feldolgozni a beérkező üzeneteket, és ezért adatvesztés történt a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2426" eDefine="">
+    <Title>Megszakadt a kapcsolat a MEK-kel</Title>
+    <Description>Egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2427" eDefine="">
+    <Title>Megszakadt a kapcsolat</Title>
+    <Description>A hegesztési adatfeldolgozó egység (WDU) és az áramellátó egység közötti kapcsolat megszakadt a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Az aktuális hegesztési folyamat leáll.</Consequences>
+    <Actions>Ellenőrizze a kábeleket. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2428" eDefine="">
+    <Title>Memóriahiba az akkumulátoros adatmemória RAM-ban</Title>
+    <Description>Az akkumulátor feszültsége megszűnt a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást. A hegesztési adatfeldolgozó egység visszaáll alapértékre.</Actions>
+  </Message>
+  <Message number="2429" eDefine="">
+    <Title>Nem megengedett értékek vannak tárolva a RAM-ban</Title>
+    <Description>Nem megengedett értékek derültek ki indításkor a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Törölje a hegesztési adatfeldolgozó egységben tárolt összes adatot.<p />Kapcsolja ki a hálózati áramellátást az egység visszaállításához. A hegesztő egység visszaáll alapértékre.</Actions>
+  </Message>
+  <Message number="2430" eDefine="">
+    <Title>Inkompatibilis értékek vannak tárolva a RAM-ban</Title>
+    <Description>Nem megengedett hegesztési értékkombinációk lettek megadva a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2431" eDefine="">
+    <Title>Továbbítási puffertúlcsordulás</Title>
+    <Description>A hegesztési adatfeldolgozó egység nem kezeli kellő gyorsasággal a többi egység felé irányuló adatátvitelt a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást.</Actions>
+  </Message>
+  <Message number="2432" eDefine="">
+    <Title>Fogadási puffertúlcsordulás</Title>
+    <Description>A hegesztési adatfeldolgozó egység nem kezeli kellő gyorsasággal a többi egység felől érkező adatok feldolgozását a többi egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást.</Actions>
+  </Message>
+  <Message number="2434" eDefine="">
+    <Title>Inkompatibilis hegesztési adatformátum</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2435" eDefine="">
+    <Title>Programhiba</Title>
+    <Description>Valami megakadályozta a processzort abban, hogy ellássa a szokásos feladatait a programban a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p /> Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>A program automatikusan visszaáll alapértékre. Az aktuális hegesztési processz leáll.</Consequences>
+    <Actions>Hegesztés közben vizsgálja felül a hegesztési programok kezelését. Ha a hiba megismétlődik, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2436" eDefine="">
+    <Title>Nincs vezeték</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2437" eDefine="">
+    <Title>Elveszett program adatok</Title>
+    <Description>A program végrehajtása nem működik a(z) <arg format="%s" ordinal="1" /> egységben.<p /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Az egység visszaállításához kapcsolja ki a hálózati áramellátást. Ha a hiba továbbra is fennáll, hívjon szerelőt.</Actions>
+  </Message>
+  <Message number="2438" eDefine="">
+    <Title>Nincs vízáramlás</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2439" eDefine="">
+    <Title>Megszakadt a kapcsolat a TIG kártyával</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="2441" eDefine="">
+    <Title>Nincs gázáramlás</Title>
+    <Description>I/O egység: <arg format="%s" ordinal="1" /><p />Hibakód: <arg format="%s" ordinal="2" /><p />Belső egység:<arg format="%s" ordinal="3" /></Description>
+  </Message>
+</Domain>

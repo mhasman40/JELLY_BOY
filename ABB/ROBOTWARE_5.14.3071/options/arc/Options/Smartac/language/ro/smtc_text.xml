@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Resource Name="smtc_text" Language="ro">
+  <Text Name="10">
+    <Value>Indisponibil</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Detectie piesa simulata.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Nicio detectie piesa simulata.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Piesa detectata</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Nicio piesa detectata</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>        Activare SmarTac esuata.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>RETRY:  încearca sa activeze si sa caute</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>        din nou.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>RETURN: continua programul cu</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>        rezultatul de cautare implicit.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>ABORT:  trimite eroarea la rutina de apelare.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Selectati actiunea:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>        Detectat cu cupela si sârma.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>        Piesa negasita.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>RETRY:  încearca sa caute din nou cu</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>        punctul de sfârsit deplasat 50%</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>        Piesa detectata la pornirea cautarii.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>        punctul de pornire deplasat 50%</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>        Canelura negasita.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>        Cautare canelura esuata.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>RETRY:  încearca sa caute din nou.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Rezultatul cautat este în afara specificatiilor.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Decalaj = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Marimea decalajului = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Limita presetata = </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK:  continua executia programului.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>DETECT: continua programul cu</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="43">
+    <Value>        detectia TRUE.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>REJECT: continua programul cu</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="45">
+    <Value>        detectia FALSE.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>RETRY</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>DETECT</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>REJECT</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>ABORT</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>RETURN</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

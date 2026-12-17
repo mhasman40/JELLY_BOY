@@ -1,0 +1,390 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--*********************************************-->
+<!--The text description file for Elog Messages -->
+<!-- $Revision: 1.1 $                                  -->
+<!--                                             -->
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="1" max="180">
+  <Message number="1" eDefine="SYS_ERR_CAP_CAPPROC_PRE_SUP">
+    <Title>Контроль процесса, фаза PRE</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе PRE.<arg format="%.16s" ordinal="1" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="2" eDefine="SYS_ERR_CAP_CAPPROC_PRE_START_SUP">
+    <Title>Контроль процесса, фаза PRE_START</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе PRE_START.<arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="3" eDefine="SYS_ERR_CAP_CAPPROC_START_SUP">
+    <Title>Контроль процесса, фаза START</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе START.<arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="4" eDefine="SYS_ERR_CAP_CAPPROC_MAIN_SUP">
+    <Title>Контроль процесса, фаза MAIN</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе MAIN.<arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="5" eDefine="SYS_ERR_CAP_CAPPROC_END_MAIN_SUP">
+    <Title>Контроль процесса, фаза END_MAIN</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе END_MAIN.<arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="6" eDefine="SYS_ERR_CAP_CAPPROC_POST1_SUP">
+    <Title>Контроль процесса, фаза POST1</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="7" eDefine="SYS_ERR_CAP_CAPPROC_POST1_END_SUP">
+    <Title>Контроль процесса, фаза END_POST1</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе END_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="8" eDefine="SYS_ERR_CAP_CAPPROC_POST2_SUP">
+    <Title>Контроль процесса, фаза POST2</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="9" eDefine="SYS_ERR_CAP_CAPPROC_POST2_END_SUP">
+    <Title>Контроль процесса, фаза END_POST2</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не удалось осуществить контроль процесса в фазе END_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте неисправные сигналы:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, понадобится обработка ошибки <arg format="%.16s" ordinal="5" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="12" eDefine="SYS_ERR_CAP_WATCHDOG_ERROR">
+    <Title>Превышено время ожидания начала перемещения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Время (<arg format="%s" ordinal="2" /> с) от начала процесса до начала перемещения робота слишком велико.<p /></Description>
+    <Actions> Проверьте исправность технологического оборудования.</Actions>
+  </Message>
+  <Message number="13" eDefine="SYS_ERR_CAP_LAST_INSTR_ERROR">
+    <Title>Прикладной процесс был прерван</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Прикладной процесс был завершен некорректно.<p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Consequences>Заключительные этапы (по окончании перемещений робота) не были выполнены.</Consequences>
+    <Causes>1. Выполнение логических команд языка RAPID, описывающих последовательность перемещений, занимает слишком много времени.<p />2. В последней из набора команд для описания последовательности перемещений не обозначен конец последовательности.<p />3. Ошибка процесса произошла слишком близко к конечной точке процесса: повторный запуск процесса не выполнен.<p /></Causes>
+    <Actions>Удалите логические команды, которые вызывают задержку,<p />или<p />убедитесь, что в последней команде для описания перемещений этот этап действительно указан как заключительный.<p /></Actions>
+  </Message>
+  <Message number="14" eDefine="SYS_ERR_CAP_SEN_OPT_MISSING">
+    <Title>Отсутствует расширение Optical Tracking или Weldguide.</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Необязательный аргумент \Track не следует использовать для расширений Optical Tracking и Weldguide.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Удалите необязательный аргумент \Track<p />или <p />закажите ключ для RobotWare, который, в зависимости от типа оборудования, будет включать расширение Optical Tracking илиWeldguide.</Actions>
+  </Message>
+  <Message number="15" eDefine="SYS_ERR_CAP_PATH_OFFS_MISSING">
+    <Title>Отсутствует расширение Path Offset</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Переключатель \Corr не следует использовать для расширения Path Offset.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Удалите переключатель \Corr<p />или<p />закажите ключ для RobotWare, включающий расширение Path Offset.</Actions>
+  </Message>
+  <Message number="16" eDefine="SYS_ERR_CAP_UNSAFE_FLYING_END">
+    <Title>Небезопасное выключение дуги</Title>
+    <Description>Программа перешла к выполнению следующей команды RAPID до завершения прикладного процесса.</Description>
+    <Consequences>При возникновении ошибки обработки данных прикладной процесс будет сразу же остановлен, но движение робота прервано не будет.</Consequences>
+    <Causes>Указанный в команде радиус манипуляций не соответствует расстоянию fly_end.</Causes>
+    <Actions>Увеличьте расстояние fly_end или уменьшите указанный в команде радиус манипуляций.</Actions>
+  </Message>
+  <Message number="17" eDefine="SYS_ERR_CAP_CAPPROC_BUF_OVERRUN">
+    <Title>Буфер технологических данных заполнен</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><arg format="%s" ordinal="2" /><p />Буфер технологических данных заполнен. Самый последний набор данных и robtarget были заменены набором данных и robtarget активной команды.</Description>
+    <Consequences>Набор технологических данных и robtarget пропущены. Это может привести к неверному прохождению маршрута и неверным технологическим данным.</Consequences>
+    <Causes>Программа RAPID содержит слишком много коротких команд поточных технологических процессов подряд.</Causes>
+    <Actions>Либо увеличьте длину команд поточного технологического процесса,<p />либо<p />снизьте скорость процесса.</Actions>
+  </Message>
+  <Message number="18" eDefine="SYS_ERR_CAP_CAPPROC_PROCESS_OVERRUN">
+    <Title>Слишком много скоростных сварок одновременно</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Слишком много коротких перемещений с прикладным процессом подряд, которые имеют скоростное начало и скоростное окончание, и запрограммированы с большой скоростью процесса.</Description>
+    <Consequences>Поскольку ресурсов контроллера робота недостаточно, контроллер перешел в состояние ошибки.</Consequences>
+    <Causes>1. Слишком высокая скорость технологического процесса.<p />2. Слишком короткие технологические перемещения со скоростным началом и окончанием.</Causes>
+    <Actions>Возможные варианты:<p />1. Снизить скорость.<p />2. Отказаться от скоростного начала и (или) окончания.<p />3. Увеличить длину технологических перемещений.</Actions>
+  </Message>
+  <Message number="20" eDefine="SYS_ERR_CAP_CAPSUPERV_MAX_COND">
+    <Title>Предел контроля</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />На одном из этапов контроля было превышено максимальное число контролируемых сигналов (32).<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Выведите часть сигналов из-под контроля на этапе <arg format="%s" ordinal="3" />, чтобы их число не превышало 32.</Actions>
+  </Message>
+  <Message number="21" eDefine="SYS_ERR_CAP_CAPSUPERV_UNKN_LIST">
+    <Title>Неизвестный список для контроля</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Тип списка для контроля <arg format="%.3s" ordinal="3" /> неизвестен.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Consequences>Функции контроля не настроены или удалены.</Consequences>
+    <Actions>Измените тип списка для контроля.</Actions>
+  </Message>
+  <Message number="25" eDefine="SYS_ERR_CAP_NO_ACTIVE_PROC">
+    <Title>Активный CAP-процесс отсутствует</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Для этой команды не предусмотрено активного CAP-процесса. <p /><arg format="%.40s" ordinal="2" /></Description>
+    <Actions>Убедитесь, что <arg format="%s" ordinal="3" /> используется в соответствии с документацией.</Actions>
+  </Message>
+  <Message number="26" eDefine="SYS_ERR_CAP_FIRST_INST_NOT_SET">
+    <Title>Запуск технологического процесса не разрешен</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Нельзя запустить технологический процесс на текущей команде<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>Вы пытаетесь запустить процесс на CAP-команде, где значение параметра capdata.first_instr не задано как TRUE.</Causes>
+    <Actions>Или установите значение TRUE для параметра capdata.first_instr,<p />  или<p />переместите PP к CAP-команде с capdata.first_instr = TRUE,<p />  или<p />переместите PP к команде, не являющейся CAP-командой.</Actions>
+  </Message>
+  <Message number="27" eDefine="SYS_ERR_CAP_STOP_MOVE_ACTIVE">
+    <Title>Перемещение робота заблокировано</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Невозможно начать перемещение робота.<p /><arg format="%s" ordinal="2" /></Description>
+    <Causes>RAPID-команда StopMove была выполнена перед этой командой перемещения.</Causes>
+    <Actions>Необходимо выполнить RAPID-команду StartMove или StartMoveRetry, чтобы разблокировать перемещение робота.</Actions>
+  </Message>
+  <Message number="30" eDefine="SYS_ERR_CAP_CAPEV_NO_EVENT">
+    <Title>Недопустимое событие ICap</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p /><arg format="%.40s" ordinal="2" /> является недопустимым событием для команды ICap. <p /><arg format="%s" ordinal="3" /></Description>
+    <Actions>Используйте одно из допустимых событий ICap, описанных в справочном руководстве CAP.</Actions>
+  </Message>
+  <Message number="32" eDefine="SYS_ERR_CAP_NOT_DEF_TRAP_RUTIN">
+    <Title>Отсутствует подпрограмма TRAP для CAP_STOP</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />CAP требует определить подпрограмму RAPID TRAP для события CAP_STOP.<p />Это необходимо, чтобы при остановке выполнения кода RAPID завершалась и работа внешнего оборудования.<p /><p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Пропишите подпрограмму TRAP для события CAP_STOP в коде RAPID.</Actions>
+  </Message>
+  <Message number="34" eDefine="SYS_ERR_CAP_NOPROC_END">
+    <Title>Не выполнено завершение процесса</Title>
+    <Description>Робот достиг конца заданной дистанции, не осуществив активную фазу прикладного процесса.</Description>
+    <Actions>Решение.<p />Возможно, понадобится обработка ошибки <arg format="%s" ordinal="1" /> в обработчике ошибок.</Actions>
+  </Message>
+  <Message number="40" eDefine="SYS_ERR_CAP_CAPPROC_END_PRE_SUP">
+    <Title>Контроль процесса, фаза END_PRE</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Сбой функции контроля процесса для фазы END_PRE.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте сигналы, вызвавшие сбой:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, будет целесообразной обработка ошибки номер <arg format="%.16s" ordinal="5" /> обработчиком ошибок.</Actions>
+  </Message>
+  <Message number="41" eDefine="SYS_ERR_CAP_CAPPROC_START_POST1_SUP">
+    <Title>Контроль процесса, фаза START_POST1</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Сбой функции контроля процесса для фазы START_POST1.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте сигналы, вызвавшие сбой:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, будет целесообразной обработка ошибки номер <arg format="%.16s" ordinal="5" /> обработчиком ошибок.</Actions>
+  </Message>
+  <Message number="42" eDefine="SYS_ERR_CAP_CAPPROC_START_POST2_SUP">
+    <Title>Контроль процесса, фаза START_POST2</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Сбой функции контроля процесса для фазы START_POST2.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте сигналы, вызвавшие сбой:<p /><arg format="%s" ordinal="3" /><p /><arg format="%s" ordinal="4" /><p />Решение.<p />Возможно, будет целесообразной обработка ошибки номер <arg format="%.16s" ordinal="5" /> обработчиком ошибок.</Actions>
+  </Message>
+  <Message number="100" eDefine="SYS_ERR_CAP_CAPPROC_FATAL">
+    <Title>Неустранимая ошибка процесса</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Сообщение о неустранимой ошибке процесса. Проанализируйте предыдущие сообщения об ошибках, чтобы получить дополнительную информацию о возможной причине ошибки.</Description>
+    <Actions>Настоятельно рекомендуется перезапустить систему или переместить программный указатель.</Actions>
+  </Message>
+  <Message number="101" eDefine="SYS_ERR_CAP_PTRN_SHAPE">
+    <Title>Недопустимая траектория поперечного перемещения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимая траектория поперечного перемещения горелки:<p />[траектория отсутствует = 0, зигзагообразная траектория = 1, V-образная траектория = 2, треугольная траектория = 3]<p /></Description>
+    <Actions>Исправьте значение shape.</Actions>
+  </Message>
+  <Message number="102" eDefine="SYS_ERR_CAP_PTRN_CYCLE_LENGTH">
+    <Title>Недопустимая длина поперечного перемещения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимая длина поперечного перемещения горелки:<p />(0–1) [м]<p /></Description>
+    <Actions>Исправьте значение length.</Actions>
+  </Message>
+  <Message number="103" eDefine="SYS_ERR_CAP_PTRN_CYCLE_TIME">
+    <Title>Недопустимый период поперечного перемещения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимый период поперечного перемещения горелки:<p />(0–100) [с]<p /></Description>
+    <Actions>Исправьте значение cycle_time.</Actions>
+  </Message>
+  <Message number="104" eDefine="SYS_ERR_CAP_PTRN_WIDTH">
+    <Title>Недопустимая ширина поперечного перемещения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимая ширина поперечного перемещения:<p />(0–1) [м]<p /></Description>
+    <Actions>Исправьте значение width.</Actions>
+  </Message>
+  <Message number="105" eDefine="SYS_ERR_CAP_PTRN_HEIGHT">
+    <Title>Недопустимая высота поперечного перемещения</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимая высота поперечного перемещения:<p />(0–1) [м]<p /></Description>
+    <Actions>Исправьте значение height.</Actions>
+  </Message>
+  <Message number="106" eDefine="SYS_ERR_CAP_PTRN_LEFT_DWELL">
+    <Title>Недопустимый период задержки на левой кромке</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимое значение параметра dwell_left:<p />(0–1) [м]<p /></Description>
+    <Actions>Исправьте значение dwell_left.</Actions>
+  </Message>
+  <Message number="107" eDefine="SYS_ERR_CAP_PTRN_CENTER_DWELL">
+    <Title>Недопустимый период задержки горелки по центру</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимое значение параметра dwell_center:<p />(0–1) [м]<p /></Description>
+    <Actions>Исправьте значение dwell_center.</Actions>
+  </Message>
+  <Message number="108" eDefine="SYS_ERR_CAP_PTRN_RIGHT_DWELL">
+    <Title>Недопустимый период задержки горелки на правой кромке</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимое значение параметра dwell_right:<p />(0–1) [м]<p /></Description>
+    <Actions>Исправьте значение dwell_right.</Actions>
+  </Message>
+  <Message number="109" eDefine="SYS_ERR_CAP_PTRN_BIAS">
+    <Title>Недопустимое горизонтальное смещение</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимое смещение горелки по горизонтали относительно заданного рисунка сварки:<p />(–1–1) [м]<p /></Description>
+    <Actions>Исправьте значение bias.</Actions>
+  </Message>
+  <Message number="110" eDefine="SYS_ERR_CAP_PTRN_DIRECTION_ANGLE">
+    <Title>Недопустимый угол наклона горелки по горизонтали</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимый угол наклона горелки по горизонтали:<p />(–PI/2–PI/2) [рад]<p /></Description>
+    <Actions>Исправьте значение dir.</Actions>
+  </Message>
+  <Message number="111" eDefine="SYS_ERR_CAP_PTRN_TILT_ANGLE">
+    <Title>Недопустимый угол наклона горелки по вертикали </Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимый угол наклона горелки по вертикали к сварочному шву:<p />(–PI/2 –PI/2) [рад]<p /></Description>
+    <Actions>Исправьте значение tilt.</Actions>
+  </Message>
+  <Message number="112" eDefine="SYS_ERR_CAP_PTRN_ROTATION_ANGLE">
+    <Title>Недопустимый угол поворота горелки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимый угол поворота горелки:<p />(–PI/2–PI/2) [рад]<p /></Description>
+    <Actions>Исправьте значение rot.</Actions>
+  </Message>
+  <Message number="113" eDefine="SYS_ERR_CAP_PTRN_HORIZONTAL_OFFSET">
+    <Title>Недопустимый горизонтальный сдвиг горелки</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Используется недопустимый горизонтальный сдвиг горелки:</Description>
+  </Message>
+  <Message number="114" eDefine="SYS_ERR_CAP_PTRN_VERTICAL_OFFSET">
+    <Title>Недопустимый вертикальный сдвиг горелки</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Используется недопустимый вертикальный сдвиг горелки:<p /></Description>
+  </Message>
+  <Message number="115" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_LEFT">
+    <Title>Недопустимый отступ от центра влево</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимый отступ от центра влево:<p />(0–100) [%]<p /></Description>
+    <Actions>Исправьте значение ptrn_sync_left в capweavedata.</Actions>
+  </Message>
+  <Message number="116" eDefine="SYS_ERR_CAP_PTRN_SYNC_CONDITION_RIGHT">
+    <Title>Недопустимый отступ от центра вправо</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Используется недопустимый отступ от центра вправо:<p />(0–100) [%]<p /></Description>
+    <Actions>Исправьте значение ptrn_sync_right в capweavedata.</Actions>
+  </Message>
+  <Message number="117" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_SHAPE">
+    <Title>Горизонтальное смещение не допускается</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Смещение допускается только для зигзагообразной траектории движения горелки (=1).<p /></Description>
+    <Actions>Исправьте значение bias и (или) shape в capweavedata.</Actions>
+  </Message>
+  <Message number="118" eDefine="SYS_ERR_CAP_PTRN_BIAS_AND_WIDTH">
+    <Title>Слишком большое горизонтальное смещение</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Смещение, превышающее половину ширины заданного рисунка сварки, не допускается.<p /></Description>
+    <Actions>Исправьте значения bias и (или) width в capweavedata.</Actions>
+  </Message>
+  <Message number="119" eDefine="SYS_ERR_CAP_PTRN_DWELL_AND_CYCLE_LENGTH">
+    <Title>Слишком большой период задержки</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Не разрешается использовать интервал задержки, превышающий длину колебаний.<p />Крутизна наклона (амплитуда/длина) ограничена.<p /></Description>
+    <Actions>Исправьте значения dwell_right/center/left и (или) length в capweavedata.</Actions>
+  </Message>
+  <Message number="120" eDefine="SYS_ERR_CAP_PTRN_BIAS_ICR">
+    <Title>Слишком большое изменение горизонтального смещения</Title>
+    <Description>Задача: <arg format="%f" ordinal="1" /><p />Изменение смещения горелки по горизонтали больше допустимого.<p />Макс. <arg format="%s" ordinal="2" /> [м]<p /></Description>
+    <Actions>Скорректируйте приращение смещения и (или) убедитесь, что изменение смещения не превышает допустимый максимум.</Actions>
+  </Message>
+  <Message number="121" eDefine="SYS_ERR_CAP_PTRN_WIDTH_ICR">
+    <Title>Ошибка точной настройки ширины поперечных перемещений</Title>
+    <Description>Задача: <arg format="%f" ordinal="1" /><p />Изменение ширины перемещений горелки больше допустимого.<p />Макс. <arg format="%s" ordinal="2" /> [м]<p /></Description>
+    <Actions>Скорректируйте приращение ширины и (или) убедитесь, что изменение не превышает допустимого максимума.</Actions>
+  </Message>
+  <Message number="122" eDefine="SYS_ERR_CAP_PTRN_HEIGHT_ICR">
+    <Title>Ошибка точной настройки высоты поперечных перемещений</Title>
+    <Description>Задача: <arg format="%f" ordinal="1" /><p />Изменение высоты колебаний при поперечном перемещении горелки больше допустимого.<p />Макс. <arg format="%s" ordinal="2" /> [м]<p /></Description>
+    <Actions>Скорректируйте приращение амплитуды и (или) убедитесь, что изменение амплитуды не превышает допустимого максимума.</Actions>
+  </Message>
+  <Message number="130" eDefine="SYS_ERR_CAP_SIG_UNDEFINED">
+    <Title>Сигнал не определен</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Сигнал <arg format="%16s" ordinal="3" /> не определен. <p /><p /><arg format="%s" ordinal="2" /><p /></Description>
+    <Actions>Определите сигнал <arg format="%16s" ordinal="3" /> в eio.cfg.</Actions>
+  </Message>
+  <Message number="131" eDefine="SYS_ERR_CAP_NO_SIG_SPECIFIED">
+    <Title>Сигнал не задан</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Сигнал не задан.<p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Задайте DI-сигнал.</Actions>
+  </Message>
+  <Message number="132" eDefine="SYS_ERR_CAP_INTERNAL_ERROR">
+    <Title>Произошла внутренняя ошибка</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /></Description>
+    <Actions>Проверьте журнал внутренних ошибок Internal.</Actions>
+  </Message>
+  <Message number="133" eDefine="SYS_ERR_CAP_WRONG_PATH_LEVEL">
+    <Title>Неверный маршрутный уровень</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Эту команду нельзя использовать на этом маршрутном уровне (<arg format="%d" ordinal="3" />).</Description>
+    <Actions>Используйте команду RestoPath, чтобы перейти на маршрутный уровень 0.</Actions>
+  </Message>
+  <Message number="134" eDefine="SYS_ERR_CAP_CHANGE_TO_Z0">
+    <Title>Изменение с fine на z0</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p /><p /><arg format="%s" ordinal="2" /><p /><p />Точка fine недопустима в середине технологической последовательности.<p />Зональные данные были изменены с fine на z0.</Description>
+    <Actions>Исправьте зональные данные RAPID-команды.</Actions>
+  </Message>
+  <Message number="160" eDefine="SYS_ERR_CAP_TRACK_ERROR">
+    <Title>Ошибка отслеживания</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Ошибка отслеживания.<arg format="%.16s" ordinal="1" /><p /></Description>
+    <Actions>Проверьте определение сочленения.<p />Решение. <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="161" eDefine="SYS_ERR_CAP_TRACKSTA_ERROR">
+    <Title>Ошибка при старте отслеживания</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Ошибка при старте отслеживания.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте определение сочленения в captrackdata.<p />Решение. <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="162" eDefine="SYS_ERR_CAP_TRACK_CORR_ERROR">
+    <Title>Ошибка Track max path corr</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Ошибка Track max path corr.<p /><arg format="%.40s" ordinal="2" /><p /></Description>
+    <Actions>Проверьте определение сочленения и max_corr в captrackdata.<p />Решение. <arg format="%.16s" ordinal="3" /></Actions>
+  </Message>
+  <Message number="163" eDefine="SYS_ERR_CAP_TRACKCOM_ERROR">
+    <Title>Ошибка передачи данных отслеживания</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Отсутствует связь между датчиком и контроллером.</Description>
+    <Actions>Проверьте исправность аппаратного обеспечения.</Actions>
+  </Message>
+  <Message number="164" eDefine="SYS_ERR_CAP_TRACK_PF_REST_ERROR">
+    <Title>Данные для корректировки отслеживания потеряны</Title>
+    <Description>Задача: <arg format="%.16s" ordinal="1" /><p />Данные для корректировки отслеживания потеряны вследствие перебоя в питании. <p /><p /><arg format="%.40s" ordinal="2" /><p /><p /></Description>
+    <Actions>Установите программный указатель на основную программу либо пошагово отработайте последовательность CAP.</Actions>
+  </Message>
+  <Message number="165" eDefine="SYS_ERR_CAP_SEN_NO_MEAS">
+    <Title>Датчик не выполняет измерения</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Измерение параметров датчиком невозможно.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="166" eDefine="SYS_ERR_CAP_SEN_NOREADY">
+    <Title>Датчик не готов к работе</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Датчик не готов к работе. <p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="167" eDefine="SYS_ERR_CAP_SEN_GENERRO">
+    <Title>Общая ошибка датчика</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Общая ошибка датчика.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="168" eDefine="SYS_ERR_CAP_SEN_BUSY">
+    <Title>Датчик занят</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Датчик занят.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="169" eDefine="SYS_ERR_CAP_SEN_UNKNOWN">
+    <Title>Неизвестная команда на датчик</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />На датчик была подана неизвестная команда.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="170" eDefine="SYS_ERR_CAP_SEN_ILLEGAL">
+    <Title>Недопустимый номер переменной или блока на датчике</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Неизвестный номер переменной или блока на датчике.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="171" eDefine="SYS_ERR_CAP_SEN_EXALARM">
+    <Title>Внешний аварийный сигнал от датчика</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />От датчика поступил внешний аварийный сигнал.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="172" eDefine="SYS_ERR_CAP_SEN_CAALARM">
+    <Title>Аварийный сигнал от видеокамеры датчика</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />От видеокамеры датчика поступил аварийный сигнал. <p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="173" eDefine="SYS_ERR_CAP_SEN_TEMP">
+    <Title>Сигнал о нарушении температурного режима датчика</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Температура датчика выходит за допустимые пределы.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="174" eDefine="SYS_ERR_CAP_SEN_VALUE">
+    <Title>На датчик подано недопустимое значение</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Поданное на датчик значение выходит за допустимые пределы. <p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="175" eDefine="SYS_ERR_CAP_SEN_CAMCHECK">
+    <Title>Сбой проверки видеокамеры датчика</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Не удалось выполнить проверку состояния видеокамеры датчика.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="176" eDefine="SYS_ERR_CAP_SEN_TIMEOUT">
+    <Title>Превышено время ожидания данных от датчика</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Время ожидания данных от датчика истекло.<p /><arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="177" eDefine="SYS_ERR_CAP_TRACK_CALIB_PRECIS">
+    <Title>Ошибка калибровки отслеживающего устройства</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Датчик: <arg format="%s" ordinal="4" /><p />Не удалось выполнить нормальную калибровку отслеживающего устройства.<p /></Description>
+    <Consequences>Датчик <arg format="%s" ordinal="4" /> не откалиброван и поэтому не должен использоваться для отслеживания.</Consequences>
+    <Causes>Средняя точность калибровки датчика по осям x, y и z: <arg format="%s" ordinal="2" />. Рекомендованные значения: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Убедитесь, что калибровочная пластина не сдвинута. Проверьте настройки датчика. Запустите систему LTC для ручной настройки калибровки и проведите новую калибровку.</Actions>
+  </Message>
+  <Message number="178" eDefine="SYS_ERR_CAP_TRACK_VERIF_PRECIS">
+    <Title>Ошибка проверки отслеживающего устройства</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Датчик: <arg format="%s" ordinal="4" /><p />Не удалось выполнить нормальную проверку калибровки отслеживающего устройства.<p /></Description>
+    <Consequences>Датчик <arg format="%s" ordinal="4" /> не соответствует точности калибровки и поэтому не является достоверным для отслеживания.</Consequences>
+    <Causes>Средняя точность проверки датчика по осям x, y и z: <arg format="%s" ordinal="2" />. Рекомендованные значения: <arg format="%s" ordinal="3" />.</Causes>
+    <Actions>Запустите систему LTC для ручной проверки калибровки, выбрав другое количество измерений. Если проблема не устранена, проведите повторную ручную калибровку с помощью LTC.</Actions>
+  </Message>
+  <Message number="179" eDefine="SYS_ERR_CAP_LEFT_JOINT_ORIENT">
+    <Title>Неверное определение левого нахлесточного сочленения</Title>
+    <Description>Задача: <arg format="%s" ordinal="1" /><p />Датчик: <arg format="%s" ordinal="4" /><p />Неправильная ориентация левого сочленения (номер <arg format="%s" ordinal="3" />).<p />)</Description>
+    <Consequences>Будет невозможно выполнить калибровку датчика.</Consequences>
+    <Causes>Значение, полученное на левом нахлесточном сочленении в направлении оси y относительно датчика: <arg format="%s" ordinal="2" /> мм. Значение должно быть положительным.</Causes>
+    <Actions>Проверьте определение левого нахлесточного сочленения (<arg format="%s" ordinal="3" />) в интерфейсе датчика для связи с ПК (<arg format="%s" ordinal="4" />). При необходимости поменяйте определения правого и левого нахлесточных сочленений.</Actions>
+  </Message>
+  <Message number="180" eDefine="SYS_INFO_CAP_TRACK_CALIB_UPD">
+    <Title>Обновлены данные калибровки датчика</Title>
+    <Description>Данные калибровки датчика для <arg format="%s" ordinal="1" /> (<arg format="%s" ordinal="3" /> и <arg format="%s" ordinal="4" />) обновлены.<p />Задача: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Если используется CAP без RW Arc, необходимо повторно выполнить команду RAPID <p />CapLATRSetup <arg format="%s" ordinal="1" />,<arg format="%s" ordinal="3" />,<arg format="%s" ordinal="4" />\SensorFreq:=xxx;<p />, чтобы использовать в CAP обновленные данные калибровки датчика.</Actions>
+  </Message>
+</Domain>

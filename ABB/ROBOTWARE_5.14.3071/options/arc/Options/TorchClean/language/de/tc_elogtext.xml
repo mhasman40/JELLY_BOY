@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="de" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1700" max="1717">
+  <Message number="1701" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler bei mechanischer Reinigung während Brennerwartung. <p /><p />E/A <arg format="%s" ordinal="1" /> nicht gefunden.</Description>
+  </Message>
+  <Message number="1702" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler bei mechanischer Reinigung während Brennerwartung. <p /><p />PROC-Konfigurationsdomäne prüfen.</Description>
+  </Message>
+  <Message number="1703" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler bei mechanischer Reinigung während Brennerwartung. <p /><p />Brennerwartung konnte:<p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in der PROC-Konfiguration nicht finden.</Description>
+  </Message>
+  <Message number="1704" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler bei mechanischer Reinigung während Brennerwartung. <p /><p />Brennerwartung wollte auf unzulässigen Typ:<p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in PROC-Konfiguration zugreifen.</Description>
+  </Message>
+  <Message number="1705" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler bei mechanischer Reinigung während Brennerwartung.<p /><p />Beim Zugreifen der Brennerwartung auf:<p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in der PROC-Konfiguration ist ein Fehler aufgetreten.</Description>
+  </Message>
+  <Message number="1706" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler beim Drahtkürzen während Brennerwartung. <p /><p />Brennerwartung konnte:<p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in der PROC-Konfiguration nicht finden.</Description>
+  </Message>
+  <Message number="1707" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler beim Drahtkürzen während Brennerwartung. <p /><p />Brennerwartung wollte auf unzulässigen Typ:<p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in PROC-Konfiguration zugreifen.</Description>
+  </Message>
+  <Message number="1708" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler beim Drahtkürzen während Brennerwartung.<p /><p />Beim Zugreifen der Brennerwartung auf: <p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in der PROC-Konfiguration ist ein Fehler aufgetreten.</Description>
+  </Message>
+  <Message number="1709" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler beim Drahtkürzen während Brennerwartung.<p /><p />E/A <arg format="%s" ordinal="1" /> nicht gefunden.</Description>
+  </Message>
+  <Message number="1710" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler bei mechanischer Reinigung während Brennerwartung.<p /><p />PROC-Konfigurationsdomäne prüfen.</Description>
+  </Message>
+  <Message number="1711" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler beim Drahtkürzen während Brennerwartung.<p /><p />PROC-Konfigurationsdomäne prüfen.</Description>
+  </Message>
+  <Message number="1712" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler beim Drahtkürzen während Brennerwartung.<p /><p />Brennerwartung konnte:<p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in der PROC-Konfiguration nicht finden.</Description>
+  </Message>
+  <Message number="1713" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler beim Drahtkürzen während Brennerwartung. <p /><p />Brennerwartung wollte auf unzulässigen Typ:<p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in PROC-Konfiguration zugreifen.</Description>
+  </Message>
+  <Message number="1714" eDefine="">
+    <Title>Brennerwartungsfehler</Title>
+    <Description>Konfigurationsfehler beim Drahtkürzen während Brennerwartung.<p /><p />Beim Zugreifen der Brennerwartung auf: <p /><arg format="%s" ordinal="1" />/ <arg format="%s" ordinal="2" /><p />in der PROC-Konfiguration ist ein Fehler aufgetreten.</Description>
+  </Message>
+  <Message number="1715" eDefine="">
+    <Title>Brennerwartung - Warnung </Title>
+    <Description>Unkonfigurierte E/A beim Sprühen während Brennerwartung.</Description>
+  </Message>
+  <Message number="1716" eDefine="">
+    <Title>Brennerwartung - Warnung </Title>
+    <Description>Unkonfigurierte E/A beim Drahtkürzen während Brennerwartung.</Description>
+  </Message>
+  <Message number="1717" eDefine="">
+    <Title>Brennerwartung - Warnung </Title>
+    <Description>Unkonfigurierte E/A bei mechanischer Reinigung während Brennerwartung.</Description>
+  </Message>
+</Domain>

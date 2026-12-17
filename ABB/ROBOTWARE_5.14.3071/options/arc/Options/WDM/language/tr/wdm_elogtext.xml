@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="tr" elogTextVersion="1.0" min="2500" max="2599">
+  <Message number="2500" eDefine="">
+    <Title>Weld Data Monitor</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> için yapılandırma tamamlandı </Description>
+  </Message>
+  <Message number="2501" eDefine="">
+    <Title>WDM Yapılandırma Hatası</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> için yapılandırma başarısız </Description>
+    <Consequences>Weld Data Monitor kullanılamayacaktır.</Consequences>
+    <Actions>Düzeltmek için PROC ayarlarını gözden geçirin.</Actions>
+  </Message>
+  <Message number="2502" eDefine="">
+    <Title>WDM Takma Ad IO Hatası</Title>
+    <Description>PROC’ta tanımlanan sinyaller geçersiz.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kullanılamayacaktır.</Consequences>
+    <Actions>Düzeltmek için PROC ayarlarını gözden geçirin.</Actions>
+  </Message>
+  <Message number="2503" eDefine="">
+    <Title>WDM, WDM_SETTINGS’i okuyamadı</Title>
+    <Description>PROC’ta WDM_SETTINGS bölümünde 'chart' ayarı<p />okunamadı.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor, çizim dosyalarını kaydetmez.</Consequences>
+    <Actions>Düzeltmek için PROC ayarlarını gözden geçirin.</Actions>
+  </Message>
+  <Message number="2504" eDefine="">
+    <Title>WDM, WDM_SETTINGS’i okuyamadı</Title>
+    <Description>PROC’ta WDM_SETTINGS bölümünde IO sinyali ayarı<p />okunamadı.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kullanılamayacaktır.</Consequences>
+    <Actions>Düzeltmek için PROC ayarlarını gözden geçirin.</Actions>
+  </Message>
+  <Message number="2505" eDefine="">
+    <Title>WDM, WDM_STABILITY’i okuyamadı</Title>
+    <Description>PROC’un WDM_STABILITY bölümü okunamadı.<p />Varsayılan değerler okundu.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2506" eDefine="">
+    <Title>WDM, WDM_STABILITY’i okuyamadı</Title>
+    <Description>PROC’un WDM_STABILITY bölümü okunamadı.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kullanılamaz.</Consequences>
+    <Actions>Düzeltmek için PROC ayarlarını gözden geçirin.</Actions>
+  </Message>
+  <Message number="2507" eDefine="">
+    <Title>WDM, WDM_SIGNATURE’ı okuyamadı</Title>
+    <Description>PROC’un WDM_SIGNATURE veya WDM_SIGNATURE_DATA bölümü okunamadı.<p />Varsayılan değerler okundu.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="2508" eDefine="">
+    <Title>WDM, WDM_SIGNATURE’ı okuyamadı</Title>
+    <Description>PROC’un WDM_SIGNATURE veya WDM_SIGNATURE_DATA bölümü okunamadı.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kullanılamaz.</Consequences>
+    <Actions>Düzeltmek için PROC ayarlarını gözden geçirin.</Actions>
+  </Message>
+  <Message number="2509" eDefine="">
+    <Title>WDM, WDM_TOLERANCE’ı okuyamadı</Title>
+    <Description>PROC’un WDM_TOLERANCE bölümü okunamadı.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kullanılamaz.</Consequences>
+    <Actions>Düzeltmek için PROC ayarlarını gözden geçirin.</Actions>
+  </Message>
+  <Message number="2510" eDefine="">
+    <Title>WDM Öğrenme Sonuçları Kaydedildi</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> için <arg format="%s" ordinal="2" /> işleminde öğrenme çevrimi tamamlandı.<p />Öğrenme çevrimlerinin <arg format="%s" ordinal="3" /> / <arg format="%s" ordinal="4" /> ’ü tamamlandı.<p />Örnek boyutu: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2511" eDefine="">
+    <Title>WDM Öğrenme Tamamlandı</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> için <arg format="%s" ordinal="2" /> işleminde öğrenme tamamlandı.<p />Öğrenme çevrimlerinin <arg format="%s" ordinal="3" /> / <arg format="%s" ordinal="4" /> ’ü tamamlandı.<p />Örnek boyutu: <arg format="%s" ordinal="5" /></Description>
+    <Consequences>Bu dikişin bir sonraki kaynağı sırasında görüntüleme aktif olacaktır.</Consequences>
+  </Message>
+  <Message number="2512" eDefine="">
+    <Title>WDM İmza Dosyası Erişilemez</Title>
+    <Description>Kayıtlı imza okunamadı.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /><p />Dosya başka bir uygulama tarafından açık bırakılmış olabilir.</Description>
+    <Consequences>Weld Data Monitor bu kaynak dikişini değerlendiremez.</Consequences>
+    <Actions>Kontrolörü sıcak başlatma ve ana kısımdan başlatma bir sonraki öğrenme çevrimi için sorunu çözebilir.</Actions>
+  </Message>
+  <Message number="2513" eDefine="">
+    <Title>WDM İmza Dosyası Erişilemez</Title>
+    <Description>Kayıtlı imza yazılamadı.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /><p />Dosya başka bir uygulama tarafından açık bırakılmış olabilir.</Description>
+    <Consequences>Weld Data Monitor bu kaynak dikişini değerlendiremez.</Consequences>
+    <Actions>Kontrolörü sıcak başlatma ve ana kısımdan başlatma bir sonraki öğrenme çevrimi için sorunu çözebilir.</Actions>
+  </Message>
+  <Message number="2514" eDefine="">
+    <Title>WDM Sonuçları Dosyası Erişilemez</Title>
+    <Description>Ölçülen sonuçlar okunamadı.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /><p />Dosya başka bir uygulama tarafından açık bırakılmış olabilir.</Description>
+    <Consequences>Weld Data Monitor bu kaynak dikişini değerlendiremez.</Consequences>
+    <Actions>Kontrolörü sıcak başlatma ve ana kısımdan başlatma bir sonraki öğrenme çevrimi için sorunu çözebilir.</Actions>
+  </Message>
+  <Message number="2515" eDefine="">
+    <Title>WDM Veri Okuma Zaman Aşımı</Title>
+    <Description>İkili dosyadan makul sürede veriler okunamadı.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /><p />Zaman aşımı: <arg format="%s" ordinal="3" /> saniye</Description>
+    <Consequences>Weld Data Monitor bu kaynak dikişini değerlendiremez.</Consequences>
+    <Actions>Kayıtlı WDM dosyalarını silin ve yeniden öğrenin.</Actions>
+  </Message>
+  <Message number="2516" eDefine="">
+    <Title>WDM Veri Sağlama Hatası</Title>
+    <Description>İkili dosyadan okunan veriler beklenen boyutla eşleşmiyor.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor bu kaynak dikişini değerlendiremez.</Consequences>
+    <Actions>Kayıtlı WDM dosyalarını silin ve yeniden öğrenin.</Actions>
+  </Message>
+  <Message number="2517" eDefine="">
+    <Title>WDM Bilinmeyen Hata</Title>
+    <Description>WriteSigData’da bilinmeyen bir hata oluştu.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor bu kaynak dikişini değerlendiremez.</Consequences>
+    <Actions>Lütfen ABB temsilcinize bildirin.</Actions>
+  </Message>
+  <Message number="2518" eDefine="">
+    <Title>WDM Bilinmeyen Hata</Title>
+    <Description>EvalSigData’da bilinmeyen bir hata oluştu.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor bu kaynak dikişini değerlendiremez.</Consequences>
+    <Actions>Lütfen ABB temsilcinize bildirin.</Actions>
+  </Message>
+  <Message number="2519" eDefine="">
+    <Title>WDM İmza Dosyası Çok Kısa</Title>
+    <Description>Kaynak durmadan önce imza dosyasının sonuna ulaşıldı.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /><p />Geçerli örnek sayısı: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Weld Data Monitor bu kaynak dikişini değerlendiremez.</Consequences>
+  </Message>
+  <Message number="2520" eDefine="">
+    <Title>WDM Dosya Erişim Hatası</Title>
+    <Description>Aşağıda açıklanan ikili veri dosyası açılamadı.<p />Dosya: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /><p />Dosya başka bir uygulama tarafından açık bırakılmış olabilir.</Description>
+    <Consequences>Weld Data Monitor kullanılamayacaktır.</Consequences>
+    <Actions>Kontrolörü sıcak başlatma ve ana kısımdan başlatma bir sonraki öğrenme çevrimi için sorunu çözebilir.  Dosyayı silmek de sorunu çözebilir.</Actions>
+  </Message>
+  <Message number="2521" eDefine="">
+    <Title>WDM Dosya Erişim Hatası</Title>
+    <Description>İkili veri dosyası kapatılamadı.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kullanılamaz.</Consequences>
+    <Actions>Kontrolörü sıcak başlatma ve ana kısımdan başlatma bir sonraki öğrenme çevrimi için sorunu çözebilir.  Dosyayı silmek de sorunu çözebilir.</Actions>
+  </Message>
+  <Message number="2522" eDefine="">
+    <Title>WDM Dosya Erişim Hatası</Title>
+    <Description>Aşağıda açıklanan ikili veri dosyası kapatılamadı.<p />Dosya: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Weld Data Monitor kullanılamayacaktır.</Consequences>
+    <Actions>Kontrolörü sıcak başlatma ve ana kısımdan başlatma bir sonraki öğrenme çevrimi için sorunu çözebilir.  Dosyayı silmek de sorunu çözebilir.</Actions>
+  </Message>
+  <Message number="2523" eDefine="">
+    <Title>WDM Örnek Boyutu Hatası</Title>
+    <Description>Son kaynak dikişinde kayıtlı nokta sayısı, mevcut imza dosyasında kayıtlı sayıyla eşleşmiyor.<p />Dikiş Adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /><p />Ölçülen örnekler: <arg format="%s" ordinal="3" /><p />İmza örnekleri: <arg format="%s" ordinal="4" /></Description>
+    <Consequences>Weld Data Monitor bu dikişten verileri değerlendiremez.</Consequences>
+  </Message>
+  <Message number="2524" eDefine="">
+    <Title>WDM Kaynak Sonu Hatası</Title>
+    <Description>Dikiş sonunda bilinmeyen bir hata gerçekleşti.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kullanılamaz.</Consequences>
+    <Actions>Lütfen ABB temsilcinizle irtibat kurun.</Actions>
+  </Message>
+  <Message number="2525" eDefine="">
+    <Title>WDM Kaynak Başlatma Hatası</Title>
+    <Description>Dikiş başlangıcında bilinmeyen bir hata gerçekleşti.<p />İşlem: <arg format="%s" ordinal="1" /></Description>
+    <Consequences>Weld Data Monitor kullanılamaz.</Consequences>
+    <Actions>Lütfen ABB temsilcinizle irtibat kurun.</Actions>
+  </Message>
+  <Message number="2526" eDefine="">
+    <Title>WDM Öğrenme Başlatıldı</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> için önceden kayıtlı imza bulunmuyor.  Öğrenme şimdi başlayacak.<p />Öğrenme çevrimleri gerekli: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="2527" eDefine="">
+    <Title>WDM Metin Kaynak Hatası</Title>
+    <Description>Metin Kaynağı Hatası.<p />Kaynak Verileri Monitörü metne erişemedi.<p />İndeks:  <arg format="%s" ordinal="1" /><p />Dosya:  <arg format="%s" ordinal="2" /><p />İşlem:  <arg format="%s" ordinal="3" /></Description>
+    <Actions>Lütfen ABB temsilcinizle irtibat kurun.</Actions>
+  </Message>
+  <Message number="2528" eDefine="">
+    <Title>WDM Hafif İhlal</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> dikişinde hafif bir <arg format="%s" ordinal="1" /> ihlali görüldü.<p /><p />Ölçülen değer: <arg format="%s" ordinal="3" /><p />Maksimum limit: <arg format="%s" ordinal="4" /><p />Minimum limit: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2529" eDefine="">
+    <Title>WDM Önemli İhlal</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> dikişinde önemli bir <arg format="%s" ordinal="1" /> ihlali görüldü.<p /><p />Ölçülen değer: <arg format="%s" ordinal="3" /><p />Maksimum limit: <arg format="%s" ordinal="4" /><p />Minimum limit: <arg format="%s" ordinal="5" /></Description>
+  </Message>
+  <Message number="2530" eDefine="">
+    <Title>WDM Hatası</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> işlemi için Weld Data Monitor’de belirtilmeyen bir hata görüldü. </Description>
+    <Actions>Lütfen ABB temsilcinizle irtibat kurun.</Actions>
+  </Message>
+  <Message number="2531" eDefine="">
+    <Title>WDM Tetikleme Hazır</Title>
+    <Description>Weld Data Monitor, <arg format="%s" ordinal="1" /> işlemi için veri örneklemeye hazır </Description>
+  </Message>
+  <Message number="2532" eDefine="">
+    <Title>WDM Tetikleme Üyeliği Başarısız</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> işlemi için Weld Data Monitor tetikleme abonelikleri başarısız. </Description>
+    <Consequences>Weld Data Monitor kullanılamayacaktır.</Consequences>
+  </Message>
+  <Message number="2533" eDefine="">
+    <Title>WDM Tetikleme IO Ayarları Başarısız</Title>
+    <Description>
+      <arg format="%s" ordinal="1" /> işlemi için Weld Data Monitor tetikleme IO bağlantıları başarısız. </Description>
+    <Consequences>Weld Data Monitor kullanılamayacaktır.</Consequences>
+  </Message>
+  <Message number="2534" eDefine="">
+    <Title>WDM Örgüleme Frekansı Hatası</Title>
+    <Description>Örgüleme frekansı, <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> için çok hızlı.</Description>
+    <Consequences>WDM örnekleme oranını örgüleme frekansının bir kesirine düşürecektir.</Consequences>
+  </Message>
+  <Message number="2535" eDefine="">
+    <Title>WDM Örgüleme Frekansı Hatası</Title>
+    <Description>Örgüleme frekansı, <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> için çok hızlı.</Description>
+    <Consequences>Görüntüleme gerçekleşmeyecektir.</Consequences>
+    <Actions>Kaynak Verileri Görüntülemeyi etkinleştirme için örgüleme frekansını düşürün.</Actions>
+  </Message>
+  <Message number="2536" eDefine="">
+    <Title>WDM Örgüleme Değiştirme Hatası</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> dikişinin öğrenilmesinden sonra örgüleme parametreleri değişti.</Description>
+    <Consequences>Görüntüleme gerçekleşmeyecektir.</Consequences>
+    <Actions>Kayıtlı imzayı kaldırın ve yeni parametreleri yeniden öğrenin.  Veya eski parametreleri yeniden yükleyin.</Actions>
+  </Message>
+  <Message number="2537" eDefine="">
+    <Title>WDM Hızı Değiştirme Hatası</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> dikişinin öğrenilmesinden sonra kaynak hareket hızı değişti.</Description>
+    <Consequences>Görüntüleme gerçekleşmeyecektir.</Consequences>
+    <Actions>Kayıtlı imzayı kaldırın ve yeni parametreleri yeniden öğrenin.  Veya eski parametreleri yeniden yükleyin.</Actions>
+  </Message>
+  <Message number="2538" eDefine="">
+    <Title>WDM Dikiş Uzunluğu Değişti</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> dikişinin öğrenilmesinden sonra kaynak dikiş uzunluğu değişti.</Description>
+    <Consequences>Görüntüleme gerçekleşmeyecektir.</Consequences>
+    <Actions>Dikişi tanımlayan hedefler kasıtlı olarak değiştirildiyse, lütfen kayıtlı imzayı kaldırın ve yeni hedeflerle yeniden öğrenin.</Actions>
+  </Message>
+  <Message number="2539" eDefine="">
+    <Title>WDM Örnek Frekansı Hatası</Title>
+    <Description>Örnek frekansı, <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> için çok hızlı.</Description>
+    <Consequences>WDM örnekleme oranını istenilen frekansının bir kesirine düşürecektir.</Consequences>
+  </Message>
+  <Message number="2540" eDefine="">
+    <Title>WDM Örnek Frekansı Hatası</Title>
+    <Description>Örnek frekansı, <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> için çok hızlı.</Description>
+    <Consequences>Görüntüleme gerçekleşmeyecektir.</Consequences>
+    <Actions>Kaynak Verileri Görüntülemeyi etkinleştirme için örnek frekansını düşürün.</Actions>
+  </Message>
+  <Message number="2541" eDefine="">
+    <Title>WDM Kaynak Verileri Değiştirme Hatası</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> dikişinin öğrenilmesinden sonra kaynak parametreleri değişti.</Description>
+    <Consequences>Görüntüleme gerçekleşmeyecektir.</Consequences>
+    <Actions>Kayıtlı imzayı kaldırın ve yeni parametreleri yeniden öğrenin.  Veya eski parametreleri yeniden yükleyin.</Actions>
+  </Message>
+  <Message number="2542" eDefine="">
+    <Title>WDM Senkronizasyon Örnekleri</Title>
+    <Description>Kayıtlı veri segment sayısı geçerli örnekte gecikmeye neden oluyor.  Bu, yürütmenin durdurulmasıyla ilişkilendirilen normal davranıştır.<p />Dikiş adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Segmentler arasında geçiş sırasında bazı örnekler göz ardı edilmiş olabilir.</Consequences>
+  </Message>
+  <Message number="2543" eDefine="">
+    <Title>WDM Senkronizasyon Örnekleri</Title>
+    <Description>Geçerli örnek segment sayısı, kayıtlı verilerde gecikmeye neden oluyor.  Bu, yürütmenin durdurulmasıyla ilişkilendirilen normal davranıştır.<p />Dikiş adı: <arg format="%s" ordinal="1" /><p />İşlem: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Segmentler arasında geçiş sırasında bazı örnekler göz ardı edilmiş olabilir.</Consequences>
+  </Message>
+  <Message number="2544" eDefine="">
+    <Title>WDM Örnek Mesafesi Değişti</Title>
+    <Description>
+      <arg format="%s" ordinal="2" /> işleminde <arg format="%s" ordinal="1" /> dikişi için öğrenmenin tamamlanmasından bu yana örgü parametreleri veya örgü dışı örnek mesafesi değişti.</Description>
+    <Consequences>Görüntüleme gerçekleşmeyecektir.</Consequences>
+    <Actions>Kayıtlı imzayı kaldırın ve yeni parametreleri yeniden öğrenin.  Veya eski parametreleri yeniden yükleyin.</Actions>
+  </Message>
+</Domain>

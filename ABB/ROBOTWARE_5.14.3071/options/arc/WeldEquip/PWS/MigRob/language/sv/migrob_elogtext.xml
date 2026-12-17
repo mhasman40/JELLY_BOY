@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="sv" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Ogiltig trimningsparameter</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Sammanhang: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> är inte giltig som trimningsparameter. <p /><p />MigRobTune tillåter parametrarna 20 till 29 och 31 till 41.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Ogiltigt schemanummer</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Sammanhang: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> är inte ett giltigt schemanummer. <p /><p />MigRobTune tillåter bara schema 1 till 99.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>SID-filen stöds inte</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p />Sammanhang: <arg format="%s" ordinal="2" /><p /><p />SID-filversionen stöds inte.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>Standardenhet för I/O är inte angiven</Title>
+    <Description>Task: <arg format="%s" ordinal="1" /><p /><p />Standardenhet för I/O är inte angiven.<p />InstancePath: /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Attribut: use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Det gick inte att hitta konfigurationsdata</Title>
+    <Description>Task:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Attribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>Schemat finns inte</Title>
+    <Description>Schemat <arg format="%s" ordinal="2" /> finns inte i strömkällan <arg format="%s" ordinal="3" /> i <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Svetsresultatet kommer inte att bli det förväntade.</Consequences>
+    <Actions>Se till att schemat skapats innan du använder det i en svetsinstruktion.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Programminnesfel (EPROM)</Title>
+    <Description>Programminnet är skadat i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Starta om maskinen. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>RAM-fel i mikroprocessor</Title>
+    <Description>Mikroprocessorn kan inte skriva till eller läsa från internminnet i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Starta om maskinen. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Externt RAM-fel</Title>
+    <Description>Mikroprocessorn kan inte skriva till eller läsa från externminnet i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Starta om maskinen. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>Spänningskällan för 5 V är för låg</Title>
+    <Description>Matningsspänningen är för låg i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Den aktuella svetsprocessen har stoppats och start är förhindrad.</Consequences>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>Mellanliggande likspänning utanför gränserna</Title>
+    <Description>Spänningen är för hög eller för låg i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Spänningsenheten har stoppats och kan inte startas.</Consequences>
+    <Causes>För hög spänning kan bero på kraftiga transienter på matningsspänningen eller en svag spänningskälla (hög induktans eller en saknad fas).</Causes>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Hög temperatur</Title>
+    <Description>Den termiska överlastbegränsaren har utlösts i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Den aktuella svetsprocessen har stoppats och kan inte startas om förrän begränsaren har återställts.</Consequences>
+    <Actions>Kontrollera att in- eller utsläppen för kylluft inte är blockerade eller fyllda med smuts. Kontrollera vilken driftscykel som används för att säkerställa att utrustningen inte överbelastas.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Hög primärström</Title>
+    <Description>Spänningsenheten <arg format="%s" ordinal="1" /> tar för mycket ström från den matande likspänningen.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Spänningsenheten har stoppats och kan inte startas.</Consequences>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Låg batterispänning eller spänningskälla</Title>
+    <Description>Enhet: <arg format="%s" ordinal="1" /><p />Se bekrivningen för den interna enheten: <arg format="%s" ordinal="3" /><p /><p />WDU: Låg batterispänning +3 V <p />Batterispänningen är för låg i enhet <arg format="%s" ordinal="1" />. Om batteriet inte byts kommer alla lagrade data att förloras.<p /><p />PS: +15 V-spänningskälla<p />Spänningskällan är för hög eller för låg i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>Spänningskälla -15 V</Title>
+    <Description>Spänningskällan är för hög eller för låg i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>Spänningskälla +24 V</Title>
+    <Description>Spänningskällan är för hög eller för låg i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Fel på strömservo/trådhastighetsservo</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Kommunikationsfel (varning)</Title>
+    <Description>Lasten på systemets CAN-buss är tillfälligt för hög i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Spänningsenheten/trådmatningsenheten har förlorat kontakten med svetsdataenheten.</Consequences>
+    <Actions>Kontrollera att all utrustning är korrekt ansluten. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  
+  <Message number="1869" eDefine="">
+    <Title>Kommunikationsfel</Title>
+    <Description>Systemets CAN-buss har tillfälligt slutat fungera på grund av att lasten är för hög.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Den aktuella svetsprocessen stoppas.</Consequences>
+    <Actions>Kontrollera att all utrustning är korrekt ansluten. Slå av spänningsmatningen för att nollställa enheten. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Meddelanden förlorade</Title>
+    <Description>Mikroprocessorn kan inte behandla inkommande meddelanden tillräckligt snabbt och information har förlorats i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  
+  <Message number="1872" eDefine="">
+    <Title>Förlorad kontakt med MEK</Title>
+    <Description>Enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Förlorad kontakt</Title>
+    <Description>Svetsdataenheten (WDU) har förlorat kontakten med spänningsenheten (PS) i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Den aktuella svetsprocessen stoppas.</Consequences>
+    <Actions>Kontrollera kablarna. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Minnesfel i batterimatat dataminnes-RAM</Title>
+    <Description>Batteriet har förlorat spänning i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten. Svetsdataenheten nollställs.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>Otillåtna inställningsvärden lagrade i RAM</Title>
+    <Description>Otillåtna värden har upptäckts vid start i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Radera alla data i svetsdataenheten.<p />Slå av spänningsmatningen för att nollställa enheten. Svetsenheten nollställs.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>Inkompatibla inställningsvärden lagrade i RAM</Title>
+    <Description>Otillåtna svetsdatakombinationer har angetts i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Internal unit: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Sändbuffert översvämmad</Title>
+    <Description>Svetsdataenheten klarar inte att sända information till andra enheter tillräckligt snabbt i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Mottagningsbuffert översvämmad</Title>
+    <Description>Svetsdataenheten klarar inte att behandla information från andra enheter tillräckligt snabbt.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten.</Actions>
+  </Message>
+  
+  <Message number="1880" eDefine="">
+    <Title>Inkompatibelt svetsdataformat</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Programfel</Title>
+    <Description>Någonting har hindrat processorn från att utföra normala uppgifter i programmet i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Programmet startar om automatiskt. Den aktuella svetsprocessen kommer att stoppas.</Consequences>
+    <Actions>Granska hanteringen av svetsprogram under svetsning. Om felet upprepas, skicka efter en servicetekniker.</Actions>
+  </Message>
+  
+  <Message number="1883" eDefine="">
+    <Title>Förlorade programdata</Title>
+    <Description>Programkörningen fungerar inte i enhet <arg format="%s" ordinal="1" />.<p /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Slå av spänningsmatningen för att nollställa enheten. Om felet kvarstår, skicka efter en servicetekniker.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>Inget vattenflöde</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>Förlorad kontakt med TIG-kort</Title>
+    <Description>I/O-enhet: <arg format="%s" ordinal="1" /><p />Felkod: <arg format="%s" ordinal="2" /><p />Intern enhet: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fr" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare: tblBullsEye
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblBullsEye a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Erreur Production Monitor</Title>
+    <Description>Erreur de configuration.<p />Production Monitor n'a pas trouvé :<p /><arg format="%s" ordinal="1" /><p />dans la configuration PROC.</Description>
+    <Actions>Recherchez les erreurs éventuelles dans le fichier de configuration PROC.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Erreur Production Monitor</Title>
+    <Description>Erreur de configuration.<p />Production Monitor a tenté d'accéder à un type illégal :<p /><arg format="%s" ordinal="1" /><p />dans la configuration PROC.</Description>
+    <Actions>Recherchez les erreurs éventuelles dans le fichier de configuration PROC.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Erreur du système de contrôle de la production
+</Title>
+    <Description>Erreur de configuration.<p />Le système de contrôle de la production a rencontré une erreur inconnue en tentant d'accéder à <p /><arg format="%s" ordinal="1" /><p />dans la configuration PROC.
+</Description>
+    <Actions>Vérifiez l'absence d'erreurs dans le fichier de configuration PROC.
+</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Erreur du système de contrôle de la production
+</Title>
+    <Description>Erreur de ressource texte.<p />Le système de contrôle de la production n'a pas pu accéder au texte.<p />Index : <arg format="%s" ordinal="1" /><p />Fichier : <arg format="%s" ordinal="2" /></Description>
+    <Actions>Signalez ce problème à ABB.
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Base de données du système de contrôle de la production
+</Title>
+    <Description>Création de la table tblCycRes dans la base de données WebWare...
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblCycRes
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblCycRes a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Base de données du système de contrôle de la production
+</Title>
+    <Description>Création de la table tblSeamRes dans la base de données WebWare...
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblSeamRes
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblSeamRes a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Base de données du système de contrôle de la production
+</Title>
+    <Description>Création de la table tblSeamEv dans la base de données WebWare...
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblSeamEv
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblSeamEv a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblCycleEv
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblCycleEv a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblGapEv
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblGapEv a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Conflit Production Monitor</Title>
+    <Description>Les informations sur la pièce <arg format="%s" ordinal="1" /> ont été modifiées au niveau de la tâche <arg format="%s" ordinal="2" />. <p /></Description>
+    <Consequences>Les données de référence stockées pour cette pièce ne peuvent plus être reliées au programme de la pièce.</Consequences>
+    <Actions>Supprimez le fichier de référence pour stocker les nouvelles données.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Erreur Production Monitor</Title>
+    <Description>Le module de données de référence de la pièce <arg format="%s" ordinal="1" />, est déjà chargé.<p />Le programme va essayer de décharger le module et de le recharger.<p />Nom de la tâche : <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Erreur Production Monitor</Title>
+    <Description>Le module de données de référence de la pièce <arg format="%s" ordinal="1" /> est déjà chargé. La tentative de déchargement du module a échoué. <p />Nom de la tâche : <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Il s'agit d'une condition anormale qui empêche Production Monitor de fonctionner correctement tant que le problème n'est pas résolu.</Consequences>
+    <Actions>Supprimez le module de référence de cette tâche et relancez l'exécution du programme à partir de la routine principale.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Erreur Production Monitor</Title>
+    <Description>Le module de données de référence de la pièce <arg format="%s" ordinal="1" /> n'a pas pu être déchargé.<p />Nom de la tâche : <arg format="%s" ordinal="2" /></Description>
+    <Actions>Relancez l'exécution du programme à partir de la routine principale.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Erreur Production Monitor</Title>
+    <Description>Les données de référence de la pièce <arg format="%s" ordinal="1" /> n'ont pas pu être lues à partir du fichier de données stockées.<p />Nom de la tâche : <arg format="%s" ordinal="2" /></Description>
+    <Causes>Il est possible que le fichier de données contienne des erreurs de syntaxe.</Causes>
+    <Actions>Supprimez le fichier de données de référence pour permettre le stockage de nouvelles données.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Données Monitor enregistrées</Title>
+    <Description>Les données nominales de <arg format="%s" ordinal="1" /> ont été enregistrées avec succès. <p />Nom de la tâche : <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Erreur Production Monitor</Title>
+    <Description>Une erreur s'est produite pendant l'enregistrement du fichier de données de référence de la pièce <arg format="%s" ordinal="1" />. <p />Task Name: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Production Monitor ne pourra pas effectuer les activités de contrôle.</Consequences>
+    <Actions>Signalez ce problème à ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Production Monitor - Réinitialiser le chronomètre</Title>
+    <Description>Le chronomètre de cycle a été réinitialisé pour éviter tout dépassement. <p />Task Name: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Production Monitor - Réinitialiser le chronomètre</Title>
+    <Description>Le chronomètre d'arc a été réinitialisé pour éviter tout dépassement.<p />Nom de la tâche : <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblSmtc1D
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblSmtc1D a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblSmtcPart
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblSmtcPart a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblSmtcGroove
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblSmtcGroove a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblTchClean
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblTchClean a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblNavigSrchSp.
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblNavigSrchSp a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Échec de la création de la table WebWare : tblNavigMeas1D.
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Vérifiez le serveur WebWare.
+</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Table de base de données créée
+</Title>
+    <Description>La table tblNavigMeas1D a été correctement ajoutée à la base de données WebWare.
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Échec de la création de la table de base de données
+</Title>
+    <Description>Les tables de la base de données WebWare doivent être créées en mode automatique.
+</Description>
+    <Consequences>Le système de contrôle de la production ne pourra pas journaliser les données dans la base de données.
+</Consequences>
+    <Actions>Passez en mode automatique, puis réessayez.
+</Actions>
+  </Message>
+</Domain>

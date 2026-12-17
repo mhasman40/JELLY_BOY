@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac konfigurációs hiba</Title>
+    <Description>A PROC-ban megadott jelnevek nem találhatók az EIO-ban.</Description>
+    <Actions>Ellenőrizze a PROC config és az EIO config elemeket.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac konfigurációs hiba</Title>
+    <Description>Hiba történt az I/O felé történő csatlakozások létrehozása közben.</Description>
+    <Actions>Ellenőrizze a PROC config és az EIO config elemeket.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac konfigurációs hiba</Title>
+    <Description>A SmarTac nem tudta megtalálni ezt: <p /><arg format="%s" ordinal="1" /><p />a PROC konfigurációjában.</Description>
+    <Causes>Hibás PROC konfigurációs fájl lett betöltve.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac konfigurációs hiba</Title>
+    <Description>A SmarTac megpróbált hozzáférni egy illegális típushoz: <p /><arg format="%s" ordinal="1" /><p />a PROC konfigurációjában.</Description>
+    <Causes>Hibás PROC konfigurációs fájl lett betöltve.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac konfigurációs hiba</Title>
+    <Description>A SmarTac ismeretlen hibát tapasztalt, amikor megpróbált hozzáférni ehhez:<p /><arg format="%s" ordinal="1" /><p />PROC konfigurációjában.</Description>
+    <Causes>Hibás PROC konfigurációs fájl lett betöltve.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac eredmény</Title>
+    <Description>Keresési eredmény:  <arg format="%s" ordinal="1" /><p /><p />Keresési típus:  1D keresés<p />Keresési név: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac keresés felülírása</Title>
+    <Description>Az opcionális határérték túllépve a Search_1D-n!<p /><p />Keresés neve: <arg format="%s" ordinal="1" /><p />Az eltolás nagyságrendje: <arg format="%s" ordinal="2" /><p />A jelenlegi határérték: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac keresés felülírása</Title>
+    <Description>Alapértelmezett keresési eredmény kiválasztva a sikertelen keresés után.<p />Manuális felülírás kiválasztva.<p /><p />Keresési típus:  1D keresés<p />Keresési név:  <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac eredmény</Title>
+    <Description>Alkatrész érzékelve.<p /><p />Keresési típus: Alkatrész keresése</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac keresés felülírása</Title>
+    <Description>Alapértelmezett keresési eredmény kiválasztva.<p />Nem található alkatrész az alkatrész keresése közben.<p /><p />„TRUE” értékű manuális felülírás kiválasztva.<p /><p />Keresési típus:  Alkatrész keresése</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac keresés felülírása</Title>
+    <Description>Alapértelmezett keresési eredmény kiválasztva.<p />Nem található alkatrész az alkatrész keresése közben.<p /><p />„FALSE” értékű manuális felülírás kiválasztva.<p /><p />Keresési típus:  Alkatrész keresése</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac eredmény</Title>
+    <Description>Hely eredménye:  <arg format="%s" ordinal="1" /><p />Szélesség eredménye:  <arg format="%s" ordinal="2" /><p /><p />Keresési típus:  Horony<p />Keresési név:  <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac keresés felülírása</Title>
+    <Description>Alapértelmezett keresési eredmény kiválasztva a sikertelen horonykeresés után.<p />Manuális felülírás kiválasztva.<p /><p />Keresési típus:  Horony<p />Keresési név:  <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac szöveghiba</Title>
+    <Description>A SmarTac nem tudott hozzáférni a szöveghez.<p />Megadott index: <arg format="%s" ordinal="1" /><p />Szöveges táblázat: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>A SmarTac nem tudja megfelelően megjeleníteni az üzeneteket.</Consequences>
+    <Actions>Jelentse az ABB-nek.</Actions>
+  </Message>
+</Domain>

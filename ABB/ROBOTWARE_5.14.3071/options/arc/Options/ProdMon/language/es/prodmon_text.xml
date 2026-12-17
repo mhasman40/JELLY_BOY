@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="prodmon_text" Language="es">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>Este módulo ha sido creado desde un programa.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Fecha de creación</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Hora de creación</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>Algunas soldaduras de esta pieza están incompletas o han sido</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>marcadas como resultados de poca calidad. Marque la pieza para su inspección.</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Pieza</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>Número esperado de cordones</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>Longitud soldada</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Lista de cordones defectuosos</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>Monitor de producción</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>soldaduras</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>de un total de</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>total</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

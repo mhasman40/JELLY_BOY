@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="hu" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Navigátor konfigurációs hiba</Title>
+    <Description>Navigátor konfigurációs hiba. A(z) <arg format="%s" ordinal="1" /> I/O nem található.</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Navigátor konfigurációs hiba</Title>
+    <Description>Navigátor konfigurációs hiba. A navigátor nem tudta megtalálni ezt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Navigátor konfigurációs hiba</Title>
+    <Description>Navigátor konfigurációs hiba. A navigátor illegális típust próbált meg elérni: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Navigátor konfigurációs hiba</Title>
+    <Description>Navigátor konfigurációs hiba. A navigátor ismeretlen hibát tapasztalt, miközben megpróbálta elérni a következőt: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> a PROC konfigurációjában.</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Navigátor hiba</Title>
+    <Description>A(z) <arg format="%s" ordinal="1" /> nevű gömb nem azonosítható.</Description>
+    <Causes>A névleges pont nem rendelkezik elegendő pontossággal.<p />A keresési sugár túl kicsi.</Causes>
+  </Message>
+  <Message number="1756" eDefine="">
+    <Title>Navigátor konfigurációja miatti figyelmeztetés</Title>
+    <Description>A navigátor konfigurálatlan I/O-val rendelkezik.</Description>
+  </Message>
+</Domain>

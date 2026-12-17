@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="dk">
+  <Text Name="10">
+    <Value>Ikke tilgængeligt</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Delregistrering simuleret.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Registrering af fraværende dele simuleret.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Del registreret</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Ingen del registreret</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> SmarTac-aktivering mislykkedes.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>FORSØG IGEN: Forsøger at aktivere og søge</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> igen.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>TILBAGE: Fortsætter programmet med</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> standardsøgeresultatet.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>AFBRYD: Sender fejl til opkaldsrutine</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Vælg handling:</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Registrer med kop og tråd.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Del ikke fundet.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>FORSØG IGEN: Forsøger at søge igen med</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> slutpunktet flyttet 50%</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Del registreret ved søgningens start.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> startpunktet flyttet 50%</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Rille ikke fundet.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Rillesøgningen mislykkedes.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>FORSØG IGEN: Forsøger at søge igen.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Søgeresultatet er uden for det angivne.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Forskydning =</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Størrelsen af forskydningen =</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Den forudindstillet grænse =</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK: Fortsætter programudførslen.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>REGISTRER: Fortsætter programmet med</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> registreringsværdien TRUE.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>AFVIS: Fortsætter programmet med</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> registreringsværdien FALSE.</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>FORSØG IGEN</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>REGISTRER</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>AFVIS</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>AFBRYD</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>TILBAGE</Value>
+    <Comment>ingen</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>ingen</Comment>
+  </Text>
+</Resource>

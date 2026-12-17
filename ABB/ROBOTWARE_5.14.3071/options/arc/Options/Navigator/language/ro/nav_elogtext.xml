@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ro" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1750" max="1799">
+  <Message number="1751" eDefine="">
+    <Title>Eroare configurare navigator</Title>
+    <Description>Eroare configurare navigator. NU s-a găsit I/O <arg format="%s" ordinal="1" />.</Description>
+  </Message>
+  <Message number="1752" eDefine="">
+    <Title>Eroare configurare navigator</Title>
+    <Description>Eroare configurare navigator. Navigatorul nu a putut găsi: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1753" eDefine="">
+    <Title>Eroare configurare navigator</Title>
+    <Description>Eroare configurare navigator. Navigatorul a încercat să acceseze un tip ilegal: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1754" eDefine="">
+    <Title>Eroare configurare navigator</Title>
+    <Description>Eroare configurare navigator. Navigatorul a suferit o eroare necunoscută încercând să acceseze: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> în configuraţia PROC.</Description>
+  </Message>
+  <Message number="1755" eDefine="">
+    <Title>Eroare navigator</Title>
+    <Description>Sfera numită <arg format="%s" ordinal="1" /> nu a putut fi localizată.</Description>
+    <Causes>Punctul nominal nu este suficient de precis.<p />Raza de căutare este prea mică.</Causes>
+  </Message>
+  <Message number="1756" eDefine=""><Title>Avertizare configurare navigator</Title><Description>Navigatorul are semnale I/O neconfigurate.</Description></Message>
+</Domain>

@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ja" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>無効な調整パラメータ</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p />コンテキスト： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> は有効な調整パラメータではありません。 <p /><p />MIGROBTUNEは20～29と31～41のパラメータを使用できます。<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>無効なスケジュール番号</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p />コンテキスト： <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> は有効なスケジュール番号ではありません。<p /><p />MigRobTuneでは1～99のスケジュールしか使用できません。<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>サポートされていないSIDファイル</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p />コンテキスト： <arg format="%s" ordinal="2" /><p /><p />このSIDファイルバージョンはサポートされていません。<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>デフォルトの入出力ユニットが指定されていません</Title>
+    <Description>タスク： <arg format="%s" ordinal="1" /><p /><p />デフォルトの入出力ユニットが指定されていません。<p />InstancePath：/PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />属性： use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>設定データが見つかりません</Title>
+    <Description>タスク：<arg format="%.16s" ordinal="1" /><p /><p />InstancePath： <arg format="%s" ordinal="2" /><p />属性： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>スケジュールが存在しない</Title>
+    <Description>このスケジュールは <arg format="%s" ordinal="2" /> 電源 <arg format="%s" ordinal="3" />（ <arg format="%.16s" ordinal="1" />内）に存在しません。<p /></Description>
+    <Consequences>予測通りの溶接結果は得られません。</Consequences>
+    <Actions>溶接命令を使用する前に、スケジュールが作成されていることを確認します。</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>プログラムメモリエラー（EPROM）</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />のプログラムメモリが破損しています。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>マシンを再起動します。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>ミクロプロセッサRAMエラー</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />内で、ミクロプロセッサが内部メモリの印刷／読み込みを実行できませんでした。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>マシンを再起動します。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>外部RAMエラー</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />内で、ミクロプロセッサが外部メモリの印刷／読み込みを実行できませんでした。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>マシンを再起動します。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>5V電源が低下している</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />の電源電圧が低すぎます。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>現在の溶接プロセスが停止し、開始できなくなります。</Consequences>
+    <Actions>本線電源を切ってユニットをリセットします。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>中間DC電圧が許容範囲内にない</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />の電圧が高すぎるか、または低すぎます。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>電源ユニットが停止し、起動できなくなります。</Consequences>
+    <Causes>電圧が高くなりすぎる原因として、本線電源での激しい過渡電流が発生しているか、電源が弱すぎる（電源の高インダクタンスまたはフェーズがない）ことが考えられます。</Causes>
+    <Actions>本線電源を切ってユニットをリセットします。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>高温</Title>
+    <Description>熱的オーバーロードカットがユニット <arg format="%s" ordinal="1" />内で作動しています。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>現在の溶接プロセスが停止し、カットアウトがリセットされるまで再開できません。</Consequences>
+    <Actions>冷却空気の吸入口または排出口が、ごみなどによって詰まっていないことを確認します。使用中の負荷サイクルを点検し、機器がオーバーロードしていないことを確認します。</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>高一次電流</Title>
+    <Description>電源ユニット <arg format="%s" ordinal="1" /> が、供給元のDC電圧から電流を取りすぎています。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>電源ユニットが停止し、起動できなくなります。</Consequences>
+    <Actions>本線電源を切ってユニットをリセットします。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>バッテリ電圧または電源が低下している</Title>
+    <Description>ユニット： <arg format="%s" ordinal="1" /><p />内部ユニットに関する記述を参照してください： <arg format="%s" ordinal="3" /><p /><p />WDU：バッテリの電圧低下+3 V<p />ユニット <arg format="%s" ordinal="1" />のバッテリ電圧が低すぎます。バッテリを交換しないと、保存されているデータがすべて失われます。<p /><p />PS：+15 V電源<p />ユニット <arg format="%s" ordinal="1" />の電源が高すぎるか、または低すぎます。<p /><p />障害コード： <arg format="%s" ordinal="2" /></Description>
+    <Actions>サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>-15 V電源</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />の電源が高すぎるか、または低すぎます。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>+24 V電源</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />の電源が高すぎるか、または低すぎます。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>電流サーボ／ワイヤ速度サーボエラー</Title>
+    <Description>入出力ユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>通信エラー（警告）</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />において、システムのCANバスの負荷が一時的に高くなりすぎています。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>電源ユニット／ワイヤ供給ユニットで、溶接データユニットとの交信を失いました。</Consequences>
+    <Actions>すべての機器が適切に接続されていることを確認します。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  
+  <Message number="1869" eDefine="">
+    <Title>通信エラー</Title>
+    <Description>負荷が高くなりすぎたため、システムのCANバスが作業を一時的に停止しています。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>現在の溶接プロセスは停止します。</Consequences>
+    <Actions>すべての機器が適切に接続されていることを確認します。本線電源を切ってユニットをリセットします。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>メッセージが消失した</Title>
+    <Description>ミクロプロセッサが受信メッセージを適切な早さでプロセスできないため、ユニット <arg format="%s" ordinal="1" />で情報が消失しています。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>本線電源を切ってユニットをリセットします。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  
+  <Message number="1872" eDefine="">
+    <Title>MEKとの交信を失った</Title>
+    <Description>ユニット： <arg format="%s" ordinal="1" /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>交信を失った</Title>
+    <Description>溶接データユニット（WDU）が、ユニット <arg format="%s" ordinal="1" />の電源ユニット（PS）との交信を失いました。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>現在の溶接プロセスは停止します。</Consequences>
+    <Actions>ケーブルを点検します。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>バッテリによって電源供給されているデータメモリRAMでメモリエラーが発生している</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />のバッテリが電圧を供給できなくなりました。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>本線電源を切ってユニットをリセットします。溶接データユニットはリセットされます。</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>許可されていない設定値がRAMに保存されている</Title>
+    <Description>許可されていない値が、ユニット <arg format="%s" ordinal="1" />における起動時に検出されました。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>溶接データユニットに保存されているデータをすべて削除します。<p />本線電源を切ってユニットをリセットします。溶接ユニットはリセットされます。</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>互換性のない設定値がRAMに保存されている</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />において、許可されていない溶接データの組み合わせが指定されています。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>本線電源を切ってユニットをリセットします。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>転送バッファのオーバーフロー</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />において、溶接データユニットが他のユニットへ情報を適切な早さで転送できません。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>本線電源を切ってユニットをリセットします。</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>受信側バッファのオーバーフロー</Title>
+    <Description>溶接データユニットが、他のユニットからの情報を適切な早さで処理できません。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>本線電源を切ってユニットをリセットします。</Actions>
+  </Message>
+  
+  <Message number="1880" eDefine="">
+    <Title>互換性のない溶接データフォーマット</Title>
+    <Description>入出力ユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>プログラムエラー</Title>
+    <Description>何らかの問題が発生したため、ユニット <arg format="%s" ordinal="1" />のプログラムにおいて、プロセッサが通常の操作を実行できません。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Consequences>プログラムは自動的に再起動します。現在の溶接処理は停止します。</Consequences>
+    <Actions>溶接中の溶接プログラムの処理を確認します。障害が再発する場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  
+  <Message number="1883" eDefine="">
+    <Title>プログラムデータが消失した</Title>
+    <Description>ユニット <arg format="%s" ordinal="1" />でプログラムを実行できません。<p /><p />障害コード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /></Description>
+    <Actions>本線電源を切ってユニットをリセットします。障害を除去できない場合は、サービス担当者までご連絡ください。</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>水流がない</Title>
+    <Description>入出力ユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>TIGカードとの交信を失った</Title>
+    <Description>入出力ユニット： <arg format="%s" ordinal="1" /><p />エラーコード： <arg format="%s" ordinal="2" /><p />内部ユニット： <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

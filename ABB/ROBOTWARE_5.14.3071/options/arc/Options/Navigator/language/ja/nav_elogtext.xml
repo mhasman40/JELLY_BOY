@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ja" elogTextVersion="1.0" min="1750" max="1799">
+<Message number="1751" eDefine="">
+<Title>ナビゲーター構成エラー
+</Title>
+<Description>ナビゲーターの構成エラーです。入出力 <arg format="%s" ordinal="1" /> が見つかりませんでした。
+</Description>
+</Message>
+<Message number="1752" eDefine="">
+<Title>ナビゲーター構成エラー
+</Title>
+<Description>ナビゲーターの構成エラーです。ナビゲーターは次のアイテムを見つけることができませんでした：PROC 構成内の <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" />
+</Description>
+</Message>
+<Message number="1753" eDefine="">
+<Title>ナビゲーター構成エラー
+</Title>
+<Description>ナビゲーターの構成エラーです。ナビゲーターは次のリーガルタイプにアクセスしようと試みました：PROC 構成内の <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" />
+</Description>
+</Message>
+<Message number="1754" eDefine="">
+<Title>ナビゲーター構成エラー
+</Title>
+<Description>ナビゲーターの構成エラーです。ナビゲーターは次のアイテムにアクセスしようとして未知のエラーが発生しました：PROC 構成内の <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" />
+</Description>
+</Message>
+<Message number="1755" eDefine="">
+<Title>ナビゲーターのエラー
+</Title>
+<Description><arg format="%s" ordinal="1" /> という名前の Sphere をローカライズできませんでした。
+</Description>
+<Causes>通常ポイントには適切な精度がありません。<p />検索半径が小さすぎます。
+</Causes>
+</Message>
+<Message number="1756" eDefine="">
+<Title>ナビゲーター構成警告
+</Title>
+<Description>ナビゲーターに構成されていない入出力があります。
+</Description>
+</Message>
+</Domain>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="wdm_text" Language="en">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>WDM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Hegesztési adatfigyelõ</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Feszültség</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>V</Value>
+    <Comment>voltage unit</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>feszültség</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Áramerõsség</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>A</Value>
+    <Comment>current unit</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>áramerõsség:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Külsõ</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>külsõ</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Aux_1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Aux_2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>kisebb</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Kisebb</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>nagyobb</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Nagyobb</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Aláírás</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>aláírás</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>stabilitás</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Stabilitás</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>minõség</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Minõség</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Egyenletesség</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>egyenletesség</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Betanítás</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>betanult ciklusok</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Betanult ciklusok:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>tûréshatár</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Tûréshatár</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>WDM konfigurációja elindítva</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>WDM konfigurációja kész</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>elsõ külsõ jel</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>második külsõ jel</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>A hegesztési adatmonitor feszültséget talált</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>A hegesztési adatmonitor áramerõsséget talált</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>A hegesztési adatmonitor 1. külsõ eszközt  talált</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>A hegesztési adatmonitor 2. külsõ eszközt  talált</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>áthágás itt:</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>feladatban</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Mért érték</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Alsó határérték</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Felsõ határérték</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

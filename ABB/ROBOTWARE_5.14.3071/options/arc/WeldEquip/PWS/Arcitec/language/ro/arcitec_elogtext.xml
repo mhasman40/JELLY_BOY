@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ro" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1849">
+  <Message number="1800" eDefine="">
+    <Title>Parametru de reglare ilegal</Title>
+    <Description>
+      Sarcină:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /> <p /><p /><arg format="%s" ordinal="3" /> nu este un parametru de reglare valid. <p /><p />Arcitune permite doar parametrii 20 la 29 şi 31 la 41.<p />
+    </Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Număr de secvenţă ilegal</Title>
+    <Description>
+      Sarcină:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /> <p /><p /><arg format="%s" ordinal="3" /> nu este un număr de secvenţă valid. <p /><p />Arcitune permite doar secvenţele 1 la 99.<p />
+    </Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>Versiune fişier SID neacceptată</Title>
+    <Description>
+      Sarcină:<arg format="%.16s" ordinal="1" /><p />Context: <arg format="%s" ordinal="2" /><p /><p />Versiunea de fişier SID nu este acceptată.<p />
+    </Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Unitatea I/O implicită nu este specificată</Title>
+    <Description>
+      Sarcină:<arg format="%.16s" ordinal="1" /> <p /><p />Nicio unitate I/O implicită specificată<p />InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /> <p />Atribut: use_default_io
+    </Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Date configurare negăsite</Title>
+    <Description>
+      Sarcină:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Atribut: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>Eroare EPROM</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" />
+    </Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>Eroare RAM</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" />
+    </Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Eroare RAM extern</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" />
+    </Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Eroare tensiune sursă alimentare 5V</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Eroare tensiune înaltă c.c.</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p /><p />
+    </Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Eroare temperatură înaltă</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Eroare curent primar înalt</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>Eroare tensiune c.c.</Title>
+    <Description>
+      WDU: 3 V (baterie)<p />PS: +15 VC<p /><p />Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" />
+    </Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>Eroare tensiune c.c.</Title>
+    <Description>
+      PS: -15 VC<p /><p />Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>Eroare tensiune c.c.</Title>
+    <Description>
+      PS: +15 VB<p /><p />Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Eroare curent servo / viteză transmisie servo</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Eroare comunicare</Title>
+    <Description>
+      Avertizare magistrală internă.<p /><p />Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Eroare comunicare</Title>
+    <Description>
+      Magistrala internă este oprită.<p /><p />Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Mesaj pierdut</Title>
+    <Description>
+      Un mesaj s-a pierdut pe magistrala internă.<p /><p />Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>Contact pierdut cu MEK</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>Contact pierdut cu LUD</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Eroare memorie cauzată de baterie</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Setări neacceptate</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Setări incompatibile</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Depăşire tampon de transmisie</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Depăşire tampon de recepţie</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Format date sudură incompatibil</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Eroare monitorizare</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Depăşire de stivă</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Lipsă flux apă</Title>
+    <Description>
+      Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p />
+    </Description>
+  </Message>
+  <Message number="1834" eDefine=""><Title>Pierdut contactul cu cardul TIG</Title><Description> Unitate I/O: <arg format="%s" ordinal="1" /><p />Cod eroare: <arg format="%s" ordinal="2" /><p />Unitate internă: <arg format="%s" ordinal="3" /><p /></Description></Message>
+</Domain>

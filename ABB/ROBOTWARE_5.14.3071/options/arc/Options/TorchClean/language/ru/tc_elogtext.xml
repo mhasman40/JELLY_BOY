@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="1700" max="1749">
+	<Message number="1701" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок MechClean. Ввод-вывод <arg format="%s" ordinal="1" /> НЕ найден.</Description>
+	</Message>
+	<Message number="1702" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок MechClean. Проверьте домен конфигурации PROC.</Description>
+	</Message>
+	<Message number="1703" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок MechClean. Службы горелок не смогли найти: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1704" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок MechClean. Службы горелок пытались получить доступ к недопустимому типу: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1705" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок MechClean. Службы горелок возвратили неизвестную ошибку при попытке доступа: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1706" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок Wirecut. Службы горелок не смогли найти: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1707" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок Wirecut. Службы горелок пытались получить доступ к недопустимому типу: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1708" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок Wirecut. Службы горелок возвратили неизвестную ошибку при попытке доступа: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1709" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации службы горелок Wirecut. Ввод-вывод <arg format="%s" ordinal="1" /> НЕ найден.</Description>
+	</Message>
+	<Message number="1710" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок MechClean. Проверьте домен конфигурации PROC.</Description>
+	</Message>
+	<Message number="1711" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок Spray. Проверьте домен конфигурации PROC.</Description>
+	</Message>
+	<Message number="1712" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок Spray. Службы горелок не смогли найти: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1713" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок Spray. Службы горелок пытались получить доступ к недопустимому типу: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1714" eDefine="">
+		<Title>Ошибка служб горелок</Title>
+		<Description>Ошибка конфигурации служб горелок Spray. Службы горелок возвратили неизвестную ошибку при попытке доступа: <arg format="%s" ordinal="1" />/<arg format="%s" ordinal="2" /> в конфигурации PROC.</Description>
+	</Message>
+	<Message number="1715" eDefine="">
+		<Title>Предупреждение служб горелок</Title>
+		<Description>Не настроена система ввода-вывода служб горелок Spray.</Description>
+	</Message>
+	<Message number="1716" eDefine="">
+		<Title>Предупреждение служб горелок</Title>
+		<Description>Не настроена система ввода-вывода служб горелок Wirecut.</Description>
+	</Message>
+	<Message number="1717" eDefine="">
+		<Title>Предупреждение служб горелок</Title>
+		<Description>Не настроена система ввода-вывода служб горелок MechClean.</Description>
+	</Message>
+</Domain>

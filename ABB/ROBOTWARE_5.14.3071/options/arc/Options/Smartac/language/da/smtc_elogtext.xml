@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="da" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac-konfigurationsfejl</Title>
+    <Description>De signalnavne, der findes i PROC, kan ikke findes i EIO.</Description>
+    <Actions>Kontroller PROC-konfigurationen og EIO-konfigurationen.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac-konfigurationsfejl</Title>
+    <Description>Der opstod en fejl under forsøg på at etablere forbindelser til I/O.</Description>
+    <Actions>Kontroller PROC-konfigurationen og EIO-konfigurationen.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac-konfigurationsfejl</Title>
+    <Description>SmarTac kunne ikke finde:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Causes>Der er indlæst en fejlbehæftet PROC-konfigurationsfil.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac-konfigurationsfejl</Title>
+    <Description>SmarTac prøvede at oprette adgang til en ugyldig type:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Causes>Der er indlæst en fejlbehæftet PROC-konfigurationsfil.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac-konfigurationsfejl</Title>
+    <Description>SmarTac genererede en ukendt fejl under forsøg på at få adgang til:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Causes>Der er indlæst en fejlbehæftet PROC-konfigurationsfil.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac-resultat</Title>
+    <Description>Søgeresultat: <arg format="%s" ordinal="1" /><p /><p />Søgetype: Søge-1D<p />Søgenavn: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>Tilsidesættelse ved SmarTac-søgning</Title>
+    <Description>Den valgfri grænse er overskredet på Search_1D!<p /><p />Søgenavn: <arg format="%s" ordinal="1" /><p />Størrelsen af forskydningen = <arg format="%s" ordinal="2" /><p />Den forudindstillet grænse = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>Tilsidesættelse ved SmarTac-søgning</Title>
+    <Description>Det standardsøgeresultat, der vælges efter en mislykket søgning.<p />Den valgte manuelle tilsidesættelse.<p /><p />Søgetype: Søge-1D<p />Søgenavn: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac-resultat</Title>
+    <Description>Del fundet.<p /><p />Søgetype: Delsøgning</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>Tilsidesættelse ved SmarTac-søgning</Title>
+    <Description>Det valgte standardsøgeresultat.<p />Der blev ikke fundet nogen dele under delsøgningen.<p /><p />Den manuelle tilsidesættelse "TRUE" er valgt.<p /><p />Søgetype: Delsøgning</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>Tilsidesættelse ved SmarTac-søgning</Title>
+    <Description>Det valgte standardsøgeresultat.<p />Der blev ikke fundet nogen dele under delsøgningen.<p /><p />Den manuelle tilsidesættelse "FALSE" er valgt.<p /><p />Søgetype: Delsøgning</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac-resultat</Title>
+    <Description>Placeringsresultat: <arg format="%s" ordinal="1" /><p />Bredderesultat: <arg format="%s" ordinal="2" /><p /><p />Søgetype: Rille<p />Søgenavn: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>Tilsidesættelse ved SmarTac-søgning</Title>
+    <Description>Det standardsøgeresultat, der vælges efter en mislykket rillesøgning.<p />Den valgte manuelle tilsidesættelse.<p /><p />Søgetype: Rille<p />Søgenavn: <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac-tekstfejl</Title>
+    <Description>SmarTac kunne ikke få adgang til teksten.<p />Angivet indeks: <arg format="%s" ordinal="1" /><p />Teksttabel: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac vil ikke kunne vise meddelelser korrekt.</Consequences>
+    <Actions>Rapporter hændelsen til ABB.</Actions>
+  </Message>
+</Domain>

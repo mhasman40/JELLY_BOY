@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="cs" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Neplatný parametr vylaďování</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> není platný parametr vylaďování. <p /><p />Funkce MigRobTune povoluje parametry 20 až 29 a 31 až 41.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Neplatné číslo plánu</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> není platné číslo plánu. <p /><p /> Funkce MigRobTune povoluje pouze plány 1 až 99.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>Nepodporovaný soubor SID</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p />Kontext: <arg format="%s" ordinal="2" /><p /><p />Verze souboru SID není podporovaná.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>Není určena výchozí V/V jednotka</Title>
+    <Description>Úloha: <arg format="%s" ordinal="1" /><p /><p />Není určena výchozí V/V jednotka.<p />InstancePath: /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Atribut: use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Konfigurační data nebyla nalezena</Title>
+    <Description>Úloha:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Atribut: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>Plán neexistuje</Title>
+    <Description>Plán <arg format="%s" ordinal="2" /> neexistuje v napájecím zdroji <arg format="%s" ordinal="3" />, v <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Výsledky svařování nebudou odpovídat očekávání.</Consequences>
+    <Actions>Před použitím plánu v instrukci svařování se ujistěte, že je plán vytvořen.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Chyba paměti programu (EPROM)</Title>
+    <Description>Paměť programu v jednotce <arg format="%s" ordinal="1" /> je poškozena.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Restartujte zařízení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>Chyba paměti RAM mikroprocesoru</Title>
+    <Description>Mikroprocesor nemůže zapisovat/číst interní paměť v jednotce <arg format="%s" ordinal="1" />.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Restartujte zařízení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Chyba externí RAM</Title>
+    <Description>Mikroprocesor nemůže použít/přečíst externí paměť v jednotce <arg format="%s" ordinal="1" />.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Restartujte zařízení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>Nízké napájecí napětí 5 V</Title>
+    <Description>Napájecí napětí v jednotce <arg format="%s" ordinal="1" /> je příliš nízké.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Aktuální svařovací proces byl zastaven a je zablokováno nové spuštění.</Consequences>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>Střední ss. napětí je mimo rozsah</Title>
+    <Description>Napětí v jednotce <arg format="%s" ordinal="1" /> je příliš vysoké nebo nízké.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Napájecí jednotka byla zastavena a nelze ji znovu spustit.</Consequences>
+    <Causes>Příliš vysoké napětí může být způsobeno velkými transientními přechody na hlavním napájení nebo slabým napájením (vysoká indukce zdroje nebo chybějící fáze).</Causes>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Vysoká teplota</Title>
+    <Description>Byla aktivována teplotní pojistka v jednotce <arg format="%s" ordinal="1" />.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Aktuální svařovací proces byl zastaven a nelze jej znovu spustit, dokud nebude pojistka resetována.</Consequences>
+    <Actions>Zkontrolujte, zda nejsou vstupní a výstupní větrací otvory zakryty nebo zaneseny prachem. Zkontrolujte použitý pracovní cyklus a ujistěte se, zda není zařízení přetížené.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Vysoký primární proud</Title>
+    <Description>Napájecí jednotka <arg format="%s" ordinal="1" /> odebírá příliš mnoho ss. napájecího napětí.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Napájecí jednotka byla zastavena a nelze ji znovu spustit.</Consequences>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Nízké napětí baterie nebo zdroje napájení</Title>
+    <Description>Jednotka: <arg format="%s" ordinal="1" /><p />Viz popis odpovídající interní jednotky: <arg format="%s" ordinal="3" /><p /><p />WDU: Nízké napětí baterie +3 V <p />Napětí baterie v jednotce <arg format="%s" ordinal="1" /> je příliš nízké. Nebude-li baterie vyměněna, budou všechna data ztracena.<p /><p />PS: napájecí napětí +15 V<p />Napájecí napětí jednotky <arg format="%s" ordinal="1" /> je příliš nízké nebo vysoké.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>Napájecí napětí -15 V</Title>
+    <Description>Napájecí napětí jednotky <arg format="%s" ordinal="1" /> je příliš nízké nebo vysoké.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>Napájecí napětí +24 V</Title>
+    <Description>Napájecí napětí jednotky <arg format="%s" ordinal="1" /> je příliš nízké nebo vysoké.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Chyba serva proudu / serva posuvu drátu</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Chyba komunikace (varování)</Title>
+    <Description>Zátěž systémové sběrnice CAN-bus v jednotce <arg format="%s" ordinal="1" /> je dočasně příliš vysoká.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Napájecí jednotka/jednotka posuvu drátu ztratila kontakt s jednotkou dat svařování.</Consequences>
+    <Actions>Zkontrolujte, zda jsou všechna zařízení správně propojena. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  
+  <Message number="1869" eDefine="">
+    <Title>Chyba komunikace</Title>
+    <Description>Systémová sběrnice CAN-bus byla dočasně zastavena kvůli přetížení.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Aktuální svařování bylo zastaveno.</Consequences>
+    <Actions>Zkontrolujte, zda jsou všechna zařízení správně propojena. Resetujte jednotku vypnutím hlavního napájení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Zprávy byly ztraceny</Title>
+    <Description>Mikroprocesor nebyl schopen včas zpracovat příchozí zprávy a došlo ke ztrátě dat v jednotce <arg format="%s" ordinal="1" />.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  
+  <Message number="1872" eDefine="">
+    <Title>Byl ztracen kontakt s jednotkou MEK</Title>
+    <Description>Jednotka: <arg format="%s" ordinal="1" /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Jednotky ztratily kontakt</Title>
+    <Description>Jednotka dat svařování (WDU) ztratila kontakt s napájecí jednotkou (PS) v jednotce <arg format="%s" ordinal="1" />.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Aktuální svařování bylo zastaveno.</Consequences>
+    <Actions>Zkontrolujte kabely. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Chyba baterií zálohované datové paměti RAM</Title>
+    <Description>Došlo k poklesu napětí baterie v jednotce <arg format="%s" ordinal="1" />.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení. Jednotka dat svařování byla resetována.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>V paměti RAM jsou uložené nepovolené nastavené hodnoty</Title>
+    <Description>Při spouštění jednotky <arg format="%s" ordinal="1" /> byly objeveny nepovolené hodnoty.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Odstraňte všechna data obsažená v jednotce dat svařování.<p />Resetujte jednotku vypnutím hlavního napájení. Jednotka dat svařování byla resetována.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>V paměti RAM jsou uložené nekompatibilní nastavené hodnoty</Title>
+    <Description>Pro jednotku <arg format="%s" ordinal="1" /> byly nastaveny nepovolené kombinace dat svařování.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Přetečení odesílací vyrovnávací paměti</Title>
+    <Description>Jednotka dat svařování nebyla schopna včas odeslat informace ostatním jednotkám, jednotka <arg format="%s" ordinal="1" />.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Přetečení přijímací vyrovnávací paměti</Title>
+    <Description>Jednotka dat svařování nebyla schopna včas zpracovat informace od ostatních jednotek.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení.</Actions>
+  </Message>
+  
+  <Message number="1880" eDefine="">
+    <Title>Nekompatibilní formát dat svaru</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Chyba programu</Title>
+    <Description>Určité okolnosti zabránily procesoru ve správném provedení programu v jednotce <arg format="%s" ordinal="1" />.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Program bude restartován automaticky. Aktuální svařování bude zastaveno.</Consequences>
+    <Actions>Zkontrolujte běh svařovacího programu během svařování. Pokud se chyba zopakuje, obraťte se na servisního technika.</Actions>
+  </Message>
+  
+  <Message number="1883" eDefine="">
+    <Title>Ztracena data programu</Title>
+    <Description>Provádění programu v jednotce <arg format="%s" ordinal="1" /> nepracuje.<p /><p />Kód poruchy: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Resetujte jednotku vypnutím hlavního napájení. Pokud chyba přetrvává, obraťte se na servisního technika.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>Žádný průtok vody</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>Byl ztracen kontakt s kartou TIG</Title>
+    <Description>V/V jednotka: <arg format="%s" ordinal="1" /><p />Kód chyby: <arg format="%s" ordinal="2" /><p />Interní jednotka: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

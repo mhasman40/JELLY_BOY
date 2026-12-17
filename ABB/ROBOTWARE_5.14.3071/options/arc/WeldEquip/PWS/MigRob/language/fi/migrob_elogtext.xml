@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fi" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1850" max="1885">
+  <Message number="1850" eDefine="">
+    <Title>Virheellinen säätöparametri</Title>
+    <Description>Taski: <arg format="%.16s" ordinal="1" /><p />Konteksti: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ei ole kelvollinen säätöparametri. <p /><p />MigRobTune sallii parametrit 20–29 ja 31–41.<p /></Description>
+  </Message>
+  <Message number="1851" eDefine="">
+    <Title>Virheellinen taulukkonumero</Title>
+    <Description>Taski:<arg format="%.16s" ordinal="1" /><p />Konteksti: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ei ole kelvollinen taulukkonumero. <p /><p />MigRobTune sallii vain taulukot välillä 1–99.<p /></Description>
+  </Message>
+  <Message number="1852" eDefine="">
+    <Title>Ei tuettu SID-tiedosto</Title>
+    <Description>Taski: <arg format="%.16s" ordinal="1" /><p />Konteksti: <arg format="%s" ordinal="2" /><p /><p />SID-tiedoston versiota ei tueta.<p /></Description>
+  </Message>
+  <Message number="1853" eDefine="">
+    <Title>I/O-oletusyksikköä ei ole määritetty</Title>
+    <Description>Taski: <arg format="%s" ordinal="1" /><p /><p />I/O-oletusyksikköä ei ole määritetty.<p />InstancePath: /PROC/MIGROB_USER_PROP/<arg format="%s" ordinal="1" /><p />Määrite: use_default_io</Description>
+  </Message>
+  <Message number="1854" eDefine="">
+    <Title>Konfiguraatiodataa ei löydy</Title>
+    <Description>Taski: <arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Määrite: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1855" eDefine="">
+    <Title>Taulukkoa ei ole olemassa.</Title>
+    <Description>Taulukko <arg format="%s" ordinal="2" /> ei ole virtalähteessä <arg format="%s" ordinal="3" />, kohteessa <arg format="%.16s" ordinal="1" />.<p /></Description>
+    <Consequences>Hitsaustulokset eivät ole odotusten mukaisia.</Consequences>
+    <Actions>Varmista, että taulukko on luotu, ennen kuin käytät sitä hitsauskäskyssä.</Actions>
+  </Message>
+  <Message number="1856" eDefine="">
+    <Title>Ohjelmamuistivirhe (EPROM)</Title>
+    <Description>Ohjelmamuisti on vaurioitunut yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Käynnistä kone uudelleen. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1857" eDefine="">
+    <Title>Mikroprosessori RAM-virhe</Title>
+    <Description>Mikroprosessori ei voi tulostaa tai lukea sisäistä muistia yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Käynnistä kone uudelleen. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1858" eDefine="">
+    <Title>Ulkoinen RAM-virhe</Title>
+    <Description>Mikroprosessori ei voi tulostaa tai lukea ulkoista muistia yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Käynnistä kone uudelleen. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1859" eDefine="">
+    <Title>5 V -virtalähde heikko</Title>
+    <Description>Virtalähteen jännite on liian matala yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Nykyinen hitsausprosessi on pysäytetty ja käynnistys on estetty.</Consequences>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1860" eDefine="">
+    <Title>Välipiirin DC jännite on rajojen ulkopuolella</Title>
+    <Description>Jännite on liian korkea tai liian matala yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Virtayksikkö on pysäytetty, eikä sitä voi käynnistää.</Consequences>
+    <Causes>Liian korkea jännite voi johtua useista transienteista päävirtasyötössä tai heikosta jännitesyötöstä (korkea virransyötön induktanssi tai puuttuva vaihe).</Causes>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö. Jos vika jatkuu, ota yhteys huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1861" eDefine="">
+    <Title>Korkea lämpötila</Title>
+    <Description>Lämmön ylikuormituskytkin on lauennut yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Nykyinen hitsausprosessi on pysäytetty eikä sitä voi käynnistää uudelleen, ennen kuin kytkin on kuitattu.</Consequences>
+    <Actions>Tarkista, ettei jäähdytysilman tulo- tai lähtöaukkojen edessä ole mitään eivätkä aukot ole tukkeutuneet liasta. Tarkasta käytettävä työkierto ja varmista, että laitetta ei ylikuormiteta.</Actions>
+  </Message>
+  <Message number="1862" eDefine="">
+    <Title>Korkea ensiövirta</Title>
+    <Description>Virtayksikkö <arg format="%s" ordinal="1" /> ottaa liian paljon virtaa lähteen tasavirtajännitteestä.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Virtayksikkö on pysäytetty, eikä sitä voi käynnistää.</Consequences>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1863" eDefine="">
+    <Title>Matala akun jännite tai heikko virtalähde</Title>
+    <Description>Yksikkö: <arg format="%s" ordinal="1" /><p />Katso sisäistä yksikköä koskeva kuvaus: <arg format="%s" ordinal="3" /><p /><p />WDU: Matala akun jännite +3 V <p />Akun jännite yksikössä  <arg format="%s" ordinal="1" /> on liian matala. Jos akkua ei vaihdeta, kaikki tallennetut tiedot menetetään.<p /><p />PS: +15 V -virtalähde<p />Virransyöttö on liian korkea tai liian matala yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1864" eDefine="">
+    <Title>-15 V -virtalähde</Title>
+    <Description>Tehonsyöttö on liian korkea tai liian matala yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1865" eDefine="">
+    <Title>+24 V -virtalähde</Title>
+    <Description>Tehonsyöttö on liian korkea tai liian matala yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1866" eDefine="">
+    <Title>Virtaservon / langan nopeusservon virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1867" eDefine="">
+    <Title>Yhteysvirhe (varoitus)</Title>
+    <Description>Järjestelmän CAN-väylän kuormitus on väliaikaisesti liian korkea yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Virtayksikkö/langansyöttöyksikkö on menettänyt yhteyden hitsaustietoyksikköön.</Consequences>
+    <Actions>Tarkista, että kaikki laitteet on kytketty oikein. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1869" eDefine="">
+    <Title>Yhteysvirhe</Title>
+    <Description>Järjestelmän CAN-väylä on väliaikaisesti keskeyttänyt toiminnan, koska kuormitus on liian suuri.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Nykyinen hitsausprosessi pysähtyy.</Consequences>
+    <Actions>Tarkista, että kaikki laitteet on kytketty oikein. Nollaa yksikkö katkaisemalla päävirransyöttö. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1870" eDefine="">
+    <Title>Sanomat menetetty</Title>
+    <Description>Mikroprosessori ei voi käsitellä tulevia viestejä riittävän nopeasti. Tiedot on menetetty yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1872" eDefine="">
+    <Title>MEK-yhteys on menetetty</Title>
+    <Description>Yksikkö: <arg format="%s" ordinal="1" /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1873" eDefine="">
+    <Title>Yhteys menetetty</Title>
+    <Description>Hitsausdatayksikkö (WDU) on menettänyt yhteyden virtayksikköön (PS) yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Nykyinen hitsausprosessi pysähtyy.</Consequences>
+    <Actions>Tarkista kaapelit. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1874" eDefine="">
+    <Title>Muistivirhe akusta virtansa saavassa RAM-datamuistissa</Title>
+    <Description>Akun jännite on hävinnyt yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö. Hitsausdatayksikkö on nollattu.</Actions>
+  </Message>
+  <Message number="1875" eDefine="">
+    <Title>Ei-sallittuja määritysarvoja tallennettu RAM-muistiin</Title>
+    <Description>Käynnistyksen yhteydessä on löydetty ei-sallittuja arvoja yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Poista kaikki tämän hitsausdatayksikön data.<p />Nollaa yksikkö katkaisemalla päävirran syöttö. Hitsausyksikkö on nollattu.</Actions>
+  </Message>
+  <Message number="1876" eDefine="">
+    <Title>Ei-yhteensopivia määritysarvoja tallennettu RAM-muistiin</Title>
+    <Description>Ei-sallittuja hitsausdatayhdistelmiä on määritetty yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1877" eDefine="">
+    <Title>Lähetyspuskurin ylivuoto</Title>
+    <Description>Hitsausdatayksikkö ei lähetä tietoja toiseen yksikköön riittävän nopeasti yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö.</Actions>
+  </Message>
+  <Message number="1878" eDefine="">
+    <Title>Vastaanottopuskurin ylivuoto</Title>
+    <Description>Hitsausdatayksikkö ei käsittele muiden yksikköjen lähettämiä tietoja riittävän nopeasti.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö.</Actions>
+  </Message>
+  <Message number="1880" eDefine="">
+    <Title>Hitsausdatan muoto ei ole yhteensopiva</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1881" eDefine="">
+    <Title>Ohjelmavirhe</Title>
+    <Description>Jokin on estänyt prosessoria suorittamasta normaaleja toimintoja yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Consequences>Ohjelma käynnistyy uudelleen automaattisesti. Nykyinen hitsausprosessi keskeytyy.</Consequences>
+    <Actions>Tarkista hitsausohjelmien käsittely hitsauksen aikana. Jos vika toistuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1883" eDefine="">
+    <Title>Kadonnut ohjelmadata</Title>
+    <Description>Ohjelman suorittaminen ei toimi yksikössä <arg format="%s" ordinal="1" />.<p /><p />Vikakoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+    <Actions>Nollaa yksikkö katkaisemalla päävirransyöttö. Jos vika jatkuu, ota yhteyttä huoltohenkilöön.</Actions>
+  </Message>
+  <Message number="1884" eDefine="">
+    <Title>Ei veden virtausta</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1885" eDefine="">
+    <Title>Yhteys TIG-korttiin on menetetty</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="401">Gasovervågning</Title>
+    <Title domain="11" number="402">Vandovervågning</Title>
+    <Title domain="11" number="403">Lysbueovervågning</Title>
+    <Title domain="11" number="404">Spændingsovervågning</Title>
+    <Title domain="11" number="405">Strømovervågning</Title>
+    <Title domain="11" number="406">Overvågning af trådafsmeltning</Title>
+    <Title domain="11" number="407">Overvågning af trådløsner</Title>
+    <Title domain="11" number="408">Lysbuetændingen mislykkedes</Title>
+    <Title domain="11" number="409">Interval-strobe ikke defineret</Title>
+    <Title domain="11" number="410">Fejl ved overførsel af interval</Title>
+    <Title domain="11" number="411">Proces stoppet</Title>
+    <Title domain="11" number="412">Tænding af lysbuesvejsepistolen mislykkedes</Title>
+    <Title domain="11" number="413">Overvågning af svejsebrænder</Title>
+    <Title domain="11" number="414">Svejseovervågning
+</Title>
+    <Title domain="11" number="415">Timeout for Weld Off-overvågning</Title>
+    <Title domain="11" number="416">Timeout for Weld Off-overvågning</Title>
+    <Title domain="11" number="421">Gasovervågning</Title>
+    <Title domain="11" number="422">Vandovervågning</Title>
+    <Title domain="11" number="423">Lysbueovervågning</Title>
+    <Title domain="11" number="424">Spændingsovervågning</Title>
+    <Title domain="11" number="425">Strømovervågning</Title>
+    <Title domain="11" number="426">Overvågning af trådafsmeltning</Title>
+    <Title domain="11" number="427">Proces stoppet</Title>
+    <Title domain="11" number="428">Overvågning af svejsebrænder</Title>
+    <Title domain="11" number="429">Lysbuetændingen mislykkedes</Title>
+    <Title domain="11" number="430">Tænding af lysbuesvejsepistolen mislykkedes</Title>
+    <Title domain="11" number="431">Svejseovervågning
+</Title>
+    <Title domain="11" number="432">Lysbuetændingen mislykkedes
+</Title>
+    <Title domain="11" number="433">Tænding af lysbuesvejsepistolen mislykkedes
+</Title>
+    <Title domain="11" number="435">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="436">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="437">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="438">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="439">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="440">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="441">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="442">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="443">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="444">Overvågning af brugerdefineret signal</Title>
+    <Title domain="11" number="445">Gasovervågning</Title>
+    <Title domain="11" number="446">Vandovervågning</Title>
+    <Title domain="11" number="447">Lysbueovervågning</Title>
+    <Title domain="11" number="448">Spændingsovervågning</Title>
+    <Title domain="11" number="449">Strømovervågning</Title>
+    <Title domain="11" number="450">Overvågning af trådafsmeltning</Title>
+    <Title domain="11" number="451">Overvågning af svejsebrænder</Title>
+    <Title domain="11" number="460">Fejlretning ved svejsning</Title>
+    <Title domain="11" number="461">Fejlretning ved svejsning</Title>
+    <Title domain="11" number="462">Gendannelse efter svejsefejl</Title>
+    <Title domain="11" number="463">Fejlretning ved svejsning mislykkedes</Title>
+    <Title domain="11" number="464">EquipmentClass-fejl</Title>
+    <Title domain="11" number="465">EquipmentClass-fejl</Title>
+    <Title domain="11" number="466">Installation af RW Arc</Title>
+    <Title domain="11" number="467">Installation af RW Arc</Title>
+    <Title domain="11" number="468">Installation af RW Arc</Title>
+    <Title domain="11" number="469">Installation af RW Arc</Title>
+    <Title domain="11" number="470">Fejl ved konfiguration af parameter</Title>
+    <Title domain="11" number="471">Udefineret signalfejl</Title>
+    <Title domain="11" number="472">Fejl ved konfiguration af parameter
+</Title>
+    <Title domain="11" number="473">Svejseudstyrsfejl</Title>
+    <Title domain="11" number="474">RW Arc EIO-signalfejl
+</Title>
+    <Title domain="11" number="475">Manglende kalibreringsvariabel</Title>
+    <Title domain="11" number="476">Fejl i kalibreringsvariabel</Title>
+    <Title domain="11" number="477">Uoverensstemmelse med enhedsnavn</Title>
+    <Title domain="11" number="478">Processen er standset på grund af en WDM-stabilitetsfejl</Title>
+    <Title domain="11" number="479">Processen er standset på grund af en WDM-signaturfejl</Title>
+    <Title domain="11" number="480">Opgaven Arc Welding er optaget</Title>
+    <Title domain="11" number="481">Grænse for System Retry</Title>
+    <Title domain="11" number="482">Sensorens kalibreringsdata er opdateret</Title>
+    <Title domain="11" number="490"> I/O-fejl ved fejlretning ved svejsning</Title>
+    <Title domain="11" number="491">I/O-fejl ved fejlretning ved svejsning</Title>
+    <Title domain="11" number="492"> IO-fejl ved fejlretning ved svejsning</Title>
+    <Title domain="11" number="493"> IO-fejl ved fejlretning ved svejsning</Title>
+    <Title domain="11" number="494"> IO-fejl ved fejlretning ved svejsning</Title>
+    <Title domain="11" number="495">IO interface til fejlretning ved svejsning</Title>
+    <Title domain="11" number="500">Sporingsfejl</Title>
+    <Title domain="11" number="501">Fejl ved start af sporing</Title>
+    <Title domain="11" number="502">Fejl ved korrektion af sporing</Title>
+    <Title domain="11" number="503">Ulovlig arcflydata angivet</Title>
+    <Title domain="11" number="504">Ulovlig flydata-kombination</Title>
+    <Title domain="11" number="505">Ulovligt zonepunkt angivet</Title>
+    <Title domain="11" number="506">Ulovlig arcflydata-kombination</Title>
+    <Title domain="11" number="507">RW Arc EIO-signalfejl</Title>
+    <Title domain="11" number="508">Overvågning af trådløsner</Title>
+    <Title domain="11" number="1501">BullsEye-tekstfejl</Title>
+    <Title domain="11" number="1502">Forældet BullsEye-meddelelse</Title>
+    <Title domain="11" number="1503">BullsEye-fejl</Title>
+    <Title domain="11" number="1504">BullsEye-fejl</Title>
+    <Title domain="11" number="1505">BullsEye-fejl</Title>
+    <Title domain="11" number="1506">BullsEye-data indlæst</Title>
+    <Title domain="11" number="1507">BullsEye-fejl</Title>
+    <Title domain="11" number="1508">BullsEye-fejl</Title>
+    <Title domain="11" number="1509">BullsEye-fejl</Title>
+    <Title domain="11" number="1510">BullsEye-fejl</Title>
+    <Title domain="11" number="1511">BullsEye-data gemt</Title>
+    <Title domain="11" number="1512">BullsEye-fejl</Title>
+    <Title domain="11" number="1513">BullsEye-værktøj er initialiseret</Title>
+    <Title domain="11" number="1514">BullsEye-værktøj er tilføjet</Title>
+    <Title domain="11" number="1515">BullsEye-værktøj er fjernet</Title>
+    <Title domain="11" number="1516">BullsEye IO-fejl</Title>
+    <Title domain="11" number="1517">BullsEye-fejl</Title>
+    <Title domain="11" number="1518">BullsEye IO-fejl</Title>
+    <Title domain="11" number="1519">BullsEye RangeCheck mislykkedes</Title>
+    <Title domain="11" number="1520">BullsEye RangeCheck mislykkedes</Title>
+    <Title domain="11" number="1521">BullsEye RangeCheck mislykkedes</Title>
+    <Title domain="11" number="1522">BullsEye RangeCheck mislykkedes</Title>
+    <Title domain="11" number="1523">BullsEye BaseFrame-læsefejl</Title>
+    <Title domain="11" number="1524">BullsEye TCP-forlænget</Title>
+    <Title domain="11" number="1525">BullsEye-konfiguration er fuldført</Title>
+    <Title domain="11" number="1526">BullsEye-konfiguration mislykkedes</Title>
+    <Title domain="11" number="1527">BullsEye-fejl</Title>
+    <Title domain="11" number="1528">BullsEye-stråle er flyttet</Title>
+    <Title domain="11" number="1529">BullsEye har opdateret TCP</Title>
+    <Title domain="11" number="1530">BullsEye-fejl</Title>
+    <Title domain="11" number="1531">BullsEye-fejl</Title>
+    <Title domain="11" number="1532">BullsEye-fejl</Title>
+    <Title domain="11" number="1533">BullsEye-fejl</Title>
+    <Title domain="11" number="1534">BullsEye Dag1 TCP er opdateret</Title>
+    <Title domain="11" number="1535">BullsEye Dag1 TCP er opdateret</Title>
+    <Title domain="11" number="1536">Nyt BullsEye TCP er afvist</Title>
+    <Title domain="11" number="1537">BullsEye har opdateret TCP</Title>
+    <Title domain="11" number="1538">BullsEye-fejlfinding er aktiveret</Title>
+    <Title domain="11" number="1539">BullsEye-fejlfinding er deaktiveret</Title>
+    <Title domain="11" number="1540">BullsEye-fejl</Title>
+    <Title domain="11" number="1541">BullsEye TCP er OK</Title>
+    <Title domain="11" number="1551">SmarTac-konfigurationsfejl</Title>
+    <Title domain="11" number="1552">SmarTac-konfigurationsfejl</Title>
+    <Title domain="11" number="1553">SmarTac-konfigurationsfejl</Title>
+    <Title domain="11" number="1554">SmarTac-konfigurationsfejl</Title>
+    <Title domain="11" number="1555">SmarTac-konfigurationsfejl</Title>
+    <Title domain="11" number="1556">SmarTac-resultat</Title>
+    <Title domain="11" number="1557">Tilsidesættelse ved SmarTac-søgning</Title>
+    <Title domain="11" number="1558">Tilsidesættelse ved SmarTac-søgning</Title>
+    <Title domain="11" number="1559">SmarTac-resultat</Title>
+    <Title domain="11" number="1560">Tilsidesættelse ved SmarTac-søgning</Title>
+    <Title domain="11" number="1561">Tilsidesættelse ved SmarTac-søgning</Title>
+    <Title domain="11" number="1562">SmarTac-resultat</Title>
+    <Title domain="11" number="1563">Tilsidesættelse ved SmarTac-søgning</Title>
+    <Title domain="11" number="1564">SmarTac-tekstfejl</Title>
+    <Title domain="11" number="1601">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1602">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1603">Production Monitor-fejl</Title>
+    <Title domain="11" number="1604">Production Monitor-fejl</Title>
+    <Title domain="11" number="1605">Production Monitor-fejl
+</Title>
+    <Title domain="11" number="1606">Production Monitor-fejl
+</Title>
+    <Title domain="11" number="1607">Production Monitor-database
+</Title>
+    <Title domain="11" number="1608">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1609">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1610">Production Monitor-database
+</Title>
+    <Title domain="11" number="1611">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1612">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1613">Production Monitor-database
+</Title>
+    <Title domain="11" number="1614">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1615">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1616">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1617">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1618">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1619">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1620">Production Monitor-uoverensstemmelse</Title>
+    <Title domain="11" number="1621">Production Monitor-fejl</Title>
+    <Title domain="11" number="1622">Production Monitor-fejl</Title>
+    <Title domain="11" number="1623">Production Monitor-fejl</Title>
+    <Title domain="11" number="1624">Production Monitor-fejl</Title>
+    <Title domain="11" number="1625">Overvågningsdata gemt</Title>
+    <Title domain="11" number="1626">Production Monitor-fejl</Title>
+    <Title domain="11" number="1627">Nulstilling af timer til Production Monitor</Title>
+    <Title domain="11" number="1628">Nulstilling af timer til Production Monitor</Title>
+    <Title domain="11" number="1629">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1630">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1631">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1632">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1633">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1634">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1635">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1636">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1637">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1638">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1639">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1640">Databasetabel oprettet
+</Title>
+    <Title domain="11" number="1641">Oprettelse af databasetabel mislykkedes
+</Title>
+    <Title domain="11" number="1751">Navigator-konfigurationsfejl
+</Title>
+    <Title domain="11" number="1752">Navigator-konfigurationsfejl
+</Title>
+    <Title domain="11" number="1753">Navigator-konfigurationsfejl
+</Title>
+    <Title domain="11" number="1754">Navigator-konfigurationsfejl
+</Title>
+    <Title domain="11" number="1755">Navigator-fejl
+</Title>
+    <Title domain="11" number="1756">Navigator-konfigurationsadvarsel
+</Title>
+    <Title domain="11" number="1701">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1702">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1703">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1704">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1705">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1706">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1707">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1708">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1709">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1710">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1711">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1712">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1713">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1714">Svejsebrænderservicefejl</Title>
+    <Title domain="11" number="1715">Advarsel for svejsebrænderservices
+</Title>
+    <Title domain="11" number="1716">Advarsel for svejsebrænderservices
+</Title>
+    <Title domain="11" number="1717">Advarsel for svejsebrænderservices
+</Title>
+    <Title domain="11" number="1800">Ulovlig indstillingsparameter</Title>
+    <Title domain="11" number="1801">Ulovligt skemanummer</Title>
+    <Title domain="11" number="1802">SID-filversionen understøttes ikke</Title>
+    <Title domain="11" number="1803">Standard-I/O-enheden er ikke angivet</Title>
+    <Title domain="11" number="1804">Konfigurationsdata blev ikke fundet</Title>
+    <Title domain="11" number="1805">EPROM-fejl</Title>
+    <Title domain="11" number="1806">RAM-fejl</Title>
+    <Title domain="11" number="1807">Ekstern RAM-fejl</Title>
+    <Title domain="11" number="1808">Fejl ved 5 V-fødespændingen</Title>
+    <Title domain="11" number="1809">Høj jævnstrømsspændingsfejl</Title>
+    <Title domain="11" number="1810">Høj temperaturfejl</Title>
+    <Title domain="11" number="1811">Høj primærstrømfejl</Title>
+    <Title domain="11" number="1812">Jævnstrømsspændingsfejl</Title>
+    <Title domain="11" number="1813">Jævnstrømsspændingsfejl</Title>
+    <Title domain="11" number="1814">Jævnstrømsspændingsfejl</Title>
+    <Title domain="11" number="1815">Forkert servostrømstyrke/servotrådhastighed</Title>
+    <Title domain="11" number="1816">Kommunikationsfejl</Title>
+    <Title domain="11" number="1818">Kommunikationsfejl</Title>
+    <Title domain="11" number="1819">Meddelelse er gået tabt</Title>
+    <Title domain="11" number="1821">Forbindelsen til MEK er blevet afbrudt</Title>
+    <Title domain="11" number="1822">Forbindelsen til LUD er blevet afbrudt</Title>
+    <Title domain="11" number="1823">Fejl ved batteridrevet hukommelse</Title>
+    <Title domain="11" number="1824">Uaccepterede indstillinger</Title>
+    <Title domain="11" number="1825">Inkompatible indstillinger</Title>
+    <Title domain="11" number="1826">Overløb i senderbuffer</Title>
+    <Title domain="11" number="1827">Overløb i modtagerbuffer</Title>
+    <Title domain="11" number="1829">Inkompatibelt svejsedataformat</Title>
+    <Title domain="11" number="1830">Watchdog-fejl</Title>
+    <Title domain="11" number="1832">Stakoverløb</Title>
+    <Title domain="11" number="1833">Ingen vandstrøm</Title>
+    <Title domain="11" number="1834">Forbindelsen til TIG-kortet er blevet afbrudt</Title>
+    <Title domain="11" number="1850">Ugyldig indstillingsparameter</Title>
+    <Title domain="11" number="1851">Ugyldigt skemanummer</Title>
+    <Title domain="11" number="1852">SID-filen understøttes ikke</Title>
+    <Title domain="11" number="1853">Standard-I/O-enheden er ikke angivet</Title>
+    <Title domain="11" number="1854">Konfigurationsdata blev ikke fundet</Title>
+    <Title domain="11" number="1855">Skemaet findes ikke!</Title>
+    <Title domain="11" number="1856">Programhukommelsesfejl (EPROM)</Title>
+    <Title domain="11" number="1857">Fejl i mikroprocessorens RAM</Title>
+    <Title domain="11" number="1858">Ekstern RAM-fejl</Title>
+    <Title domain="11" number="1859">5 V-strømforsyningen er lav</Title>
+    <Title domain="11" number="1860">DC mellemspænding uden for grænserne</Title>
+    <Title domain="11" number="1861">Høj temperatur</Title>
+    <Title domain="11" number="1862">Høj primærstrøm</Title>
+    <Title domain="11" number="1863">Lav batterispænding eller strømforsyning</Title>
+    <Title domain="11" number="1864">-15 V strømforsyning</Title>
+    <Title domain="11" number="1865">+24 V strømforsyning</Title>
+    <Title domain="11" number="1866">Forkert servostrømstyrke/servotrådhastighed</Title>
+    <Title domain="11" number="1867">Kommunikationsfejl (advarsel)</Title>
+    <Title domain="11" number="1869">Kommunikationsfejl</Title>
+    <Title domain="11" number="1870">Meddelelser er gået tabt</Title>
+    <Title domain="11" number="1872">Forbindelsen til MEK er blevet afbrudt</Title>
+    <Title domain="11" number="1873">Forbindelsen er afbrudt</Title>
+    <Title domain="11" number="1874">Hukommelsesfejl i den batteridrevne datahukommelses RAM</Title>
+    <Title domain="11" number="1875">Ikke-tilladte indstillingsværdier gemt i RAM'en</Title>
+    <Title domain="11" number="1876">Inkompatible indstillingsværdier gemt i RAM'en</Title>
+    <Title domain="11" number="1877">Senderbufferoverløb</Title>
+    <Title domain="11" number="1878">Modtagerbufferoverløb</Title>
+    <Title domain="11" number="1880">Inkompatibelt svejsedataformat</Title>
+    <Title domain="11" number="1881">Programfejl</Title>
+    <Title domain="11" number="1883">Programdata gået tabt</Title>
+    <Title domain="11" number="1884">Ingen vandstrøm</Title>
+    <Title domain="11" number="1885">Forbindelsen til TIG-kortet er blevet afbrudt</Title>
+    <Title domain="11" number="2400">Ugyldig indstillingsparameter</Title>
+    <Title domain="11" number="2401">Skemanummer uden for området</Title>
+    <Title domain="11" number="2402">SID-fil er ikke kompatibel</Title>
+    <Title domain="11" number="2403">Standard-I/O-enhed ikke defineret</Title>
+    <Title domain="11" number="2404">Konfigurationsdata ikke fundet</Title>
+    <Title domain="11" number="2405">SID-fil ødelagt</Title>
+    <Title domain="11" number="2406">Ugyldig indstillingsparameter</Title>
+    <Title domain="11" number="2407">Skemaet findes ikke!</Title>
+    <Title domain="11" number="2410">Programhukommelsesfejl (EPROM)</Title>
+    <Title domain="11" number="2411">Fejl i mikroprocessorens RAM</Title>
+    <Title domain="11" number="2412">Ekstern RAM-fejl</Title>
+    <Title domain="11" number="2413">5 V-strømforsyningen er lav</Title>
+    <Title domain="11" number="2414">DC mellemspænding uden for grænserne</Title>
+    <Title domain="11" number="2415">Høj temperatur</Title>
+    <Title domain="11" number="2416">Høj primærstrøm</Title>
+    <Title domain="11" number="2417">Lav batterispænding eller strømforsyning</Title>
+    <Title domain="11" number="2418">-15 V strømforsyning</Title>
+    <Title domain="11" number="2419">+24 V strømforsyning</Title>
+    <Title domain="11" number="2420">Forkert servostrømstyrke/servotrådhastighed</Title>
+    <Title domain="11" number="2421">Kommunikationsfejl (advarsel)</Title>
+    <Title domain="11" number="2423">Kommunikationsfejl</Title>
+    <Title domain="11" number="2424">Meddelelser er gået tabt</Title>
+    <Title domain="11" number="2426">Forbindelsen til MEK er blevet afbrudt</Title>
+    <Title domain="11" number="2427">Forbindelsen er afbrudt</Title>
+    <Title domain="11" number="2428">Hukommelsesfejl i den batteridrevne datahukommelses RAM</Title>
+    <Title domain="11" number="2429">Ikke-tilladte indstillingsværdier gemt i RAM'en</Title>
+    <Title domain="11" number="2430">Inkompatible indstillingsværdier gemt i RAM'en</Title>
+    <Title domain="11" number="2431">Senderbufferoverløb</Title>
+    <Title domain="11" number="2432">Modtagerbufferoverløb</Title>
+    <Title domain="11" number="2434">Inkompatibelt svejsedataformat</Title>
+    <Title domain="11" number="2435">Programfejl</Title>
+    <Title domain="11" number="2436">Ingen tråd</Title>
+    <Title domain="11" number="2437">Programdata gået tabt</Title>
+    <Title domain="11" number="2438">Ingen vandstrøm</Title>
+    <Title domain="11" number="2439">Forbindelsen til TIG-kortet er blevet afbrudt</Title>
+    <Title domain="11" number="2441">Ingen gasstrøm</Title>
+    <Title domain="11" number="2500">Weld Data Monitor</Title>
+    <Title domain="11" number="2501">WDM-konfigurationsfejl</Title>
+    <Title domain="11" number="2502">IO-fejl for WDM-alias</Title>
+    <Title domain="11" number="2503">WDM kunne ikke læse WDM_SETTINGS</Title>
+    <Title domain="11" number="2504">WDM kunne ikke læse WDM_SETTINGS</Title>
+    <Title domain="11" number="2505">WDM kunne ikke læse WDM_STABILITY</Title>
+    <Title domain="11" number="2506">WDM kunne ikke læse WDM_STABILITY</Title>
+    <Title domain="11" number="2507">WDM kunne ikke læse WDM_SIGNATURE</Title>
+    <Title domain="11" number="2508">WDM kunne ikke læse WDM_SIGNATURE</Title>
+    <Title domain="11" number="2509">WDM kunne ikke læse WDM_TOLERANCE</Title>
+    <Title domain="11" number="2510">WDM-indlæringsresultater gemt</Title>
+    <Title domain="11" number="2511">WDM-indlæring fuldført</Title>
+    <Title domain="11" number="2512">WDM-signaturfil utilgængelig</Title>
+    <Title domain="11" number="2513">WDM-signaturfil utilgængelig</Title>
+    <Title domain="11" number="2514">WDM-resultatfil utilgængelig</Title>
+    <Title domain="11" number="2515">Timeout for WDM-dataaflæsning</Title>
+    <Title domain="11" number="2516">Checksumfejl for WDM-data</Title>
+    <Title domain="11" number="2517">Ukendt WDM-fejl</Title>
+    <Title domain="11" number="2518">Ukendt WDM-fejl</Title>
+    <Title domain="11" number="2519">WDM-signaturfil for kort</Title>
+    <Title domain="11" number="2520">Fejl under WDM-filåbning</Title>
+    <Title domain="11" number="2521">Fejl under WDM-filåbning</Title>
+    <Title domain="11" number="2522">Fejl under WDM-filåbning</Title>
+    <Title domain="11" number="2523">WDM-prøvestørrelsesfejl</Title>
+    <Title domain="11" number="2524">WDM-svejseafslutningsfejl</Title>
+    <Title domain="11" number="2525">WDM-svejsestartfejl</Title>
+    <Title domain="11" number="2526">WDM-indlæring startet</Title>
+    <Title domain="11" number="2527">WDM-tekstressourcefejl</Title>
+    <Title domain="11" number="2528">Mindre WDM-problem</Title>
+    <Title domain="11" number="2529">Større WDM-problem</Title>
+    <Title domain="11" number="2530">WDM-fejl</Title>
+    <Title domain="11" number="2531">WDM-udløser klar</Title>
+    <Title domain="11" number="2532">Fejl ved WDM-udløserens abonnementer</Title>
+    <Title domain="11" number="2533">WDM Triggers IO-opsætning mislykkedes</Title>
+    <Title domain="11" number="2534">WDM-frekvensfejl</Title>
+    <Title domain="11" number="2535">WDM-frekvensfejl</Title>
+    <Title domain="11" number="2536">Fejl ved ændring af WDM-sidebevægelse</Title>
+    <Title domain="11" number="2537">Fejl ved ændring af WDM-hastighed</Title>
+    <Title domain="11" number="2538">WDM-svejsesømmens længde er ændret</Title>
+    <Title domain="11" number="2539">WDM-prøvefrekvensfejl</Title>
+    <Title domain="11" number="2540">WDM-prøvefrekvensfejl</Title>
+    <Title domain="11" number="2541">Fejl ved ændring af WDM-svejsedata</Title>
+    <Title domain="11" number="2542">WDM-synkroniseringsprøver</Title>
+    <Title domain="11" number="2543">WDM-synkroniseringsprøver</Title>
+    <Title domain="11" number="2544">WDM-prøveafstanden er ændret</Title>
+</ExtractTitles>

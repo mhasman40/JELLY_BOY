@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="smtc_text" Language="sv">
+  <Text Name="10">
+    <Value>Inte tillgänglig</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Deldetektering simulerad.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>Ingen deldetektering simulerad.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Deldetektering</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Ingen deldetektering</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="21">
+    <Value> SmarTac-aktivering misslyckades.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>FÖRSÖK IGEN: Försöker aktivera och söka</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="23">
+    <Value> igen.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>ÅTERGÅ: Fortsätt programmet med</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="25">
+    <Value> standardsökresultat.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>AVBRYT: Skickar fel till anropande rutin</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Välj åtgärd:</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="28">
+    <Value> Detekterad med kåpa och tråd.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="29">
+    <Value> Hittar inte del.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>FÖRSÖK IGEN: Försöker söka igen med</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="31">
+    <Value> ändpunkt flyttad 50 %</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="32">
+    <Value> Del detekterad vid start av sökning.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="33">
+    <Value> startpunkt flyttad 50 %</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="34">
+    <Value> Hittar inte spår.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="35">
+    <Value> Spårsökning misslyckades.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>FÖRSÖK IGEN: Försöker söka igen.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Sökresultatet ligger utanför specifikationerna.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>Offset =</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>Storleken för offset =</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Förinställd gräns =</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>OK: Fortsätter programkörning.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>DETEKTERA: Fortsätt programmet med</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="43">
+    <Value> detektering TRUE.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="44">
+    <Value>AVVISA: Fortsätt programmet med</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="45">
+    <Value> detektering FALSE.</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="46">
+    <Value>FÖRSÖK IGEN</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="47">
+    <Value>DETEKTERA</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="48">
+    <Value>AVVISA</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="49">
+    <Value>AVBRYT</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="50">
+    <Value>OK </Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="51">
+    <Value>ÅTERGÅ</Value>
+    <Comment>inget</Comment>
+  </Text>
+  <Text Name="67">
+    <Value>SmarTac</Value>
+    <Comment>inget</Comment>
+  </Text>
+</Resource>

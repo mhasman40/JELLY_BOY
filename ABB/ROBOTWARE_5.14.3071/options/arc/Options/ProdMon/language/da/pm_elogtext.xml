@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="da" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1601" max="1641">
+  <Message number="1601" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblBullsEye
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1602" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblBullsEye er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1603" eDefine="">
+    <Title>Production Monitor-fejl</Title>
+    <Description>Konfigurationsfejl.<p />Production Monitor kunne ikke finde:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Actions>Kontroller PROC-konfigurationsfilen for fejl.</Actions>
+  </Message>
+  <Message number="1604" eDefine="">
+    <Title>Production Monitor-fejl</Title>
+    <Description>Konfigurationsfejl.<p />Production Monitor prøvede at få adgang til en ugyldig type:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.</Description>
+    <Actions>Kontroller PROC-konfigurationsfilen for fejl.</Actions>
+  </Message>
+  <Message number="1605" eDefine="">
+    <Title>Production Monitor-fejl
+</Title>
+    <Description>Konfigurationsfejl.<p />Production Monitor genererede en ukendt fejl under forsøg på at få adgang til:<p /><arg format="%s" ordinal="1" /><p />i PROC-konfigurationen.
+</Description>
+    <Actions>Kontroller PROC-konfigurationsfilen for fejl.
+</Actions>
+  </Message>
+  <Message number="1606" eDefine="">
+    <Title>Production Monitor-fejl
+</Title>
+    <Description>Tekstressourcefejl.<p />Production Monitor kunne ikke få adgang til teksten.<p />Indeks:  <arg format="%s" ordinal="1" /><p />Fil:  <arg format="%s" ordinal="2" /></Description>
+    <Actions>Rapporter hændelsen til ABB.
+</Actions>
+  </Message>
+  <Message number="1607" eDefine="">
+    <Title>Production Monitor-database
+</Title>
+    <Description>Opretter tabellen tblCycRes i WebWare-databasen...
+</Description>
+  </Message>
+  <Message number="1608" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblCycRes
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1609" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblCycRes er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1610" eDefine="">
+    <Title>Production Monitor-database
+</Title>
+    <Description>Opretter tabellen tblSeamRes i WebWare-databasen...
+</Description>
+  </Message>
+  <Message number="1611" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblSeamRes
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1612" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblSeamRes er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1613" eDefine="">
+    <Title>Production Monitor-database
+</Title>
+    <Description>Opretter tabellen tblSeamEv i WebWare-databasen...
+</Description>
+  </Message>
+  <Message number="1614" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblSeamEv
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1615" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblSeamEv er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1616" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblCycleEv
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1617" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblCycleEv er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1618" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblGapEv
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1619" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblGapEv er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1620" eDefine="">
+    <Title>Production Monitor-uoverensstemmelse</Title>
+    <Description>Deloplysningerne for <arg format="%s" ordinal="1" /> er ændret i opgaven <arg format="%s" ordinal="2" />. <p /></Description>
+    <Consequences>De referencedata, der er gemt for denne del, kan ikke længere knyttes til delprogrammet.</Consequences>
+    <Actions>Slet referencefilen for at gemme nye data.</Actions>
+  </Message>
+  <Message number="1621" eDefine="">
+    <Title>Production Monitor-fejl</Title>
+    <Description>Referencedatamodulet for delen, <arg format="%s" ordinal="1" />, er allerede indlæst.<p />Der vil blive gjort et forsøg på at fjerne modulet og derefter indlæse det igen.<p />Opgavenavn: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1622" eDefine="">
+    <Title>Production Monitor-fejl</Title>
+    <Description>Referencedatamodulet for delen, <arg format="%s" ordinal="1" />, er allerede indlæst. Et forsøg på at fjerne modulet mislykkedes. <p />Opgavenavn: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Dette er en unormal betingelse, der vil forhindre Production Monitor i at fungere korrekte, indtil problemet er løst.</Consequences>
+    <Actions>Slet referencemodulet fra denne opgave, og genstart programmet fra hovedrutinen.</Actions>
+  </Message>
+  <Message number="1623" eDefine="">
+    <Title>Production Monitor-fejl</Title>
+    <Description>Referencedatamodulet for delen, <arg format="%s" ordinal="1" />, kunne ikke fjernes.<p />Opgavenavn: <arg format="%s" ordinal="2" /></Description>
+    <Actions>Genstart programmet fra hovedrutinen.</Actions>
+  </Message>
+  <Message number="1624" eDefine="">
+    <Title>Production Monitor-fejl</Title>
+    <Description>Referencedataene for delen, <arg format="%s" ordinal="1" />, kunne ikke læses fra den gemte datafil.<p />Opgavenavn: <arg format="%s" ordinal="2" /></Description>
+    <Causes>Datafilen kan muligvis indeholde syntaksfejl.</Causes>
+    <Actions>Slet referencedatafilen for at tillade nye data at blive gemt.</Actions>
+  </Message>
+  <Message number="1625" eDefine="">
+    <Title>Overvågningsdata gemt</Title>
+    <Description>De nominelle data er gemt for <arg format="%s" ordinal="1" />. <p />Opgavenavn: <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1626" eDefine="">
+    <Title>Production Monitor-fejl</Title>
+    <Description>Der opstod en fejl under lagring af referencedatafilen for delen, <arg format="%s" ordinal="1" />. <p />Opgavenavn: <arg format="%s" ordinal="2" /></Description>
+    <Consequences>Production Monitor vil ikke kunne udføre overvågningsaktiviteter.</Consequences>
+    <Actions>Rapporter hændelsen til ABB.</Actions>
+  </Message>
+  <Message number="1627" eDefine="">
+    <Title>Nulstilling af timer til Production Monitor</Title>
+    <Description>Cyklustimeren er nulstillet for at forhindre et muligt overløb. <p />Opgavenavn: <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1628" eDefine="">
+    <Title>Nulstilling af timer til Production Monitor</Title>
+    <Description>Lysbuetimeren er nulstillet for at forhindre et muligt overløb.<p />Opgavenavn: <arg format="%s" ordinal="1" /><p /></Description>
+  </Message>
+  <Message number="1629" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblSmtc1D
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1630" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblSmtc1D er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1631" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblSmtcPart
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1632" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblSmtcPart er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1633" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblSmtcGroove
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1634" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblSmtcGroove er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1635" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblTchClean
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1636" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblTchClean er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1637" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblNavigSrchSp.
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1638" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblNavigSrchSp er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1639" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>Det lykkedes ikke at oprette WebWare-tabellen: tblNavigMeas1D.
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Kontroller WebWare-serveren.
+</Actions>
+  </Message>
+  <Message number="1640" eDefine="">
+    <Title>Databasetabel oprettet
+</Title>
+    <Description>Tabellen tblNavigMeas1D er føjet til WebWare-databasen.
+</Description>
+  </Message>
+  <Message number="1641" eDefine="">
+    <Title>Oprettelse af databasetabel mislykkedes
+</Title>
+    <Description>WebWare-databasetabellerne skal oprettes i automatisk tilstand.
+</Description>
+    <Consequences>Production Monitor vil ikke kunne logføre data til databasen.
+</Consequences>
+    <Actions>Skift til automatisk tilstand, og prøv igen.
+</Actions>
+  </Message>
+</Domain>

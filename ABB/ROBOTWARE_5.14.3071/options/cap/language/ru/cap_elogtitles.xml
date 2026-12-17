@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Контроль процесса, фаза PRE</Title>
+    <Title domain="11" number="2">Контроль процесса, фаза PRE_START</Title>
+    <Title domain="11" number="3">Контроль процесса, фаза START</Title>
+    <Title domain="11" number="4">Контроль процесса, фаза MAIN</Title>
+    <Title domain="11" number="5">Контроль процесса, фаза END_MAIN</Title>
+    <Title domain="11" number="6">Контроль процесса, фаза POST1</Title>
+    <Title domain="11" number="7">Контроль процесса, фаза END_POST1</Title>
+    <Title domain="11" number="8">Контроль процесса, фаза POST2</Title>
+    <Title domain="11" number="9">Контроль процесса, фаза END_POST2</Title>
+    <Title domain="11" number="12">Превышено время ожидания начала перемещения</Title>
+    <Title domain="11" number="13">Прикладной процесс был прерван</Title>
+    <Title domain="11" number="14">Отсутствует расширение Optical Tracking или Weldguide.</Title>
+    <Title domain="11" number="15">Отсутствует расширение Path Offset</Title>
+    <Title domain="11" number="16">Небезопасное выключение дуги</Title>
+    <Title domain="11" number="17">Буфер технологических данных заполнен</Title>
+    <Title domain="11" number="18">Слишком много скоростных сварок одновременно</Title>
+    <Title domain="11" number="20">Предел контроля</Title>
+    <Title domain="11" number="21">Неизвестный список для контроля</Title>
+    <Title domain="11" number="25">Активный CAP-процесс отсутствует</Title>
+    <Title domain="11" number="26">Запуск технологического процесса не разрешен</Title>
+    <Title domain="11" number="27">Перемещение робота заблокировано</Title>
+    <Title domain="11" number="30">Недопустимое событие ICap</Title>
+    <Title domain="11" number="32">Отсутствует подпрограмма TRAP для CAP_STOP</Title>
+    <Title domain="11" number="34">Не выполнено завершение процесса</Title>
+    <Title domain="11" number="40">Контроль процесса, фаза END_PRE</Title>
+    <Title domain="11" number="41">Контроль процесса, фаза START_POST1</Title>
+    <Title domain="11" number="42">Контроль процесса, фаза START_POST2</Title>
+    <Title domain="11" number="100">Неустранимая ошибка процесса</Title>
+    <Title domain="11" number="101">Недопустимая траектория поперечного перемещения</Title>
+    <Title domain="11" number="102">Недопустимая длина поперечного перемещения</Title>
+    <Title domain="11" number="103">Недопустимый период поперечного перемещения</Title>
+    <Title domain="11" number="104">Недопустимая ширина поперечного перемещения</Title>
+    <Title domain="11" number="105">Недопустимая высота поперечного перемещения</Title>
+    <Title domain="11" number="106">Недопустимый период задержки на левой кромке</Title>
+    <Title domain="11" number="107">Недопустимый период задержки горелки по центру</Title>
+    <Title domain="11" number="108">Недопустимый период задержки горелки на правой кромке</Title>
+    <Title domain="11" number="109">Недопустимое горизонтальное смещение</Title>
+    <Title domain="11" number="110">Недопустимый угол наклона горелки по горизонтали</Title>
+    <Title domain="11" number="111">Недопустимый угол наклона горелки по вертикали </Title>
+    <Title domain="11" number="112">Недопустимый угол поворота горелки</Title>
+    <Title domain="11" number="113">Недопустимый горизонтальный сдвиг горелки</Title>
+    <Title domain="11" number="114">Недопустимый вертикальный сдвиг горелки</Title>
+    <Title domain="11" number="115">Недопустимый отступ от центра влево</Title>
+    <Title domain="11" number="116">Недопустимый отступ от центра вправо</Title>
+    <Title domain="11" number="117">Горизонтальное смещение не допускается</Title>
+    <Title domain="11" number="118">Слишком большое горизонтальное смещение</Title>
+    <Title domain="11" number="119">Слишком большой период задержки</Title>
+    <Title domain="11" number="120">Слишком большое изменение горизонтального смещения</Title>
+    <Title domain="11" number="121">Ошибка точной настройки ширины поперечных перемещений</Title>
+    <Title domain="11" number="122">Ошибка точной настройки высоты поперечных перемещений</Title>
+    <Title domain="11" number="130">Сигнал не определен</Title>
+    <Title domain="11" number="131">Сигнал не задан</Title>
+    <Title domain="11" number="132">Произошла внутренняя ошибка</Title>
+    <Title domain="11" number="133">Неверный маршрутный уровень</Title>
+    <Title domain="11" number="134">Изменение с fine на z0</Title>
+    <Title domain="11" number="160">Ошибка отслеживания</Title>
+    <Title domain="11" number="161">Ошибка при старте отслеживания</Title>
+    <Title domain="11" number="162">Ошибка Track max path corr</Title>
+    <Title domain="11" number="163">Ошибка передачи данных отслеживания</Title>
+    <Title domain="11" number="164">Данные для корректировки отслеживания потеряны</Title>
+    <Title domain="11" number="165">Датчик не выполняет измерения</Title>
+    <Title domain="11" number="166">Датчик не готов к работе</Title>
+    <Title domain="11" number="167">Общая ошибка датчика</Title>
+    <Title domain="11" number="168">Датчик занят</Title>
+    <Title domain="11" number="169">Неизвестная команда на датчик</Title>
+    <Title domain="11" number="170">Недопустимый номер переменной или блока на датчике</Title>
+    <Title domain="11" number="171">Внешний аварийный сигнал от датчика</Title>
+    <Title domain="11" number="172">Аварийный сигнал от видеокамеры датчика</Title>
+    <Title domain="11" number="173">Сигнал о нарушении температурного режима датчика</Title>
+    <Title domain="11" number="174">На датчик подано недопустимое значение</Title>
+    <Title domain="11" number="175">Сбой проверки видеокамеры датчика</Title>
+    <Title domain="11" number="176">Превышено время ожидания данных от датчика</Title>
+    <Title domain="11" number="177">Ошибка калибровки отслеживающего устройства</Title>
+    <Title domain="11" number="178">Ошибка проверки отслеживающего устройства</Title>
+    <Title domain="11" number="179">Неверное определение левого нахлесточного сочленения</Title>
+    <Title domain="11" number="180">Обновлены данные калибровки датчика</Title>
+</ExtractTitles>

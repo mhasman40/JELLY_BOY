@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="ja" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>SmarTac 構成エラー</Title>
+    <Description>PROC に提供されている信号名が EIO にありません。</Description>
+    <Actions>PROC 構成と EIO 構成をチェックしてください。</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>SmarTac 構成エラー</Title>
+    <Description>入出力への接続を構築しようとしてエラーが発生しました。</Description>
+    <Actions>PROC 構成と EIO 構成をチェックしてください。</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>SmarTac 構成エラー</Title>
+    <Description>SmarTac は次のアイテムを見つけることができませんでした：<p />PROC 構成内の<p /><arg format="%s" ordinal="1" /></Description>
+    <Causes>PROC 構成ファイルがロードされた際にエラーが発生しています。</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>SmarTac 構成エラー</Title>
+    <Description>SmarTac は次のリーガルファイルにアクセスしようと試みました：<p />PROC 構成内の<p /><arg format="%s" ordinal="1" /></Description>
+    <Causes>PROC 構成ファイルがロードされた際にエラーが発生しています。</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>SmarTac 構成エラー</Title>
+    <Description>SmarTac が次のアイテムにアクセスしようとして未知のエラーが発生しました：<p />PROC 構成内の<p /><arg format="%s" ordinal="1" /></Description>
+    <Causes>PROC 構成ファイルがロードされた際にエラーが発生しています。</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>SmarTac の結果</Title>
+    <Description>検索結果：  <arg format="%s" ordinal="1" /><p /><p />検索タイプ：一次元での検索<p />検索名： <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>SmarTac 検索のオーバーライド</Title>
+    <Description>Search_1D 上のオプション限度を超えています！<p /><p />検索名： <arg format="%s" ordinal="1" /><p />オフセットの大きさ = <arg format="%s" ordinal="2" /><p />プリセットの限度値 = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>SmarTac 検索のオーバーライド</Title>
+    <Description>検索に失敗した後で規定の検索結果が選択されました。<p />手動オーバーライドが選択されました。<p /><p />検索タイプ： 検索 1D<p />検索名：  <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>SmarTac の結果</Title>
+    <Description>検知された部品：<p /><p />検索タイプ： 部品の検索</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>SmarTac 検索の無視</Title>
+    <Description>規定の検索結果が選択されました。<p />部品検索中に部品が見つかりませんでした。<p /><p />手動オーバーライドで「TRUE」が選択されました。<p /><p />検索タイプ： 部品の検索</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>SmarTac 検索の無視</Title>
+    <Description>規定の検索結果が選択されました。<p />部品検索中に部品が見つかりませんでした。<p /><p />手動オーバーライドで「FALSE」が選択されました。<p /><p />検索タイプ： 部品の検索</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>SmarTac の結果</Title>
+    <Description>場所の結果： <arg format="%s" ordinal="1" /><p />幅の結果：  <arg format="%s" ordinal="2" /><p /><p />検索タイプ：わだち<p />検索名：  <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>SmarTac 検索の無視</Title>
+    <Description>通常検索に失敗した後で規定の検索結果が選択されました。<p />手動オーバーライドが選択されました。<p /><p />検索タイプ：通常<p />検索名：  <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>SmarTac テキストエラー</Title>
+    <Description>SmarTac がテキストにアクセスできませんでした。<p />指定されたインデックス： <arg format="%s" ordinal="1" /><p />テキストテーブル： <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTacはメッセージを正しく表示できません。</Consequences>
+    <Actions>ABB までご連絡ください。</Actions>
+  </Message>
+</Domain>

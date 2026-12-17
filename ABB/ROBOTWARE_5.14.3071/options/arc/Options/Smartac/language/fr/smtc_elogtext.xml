@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fr" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1550" max="1599">
+  <Message number="1551" eDefine="">
+    <Title>Erreur de configuration SmarTac</Title>
+    <Description>Les noms de signal fournis dans PROC sont introuvables dans EIO.</Description>
+    <Actions>Vérifiez les configurations PROC et EIO.</Actions>
+  </Message>
+  <Message number="1552" eDefine="">
+    <Title>Erreur de configuration SmarTac</Title>
+    <Description>Une erreur s'est produite pendant la tentative de connexion aux E/S.</Description>
+    <Actions>Vérifiez les configurations PROC et EIO.</Actions>
+  </Message>
+  <Message number="1553" eDefine="">
+    <Title>Erreur de configuration SmarTac</Title>
+    <Description>SmarTac n'a pas pu trouver <p /><arg format="%s" ordinal="1" /><p /> dans la configuration PROC.</Description>
+    <Causes>Des erreurs ont été introduites dans un fichier de configuration PROC.</Causes>
+  </Message>
+  <Message number="1554" eDefine="">
+    <Title>Erreur de configuration SmarTac</Title>
+    <Description>SmarTac a tenté d'accéder à un type illégal (<p /><arg format="%s" ordinal="1" /><p />) dans la configuration PROC.</Description>
+    <Causes>Des erreurs ont été introduites dans un fichier de configuration PROC.</Causes>
+  </Message>
+  <Message number="1555" eDefine="">
+    <Title>Erreur de configuration SmarTac</Title>
+    <Description>SmarTac a rencontré une erreur inconnue en tentant d'accéder à <p /><arg format="%s" ordinal="1" /><p /> dans la configuration PROC.</Description>
+    <Causes>Des erreurs ont été introduites dans un fichier de configuration PROC.</Causes>
+  </Message>
+  <Message number="1556" eDefine="">
+    <Title>Résultat SmarTac</Title>
+    <Description>Résultat de la recherche : <arg format="%s" ordinal="1" /><p /><p />Type de recherche : Recherche 1D<p />Nom de recherche : <arg format="%s" ordinal="2" /></Description>
+  </Message>
+  <Message number="1557" eDefine="">
+    <Title>Dépassement de recherche SmarTac</Title>
+    <Description>Limite facultative dépassée dans Search_1D.<p /><p />Nom de recherche : <arg format="%s" ordinal="1" /><p />Amplitude du décalage = <arg format="%s" ordinal="2" /><p />Limite prédéfinie = <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1558" eDefine="">
+    <Title>Dépassement de recherche SmarTac</Title>
+    <Description>Résultat de recherche par défaut sélectionné après échec de la recherche.<p />Annulation manuelle sélectionnée.<p /><p />Type de recherche : Recherche 1D<p />Nom de recherche : <arg format="%s" ordinal="1" /></Description>
+  </Message>
+  <Message number="1559" eDefine="">
+    <Title>Résultat SmarTac</Title>
+    <Description>Pièce détectée.<p /><p />Type de recherche : Recherche de pièce</Description>
+  </Message>
+  <Message number="1560" eDefine="">
+    <Title>Dépassement de recherche SmarTac</Title>
+    <Description>Résultat de recherche par défaut sélectionné.<p />Aucune pièce trouvée lors de la recherche de pièce.<p /><p />Annulation manuelle TRUE sélectionnée.<p /><p />Type de recherche : Recherche de pièce</Description>
+  </Message>
+  <Message number="1561" eDefine="">
+    <Title>Dépassement de recherche SmarTac</Title>
+    <Description>Résultat de recherche par défaut sélectionné.<p />Aucune pièce trouvée lors de la recherche de pièce.<p /><p />Annulation manuelle FALSE sélectionnée.<p /><p />Type de recherche : Recherche de pièce</Description>
+  </Message>
+  <Message number="1562" eDefine="">
+    <Title>Résultat SmarTac</Title>
+    <Description>Résultat d'emplacement : <arg format="%s" ordinal="1" /><p />Résultat de largeur : <arg format="%s" ordinal="2" /><p /><p />Type de recherche : Rainure<p />Nom de recherche : <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1563" eDefine="">
+    <Title>Dépassement de recherche SmarTac</Title>
+    <Description>Résultat de recherche par défaut sélectionné après échec d'une recherche Rainure.<p />Annulation manuelle sélectionnée.<p /><p />Type de recherche : Rainure<p />Nom de recherche : <arg format="%s" ordinal="1" /><p /><p /><p /><p /></Description>
+  </Message>
+  <Message number="1564" eDefine="">
+    <Title>Erreur de texte SmarTac</Title>
+    <Description>SmarTac n'a pas pu accéder au texte.<p />Index donné : <arg format="%s" ordinal="1" /><p />Table de texte : <arg format="%s" ordinal="2" /></Description>
+    <Consequences>SmarTac ne pourra pas afficher les messages correctement.</Consequences>
+    <Actions>Signalez ce problème à ABB.</Actions>
+  </Message>
+</Domain>

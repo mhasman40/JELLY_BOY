@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="1">Fase PRE de supervisión de proceso</Title>
+    <Title domain="11" number="2">Fase PRE_START de supervisión de proceso</Title>
+    <Title domain="11" number="3">Fase START de supervisión de proceso</Title>
+    <Title domain="11" number="4">Fase MAIN de supervisión de proceso</Title>
+    <Title domain="11" number="5">Fase END_MAIN de supervisión de proceso</Title>
+    <Title domain="11" number="6">Fase POST1 de supervisión de proceso</Title>
+    <Title domain="11" number="7">Fase END_POST1 de supervisión de proceso</Title>
+    <Title domain="11" number="8">Fase POST2 de supervisión de proceso</Title>
+    <Title domain="11" number="9">Fase END_POST2 de supervisión de proceso</Title>
+    <Title domain="11" number="12">Tiempo límite agotado en un movimiento</Title>
+    <Title domain="11" number="13">Proceso de aplicación interrumpido</Title>
+    <Title domain="11" number="14">Falta la opción 'Optical Tracking' o 'Weldguide'</Title>
+    <Title domain="11" number="15">Falta la opción Path Offset
+</Title>
+    <Title domain="11" number="16">Fin inseguro sobre la marcha</Title>
+    <Title domain="11" number="17">Búfer de datos de proceso lleno</Title>
+    <Title domain="11" number="18">Demasiadas soldaduras en movimiento concurrentes</Title>
+    <Title domain="11" number="20">Límite de supervisión</Title>
+    <Title domain="11" number="21">Lista de supervisión desconocida</Title>
+    <Title domain="11" number="25">No hay ningún proceso CAP activo</Title>
+    <Title domain="11" number="26">Inicio de proceso no permitido</Title>
+    <Title domain="11" number="27">Movimiento de robot bloqueado</Title>
+    <Title domain="11" number="30">Evento ICap no válido
+</Title>
+    <Title domain="11" number="32">No hay ninguna rutina TRAP para CAP_STOP
+</Title>
+    <Title domain="11" number="34">Omisión sin terminar el proceso
+</Title>
+    <Title domain="11" number="40">Fase END_PRE de supervisión de proceso</Title>
+    <Title domain="11" number="41">Fase START_POST1 de supervisión de proceso</Title>
+    <Title domain="11" number="42">Fase START_POST2 de supervisión de proceso</Title>
+    <Title domain="11" number="100">Error de proceso no recuperable</Title>
+    <Title domain="11" number="101">Forma de oscilación no válida</Title>
+    <Title domain="11" number="102">Longitud de oscilación no válida</Title>
+    <Title domain="11" number="103">Tiempo de ciclo de oscilación no válido</Title>
+    <Title domain="11" number="104">Anchura de oscilación no válida</Title>
+    <Title domain="11" number="105">Altura de oscilación no válida</Title>
+    <Title domain="11" number="106">Valor de permanencia de oscilación izquierda no válido</Title>
+    <Title domain="11" number="107">Centro de permanencia de oscilación no válido</Title>
+    <Title domain="11" number="108">Lado derecho de permanencia de oscilación no válido</Title>
+    <Title domain="11" number="109">Variación de oscilación no válida</Title>
+    <Title domain="11" number="110">Ángulo de dirección de oscilación no válido</Title>
+    <Title domain="11" number="111">Ángulo de inclinación de oscilación no válido</Title>
+    <Title domain="11" number="112">Ángulo de rotación de oscilación no válido</Title>
+    <Title domain="11" number="113">Offset de oscilación horizontal no válido
+</Title>
+    <Title domain="11" number="114">Offset de oscilación vertical no válido
+</Title>
+    <Title domain="11" number="115">Lado izquierdo de sincronización de oscilación no válido</Title>
+    <Title domain="11" number="116">Lado derecho de sincronización de oscilación no válido</Title>
+    <Title domain="11" number="117">Variación de oscilación no permitida</Title>
+    <Title domain="11" number="118">Variación de oscilación excesiva</Title>
+    <Title domain="11" number="119">Permanencia de oscilación excesiva</Title>
+    <Title domain="11" number="120">Cambio excesivo de variación de oscilación</Title>
+    <Title domain="11" number="121">Error de ajuste de anchura de oscilación</Title>
+    <Title domain="11" number="122">Error de ajuste de altura de oscilación</Title>
+    <Title domain="11" number="130">Señal no definida
+</Title>
+    <Title domain="11" number="131">No se ha especificado ninguna señal
+</Title>
+    <Title domain="11" number="132">Se ha producido un error interno
+</Title>
+    <Title domain="11" number="133">Nivel de trayectoria incorrecto</Title>
+    <Title domain="11" number="134">Cambio de 'fine' a z0</Title>
+    <Title domain="11" number="160">Error de track</Title>
+    <Title domain="11" number="161">Error de inicio de track</Title>
+    <Title domain="11" number="162">Error de corrección máxima de trayectoria de track</Title>
+    <Title domain="11" number="163">Error de comunicación con el track</Title>
+    <Title domain="11" number="164">Error de corrección de track</Title>
+    <Title domain="11" number="165">No hay mediciones de sensor
+</Title>
+    <Title domain="11" number="166">Sensor aún no preparado
+</Title>
+    <Title domain="11" number="167">Error general del sensor
+</Title>
+    <Title domain="11" number="168">Sensor ocupado
+</Title>
+    <Title domain="11" number="169">Comando desconocido al sensor
+</Title>
+    <Title domain="11" number="170">Variable o número de bloque no válido en el sensor
+</Title>
+    <Title domain="11" number="171">Alarma externa desde el sensor
+</Title>
+    <Title domain="11" number="172">Alarma de cámara desde el sensor
+</Title>
+    <Title domain="11" number="173">Alarma de temperatura desde el sensor
+</Title>
+    <Title domain="11" number="174">Valor fuera de rango enviado al sensor
+</Title>
+    <Title domain="11" number="175">Fallo al comprobar la cámara
+</Title>
+    <Title domain="11" number="176">Tiempo límite de comunicación del sensor
+</Title>
+    <Title domain="11" number="177">Error de calibración de seguimiento</Title>
+    <Title domain="11" number="178">Error de verificación de seguimiento</Title>
+    <Title domain="11" number="179">Definición incorrecta de soldadura a solape izquierda</Title>
+    <Title domain="11" number="180">Datos de calibración de sensor actualizados</Title>
+</ExtractTitles>

@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain elogDomain="PROC" domainNo="11" lang="fi" elogTextVersion="1.0" xmlns="urn:abb-robotics-elog-text" min="1800" max="1834">
+  <Message number="1800" eDefine="">
+    <Title>Ei sallittu säätöparametri</Title>
+    <Description>Taski:<arg format="%.16s" ordinal="1" /><p />Konteksti: <arg format="%.16s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ei ole kelvollinen säätöparametri.<p /><p />Arcitune sallii vain parametrit 20–29 ja 31–41.<p /></Description>
+  </Message>
+  <Message number="1801" eDefine="">
+    <Title>Luvaton Taulukko numero</Title>
+    <Description>Taski: <arg format="%.16s" ordinal="1" /><p />Konteksti: <arg format="%s" ordinal="2" /><p /><p /><arg format="%s" ordinal="3" /> ei ole kelvollinen taulukkonumero<p /><p />Arcitune sallii vain taulukot 1–99.<p /></Description>
+  </Message>
+  <Message number="1802" eDefine="">
+    <Title>SID-tiedoston versio, jota ei tueta</Title>
+    <Description>Taski:<arg format="%.16s" ordinal="1" /><p />Konteksti: <arg format="%s" ordinal="2" /><p /><p />SID-tiedoston versiota ei tueta.<p /></Description>
+  </Message>
+  <Message number="1803" eDefine="">
+    <Title>Oletus I/O-yksikköä ei ole määritelty</Title>
+    <Description>Taski:<arg format="%s" ordinal="1" /><p /><p />Oletus IO-yksikköä ei ole määritelty.<p />InstancePath: /PROC/ARCI_USER_PROP/<arg format="%s" ordinal="1" /><p />Määrite: use_default_io</Description>
+  </Message>
+  <Message number="1804" eDefine="">
+    <Title>Konfig. Dataa ei löydy</Title>
+    <Description>Taski:<arg format="%.16s" ordinal="1" /><p /><p />InstancePath: <arg format="%s" ordinal="2" /><p />Määrite: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1805" eDefine="">
+    <Title>EPROM-virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1806" eDefine="">
+    <Title>RAM-virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1807" eDefine="">
+    <Title>Ulkoinen RAM -virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1808" eDefine="">
+    <Title>Virtalähde jännite 5 V -virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1809" eDefine="">
+    <Title>Korkea DC-jännite virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /><p /></Description>
+  </Message>
+  <Message number="1810" eDefine="">
+    <Title>Korkea lämpötila virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1811" eDefine="">
+    <Title>Korkea ensiövirta -virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1812" eDefine="">
+    <Title>DC-jännitevirhe</Title>
+    <Description>WDU: 3 V (akku)<p />PS: +15 VC<p /><p />I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi : <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /></Description>
+  </Message>
+  <Message number="1813" eDefine="">
+    <Title>DC-jännitevirhe</Title>
+    <Description>PS: -15 VC<p /><p />I/O-yksikkö: <arg format="%s" ordinal="1" /><p /> Virhekoodi: <arg format="%s" ordinal="2" /><p /> Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1814" eDefine="">
+    <Title>DC-jännitevirhe</Title>
+    <Description>PS: +15 VB<p /><p />I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1815" eDefine="">
+    <Title>Virta -servo / Langannopeus -servo virhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1816" eDefine="">
+    <Title>Yhteysvirhe</Title>
+    <Description>Sisäisen väylän varoitus.<p /><p />I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1818" eDefine="">
+    <Title>Yhteysvirhe</Title>
+    <Description>Sisäinen väylä ei ole käytössä.<p /><p />I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1819" eDefine="">
+    <Title>Sanoma menetetty</Title>
+    <Description>Sanoma on menetetty sisäisessä väylässä.<p /><p />I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1821" eDefine="">
+    <Title>MEK-yhteys on menetetty</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1822" eDefine="">
+    <Title>LUD-yhteys on menetetty</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1823" eDefine="">
+    <Title>Akusta johtuva muistivirhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1824" eDefine="">
+    <Title>Asetuksia ei hyväksytä</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1825" eDefine="">
+    <Title>Asetukset eivät ole yhteensopivat</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1826" eDefine="">
+    <Title>Lähetyspuskurin ylivuoto</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1827" eDefine="">
+    <Title>Vastaanottopuskurin ylivuoto</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1829" eDefine="">
+    <Title>Hitsausdatan muoto ei ole yhteensopiva</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1830" eDefine="">
+    <Title>Valvontavirhe</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1832" eDefine="">
+    <Title>Pinon ylivuoto</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1833" eDefine="">
+    <Title>Ei veden virtausta</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+  <Message number="1834" eDefine="">
+    <Title>Yhteys TIG-korttiin on menetetty</Title>
+    <Description>I/O-yksikkö: <arg format="%s" ordinal="1" /><p />Virhekoodi: <arg format="%s" ordinal="2" /><p />Sisäinen yksikkö: <arg format="%s" ordinal="3" /><p /></Description>
+  </Message>
+</Domain>

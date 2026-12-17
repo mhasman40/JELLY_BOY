@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?><!--Title description file for use on the GTPU. Extracted on systempack build-time by ExtractTitles.exe--><ExtractTitles>
+    <Title domain="11" number="401">Nadzór gazu</Title>
+    <Title domain="11" number="402">Nadzór wody</Title>
+    <Title domain="11" number="403">Nadzór łuku</Title>
+    <Title domain="11" number="404">Nadzór napięcia</Title>
+    <Title domain="11" number="405">Nadzór prądu</Title>
+    <Title domain="11" number="406">Nadzór podawania drutu</Title>
+    <Title domain="11" number="407">Nadzór wysuwania drutu</Title>
+    <Title domain="11" number="408">Zapłon łuku zakończony niepowodzeniem</Title>
+    <Title domain="11" number="409">Niezdefiniowana bramka harmonogramu</Title>
+    <Title domain="11" number="410">Błąd transferu schematu</Title>
+    <Title domain="11" number="411">Proces zatrzymany</Title>
+    <Title domain="11" number="412">Zapłon wypełniający łuku zakończony niepowodzeniem</Title>
+    <Title domain="11" number="413">Nadzór palnika</Title>
+    <Title domain="11" number="414">Nadzór spawania</Title>
+    <Title domain="11" number="415">Przekroczenie czasu nadzoru wyłączania spawania</Title>
+    <Title domain="11" number="416">Przekroczenie czasu nadzoru wyłączania spawania</Title>
+    <Title domain="11" number="421">Nadzór gazu</Title>
+    <Title domain="11" number="422">Nadzór wody</Title>
+    <Title domain="11" number="423">Nadzór łuku</Title>
+    <Title domain="11" number="424">Nadzór napięcia</Title>
+    <Title domain="11" number="425">Nadzór prądu</Title>
+    <Title domain="11" number="426">Nadzór podawania drutu</Title>
+    <Title domain="11" number="427">Proces zatrzymany</Title>
+    <Title domain="11" number="428">Nadzór palnika</Title>
+    <Title domain="11" number="429">Zapłon łuku zakończony niepowodzeniem</Title>
+    <Title domain="11" number="430">Zapłon wypełniający łuku zakończony niepowodzeniem</Title>
+    <Title domain="11" number="431">Nadzór spawania</Title>
+    <Title domain="11" number="432">Zapłon łuku zakończony niepowodzeniem</Title>
+    <Title domain="11" number="433">Zapłon wypełniający łuku zakończony niepowodzeniem</Title>
+    <Title domain="11" number="435">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="436">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="437">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="438">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="439">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="440">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="441">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="442">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="443">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="444">Nadzór sygnału zdefiniowanego przez użytkownika</Title>
+    <Title domain="11" number="445">Nadzór gazu</Title>
+    <Title domain="11" number="446">Nadzór wody</Title>
+    <Title domain="11" number="447">Nadzór łuku</Title>
+    <Title domain="11" number="448">Nadzór napięcia</Title>
+    <Title domain="11" number="449">Nadzór prądu</Title>
+    <Title domain="11" number="450">Nadzór podawania drutu</Title>
+    <Title domain="11" number="451">Nadzór palnika</Title>
+    <Title domain="11" number="460">Przywracanie po błędzie spawania</Title>
+    <Title domain="11" number="461">Przywracanie po błędzie spawania</Title>
+    <Title domain="11" number="462">Przywracanie po błędzie spawania</Title>
+    <Title domain="11" number="463">Przywracanie po błędzie spawania zakończone niepowodzeniem</Title>
+    <Title domain="11" number="464">Błąd klasy EquipmentClass</Title>
+    <Title domain="11" number="465">Błąd klasy EquipmentClass</Title>
+    <Title domain="11" number="466">Instalacja aplikacji RW Arc </Title>
+    <Title domain="11" number="467">Instalacja aplikacji RW Arc </Title>
+    <Title domain="11" number="468">Instalacja aplikacji RW Arc </Title>
+    <Title domain="11" number="469">Instalacja aplikacji RW Arc </Title>
+    <Title domain="11" number="470">Błąd parametru konfiguracji</Title>
+    <Title domain="11" number="471">Niezdefiniowany błąd sygnału</Title>
+    <Title domain="11" number="472">Błąd parametru konfiguracji</Title>
+    <Title domain="11" number="473">Błąd urządzeń spawalniczych</Title>
+    <Title domain="11" number="474">Błąd sygnału EIO aplikacji RW Arc</Title>
+    <Title domain="11" number="475">Brak zmiennej kalibracji</Title>
+    <Title domain="11" number="476">Błąd zmiennej kalibracji</Title>
+    <Title domain="11" number="477">Niezgodność nazwy urządzenia</Title>
+    <Title domain="11" number="478">Zatrzymanie procesu z powodu błędu stabilności WDM</Title>
+    <Title domain="11" number="479">Zatrzymanie procesu z powodu błędu podpisu WDM</Title>
+    <Title domain="11" number="480">Zadanie spawania łukowego zajęte</Title>
+    <Title domain="11" number="481">Systemowy limit powtórzeń</Title>
+    <Title domain="11" number="482">Zaktualizowano dane kalibracji czujnika</Title>
+    <Title domain="11" number="490">Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Title domain="11" number="491">Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Title domain="11" number="492">Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Title domain="11" number="493">Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Title domain="11" number="494">Błąd WE/WY przywracania po błędzie spawania</Title>
+    <Title domain="11" number="495">Interfejs WE/WY przywracania po błędzie spawania</Title>
+    <Title domain="11" number="500">Błąd toru</Title>
+    <Title domain="11" number="501">Błąd na początku toru</Title>
+    <Title domain="11" number="502">Błąd korekty toru </Title>
+    <Title domain="11" number="503">Określono nieprawidłowe dane arcflydata</Title>
+    <Title domain="11" number="504">Nieprawidłowe połączenie danych flydata</Title>
+    <Title domain="11" number="505">Określono nieprawidłowy punkt strefy</Title>
+    <Title domain="11" number="506">Nieprawidłowe połączenie danych arcflydata</Title>
+    <Title domain="11" number="507">Błąd sygnału EIO aplikacji RW Arc</Title>
+    <Title domain="11" number="508">Nadzór wysuwania drutu</Title>
+    <Title domain="11" number="1501">BullsEye — błąd tekstu</Title>
+    <Title domain="11" number="1502">Komunikat – narzędzie BullsEye nieaktualne</Title>
+    <Title domain="11" number="1503">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1504">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1505">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1506">Załadowano dane narzędzia BullsEye</Title>
+    <Title domain="11" number="1507">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1508">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1509">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1510">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1511">Zapisano dane narzędzia BullsEye</Title>
+    <Title domain="11" number="1512">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1513">Zainicjowano narzędzie BullsEye</Title>
+    <Title domain="11" number="1514">Dodano narzędzie BullsEye</Title>
+    <Title domain="11" number="1515">Usunięto narzędzie BullsEye</Title>
+    <Title domain="11" number="1516">BullsEye — błąd WE/WY</Title>
+    <Title domain="11" number="1517">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1518">BullsEye — błąd WE/WY</Title>
+    <Title domain="11" number="1519">Wykonanie RangeCheck narzędzia BullsEye nie powiodło się</Title>
+    <Title domain="11" number="1520">Wykonanie RangeCheck narzędzia BullsEye nie powiodło się</Title>
+    <Title domain="11" number="1521">Wykonanie RangeCheck narzędzia BullsEye nie powiodło się</Title>
+    <Title domain="11" number="1522">Wykonanie RangeCheck narzędzia BullsEye nie powiodło się</Title>
+    <Title domain="11" number="1523">BullsEye — błąd odczytu BaseFrame</Title>
+    <Title domain="11" number="1524">BullsEye — rozszerzony TCP</Title>
+    <Title domain="11" number="1525">Zakończono konfigurację narzędzia BullsEye</Title>
+    <Title domain="11" number="1526">Konfiguracja narzędzia BullsEye nie powiodła się</Title>
+    <Title domain="11" number="1527">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1528">Zmieniono pozycję promienia narzędzia BullsEye</Title>
+    <Title domain="11" number="1529">BullsEye — zaktualizowano TCP</Title>
+    <Title domain="11" number="1530">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1531">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1532">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1533">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1534">BullsEye — zaktualizowano TCP dnia 1</Title>
+    <Title domain="11" number="1535">BullsEye — zaktualizowano TCP dnia 1</Title>
+    <Title domain="11" number="1536">BullsEye — odrzucono nowy TCP</Title>
+    <Title domain="11" number="1537">BullsEye — zaktualizowano TCP</Title>
+    <Title domain="11" number="1538">BullsEye — usuwanie problemów włączone</Title>
+    <Title domain="11" number="1539">BullsEye — usuwanie problemów wyłączone</Title>
+    <Title domain="11" number="1540">Błąd narzędzia BullsEye</Title>
+    <Title domain="11" number="1541">BullsEye TCP — OK</Title>
+    <Title domain="11" number="1551">SmarTac — błąd konfiguracji</Title>
+    <Title domain="11" number="1552">SmarTac — błąd konfiguracji</Title>
+    <Title domain="11" number="1553">SmarTac — błąd konfiguracji</Title>
+    <Title domain="11" number="1554">SmarTac — błąd konfiguracji</Title>
+    <Title domain="11" number="1555">SmarTac — błąd konfiguracji</Title>
+    <Title domain="11" number="1556">SmarTac — wynik</Title>
+    <Title domain="11" number="1557">SmarTac — pominięcie wyszukiwania</Title>
+    <Title domain="11" number="1558">SmarTac — pominięcie wyszukiwania</Title>
+    <Title domain="11" number="1559">SmarTac — wynik</Title>
+    <Title domain="11" number="1560">SmarTac — pominięcie wyszukiwania</Title>
+    <Title domain="11" number="1561">SmarTac — pominięcie wyszukiwania</Title>
+    <Title domain="11" number="1562">SmarTac — wynik</Title>
+    <Title domain="11" number="1563">SmarTac — pominięcie wyszukiwania</Title>
+    <Title domain="11" number="1564">SmarTac — błąd tekstu</Title>
+    <Title domain="11" number="1601">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1602">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1603">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1604">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1605">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1606">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1607">Baza danych Monitora produkcji</Title>
+    <Title domain="11" number="1608">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1609">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1610">Baza danych Monitora produkcji</Title>
+    <Title domain="11" number="1611">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1612">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1613">Baza danych Monitora produkcji</Title>
+    <Title domain="11" number="1614">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1615">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1616">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1617">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1618">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1619">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1620">Niezgodność Monitora produkcji</Title>
+    <Title domain="11" number="1621">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1622">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1623">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1624">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1625">Zapisano Monitor danych</Title>
+    <Title domain="11" number="1626">Błąd Monitora produkcji</Title>
+    <Title domain="11" number="1627">Wyzerowanie zegara Monitora produkcji</Title>
+    <Title domain="11" number="1628">Wyzerowanie zegara Monitora produkcji</Title>
+    <Title domain="11" number="1629">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1630">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1631">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1632">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1633">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1634">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1635">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1636">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1637">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1638">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1639">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1640">Utworzono tabelę bazy danych</Title>
+    <Title domain="11" number="1641">Tworzenie tabeli bazy danych zakończone niepowodzeniem</Title>
+    <Title domain="11" number="1751">Błąd konfiguracji programu Navigator</Title>
+    <Title domain="11" number="1752">Błąd konfiguracji programu Navigator</Title>
+    <Title domain="11" number="1753">Błąd konfiguracji programu Navigator</Title>
+    <Title domain="11" number="1754">Błąd konfiguracji programu Navigator</Title>
+    <Title domain="11" number="1755">Błąd programu Navigator</Title>
+    <Title domain="11" number="1756">Ostrzeżenie konfiguracji programu Navigator</Title>
+    <Title domain="11" number="1701">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1702">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1703">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1704">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1705">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1706">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1707">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1708">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1709">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1710">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1711">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1712">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1713">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1714">Błąd usługi pistoletu</Title>
+    <Title domain="11" number="1715">Ostrzeżenie usługi pistoletu</Title>
+    <Title domain="11" number="1716">Ostrzeżenie usługi pistoletu</Title>
+    <Title domain="11" number="1717">Ostrzeżenie usługi pistoletu</Title>
+    <Title domain="11" number="1800">Nieprawidłowy parametr strojenia</Title>
+    <Title domain="11" number="1801">Nieprawidłowy numer scheduli</Title>
+    <Title domain="11" number="1802">Nieobsługiwana wersja pliku SID.</Title>
+    <Title domain="11" number="1803">Nie określono domyślnego modułu WE/WY</Title>
+    <Title domain="11" number="1804">Nie odnaleziono danych konfiguracyjnych</Title>
+    <Title domain="11" number="1805">Błąd pamięci EPROM</Title>
+    <Title domain="11" number="1806">Błąd pamięci RAM</Title>
+    <Title domain="11" number="1807">Błąd zewnętrznej pamięci RAM</Title>
+    <Title domain="11" number="1808">Błąd napięcia zasilania 5 V</Title>
+    <Title domain="11" number="1809">Błąd wysokiego napięcia prądu stałego</Title>
+    <Title domain="11" number="1810">Błąd temperatura za wysoka</Title>
+    <Title domain="11" number="1811">Błąd wysokiego prądu pierwotnego</Title>
+    <Title domain="11" number="1812">Błąd napięcia prądu stałego</Title>
+    <Title domain="11" number="1813">Błąd napięcia prądu stałego</Title>
+    <Title domain="11" number="1814">Błąd napięcia prądu stałego</Title>
+    <Title domain="11" number="1815">Błąd serwo natężenie prądu / prędkość podawania drutu</Title>
+    <Title domain="11" number="1816">Błąd komunikacji</Title>
+    <Title domain="11" number="1818">Błąd komunikacji</Title>
+    <Title domain="11" number="1819">Utrata komunikatu</Title>
+    <Title domain="11" number="1821">Utracono łączność z MEK</Title>
+    <Title domain="11" number="1822">Utracono łączność z LUD</Title>
+    <Title domain="11" number="1823">Błąd pamięci zasilanej baterią</Title>
+    <Title domain="11" number="1824">Niedopuszczalne nastawy</Title>
+    <Title domain="11" number="1825">Niekompatybilne nastawy</Title>
+    <Title domain="11" number="1826">Przepełnienie bufora transmisyjnego</Title>
+    <Title domain="11" number="1827">Przepełnienie bufora wejściowego</Title>
+    <Title domain="11" number="1829">Niekompatybilny format danych spawania</Title>
+    <Title domain="11" number="1830">Błąd układu alarmowego</Title>
+    <Title domain="11" number="1832">Przepełnienie stosu</Title>
+    <Title domain="11" number="1833">Brak przepływu wody</Title>
+    <Title domain="11" number="1834">Utracono łączność z kartą TIG</Title>
+    <Title domain="11" number="1850">Nieprawidłowy parametr regulacji</Title>
+    <Title domain="11" number="1851">Nieprawidłowy numer harmonogramu</Title>
+    <Title domain="11" number="1852">Nieobsługiwany plik SID</Title>
+    <Title domain="11" number="1853">Nie określono domyślnego urządzenia WE/WY</Title>
+    <Title domain="11" number="1854">Nie odnaleziono danych konfiguracyjnych</Title>
+    <Title domain="11" number="1855">Harmonogram nie istnieje</Title>
+    <Title domain="11" number="1856">Błąd pamięci programu (EPROM)</Title>
+    <Title domain="11" number="1857">Błąd pamięci RAM mikroprocesora</Title>
+    <Title domain="11" number="1858">Błąd zewnętrznej pamięci RAM</Title>
+    <Title domain="11" number="1859">Zbyt niski poziom zasilania 5 V</Title>
+    <Title domain="11" number="1860">Napięcie pośrednie prądu stałego poza dopuszczalnym zakresem</Title>
+    <Title domain="11" number="1861">Wysoka temperatura</Title>
+    <Title domain="11" number="1862">Wysoki prąd pierwotny</Title>
+    <Title domain="11" number="1863">Niskie napięcie baterii lub zasilania</Title>
+    <Title domain="11" number="1864">Zasilanie -15 V</Title>
+    <Title domain="11" number="1865">Zasilanie +24 V</Title>
+    <Title domain="11" number="1866">Błąd serwonapędu prądu / prędkości przewodów</Title>
+    <Title domain="11" number="1867">Błąd komunikacji (ostrzeżenie)</Title>
+    <Title domain="11" number="1869">Błąd komunikacji</Title>
+    <Title domain="11" number="1870">Utrata komunikatów</Title>
+    <Title domain="11" number="1872">Utracono łączność z MEK</Title>
+    <Title domain="11" number="1873">Utracono łączność</Title>
+    <Title domain="11" number="1874">Błąd pamięci w danych pamięci RAM zasilanych baterią</Title>
+    <Title domain="11" number="1875">Niedopuszczalne wartości ustawień zapisane w pamięci RAM</Title>
+    <Title domain="11" number="1876">Niekompatybilne wartości ustawień zapisane w pamięci RAM</Title>
+    <Title domain="11" number="1877">Przepełnienie bufora transmisyjnego</Title>
+    <Title domain="11" number="1878">Przepełnienie bufora odbiornika</Title>
+    <Title domain="11" number="1880">Niekompatybilny format danych spawania</Title>
+    <Title domain="11" number="1881">Błąd programu</Title>
+    <Title domain="11" number="1883">Utracone dane programu</Title>
+    <Title domain="11" number="1884">Brak przepływu wody</Title>
+    <Title domain="11" number="1885">Utracono łączność z kartą TIG</Title>
+    <Title domain="11" number="2400">Nieprawidłowy parametr strojenia</Title>
+    <Title domain="11" number="2401">Numer scheduli poza dozwolonym zakresem</Title>
+    <Title domain="11" number="2402">Plik SID nie jest kompatybilny</Title>
+    <Title domain="11" number="2403">Nie określono domyślnego modułu WE/WY</Title>
+    <Title domain="11" number="2404">Nie znaleziono danych konfiguracyjnych</Title>
+    <Title domain="11" number="2405">Plik SID jest uszkodzony</Title>
+    <Title domain="11" number="2406">Nieprawidłowy parametr strojenia</Title>
+    <Title domain="11" number="2407">Schedula nie istnieje</Title>
+    <Title domain="11" number="2410">Błąd pamięci programu (EPROM)</Title>
+    <Title domain="11" number="2411">Błąd pamięci RAM mikroprocesora</Title>
+    <Title domain="11" number="2412">Błąd zewnętrznej pamięci RAM</Title>
+    <Title domain="11" number="2413">Zbyt niski poziom zasilania 5 V</Title>
+    <Title domain="11" number="2414">Napięcie pośrednie prądu stałego poza dopuszczalnym zakresem</Title>
+    <Title domain="11" number="2415">Wysoka temperatura</Title>
+    <Title domain="11" number="2416">Wysoki prąd pierwotny</Title>
+    <Title domain="11" number="2417">Niskie napięcie baterii lub zasilacza</Title>
+    <Title domain="11" number="2418">Zasilanie -15 V</Title>
+    <Title domain="11" number="2419">Zasilanie +24 V</Title>
+    <Title domain="11" number="2420">Błąd serwo natężenie prądu/prędkość podawania drutu</Title>
+    <Title domain="11" number="2421">Błąd komunikacji (ostrzeżenie)</Title>
+    <Title domain="11" number="2423">Błąd komunikacji</Title>
+    <Title domain="11" number="2424">Utrata komunikatów</Title>
+    <Title domain="11" number="2426">Utracono łączność z MEK</Title>
+    <Title domain="11" number="2427">Utracono łączność</Title>
+    <Title domain="11" number="2428">Błąd pamięci w pamięci danych RAM zasilanej bateryjnie</Title>
+    <Title domain="11" number="2429">Niedopuszczalne wartości ustawień zapisane w pamięci RAM</Title>
+    <Title domain="11" number="2430">Niekompatybilne wartości ustawień zapisane w pamięci RAM</Title>
+    <Title domain="11" number="2431">Przepełnienie bufora transmisyjnego</Title>
+    <Title domain="11" number="2432">Przepełnienie bufora odbiornika</Title>
+    <Title domain="11" number="2434">Niekompatybilny format danych spawania</Title>
+    <Title domain="11" number="2435">Błąd programu</Title>
+    <Title domain="11" number="2436">Brak drutu</Title>
+    <Title domain="11" number="2437">Utracone dane programu</Title>
+    <Title domain="11" number="2438">Brak przepływu wody</Title>
+    <Title domain="11" number="2439">Utracono łączność z kartą TIG</Title>
+    <Title domain="11" number="2441">Brak przepływu gazu</Title>
+    <Title domain="11" number="2500">Monitor danych spawania</Title>
+    <Title domain="11" number="2501">Błąd konfiguracji WDM</Title>
+    <Title domain="11" number="2502">Błąd aliasu WE/WY WDM</Title>
+    <Title domain="11" number="2503">Odczyt ustawień WDM_SETTINGS przez WDM nieudany.</Title>
+    <Title domain="11" number="2504">Odczyt ustawień WDM_SETTINGS przez WDM nieudany</Title>
+    <Title domain="11" number="2505">Odczyt ustawień WDM_STABILITY przez WDM nieudany</Title>
+    <Title domain="11" number="2506">Odczyt ustawień WDM_STABILITY przez WDM nieudany</Title>
+    <Title domain="11" number="2507">Odczyt ustawień WDM_SIGNATURE przez WDM nieudany</Title>
+    <Title domain="11" number="2508">Odczyt ustawień WDM_SIGNATURE przez WDM nieudany</Title>
+    <Title domain="11" number="2509">Odczyt ustawień WDM_TOLERANCE przez WDM nieudany</Title>
+    <Title domain="11" number="2510">Zapisano wyniki procesu nauki WDM</Title>
+    <Title domain="11" number="2511">Proces nauki WDM zakończony</Title>
+    <Title domain="11" number="2512">Plik podpisu WDM jest niedostępny</Title>
+    <Title domain="11" number="2513">Plik podpisu WDM jest niedostępny</Title>
+    <Title domain="11" number="2514">Plik wyników WDM jest niedostępny</Title>
+    <Title domain="11" number="2515">Przekroczenie czasu odczytu danych WDM</Title>
+    <Title domain="11" number="2516">Błąd sumy kontrolnej danych WDM</Title>
+    <Title domain="11" number="2517">Nieznany błąd WDM</Title>
+    <Title domain="11" number="2518">Nieznany błąd WDM</Title>
+    <Title domain="11" number="2519">Plik podpisu WDM jest zbyt krótki</Title>
+    <Title domain="11" number="2520">Błąd dostępu do pliku WDM</Title>
+    <Title domain="11" number="2521">Błąd dostępu do pliku WDM</Title>
+    <Title domain="11" number="2522">Błąd dostępu do pliku WDM</Title>
+    <Title domain="11" number="2523">Błąd rozmiaru próbki WDM</Title>
+    <Title domain="11" number="2524">Błąd zakończenia spawania WDM</Title>
+    <Title domain="11" number="2525">Błąd rozpoczęcia spawania WDM</Title>
+    <Title domain="11" number="2526">Proces nauki WDM rozpoczęty</Title>
+    <Title domain="11" number="2527">Błąd zasobów tekstowych WDM</Title>
+    <Title domain="11" number="2528">Drobne naruszenie WDM</Title>
+    <Title domain="11" number="2529">Poważne naruszenie WDM</Title>
+    <Title domain="11" number="2530">Błąd WDM</Title>
+    <Title domain="11" number="2531">Wyzwalanie WDM gotowe</Title>
+    <Title domain="11" number="2532">Subskrypcje wyzwalania WDM zakończone niepowodzeniem</Title>
+    <Title domain="11" number="2533">Konfiguracja WE/WY wyzwalania WDM nieudana</Title>
+    <Title domain="11" number="2534">Błąd częstotliwości splotu WDM</Title>
+    <Title domain="11" number="2535">Błąd częstotliwości splotu WDM</Title>
+    <Title domain="11" number="2536">Błąd zmiany splotu WDM</Title>
+    <Title domain="11" number="2537">Błąd zmiany prędkości WDM</Title>
+    <Title domain="11" number="2538">Zmiana długości spoiny WDM</Title>
+    <Title domain="11" number="2539">Błąd częstotliwości próbkowania WDM</Title>
+    <Title domain="11" number="2540">Błąd częstotliwości próbkowania WDM</Title>
+    <Title domain="11" number="2541">Błąd zmiany danych welddata WDM</Title>
+    <Title domain="11" number="2542">Synchronizacja próbek WDM</Title>
+    <Title domain="11" number="2543">Synchronizacja próbek WDM</Title>
+    <Title domain="11" number="2544">Zmiana odległości próbki WDM</Title>
+</ExtractTitles>

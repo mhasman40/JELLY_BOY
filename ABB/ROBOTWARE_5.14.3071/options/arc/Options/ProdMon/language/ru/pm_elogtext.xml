@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Domain xmlns="urn:abb-robotics-elog-text" elogDomain="PROC" domainNo="11" lang="ru" elogTextVersion="1.0" min="1600" max="1699">
+	<Message number="1601" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblBullsEye в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1602" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblBullsEye была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1603" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Ошибка конфигурации.<p />Production Monitor не удалось найти:<p /><arg format="%s" ordinal="1" /><p />в конфигурации PROC.</Description>
+		<Actions>Проверьте ошибки в файле конфигурации PROC.</Actions>
+	</Message>
+	<Message number="1604" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Ошибка конфигурации.<p />Production Monitor пытался получить доступ к недопустимому типу:<p /><arg format="%s" ordinal="1" /><p />в конфигурации PROC.</Description>
+		<Actions>Проверьте ошибки в файле конфигурации PROC.</Actions>
+	</Message>
+	<Message number="1605" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Ошибка конфигурации.<p />Production Monitor возвратил неизвестную ошибку при попытке доступа к<p /><arg format="%s" ordinal="1" /><p />в конфигурации PROC.</Description>
+		<Actions>Проверьте ошибки в файле конфигурации PROC.</Actions>
+	</Message>
+	<Message number="1606" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Ошибка текстового ресурса.<p />Production Monitor не смог получить доступ к тексту.<p />Индекс: <arg format="%s" ordinal="1" /><p />Файл: <arg format="%s" ordinal="2" /></Description>
+		<Actions>Сообщите в компанию ABB.</Actions>
+	</Message>
+	<Message number="1607" eDefine="">
+		<Title>База данных Production Monitor</Title>
+		<Description>Создание таблицы tblCycRes в базе данных WebWare...</Description>
+	</Message>
+	<Message number="1608" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblCycRes в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1609" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblCycRes была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1610" eDefine="">
+		<Title>База данных Production Monitor</Title>
+		<Description>Создание таблицы tblSeamRes в базе данных WebWare...</Description>
+	</Message>
+	<Message number="1611" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblSeamRes в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1612" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblSeamRes была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1613" eDefine="">
+		<Title>База данных Production Monitor</Title>
+		<Description>Создание таблицы tblSeamEv в базе данных WebWare...</Description>
+	</Message>
+	<Message number="1614" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblSeamEv в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1615" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblSeamEv была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1616" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblCycleEv в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1617" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblCycleEv была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1618" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblGapEv в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1619" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblGapEv была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1620" eDefine="">
+		<Title>Несоответствие в Production Monitor</Title>
+		<Description>Информация о детали <arg format="%s" ordinal="1" /> изменилась в задаче <arg format="%s" ordinal="2" />.<p /></Description>
+		<Consequences>Дальнейшее поддержание связи базовых данных, сохраненных для этой детали, с программой детали невозможно.</Consequences>
+		<Actions>Удалите базовый файл, чтобы сохранить новые данные.</Actions>
+	</Message>
+	<Message number="1621" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Базовые данные модуля для детали <arg format="%s" ordinal="1" /> уже загружены.<p />Будет сделана попытка выгрузить модуль с последующей перезагрузкой.<p />Имя задачи: <arg format="%s" ordinal="2" /></Description>
+	</Message>
+	<Message number="1622" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Базовые данные модуля для детали <arg format="%s" ordinal="1" /> уже загружены. Не удалось выгрузить модуль. <p />Имя задачи: <arg format="%s" ordinal="2" /></Description>
+		<Consequences>Это аварийное состояние. Нормальная работа Production Monitor невозможна до устранения проблемы.</Consequences>
+		<Actions>Удалите базовый модуль из этой задачи и перезапустите выполнение программы с процедуры Main.</Actions>
+	</Message>
+	<Message number="1623" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Невозможно выгрузить базовые данные модуля для детали <arg format="%s" ordinal="1" />. <p />Имя задачи: <arg format="%s" ordinal="2" /></Description>
+		<Actions>Перезапустите выполнение программы с процедуры Main.</Actions>
+	</Message>
+	<Message number="1624" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Невозможно прочитать базовые данные модуля для части <arg format="%s" ordinal="1" /> из сохраненного файла данных. <p />Имя задачи: <arg format="%s" ordinal="2" /></Description>
+		<Causes>Возможно, файл данных содержит синтаксические ошибки.</Causes>
+		<Actions>Удалите базовый файл, чтобы разрешить сохранение новых данных.</Actions>
+	</Message>
+	<Message number="1625" eDefine="">
+		<Title>Данные Production Monitor сохранены</Title>
+		<Description>Номинальные данные <arg format="%s" ordinal="1" /> успешно сохранены для.<p />Имя задачи: <arg format="%s" ordinal="2" /></Description>
+	</Message>
+	<Message number="1626" eDefine="">
+		<Title>Ошибка Production Monitor</Title>
+		<Description>Произошла ошибка при сохранении базового файла данных для <arg format="%s" ordinal="1" />.<p />Имя задачи: <arg format="%s" ordinal="2" /></Description>
+		<Consequences>Production Monitor не сможет выполнять мониторинг.</Consequences>
+		<Actions>Сообщите в компанию ABB.</Actions>
+	</Message>
+	<Message number="1627" eDefine="">
+		<Title>Сброс таймера Production Monitor</Title>
+		<Description>Таймер циклов сброшен во избежание возможного переполнения. <p />Имя задачи: <arg format="%s" ordinal="1" /></Description>
+	</Message>
+	<Message number="1628" eDefine="">
+		<Title>Сброс таймера Production Monitor</Title>
+		<Description>Таймер дуги сброшен во избежание возможного переполнения. <p />Имя задачи: <arg format="%s" ordinal="1" /><p /></Description>
+	</Message>
+	<Message number="1629" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblSmtc1D в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1630" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblSmtc1D была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1631" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblSmtcPart в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1632" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblSmtcPart была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1633" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblSmtcGroove в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1634" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblSmtcGroove была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1635" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblTchClean в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1636" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblTchClean была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1637" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblNavigSrchSp в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1638" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblNavigSrchSp была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1639" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Не удалось создать таблицу tblNavigMeas1D в базе данных WebWare.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Проверьте сервер WebWare.</Actions>
+	</Message>
+	<Message number="1640" eDefine="">
+		<Title>Таблица БД создана</Title>
+		<Description>Таблица tblNavigMeas1D была успешно добавлена в базу данных WebWare.</Description>
+	</Message>
+	<Message number="1641" eDefine="">
+		<Title>Создание таблицы в БД невозможно</Title>
+		<Description>Таблицы базы данных WebWare должны создаваться в автоматическом режиме.</Description>
+		<Consequences>Production Monitor не сможет регистрировать данные в базе данных.</Consequences>
+		<Actions>Переключитесь в автоматический режим и повторите попытку.</Actions>
+	</Message>
+</Domain>

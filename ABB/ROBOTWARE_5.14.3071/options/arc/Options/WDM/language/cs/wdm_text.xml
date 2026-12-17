@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Resource Name="wdm_text" Language="cs">
+  <Text Name="0">
+    <Value>xxx</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="1">
+    <Value>WDM</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="2">
+    <Value>Monitor dat svarování</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="3">
+    <Value>Napetí</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="4">
+    <Value>V </Value>
+    <Comment>voltage unit</Comment>
+  </Text>
+  <Text Name="5">
+    <Value>napetí</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="6">
+    <Value>Proud</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="7">
+    <Value>A </Value>
+    <Comment>current unit</Comment>
+  </Text>
+  <Text Name="8">
+    <Value>proud</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="9">
+    <Value>Pomocný</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="10">
+    <Value>pomocný</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="11">
+    <Value>Aux_1</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="12">
+    <Value>Aux_2</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="13">
+    <Value>vedlejsí</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="14">
+    <Value>Vedlejsí</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="15">
+    <Value>hlavní</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="16">
+    <Value>Hlavní</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="17">
+    <Value>Podpis</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="18">
+    <Value>podpis</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="19">
+    <Value>stabilita</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="20">
+    <Value>Stabilita</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="21">
+    <Value>kvalita</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="22">
+    <Value>Kvalita</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="23">
+    <Value>Plochost</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="24">
+    <Value>plochost</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="25">
+    <Value>Ucení</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="26">
+    <Value>naucené cykly</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="27">
+    <Value>Naucené cykly</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="28">
+    <Value>tolerance</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="29">
+    <Value>Tolerance</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="30">
+    <Value>Konfigurace WDM spustena</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="31">
+    <Value>Konfigurace WDM dokoncena</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="32">
+    <Value>první pomocný signál</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="33">
+    <Value>druhý pomocný signál</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="34">
+    <Value>Monitor dat svarování detekoval napetí</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="35">
+    <Value>Monitor dat svarování detekoval proud</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="36">
+    <Value>Monitor dat svarování detekoval pomocné 1 </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="37">
+    <Value>Monitor dat svarování detekoval pomocné 2 </Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="38">
+    <Value>porusení v</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="39">
+    <Value>v úloze</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="40">
+    <Value>Namerená hodnota</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="41">
+    <Value>Dolní mez</Value>
+    <Comment>none</Comment>
+  </Text>
+  <Text Name="42">
+    <Value>Horní mez</Value>
+    <Comment>none</Comment>
+  </Text>
+</Resource>

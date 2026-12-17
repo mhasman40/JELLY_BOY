@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Resources xmlns="urn:abb-robotics-cfg-text" language="en-se" cfgTextVersion="1.0">
+  <Text resourceID="arciu000">PROC</Text>
+  <Text resourceID="arciu001">ArciUser properties</Text>
+  <Text resourceID="arciu002">Task name</Text>
+  <Text resourceID="arciu003">Use default IO</Text>
+</Resources>
